@@ -60,12 +60,16 @@ public struct OnDeviceEngine: BenefitsEngine {
                 medicaidSteps.append(Step("medicaid.category.\(cat.rawValue)", .percent(person.limit ?? 0), person: person.ref))
             } else {
                 medicaidSteps.append(Step("medicaid.step.notEligible", person.limit.map { .percent($0) } ?? .none, person: person.ref))
+                // Senior and disability Medicaid (non-MAGI) isn't ported: say so rather than "probably not".
+                if person.age >= 65 { medicaidSteps.append(Step("medicaid.step.seniorNotEstimated", .none, person: person.ref)) }
             }
             if person.chip { chipSteps.append(Step("chip.step.eligible", .percent(person.limit ?? 0), person: person.ref)) }
         }
         let medicaidPeople = health.people.filter { $0.medicaid != nil }.map(\.ref)
         let chipPeople = health.people.filter(\.chip).map(\.ref)
-        results.append(BenefitResult(program: .medicaid, eligibility: medicaidPeople.isEmpty ? .unlikely : .likely,
+        let seniorNotEstimated = health.people.contains { $0.medicaid == nil && $0.age >= 65 }
+        results.append(BenefitResult(program: .medicaid,
+                                     eligibility: !medicaidPeople.isEmpty ? .likely : (seniorNotEstimated ? .notEstimated : .unlikely),
                                      people: medicaidPeople, steps: medicaidSteps, notes: ["note.medicaid.assumptions"]))
         if !h.children.isEmpty {
             results.append(BenefitResult(program: .chip, eligibility: chipPeople.isEmpty ? .unlikely : .likely,

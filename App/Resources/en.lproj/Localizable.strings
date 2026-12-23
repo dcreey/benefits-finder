@@ -60,8 +60,9 @@
 "results.total" = "Estimated value per year";
 "results.totalHelp" = "Food help and tax credits added up. Health coverage isn't given a dollar value except the Marketplace credit.";
 "results.likely" = "You may qualify";
+"results.check" = "Check with the agency";
 "results.unlikely" = "Probably not";
-"results.periods" = "Food help is for December 2026, Medicaid and CHIP for 2026, the health insurance credit for {aca} coverage, and tax credits for the {tax} tax year.";
+"results.periods" = "Food help is for {snap}, Medicaid and CHIP for {medicaid}, the health insurance credit for {aca} coverage, and tax credits for the {tax} tax year.";
 "results.rules" = "Rules: %@";
 
 "status.likely" = "May qualify";

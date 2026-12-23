@@ -18,14 +18,15 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
 - **A rules engine checked against PolicyEngine.**
   - 366 made-up households, 3,660 checks, no unexplained differences. Fixtures: 126 hand-picked households across CA, FL, IL, NY, PA and TX, and 240 random ones.
   - Tolerances: SNAP, EITC, CTC and CDCC within $1; the ACA credit within the larger of $5 or 0.5%; Medicaid and CHIP must match person by person.
-  - 21 documented differences: 20 are people PolicyEngine puts in senior or disability Medicaid, which isn't ported (D10); one is a New York edge case (D11).
+  - 20 documented differences, all people PolicyEngine puts in senior or disability Medicaid, which isn't ported (D10). The app shows these people "check with the agency" rather than "probably not" (D11).
+  - The golden tests found a real port bug: New York's family-tier pricing for enrollees aged 20 or under. It is fixed (D11).
 - **Unit tests:**
   - cases from PolicyEngine's test YAML (SNAP maximum allotments, expected-contribution rounding)
   - the app's example household against a policyengine-us run
   - that every step and note has English and Spanish text
   - that every program has an official https link
   - that the API request carries no identifiers
-- **Results:** `swift test --package-path BenefitsKit` runs 10 tests with 0 failures.
+- **Results:** `swift test --package-path BenefitsKit` runs 12 tests with 0 failures.
 - **The iPhone app (SwiftUI, iOS 17+):**
   - a welcome screen with a privacy statement and PolicyEngine credit
   - a five-step questionnaire: where, who, work, home and costs, savings and job insurance
@@ -62,10 +63,9 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
   - Lifeline
   - housing assistance
   - child care subsidies
-- **Senior and disability Medicaid** (non-MAGI groups), the medically needy, and Medicare Savings Programs aren't ported. People 65+ see a note.
+- **Senior and disability Medicaid** (non-MAGI groups), the medically needy, and Medicare Savings Programs aren't ported. People 65+ who don't qualify through the income-based groups are told to check with the agency.
 - **Household shapes:** only one adult or a married couple filing jointly, plus children. No other adults, no married-filing-separately. No self-employment, investment income, child support, disability, students or immigration rules (all assumed away, and shown as notes).
 - **SNAP work rule:** adults subject to the time limit are treated as having used their three months. This is conservative: some will see $0 who could get SNAP.
-- **One known ACA difference:** a 20-year-old head of household in New York (D11). To raise with PolicyEngine.
 - **UI testing was by launch arguments, not taps.** Xcode's first-launch setup hasn't been run on this Mac, so simulator UI tests and `xcrun simctl` don't work. Screens were reached through launch arguments. Typing into the questionnaire by hand and VoiceOver haven't been tested.
 - **The API comparison engine is untested end to end.** It needs a running PolicyEngine household API, which wasn't started: it needs about 4 GB and a Docker pull. The request body is unit-tested.
 - **Some apply links weren't confirmed.** Three blocked automated checks: BenefitsCal, Florida KidCare and myBenefits NY (SOURCES.md).
@@ -82,7 +82,7 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
 3. **A Marketplace navigator** should compare benchmark premiums and credits with HealthCare.gov and state window-shopping tools for 2027 coverage.
 4. **A native Spanish-speaking counselor** should review the Spanish, especially program names and the plain-language steps.
 5. **A lawyer** should confirm that distributing an AGPL-3.0 port through Apple's App Store is acceptable. Consider asking PolicyEngine for their view or an added permission (LICENSE-OPTIONS.md).
-6. **PolicyEngine** should look at the D11 family-tier case, and could review whether the port's simplifications are described fairly.
+6. **PolicyEngine** could review whether the port and its simplifications are described fairly.
 7. **Accessibility:** a VoiceOver and Dynamic Type review on a real device.
 
 ## Next steps

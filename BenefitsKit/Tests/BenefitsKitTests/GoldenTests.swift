@@ -36,12 +36,8 @@ struct GoldenFile: Decodable {
 
 /// Known, documented differences: cases the simplified port is not expected to match (see REPORT.md).
 /// Key: case name; value: the fields allowed to differ.
-let knownDifferences: [String: Set<String>] = [
-    // A 20-year-old head of household in New York: policyengine-us prices the Marketplace plan with the
-    // child-only family tier (the enrollee is at or under the child age of 20), the port with the one-adult tier.
-    // Reported in REPORT.md as a question for PolicyEngine.
-    "random 2026-218 NY": ["aca"],
-]
+/// None at present.
+let knownDifferences: [String: Set<String>] = [:]
 
 /// Medicaid pathways the port leaves out on purpose: people 65+ or with disabilities (non-MAGI groups) and the
 /// medically needy. A Medicaid difference is allowed only for a person PolicyEngine puts in one of these.

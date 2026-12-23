@@ -42,7 +42,7 @@ It was done for this proof of concept, so this section reports what it took rath
 **How the port is checked:**
 
 - 366 made-up households (126 hand-picked across the six states, 240 random) are computed by the pinned policyengine-us. Every test run compares the Swift results with them.
-- 3,660 checks, no unexplained differences. The 21 documented differences are 20 non-MAGI senior Medicaid cases and one New York family-tier case.
+- 3,660 checks, no unexplained differences. The 20 documented differences are all people PolicyEngine puts in non-MAGI senior or disability Medicaid, which isn't ported.
 - A few cases come from PolicyEngine's own test YAML.
 
 Most of PolicyEngine's test YAML can't be reused as-is. It tests single variables with intermediate inputs fixed. The port computes each program as one function, so those inputs can't be set. Golden households computed by the real package are a stronger check of what the app actually shows.

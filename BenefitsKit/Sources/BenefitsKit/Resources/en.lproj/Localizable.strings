@@ -102,3 +102,4 @@
 "note.snap.workRule" = "Assumes adults who must meet the work rule have already used their 3 months. Ask your SNAP office: many people are exempt for health or other reasons.";
 "note.medicaid.workRule" = "Starting in 2027 many adults aged 19 to 64 in expansion Medicaid must show 80 hours a month of work, volunteering or school, unless they're exempt. Rules are still being written.";
 "note.bhp.assumptions" = "Assumes no one has other affordable coverage and everyone is lawfully present. Covers adults 19 to 64.";
+"medicaid.step.seniorNotEstimated" = "People 65 or older may qualify through senior or disability Medicaid, which this app doesn’t estimate yet. Ask at the link below.";

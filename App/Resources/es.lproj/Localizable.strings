@@ -60,8 +60,9 @@
 "results.total" = "Valor estimado por año";
 "results.totalHelp" = "Suma la ayuda para alimentos y los créditos tributarios. El seguro médico no tiene valor en dólares, salvo el crédito del Mercado.";
 "results.likely" = "Podría calificar";
+"results.check" = "Consulte con la agencia";
 "results.unlikely" = "Probablemente no";
-"results.periods" = "La ayuda para alimentos es para diciembre de 2026, Medicaid y CHIP para 2026, el crédito de seguro médico para la cobertura de {aca} y los créditos tributarios para el año fiscal {tax}.";
+"results.periods" = "La ayuda para alimentos es para {snap}, Medicaid y CHIP para {medicaid}, el crédito de seguro médico para la cobertura de {aca} y los créditos tributarios para el año fiscal {tax}.";
 "results.rules" = "Reglas: %@";
 
 "status.likely" = "Podría calificar";

@@ -262,9 +262,13 @@ struct ResultsView: View {
                         PrivacyNote(sendsData: false).listRowInsets(EdgeInsets())
                     }
                     let likely = report.results.filter { $0.eligibility == .likely }
-                    let other = report.results.filter { $0.eligibility != .likely }
+                    let check = report.results.filter { $0.eligibility == .notEstimated }
+                    let other = report.results.filter { $0.eligibility == .unlikely }
                     if !likely.isEmpty {
                         Section(model.t("results.likely")) { ForEach(likely) { row($0, report) } }
+                    }
+                    if !check.isEmpty {
+                        Section(model.t("results.check")) { ForEach(check) { row($0, report) } }
                     }
                     if !other.isEmpty {
                         Section(model.t("results.unlikely")) { ForEach(other) { row($0, report) } }
@@ -272,6 +276,8 @@ struct ResultsView: View {
                     if let comparison = model.comparison { ComparisonSection(local: report, remote: comparison) }
                     Section {
                         Text(model.t("results.periods")
+                            .replacingOccurrences(of: "{snap}", with: snapMonth(report.periods.snapMonth))
+                            .replacingOccurrences(of: "{medicaid}", with: "\(report.periods.medicaidYear)")
                             .replacingOccurrences(of: "{tax}", with: "\(report.periods.taxYear)")
                             .replacingOccurrences(of: "{aca}", with: "\(report.periods.acaYear)"))
                             .font(.footnote)
@@ -306,6 +312,16 @@ struct ResultsView: View {
             }
         }
         .accessibilityIdentifier("result.\(r.program.rawValue)")
+    }
+
+    /// "December 2026" from "2026-12-01", in the app's language.
+    func snapMonth(_ iso: String) -> String {
+        let f = DateFormatter()
+        f.locale = model.language.locale
+        f.dateFormat = "yyyy-MM-dd"
+        guard let date = f.date(from: iso) else { return iso }
+        f.setLocalizedDateFormatFromTemplate("MMMMyyyy")
+        return f.string(from: date)
     }
 
     func statusText(_ r: BenefitResult) -> String {

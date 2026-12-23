@@ -50,9 +50,10 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 
 **D10. Senior and disability Medicaid not ported.** These non-MAGI groups depend on assets, disability and Medicare, which the app doesn't ask about. The golden tests allow a difference only when PolicyEngine puts that person in one of these groups, and the app says people 65+ may qualify in other ways.
 
-**D11. One documented ACA difference.**
-- Random household "2026-218 NY": a 20-year-old single parent. PolicyEngine prices the benchmark plan with the child-only tier, since the head is 20 or younger, which gives no credit. The port uses the one-adult tier.
-- Left as a known difference to raise with PolicyEngine. It may be an upstream edge case.
+**D11. Senior Medicaid shown as "check with the agency", not "probably not".**
+- For anyone 65 or older outside the income-based groups, the Medicaid result is "not estimated", with a step saying that senior or disability Medicaid may apply and pointing to the official link.
+- Telling them "probably not" would be wrong for many of them: 20 of the 366 golden households are such cases.
+- A family-tier difference found in testing (a 20-year-old head of household in New York) was a port bug, not upstream. Enrollees aged 20 or under count as children for New York's tiers. It is fixed and covered by a unit test.
 
 **D12. The API engine ships without credentials and is off by default.**
 - The hosted API's keys must stay confidential, and the lab allows no secrets in the repository and no running server.

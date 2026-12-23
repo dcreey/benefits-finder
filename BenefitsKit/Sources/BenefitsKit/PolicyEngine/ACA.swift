@@ -9,7 +9,7 @@
 // Copyright (C) PolicyEngine. Port Copyright (C) 2026 Useful AI Lab contributors.
 // Licensed under the GNU Affero General Public License v3.0 (see LICENSE).
 //
-// Not ported: family-tier states (New York and Vermont), Los Angeles County's ZIP-based rating areas, the
+// Not ported: Vermont's family tiers (New York's are ported), Los Angeles County's ZIP-based rating areas, the
 // below-poverty exception for some immigrants, job-based coverage offered to only some family members,
 // the cost of the plan actually chosen (the estimate assumes the benchmark silver plan).
 
@@ -121,7 +121,11 @@ enum ACARules {
         var monthly = 0.0
         if familyTier {
             // New York prices by family tier, not by age (slcsp_family_tier_category.py, slcsp_family_tier_multiplier.py).
-            let adults = enrollees.filter { if case .adult = $0.ref { return true } else { return false } }.count
+            // Anyone 20 or under counts as a child for the tier, even a head of household or spouse
+            // (family_tier_child_condition in is_aca_family_tier_dependent_child.py); with no older enrollee
+            // to anchor the policy, it is priced child-only.
+            let childAge = try p.number("gov.aca.slcsp.max_child_age")
+            let adults = enrollees.filter { Double($0.age) > childAge }.count
             let kids = enrollees.count - adults
             let tier: String
             switch (adults, kids) {

@@ -41,6 +41,23 @@ final class RulesTests: XCTestCase {
         XCTAssertEqual(report.result(.acaPTC)?.eligibility, .unlikely) // Texas coverage gap: under 100% of the poverty line.
     }
 
+    /// Senior and disability Medicaid isn't ported, so a 67-year-old outside the MAGI groups gets "not estimated",
+    /// never "probably not".
+    func testSeniorMedicaidIsNotEstimatedRatherThanDenied() throws {
+        let h = Household(state: .FL, county: "MIAMI_DADE_COUNTY_FL", adults: [Adult(age: 67, annualEarnings: 9_000, weeklyHours: 10)])
+        let medicaid = try XCTUnwrap(try OnDeviceEngine().estimateSync(h).result(.medicaid))
+        XCTAssertEqual(medicaid.eligibility, .notEstimated)
+        XCTAssertTrue(medicaid.steps.contains { $0.key == "medicaid.step.seniorNotEstimated" })
+    }
+
+    /// New York family tiers: an enrollee aged 20 or under is priced as a child, so a 20-year-old enrolling alone is
+    /// child-only (policyengine-us slcsp_family_tier_category.py; random golden case 2026-218 NY).
+    func testNewYorkYoungAdultIsPricedChildOnly() throws {
+        let h = Household(state: .NY, county: "ALBANY_COUNTY_NY", adults: [Adult(age: 20, annualEarnings: 75_000, weeklyHours: 40)],
+                          children: [Child(age: 1), Child(age: 13)], annualUnemployment: 6_000, paysHeatingOrCooling: true)
+        XCTAssertEqual(try OnDeviceEngine().estimateSync(h).result(.acaPTC)?.annualValue ?? 0, 0, accuracy: 1)
+    }
+
     func testOnDeviceEngineKeepsDataOnDevice() throws {
         let engine = try OnDeviceEngine()
         XCTAssertFalse(engine.info.sendsDataOffDevice)

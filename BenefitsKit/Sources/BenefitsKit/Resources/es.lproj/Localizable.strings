@@ -81,3 +81,24 @@
 "note.chip.assumptions" = "Supone que los niños no tienen otro seguro médico.";
 "note.aca.assumptions" = "Supone que todos los que no califican para Medicaid o CHIP compran el plan plata de referencia. El crédito real depende del plan y de su ingreso final.";
 "note.tax.assumptions" = "Supone que todos tienen número de Seguro Social, sin ingresos de inversiones ni de trabajo por cuenta propia, y la deducción estándar. Estos créditos se reciben al presentar la declaración de impuestos.";
+
+"program.basicHealthProgram.name" = "Essential Plan";
+"program.basicHealthProgram.summary" = "El plan de salud de bajo costo de Nueva York para adultos que ganan un poco más de lo permitido para Medicaid. Reemplaza el crédito tributario del Mercado para quienes califican.";
+"program.cdcc.name" = "Crédito por Cuidado de Hijos y Dependientes";
+"program.cdcc.summary" = "Baja el impuesto que debe por lo que paga por el cuidado de sus hijos mientras trabaja. Solo ayuda si debe impuesto sobre el ingreso.";
+
+"snap.step.medicalDeduction" = "Gastos médicos de más de $35 de personas de 60 años o más";
+"snap.step.workRule" = "No se cuenta: los adultos de 18 a 64 años sin hijos menores de 14 que no trabajan 80 horas al mes solo pueden recibir SNAP por 3 meses";
+"medicaid.step.workRuleNextYear" = "Desde 2027 debe trabajar, hacer voluntariado o estudiar 80 horas al mes para mantener Medicaid";
+"bhp.step.eligible" = "Califica para el Essential Plan, hasta este porcentaje del nivel de pobreza";
+"aca.step.familyTier" = "Su estado fija los precios de los planes según el tamaño de la familia y no según la edad";
+"cdcc.step.expenses" = "Cuidado de niños pagado en el año";
+"cdcc.step.counted" = "Gastos que cuentan (hasta $3,000 por un hijo, $6,000 por dos o más)";
+"cdcc.step.rate" = "Porcentaje de los gastos que se acredita según su ingreso";
+"cdcc.step.potential" = "Crédito antes del límite de impuestos";
+"cdcc.step.taxLimit" = "Impuesto sobre el ingreso que debe (el crédito no puede ser mayor)";
+"cdcc.step.result" = "Crédito estimado";
+
+"note.snap.workRule" = "Supone que los adultos que deben cumplir el requisito de trabajo ya usaron sus 3 meses. Pregunte en su oficina de SNAP: muchas personas están exentas por salud u otras razones.";
+"note.medicaid.workRule" = "Desde 2027 muchos adultos de 19 a 64 años en la expansión de Medicaid deben demostrar 80 horas al mes de trabajo, voluntariado o estudios, salvo que estén exentos. Las reglas aún se están escribiendo.";
+"note.bhp.assumptions" = "Supone que nadie tiene otro seguro asequible y que todos tienen presencia legal. Cubre a adultos de 19 a 64 años.";

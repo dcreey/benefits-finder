@@ -1,0 +1,35 @@
+# XcodeGen spec: `xcodegen generate` makes BenefitsFinder.xcodeproj (not committed).
+name: BenefitsFinder
+options:
+  bundleIdPrefix: org.usefulailab
+  deploymentTarget:
+    iOS: '17.0'
+packages:
+  BenefitsKit:
+    path: BenefitsKit
+targets:
+  BenefitsFinder:
+    type: application
+    platform: iOS
+    sources:
+      - path: App/Sources
+      - path: App/Resources
+    dependencies:
+      - package: BenefitsKit
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Benefits Finder
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, es]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.usefulailab.benefitsfinder
+        MARKETING_VERSION: '0.1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        SWIFT_VERSION: '6.0'
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: '1'

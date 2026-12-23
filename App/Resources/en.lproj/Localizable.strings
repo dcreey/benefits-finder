@@ -1,0 +1,103 @@
+/* Benefits Finder — app text (English). Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0. */
+
+"welcome.title" = "Benefits Finder";
+"welcome.body" = "Answer a few questions and see which public benefits and tax credits your household may qualify for, and about how much they're worth.";
+"welcome.covers" = "It checks";
+"welcome.states" = "Health coverage and food help are worked out for California, Florida, Illinois, New York, Pennsylvania and Texas. Tax credits are federal.";
+"welcome.start" = "Start";
+"welcome.example" = "Try a made-up example";
+
+"privacy.onDevice" = "Your answers stay on this phone. Nothing is sent anywhere, and nothing is saved after you close the app.";
+"privacy.sent" = "Comparison is on: your answers (no names) will be sent to %@.";
+
+"credit.policyengine" = "The rules come from PolicyEngine, the open-source tax and benefit model (policyengine.org), translated into Swift to run on your phone. PolicyEngine doesn't run or endorse this app.";
+"credit.link" = "About PolicyEngine";
+"credit.estimate" = "These are estimates, not decisions. Only the agency that runs each program can say if you qualify.";
+
+"questions.title" = "Your household";
+"nav.back" = "Back";
+"nav.next" = "Next";
+"nav.results" = "See results";
+"nav.done" = "Done";
+
+"q.where" = "Where you live";
+"q.state" = "State";
+"q.county" = "County";
+"q.county.unsure" = "Not sure";
+"q.county.help" = "Your county sets the price of health plans and, in New York, how housing costs are counted.";
+"q.you" = "You";
+"q.age" = "Age";
+"q.pregnant" = "Pregnant";
+"q.partner" = "Married, filing taxes together";
+"q.partnerAge" = "Spouse's age";
+"q.partnerPregnant" = "Spouse is pregnant";
+"q.partner.help" = "Count your spouse if you live together. Other adults aren't covered yet.";
+"q.children" = "Children who live with you";
+"q.childAge" = "Child %d's age";
+"q.addChild" = "Add a child";
+"q.children.help" = "Children under 19 you support. Swipe left to remove one.";
+"q.yourWork" = "Your work";
+"q.partnerWork" = "Your spouse's work";
+"q.earnings" = "Pay this year, before taxes";
+"q.hours" = "Hours a week";
+"q.earnings.help" = "Wages from a job. Self-employment isn't covered yet.";
+"q.unemployment" = "Unemployment benefits this year";
+"q.unemployment.help" = "For the whole household.";
+"q.home" = "Home";
+"q.rent" = "Rent or mortgage per month";
+"q.heating" = "You pay for heating or cooling";
+"q.heating.help" = "Turn on if you pay a heating, cooling or utility bill separately from rent.";
+"q.childCare" = "Child care per month";
+"q.childCare.help" = "What you pay so you can work.";
+"q.medical" = "Medical costs per month (people 60+)";
+"q.medical.help" = "Out-of-pocket costs not paid by insurance.";
+"q.savings" = "Savings and cash";
+"q.savings.help" = "Bank accounts and cash. Your home, car and retirement accounts don't count.";
+"q.jobInsurance" = "Offered affordable health insurance at work";
+"q.jobInsurance.help" = "Turn on if a job offers you or your spouse a plan for the family that costs under about 10% of income.";
+
+"results.title" = "Results";
+"results.total" = "Estimated value per year";
+"results.totalHelp" = "Food help and tax credits added up. Health coverage isn't given a dollar value except the Marketplace credit.";
+"results.likely" = "You may qualify";
+"results.unlikely" = "Probably not";
+"results.periods" = "Food help is for December 2026, Medicaid and CHIP for 2026, the health insurance credit for {aca} coverage, and tax credits for the {tax} tax year.";
+"results.rules" = "Rules: %@";
+
+"status.likely" = "May qualify";
+"status.unlikely" = "Probably doesn't qualify";
+"status.notEstimated" = "Not estimated";
+"unit.month" = "a month";
+"unit.year" = "a year";
+"value.yes" = "Yes";
+"value.no" = "No";
+
+"person.you" = "You";
+"person.partner" = "Spouse";
+"person.childAge" = "Child {n} (age {age})";
+
+"detail.estimate" = "Estimate";
+"detail.status" = "Result";
+"detail.who" = "Who";
+"detail.how" = "How it was worked out";
+"detail.assumptions" = "What this assumes";
+"detail.apply" = "Apply at %@";
+"detail.official" = "Official government sites. Applying is free.";
+"detail.freeFile" = "File free with IRS Free File";
+"detail.vita" = "Free tax help near you (VITA)";
+
+"settings.title" = "Settings";
+"settings.language" = "Language";
+"about.title" = "About";
+"about.body" = "Benefits Finder is a free, open-source project of the Useful AI Lab. No AI decides who qualifies: the app follows published rules, step by step.";
+"about.license" = "Licensed under the GNU AGPL v3.0, like PolicyEngine's rules it builds on. You can get the source code and change it.";
+
+"compare.title" = "Compare with PolicyEngine's servers";
+"compare.toggle" = "Compare with a PolicyEngine server";
+"compare.address" = "Server address";
+"compare.token" = "Access token (not saved)";
+"compare.help" = "This phone · the server";
+"compare.settingsHelp" = "For testing only. Off by default. Your answers would leave this phone. PolicyEngine's hosted service needs a key they issue; you can also run their open-source server yourself.";
+
+"error.rules" = "The rules couldn't be loaded.";
+"error.api" = "The comparison server didn't answer:";

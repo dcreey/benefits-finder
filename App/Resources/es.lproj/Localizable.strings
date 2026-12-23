@@ -1,0 +1,103 @@
+/* Benefits Finder — texto de la app (español). Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0. */
+
+"welcome.title" = "Buscador de beneficios";
+"welcome.body" = "Conteste unas preguntas y vea para qué beneficios públicos y créditos tributarios podría calificar su hogar, y cuánto valen más o menos.";
+"welcome.covers" = "Revisa";
+"welcome.states" = "El seguro médico y la ayuda para alimentos se calculan para California, Florida, Illinois, Nueva York, Pensilvania y Texas. Los créditos tributarios son federales.";
+"welcome.start" = "Empezar";
+"welcome.example" = "Probar con un ejemplo inventado";
+
+"privacy.onDevice" = "Sus respuestas se quedan en este teléfono. No se envía nada a ningún lugar y no se guarda nada al cerrar la app.";
+"privacy.sent" = "La comparación está activada: sus respuestas (sin nombres) se enviarán a %@.";
+
+"credit.policyengine" = "Las reglas vienen de PolicyEngine, el modelo de impuestos y beneficios de código abierto (policyengine.org), traducidas a Swift para funcionar en su teléfono. PolicyEngine no administra ni respalda esta app.";
+"credit.link" = "Sobre PolicyEngine";
+"credit.estimate" = "Son estimaciones, no decisiones. Solo la agencia que administra cada programa puede decir si usted califica.";
+
+"questions.title" = "Su hogar";
+"nav.back" = "Atrás";
+"nav.next" = "Siguiente";
+"nav.results" = "Ver resultados";
+"nav.done" = "Listo";
+
+"q.where" = "Dónde vive";
+"q.state" = "Estado";
+"q.county" = "Condado";
+"q.county.unsure" = "No sé";
+"q.county.help" = "Su condado fija el precio de los planes de salud y, en Nueva York, cómo se cuentan los gastos de vivienda.";
+"q.you" = "Usted";
+"q.age" = "Edad";
+"q.pregnant" = "Embarazada";
+"q.partner" = "Casado/a, declaran impuestos juntos";
+"q.partnerAge" = "Edad de su cónyuge";
+"q.partnerPregnant" = "Su cónyuge está embarazada";
+"q.partner.help" = "Cuente a su cónyuge si viven juntos. Otros adultos aún no se incluyen.";
+"q.children" = "Hijos que viven con usted";
+"q.childAge" = "Edad del hijo %d";
+"q.addChild" = "Agregar un hijo";
+"q.children.help" = "Hijos menores de 19 años que usted mantiene. Deslice a la izquierda para quitar uno.";
+"q.yourWork" = "Su trabajo";
+"q.partnerWork" = "El trabajo de su cónyuge";
+"q.earnings" = "Pago este año, antes de impuestos";
+"q.hours" = "Horas por semana";
+"q.earnings.help" = "Sueldo de un empleo. El trabajo por cuenta propia aún no se incluye.";
+"q.unemployment" = "Beneficios de desempleo este año";
+"q.unemployment.help" = "Para todo el hogar.";
+"q.home" = "Vivienda";
+"q.rent" = "Renta o hipoteca por mes";
+"q.heating" = "Paga calefacción o aire acondicionado";
+"q.heating.help" = "Actívelo si paga una factura de calefacción, aire o servicios aparte de la renta.";
+"q.childCare" = "Cuidado de niños por mes";
+"q.childCare.help" = "Lo que paga para poder trabajar.";
+"q.medical" = "Gastos médicos por mes (personas de 60+)";
+"q.medical.help" = "Gastos de su bolsillo que el seguro no paga.";
+"q.savings" = "Ahorros y efectivo";
+"q.savings.help" = "Cuentas de banco y efectivo. Su casa, su carro y sus cuentas de jubilación no cuentan.";
+"q.jobInsurance" = "Le ofrecen seguro médico asequible en el trabajo";
+"q.jobInsurance.help" = "Actívelo si un empleo le ofrece a usted o a su cónyuge un plan familiar que cuesta menos de un 10% del ingreso.";
+
+"results.title" = "Resultados";
+"results.total" = "Valor estimado por año";
+"results.totalHelp" = "Suma la ayuda para alimentos y los créditos tributarios. El seguro médico no tiene valor en dólares, salvo el crédito del Mercado.";
+"results.likely" = "Podría calificar";
+"results.unlikely" = "Probablemente no";
+"results.periods" = "La ayuda para alimentos es para diciembre de 2026, Medicaid y CHIP para 2026, el crédito de seguro médico para la cobertura de {aca} y los créditos tributarios para el año fiscal {tax}.";
+"results.rules" = "Reglas: %@";
+
+"status.likely" = "Podría calificar";
+"status.unlikely" = "Probablemente no califica";
+"status.notEstimated" = "No estimado";
+"unit.month" = "al mes";
+"unit.year" = "al año";
+"value.yes" = "Sí";
+"value.no" = "No";
+
+"person.you" = "Usted";
+"person.partner" = "Cónyuge";
+"person.childAge" = "Hijo {n} ({age} años)";
+
+"detail.estimate" = "Estimación";
+"detail.status" = "Resultado";
+"detail.who" = "Quién";
+"detail.how" = "Cómo se calculó";
+"detail.assumptions" = "Qué supone";
+"detail.apply" = "Solicitar en %@";
+"detail.official" = "Sitios oficiales del gobierno. Solicitar es gratis.";
+"detail.freeFile" = "Declare gratis con IRS Free File";
+"detail.vita" = "Ayuda gratis con impuestos cerca de usted (VITA)";
+
+"settings.title" = "Ajustes";
+"settings.language" = "Idioma";
+"about.title" = "Acerca de";
+"about.body" = "El Buscador de beneficios es un proyecto gratuito y de código abierto de Useful AI Lab. Ninguna IA decide quién califica: la app sigue reglas publicadas, paso a paso.";
+"about.license" = "Con licencia GNU AGPL v3.0, igual que las reglas de PolicyEngine en las que se basa. Puede obtener el código fuente y cambiarlo.";
+
+"compare.title" = "Comparar con los servidores de PolicyEngine";
+"compare.toggle" = "Comparar con un servidor de PolicyEngine";
+"compare.address" = "Dirección del servidor";
+"compare.token" = "Token de acceso (no se guarda)";
+"compare.help" = "Este teléfono · el servidor";
+"compare.settingsHelp" = "Solo para pruebas. Desactivado por defecto. Sus respuestas saldrían de este teléfono. El servicio de PolicyEngine requiere una clave que ellos emiten; también puede usar su servidor de código abierto.";
+
+"error.rules" = "No se pudieron cargar las reglas.";
+"error.api" = "El servidor de comparación no respondió:";

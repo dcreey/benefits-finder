@@ -81,3 +81,24 @@
 "note.chip.assumptions" = "Assumes the children have no other health insurance.";
 "note.aca.assumptions" = "Assumes everyone not eligible for Medicaid or CHIP buys the benchmark silver plan. The real credit depends on the plan and your final income.";
 "note.tax.assumptions" = "Assumes everyone has a Social Security number, no investment or self-employment income, and the standard deduction. You get these credits by filing a tax return.";
+
+"program.basicHealthProgram.name" = "Essential Plan";
+"program.basicHealthProgram.summary" = "New York's low-cost health plan for adults who earn a little too much for Medicaid. It replaces the Marketplace tax credit for those who qualify.";
+"program.cdcc.name" = "Child and Dependent Care Credit";
+"program.cdcc.summary" = "Lowers the tax you owe for what you pay for child care while you work. It only helps if you owe income tax.";
+
+"snap.step.medicalDeduction" = "Medical costs above $35 for people 60 or older";
+"snap.step.workRule" = "Not counted: adults 18 to 64 without children under 14 who don't work 80 hours a month can only get SNAP for 3 months";
+"medicaid.step.workRuleNextYear" = "From 2027 must work, volunteer or study 80 hours a month to keep Medicaid";
+"bhp.step.eligible" = "Qualifies for the Essential Plan, up to this share of the poverty line";
+"aca.step.familyTier" = "Your state prices plans by family size rather than by age";
+"cdcc.step.expenses" = "Child care paid in the year";
+"cdcc.step.counted" = "Costs that count (up to $3,000 for one child, $6,000 for two or more)";
+"cdcc.step.rate" = "Share of costs credited at your income";
+"cdcc.step.potential" = "Credit before the tax limit";
+"cdcc.step.taxLimit" = "Income tax you owe (the credit can't be more)";
+"cdcc.step.result" = "Estimated credit";
+
+"note.snap.workRule" = "Assumes adults who must meet the work rule have already used their 3 months. Ask your SNAP office: many people are exempt for health or other reasons.";
+"note.medicaid.workRule" = "Starting in 2027 many adults aged 19 to 64 in expansion Medicaid must show 80 hours a month of work, volunteering or school, unless they're exempt. Rules are still being written.";
+"note.bhp.assumptions" = "Assumes no one has other affordable coverage and everyone is lawfully present. Covers adults 19 to 64.";

@@ -1,0 +1,19 @@
+# Dependabot opens a pull request when an action or dependency has a new version (or a security fix), once a week,
+# grouped into one pull request per ecosystem. Actions stay pinned by commit SHA; Dependabot updates the SHA and the version comment.
+# The app's Swift package has no outside dependencies. The reference tool (tools/policyengine-reference) pins
+# policyengine-us by git commit in uv.lock; moving that pin is a deliberate step (re-export, regenerate, re-check), so
+# Dependabot only watches it for security fixes in the rest of the lock file.
+version: 2
+updates:
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    groups:
+      actions:
+        patterns: ['*']
+  - package-ecosystem: 'uv'
+    directory: '/tools/policyengine-reference'
+    schedule:
+      interval: 'weekly'
+    open-pull-requests-limit: 0

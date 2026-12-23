@@ -23,14 +23,14 @@ public enum ApplyLinks {
         case .eitc:
             return ApplyLink(site: "IRS.gov", url: URL(string: "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc")!)
         case .ctc:
-            return ApplyLink(site: "IRS.gov", url: URL(string: "https://www.irs.gov/credits-deductions/individuals/child-tax-credit")!)
+            return ApplyLink(site: "IRS.gov", url: URL(string: "https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents")!)
         case .cdcc:
             return ApplyLink(site: "IRS.gov", url: URL(string: "https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information")!)
         }
     }
 
     /// Free tax filing help: IRS Free File and free tax help (VITA).
-    public static let freeFiling = ApplyLink(site: "IRS Free File", url: URL(string: "https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free")!)
+    public static let freeFiling = ApplyLink(site: "IRS Free File", url: URL(string: "https://www.irs.gov/e-file-do-your-taxes-for-free")!)
     public static let freeTaxHelp = ApplyLink(site: "IRS VITA", url: URL(string: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers")!)
 
     static func stateBenefitsPortal(_ program: Program, _ state: SupportedState) -> ApplyLink {
@@ -46,7 +46,7 @@ public enum ApplyLinks {
             if program == .snap { return ApplyLink(site: "myBenefits NY", url: URL(string: "https://mybenefits.ny.gov/")!) }
             return ApplyLink(site: "NY State of Health", url: URL(string: "https://nystateofhealth.ny.gov/")!)
         case .PA:
-            return ApplyLink(site: "COMPASS", url: URL(string: "https://www.compass.state.pa.us/")!)
+            return ApplyLink(site: "COMPASS", url: URL(string: "https://www.compass.dhs.pa.gov/")!)
         case .TX:
             return ApplyLink(site: "Your Texas Benefits", url: URL(string: "https://www.yourtexasbenefits.com/")!)
         }

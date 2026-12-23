@@ -1,0 +1,61 @@
+name: 'CI'
+
+# On every push to main and every pull request: SwiftLint (the mistake-only rules in .swiftlint.yml) on Linux, then on a
+# macOS machine the rules engine's tests (BenefitsKit: unit tests and the golden households checked against
+# policyengine-us) and a build of the app for the simulator.
+on:
+  push:
+    branches: ['main']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: 'read'
+
+concurrency:
+  group: 'ci-${{ github.ref }}'
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: 'Lint: Swift'
+    runs-on: 'ubuntu-latest'
+    timeout-minutes: 10
+    container: 'ghcr.io/realm/swiftlint:0.65.1@sha256:f47e083201e47a136cda5ae847595bfe00226c444ca226fa74fa5dc648a9b057'
+    steps:
+      - uses: 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' # v7.0.1
+        with:
+          persist-credentials: false
+      - run: 'swiftlint lint --strict --quiet --reporter github-actions-logging'
+
+  test:
+    name: 'Rules engine tests'
+    runs-on: 'macos-26'
+    timeout-minutes: 20
+    steps:
+      - uses: 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' # v7.0.1
+        with:
+          persist-credentials: false
+      - run: 'swift test --package-path BenefitsKit'
+
+  build:
+    name: 'Build'
+    runs-on: 'macos-26'
+    timeout-minutes: 30
+    steps:
+      - uses: 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' # v7.0.1
+        with:
+          persist-credentials: false
+      - run: 'xcodebuild -version'
+      # The Xcode project isn't committed: XcodeGen makes it from project.yml (pinned version, checked by checksum)
+      - name: 'Generate the Xcode project (XcodeGen)'
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/xcodegen.zip" https://github.com/yonaskolb/XcodeGen/releases/download/2.45.4/xcodegen.zip
+          echo "090ec29491aad50aec10631bf6e62253fed733c50f3aab0f5ffc86bc170bdbef  $RUNNER_TEMP/xcodegen.zip" | shasum -a 256 -c -
+          unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP/xcodegen"
+          "$RUNNER_TEMP/xcodegen/xcodegen/bin/xcodegen" generate
+      - name: 'Build for the simulator (no signing)'
+        run: |
+          xcodebuild build -project BenefitsFinder.xcodeproj -scheme BenefitsFinder -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || {
+            tail -60 build.log; grep -m10 -E 'error:|xcodebuild: error' build.log | sed 's/^/::error::/'; exit 1; }

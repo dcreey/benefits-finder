@@ -1,0 +1,96 @@
+# Report: Benefits Finder proof of concept
+
+December 2026. This is a proof of concept: estimates only, not reviewed by benefits counselors, not released.
+
+## What I found
+
+- **PolicyEngine's rules can run on a phone.** The core of SNAP, income-based Medicaid and CHIP, New York's Essential Plan, the Marketplace premium tax credit, the EITC, the Child Tax Credit and the Child and Dependent Care Credit came to about 840 lines of Swift. Nothing leaves the device.
+- **The parameters must come through PolicyEngine's loader.** Current-year values are projected at load time, so reading the raw YAML would give last year's numbers. A Python dev tool exports them, as JSON, from a pinned commit (RESEARCH.md §1, §3).
+- **The PolicyEngine API isn't usable from a private, free phone app:**
+  - The public calculate endpoint now refuses anonymous calls.
+  - The household API needs confidential keys.
+  - Either way the answers leave the phone (RESEARCH.md §4).
+- **The license question was settled by porting under AGPL-3.0.** The owner approved it (LICENSE-OPTIONS.md).
+- **Nothing like this exists.** MyFriendBen is the closest open-source screener on PolicyEngine. It is a web app with a server. No screener found runs the rules privately on the phone and shows how each estimate was worked out (RESEARCH.md §5–6).
+
+## What works
+
+- **A rules engine checked against PolicyEngine.**
+  - 366 made-up households, 3,660 checks, no unexplained differences. Fixtures: 126 hand-picked households across CA, FL, IL, NY, PA and TX, and 240 random ones.
+  - Tolerances: SNAP, EITC, CTC and CDCC within $1; the ACA credit within the larger of $5 or 0.5%; Medicaid and CHIP must match person by person.
+  - 21 documented differences: 20 are people PolicyEngine puts in senior or disability Medicaid, which isn't ported (D10); one is a New York edge case (D11).
+- **Unit tests:**
+  - cases from PolicyEngine's test YAML (SNAP maximum allotments, expected-contribution rounding)
+  - the app's example household against a policyengine-us run
+  - that every step and note has English and Spanish text
+  - that every program has an official https link
+  - that the API request carries no identifiers
+- **Results:** `swift test --package-path BenefitsKit` runs 10 tests with 0 failures.
+- **The iPhone app (SwiftUI, iOS 17+):**
+  - a welcome screen with a privacy statement and PolicyEngine credit
+  - a five-step questionnaire: where, who, work, home and costs, savings and job insurance
+  - results with an annual total, each program's estimate and status, and a detail screen with the step-by-step working, what it assumes, and a link to the official application site (plus IRS Free File and VITA for tax credits)
+  - an English/Spanish switch in the app
+  - settings with About, the license and the optional API comparison
+- **Verification:** built with `xcodebuild build`, run on my own `benefits-finder` simulator (iPhone 17 Pro, iOS 26.5). The screenshots are in `docs/screenshots/` (welcome, questions, results and detail in both languages, settings).
+- **Example household** (made up): Harris County, TX; one adult aged 29 earning $26,000 at 32 hours a week; children aged 3 and 8; $1,150 rent; $250 a month child care. The app shows:
+
+  | Program | Estimate |
+  | --- | --- |
+  | SNAP | $658 a month |
+  | Medicaid | both children |
+  | EITC | $6,872 |
+  | CTC | $3,400 |
+  | CDCC | $185 |
+  | Marketplace credit | none: the parent is in Texas's coverage gap |
+
+  These match policyengine-us exactly.
+- **The rules engine sits behind the `BenefitsEngine` protocol**, with a labelled, off-by-default `PolicyEngineAPIEngine` for comparison.
+- **Repo hygiene:**
+  - CI and the Security workflow (lab shared checks) and Dependabot exist as files.
+  - actionlint, zizmor, gitleaks and SwiftLint (strict) are clean.
+  - The lab audit (`audit-repos.js --new`) passes. Its two warnings: XcodeGen 2.45.4 is pinned as in the lab's other iOS apps, and there are no workflow runs until the repo is on GitHub.
+
+## What doesn't work yet, or isn't covered
+
+- **Coverage:** six states for SNAP and health; tax credits are federal only, with no state EITCs or CTCs. Not covered yet:
+  - LIHEAP
+  - WIC
+  - school meals
+  - TANF
+  - SSI
+  - Lifeline
+  - housing assistance
+  - child care subsidies
+- **Senior and disability Medicaid** (non-MAGI groups), the medically needy, and Medicare Savings Programs aren't ported. People 65+ see a note.
+- **Household shapes:** only one adult or a married couple filing jointly, plus children. No other adults, no married-filing-separately. No self-employment, investment income, child support, disability, students or immigration rules (all assumed away, and shown as notes).
+- **SNAP work rule:** adults subject to the time limit are treated as having used their three months. This is conservative: some will see $0 who could get SNAP.
+- **One known ACA difference:** a 20-year-old head of household in New York (D11). To raise with PolicyEngine.
+- **UI testing was by launch arguments, not taps.** Xcode's first-launch setup hasn't been run on this Mac, so simulator UI tests and `xcrun simctl` don't work. Screens were reached through launch arguments. Typing into the questionnaire by hand and VoiceOver haven't been tested.
+- **The API comparison engine is untested end to end.** It needs a running PolicyEngine household API, which wasn't started: it needs about 4 GB and a Docker pull. The request body is unit-tested.
+- **Some apply links weren't confirmed.** Three blocked automated checks: BenefitsCal, Florida KidCare and myBenefits NY (SOURCES.md).
+- **Not on the App Store:** no Apple Developer account, and the AGPL question below.
+
+## What a human expert must check
+
+1. **Benefits counselors** in each of the six states should run real-world scenarios (made up, or with consent) through the app and their own tools. Check especially:
+   - the SNAP shelter deduction and utility allowances
+   - broad-based categorical eligibility limits
+   - the ABAWD default
+   - Medicaid limits for parents in non-expansion states
+2. **A tax preparer (VITA)** should check the 2026 EITC, CTC and CDCC for typical filers, especially head-of-household status and the CDCC/CTC ordering.
+3. **A Marketplace navigator** should compare benchmark premiums and credits with HealthCare.gov and state window-shopping tools for 2027 coverage.
+4. **A native Spanish-speaking counselor** should review the Spanish, especially program names and the plain-language steps.
+5. **A lawyer** should confirm that distributing an AGPL-3.0 port through Apple's App Store is acceptable. Consider asking PolicyEngine for their view or an added permission (LICENSE-OPTIONS.md).
+6. **PolicyEngine** should look at the D11 family-tier case, and could review whether the port's simplifications are described fairly.
+7. **Accessibility:** a VoiceOver and Dynamic Type review on a real device.
+
+## Next steps
+
+1. Counselor review (above), then fix and re-check.
+2. Add LIHEAP (a "may qualify" flag), WIC and school meals. PolicyEngine has all three, and they are mostly income tests.
+3. Port the senior and disability Medicaid pathways and Medicare Savings Programs, with the extra questions they need (assets, disability, Medicare).
+4. More states, starting with the rest of the large ones (GA, NC, OH, MI, NJ), and state EITCs.
+5. Automate upstream re-syncs: a scheduled workflow that bumps the commit, re-exports, regenerates the golden files and opens a pull request showing differences. Free on GitHub Actions.
+6. UI tests once the simulator test runner works. An accessibility pass.
+7. Apple Developer account and TestFlight for counselor testing.

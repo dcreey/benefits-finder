@@ -1,0 +1,6808 @@
+{
+ "meta": {
+  "source": "policyengine-us",
+  "commit": "616b95b01cfa824509b70574f165a1e113f53b91",
+  "periods": {
+   "snap_month": "2026-12-01",
+   "snap_fpg_date": "2026-10-01",
+   "medicaid_year": 2026,
+   "aca_year": 2027,
+   "tax_year": 2026
+  },
+  "note": "Made-up households. Expected values computed by the pinned policyengine-us."
+ },
+ "cases": [
+  {
+   "name": "CA single adult 30 earning 0",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single adult 30 earning 9000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 9000,
+      "isPregnant": false,
+      "weeklyHours": 12
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 664.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single adult 30 earning 16000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 16000,
+      "isPregnant": false,
+      "weeklyHours": 21
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 281.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 270.7900085449219,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single adult 30 earning 24000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 24000,
+      "isPregnant": false,
+      "weeklyHours": 31
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 121.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 4950.27880859375,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 790.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single adult 30 earning 36000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 36000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 3203.07861328125,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 2140.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single adult 30 earning 60000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 60000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 5020.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single parent, kids 3 and 8, earning 0",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single parent, kids 3 and 8, earning 14000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 14000,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5600.0,
+    "ctcValue": 1725.0001220703125,
+    "refundableCTC": 1725.0001220703125,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single parent, kids 3 and 8, earning 22000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 753.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7316.0,
+    "ctcValue": 2925.0,
+    "refundableCTC": 2925.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single parent, kids 3 and 8, earning 32000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 32000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 553.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5608.0341796875,
+    "ctcValue": 3400.0,
+    "refundableCTC": 3400.0,
+    "incomeTaxBeforeCredits": 785.0,
+    "cdcc": 785.0
+   }
+  },
+  {
+   "name": "CA single parent, kids 3 and 8, earning 48000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 48000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 166.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 3803.053466796875,
+    "eitc": 2238.43408203125,
+    "ctcValue": 4400.0,
+    "refundableCTC": 3152.0,
+    "incomeTaxBeforeCredits": 2508.0,
+    "cdcc": 1260.0
+   }
+  },
+  {
+   "name": "CA married couple, 3 kids, earning 18000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 10800.0,
+      "isPregnant": false,
+      "weeklyHours": 14
+     },
+     {
+      "age": 34,
+      "annualEarnings": 7200.0,
+      "isPregnant": false,
+      "weeklyHours": 9
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 1168.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 8100.0,
+    "ctcValue": 2325.0,
+    "refundableCTC": 2325.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA married couple, 3 kids, earning 35000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 21000.0,
+      "isPregnant": false,
+      "weeklyHours": 27
+     },
+     {
+      "age": 34,
+      "annualEarnings": 14000.0,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 828.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7422.2958984375,
+    "ctcValue": 5155.0,
+    "refundableCTC": 4875.0,
+    "incomeTaxBeforeCredits": 280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA married couple, 3 kids, earning 55000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 33000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 22000.0,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 343.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 10791.0302734375,
+    "eitc": 3210.2958984375,
+    "ctcValue": 6600.0,
+    "refundableCTC": 4320.0,
+    "incomeTaxBeforeCredits": 2280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA married couple, 3 kids, earning 90000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 54000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 36000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 5699.0302734375,
+    "eitc": 0.0,
+    "ctcValue": 6600.0,
+    "refundableCTC": 160.0,
+    "incomeTaxBeforeCredits": 6440.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA pregnant woman 24 earning 21000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 24,
+      "annualEarnings": 21000,
+      "isPregnant": true,
+      "weeklyHours": 27
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 800,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 25.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "PREGNANT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 490.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA grandparent 67 earning 12000 with teen 17",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 67,
+      "annualEarnings": 12000,
+      "isPregnant": false,
+      "weeklyHours": 15
+     }
+    ],
+    "children": [
+     {
+      "age": 17
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 700,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 562.0,
+    "medicaid": [
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 4080.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA adult 58 on unemployment 14000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 58,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 14000,
+    "monthlyRent": 650,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 73.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA couple 45/44, kid 15, job insurance, earning 52000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 45,
+      "annualEarnings": 30000,
+      "isPregnant": false,
+      "weeklyHours": 38
+     },
+     {
+      "age": 44,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 15
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1300,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": true
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 1096.76806640625,
+    "ctcValue": 2200.0,
+    "refundableCTC": 220.0,
+    "incomeTaxBeforeCredits": 1980.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA single adult 26, savings 9000, earning 11000",
+   "household": {
+    "state": "CA",
+    "county": "FRESNO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 26,
+      "annualEarnings": 11000,
+      "isPregnant": false,
+      "weeklyHours": 14
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 500,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 9000,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 653.2899780273438,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "CA young adult 20 earning 13000",
+   "household": {
+    "state": "CA",
+    "county": "SAN_DIEGO_COUNTY_CA",
+    "adults": [
+     {
+      "age": 20,
+      "annualEarnings": 13000,
+      "isPregnant": false,
+      "weeklyHours": 17
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 600,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 193.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 30 earning 0",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 30 earning 9000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 9000,
+      "isPregnant": false,
+      "weeklyHours": 12
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 664.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 30 earning 16000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 16000,
+      "isPregnant": false,
+      "weeklyHours": 21
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 281.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 7512.8076171875,
+    "eitc": 270.7900085449219,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 30 earning 24000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 24000,
+      "isPregnant": false,
+      "weeklyHours": 31
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 82.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 6824.8076171875,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 790.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 30 earning 36000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 36000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 5077.607421875,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 2140.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 30 earning 60000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 60000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 1724.8076171875,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 5020.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single parent, kids 3 and 8, earning 0",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single parent, kids 3 and 8, earning 14000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 14000,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5600.0,
+    "ctcValue": 1725.0001220703125,
+    "refundableCTC": 1725.0001220703125,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single parent, kids 3 and 8, earning 22000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 753.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7316.0,
+    "ctcValue": 2925.0,
+    "refundableCTC": 2925.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single parent, kids 3 and 8, earning 32000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 32000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 553.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 6641.2099609375,
+    "eitc": 5608.0341796875,
+    "ctcValue": 3400.0,
+    "refundableCTC": 3400.0,
+    "incomeTaxBeforeCredits": 785.0,
+    "cdcc": 785.0
+   }
+  },
+  {
+   "name": "FL single parent, kids 3 and 8, earning 48000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 48000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 89.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 4670.009765625,
+    "eitc": 2238.43408203125,
+    "ctcValue": 4400.0,
+    "refundableCTC": 3152.0,
+    "incomeTaxBeforeCredits": 2508.0,
+    "cdcc": 1260.0
+   }
+  },
+  {
+   "name": "FL married couple, 3 kids, earning 18000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 10800.0,
+      "isPregnant": false,
+      "weeklyHours": 14
+     },
+     {
+      "age": 34,
+      "annualEarnings": 7200.0,
+      "isPregnant": false,
+      "weeklyHours": 9
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 1168.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 8100.0,
+    "ctcValue": 2325.0,
+    "refundableCTC": 2325.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL married couple, 3 kids, earning 35000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 21000.0,
+      "isPregnant": false,
+      "weeklyHours": 27
+     },
+     {
+      "age": 34,
+      "annualEarnings": 14000.0,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 828.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7422.2958984375,
+    "ctcValue": 5155.0,
+    "refundableCTC": 4875.0,
+    "incomeTaxBeforeCredits": 280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL married couple, 3 kids, earning 55000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 33000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 22000.0,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 266.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "acaPTC": 14827.26171875,
+    "eitc": 3210.2958984375,
+    "ctcValue": 6600.0,
+    "refundableCTC": 4320.0,
+    "incomeTaxBeforeCredits": 2280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL married couple, 3 kids, earning 90000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 54000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 36000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 25621.5078125,
+    "eitc": 0.0,
+    "ctcValue": 6600.0,
+    "refundableCTC": 160.0,
+    "incomeTaxBeforeCredits": 6440.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL pregnant woman 24 earning 21000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 24,
+      "annualEarnings": 21000,
+      "isPregnant": true,
+      "weeklyHours": 27
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 800,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 25.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "PREGNANT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 490.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL grandparent 67 earning 12000 with teen 17",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 67,
+      "annualEarnings": 12000,
+      "isPregnant": false,
+      "weeklyHours": 15
+     }
+    ],
+    "children": [
+     {
+      "age": 17
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 700,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 562.0,
+    "medicaid": [
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "SENIOR_OR_DISABLED",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 4080.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL adult 58 on unemployment 14000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 58,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 14000,
+    "monthlyRent": 650,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 73.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL couple 45/44, kid 15, job insurance, earning 52000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 45,
+      "annualEarnings": 30000,
+      "isPregnant": false,
+      "weeklyHours": 38
+     },
+     {
+      "age": 44,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 15
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1300,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": true
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 1096.76806640625,
+    "ctcValue": 2200.0,
+    "refundableCTC": 220.0,
+    "incomeTaxBeforeCredits": 1980.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL single adult 26, savings 9000, earning 11000",
+   "household": {
+    "state": "FL",
+    "county": "ORANGE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 26,
+      "annualEarnings": 11000,
+      "isPregnant": false,
+      "weeklyHours": 14
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 500,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 9000,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 653.2899780273438,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "FL young adult 20 earning 13000",
+   "household": {
+    "state": "FL",
+    "county": "MIAMI_DADE_COUNTY_FL",
+    "adults": [
+     {
+      "age": 20,
+      "annualEarnings": 13000,
+      "isPregnant": false,
+      "weeklyHours": 17
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 600,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 193.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 30 earning 0",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 30 earning 9000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 9000,
+      "isPregnant": false,
+      "weeklyHours": 12
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 664.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 30 earning 16000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 16000,
+      "isPregnant": false,
+      "weeklyHours": 21
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 281.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 270.7900085449219,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 30 earning 24000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 24000,
+      "isPregnant": false,
+      "weeklyHours": 31
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 117.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 5021.49609375,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 790.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 30 earning 36000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 36000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 3274.2958984375,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 2140.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 30 earning 60000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 60000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 5020.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single parent, kids 3 and 8, earning 0",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single parent, kids 3 and 8, earning 14000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 14000,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5600.0,
+    "ctcValue": 1725.0001220703125,
+    "refundableCTC": 1725.0001220703125,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single parent, kids 3 and 8, earning 22000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 753.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7316.0,
+    "ctcValue": 2925.0,
+    "refundableCTC": 2925.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single parent, kids 3 and 8, earning 32000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 32000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 553.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5608.0341796875,
+    "ctcValue": 3400.0,
+    "refundableCTC": 3400.0,
+    "incomeTaxBeforeCredits": 785.0,
+    "cdcc": 785.0
+   }
+  },
+  {
+   "name": "IL single parent, kids 3 and 8, earning 48000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 48000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 8815.98828125,
+    "eitc": 2238.43408203125,
+    "ctcValue": 4400.0,
+    "refundableCTC": 3152.0,
+    "incomeTaxBeforeCredits": 2508.0,
+    "cdcc": 1260.0
+   }
+  },
+  {
+   "name": "IL married couple, 3 kids, earning 18000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 10800.0,
+      "isPregnant": false,
+      "weeklyHours": 14
+     },
+     {
+      "age": 34,
+      "annualEarnings": 7200.0,
+      "isPregnant": false,
+      "weeklyHours": 9
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 1168.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 8100.0,
+    "ctcValue": 2325.0,
+    "refundableCTC": 2325.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL married couple, 3 kids, earning 35000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 21000.0,
+      "isPregnant": false,
+      "weeklyHours": 27
+     },
+     {
+      "age": 34,
+      "annualEarnings": 14000.0,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 828.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7422.2958984375,
+    "ctcValue": 5155.0,
+    "refundableCTC": 4875.0,
+    "incomeTaxBeforeCredits": 280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL married couple, 3 kids, earning 55000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 33000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 22000.0,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 301.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 10944.3759765625,
+    "eitc": 3210.2958984375,
+    "ctcValue": 6600.0,
+    "refundableCTC": 4320.0,
+    "incomeTaxBeforeCredits": 2280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL married couple, 3 kids, earning 90000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 54000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 36000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 5852.3759765625,
+    "eitc": 0.0,
+    "ctcValue": 6600.0,
+    "refundableCTC": 160.0,
+    "incomeTaxBeforeCredits": 6440.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL pregnant woman 24 earning 21000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 24,
+      "annualEarnings": 21000,
+      "isPregnant": true,
+      "weeklyHours": 27
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 800,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 25.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "PREGNANT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 490.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL grandparent 67 earning 12000 with teen 17",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 67,
+      "annualEarnings": 12000,
+      "isPregnant": false,
+      "weeklyHours": 15
+     }
+    ],
+    "children": [
+     {
+      "age": 17
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 700,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 562.0,
+    "medicaid": [
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 4080.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL adult 58 on unemployment 14000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 58,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 14000,
+    "monthlyRent": 650,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 73.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL couple 45/44, kid 15, job insurance, earning 52000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 45,
+      "annualEarnings": 30000,
+      "isPregnant": false,
+      "weeklyHours": 38
+     },
+     {
+      "age": 44,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 15
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1300,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": true
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 1096.76806640625,
+    "ctcValue": 2200.0,
+    "refundableCTC": 220.0,
+    "incomeTaxBeforeCredits": 1980.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL single adult 26, savings 9000, earning 11000",
+   "household": {
+    "state": "IL",
+    "county": "SANGAMON_COUNTY_IL",
+    "adults": [
+     {
+      "age": 26,
+      "annualEarnings": 11000,
+      "isPregnant": false,
+      "weeklyHours": 14
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 500,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 9000,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 653.2899780273438,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "IL young adult 20 earning 13000",
+   "household": {
+    "state": "IL",
+    "county": "COOK_COUNTY_IL",
+    "adults": [
+     {
+      "age": 20,
+      "annualEarnings": 13000,
+      "isPregnant": false,
+      "weeklyHours": 17
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 600,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 193.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 30 earning 0",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 30 earning 9000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 9000,
+      "isPregnant": false,
+      "weeklyHours": 12
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 664.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 30 earning 16000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 16000,
+      "isPregnant": false,
+      "weeklyHours": 21
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 281.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 270.7900085449219,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 30 earning 24000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 24000,
+      "isPregnant": false,
+      "weeklyHours": 31
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 790.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 30 earning 36000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 36000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 9856.7998046875,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 2140.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 30 earning 60000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 60000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 6504.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 5020.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single parent, kids 3 and 8, earning 0",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single parent, kids 3 and 8, earning 14000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 14000,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5600.0,
+    "ctcValue": 1725.0001220703125,
+    "refundableCTC": 1725.0001220703125,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single parent, kids 3 and 8, earning 22000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 753.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7316.0,
+    "ctcValue": 2925.0,
+    "refundableCTC": 2925.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single parent, kids 3 and 8, earning 32000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 32000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 553.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5608.0341796875,
+    "ctcValue": 3400.0,
+    "refundableCTC": 3400.0,
+    "incomeTaxBeforeCredits": 785.0,
+    "cdcc": 785.0
+   }
+  },
+  {
+   "name": "NY single parent, kids 3 and 8, earning 48000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 48000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 223.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 2238.43408203125,
+    "ctcValue": 4400.0,
+    "refundableCTC": 3152.0,
+    "incomeTaxBeforeCredits": 2508.0,
+    "cdcc": 1260.0
+   }
+  },
+  {
+   "name": "NY married couple, 3 kids, earning 18000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 10800.0,
+      "isPregnant": false,
+      "weeklyHours": 14
+     },
+     {
+      "age": 34,
+      "annualEarnings": 7200.0,
+      "isPregnant": false,
+      "weeklyHours": 9
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 1168.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 8100.0,
+    "ctcValue": 2325.0,
+    "refundableCTC": 2325.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY married couple, 3 kids, earning 35000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 21000.0,
+      "isPregnant": false,
+      "weeklyHours": 27
+     },
+     {
+      "age": 34,
+      "annualEarnings": 14000.0,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 828.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7422.2958984375,
+    "ctcValue": 5155.0,
+    "refundableCTC": 4875.0,
+    "incomeTaxBeforeCredits": 280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY married couple, 3 kids, earning 55000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 33000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 22000.0,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 428.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 3210.2958984375,
+    "ctcValue": 6600.0,
+    "refundableCTC": 4320.0,
+    "incomeTaxBeforeCredits": 2280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY married couple, 3 kids, earning 90000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 54000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 36000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 18090.0,
+    "eitc": 0.0,
+    "ctcValue": 6600.0,
+    "refundableCTC": 160.0,
+    "incomeTaxBeforeCredits": 6440.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY pregnant woman 24 earning 21000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 24,
+      "annualEarnings": 21000,
+      "isPregnant": true,
+      "weeklyHours": 27
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 800,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 25.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "PREGNANT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 490.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY grandparent 67 earning 12000 with teen 17",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 67,
+      "annualEarnings": 12000,
+      "isPregnant": false,
+      "weeklyHours": 15
+     }
+    ],
+    "children": [
+     {
+      "age": 17
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 700,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 562.0,
+    "medicaid": [
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 4080.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY adult 58 on unemployment 14000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 58,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 14000,
+    "monthlyRent": 650,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 73.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY couple 45/44, kid 15, job insurance, earning 52000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 45,
+      "annualEarnings": 30000,
+      "isPregnant": false,
+      "weeklyHours": 38
+     },
+     {
+      "age": 44,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 15
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1300,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": true
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 1096.76806640625,
+    "ctcValue": 2200.0,
+    "refundableCTC": 220.0,
+    "incomeTaxBeforeCredits": 1980.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY single adult 26, savings 9000, earning 11000",
+   "household": {
+    "state": "NY",
+    "county": "ERIE_COUNTY_NY",
+    "adults": [
+     {
+      "age": 26,
+      "annualEarnings": 11000,
+      "isPregnant": false,
+      "weeklyHours": 14
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 500,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 9000,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 653.2899780273438,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "NY young adult 20 earning 13000",
+   "household": {
+    "state": "NY",
+    "county": "KINGS_COUNTY_NY",
+    "adults": [
+     {
+      "age": 20,
+      "annualEarnings": 13000,
+      "isPregnant": false,
+      "weeklyHours": 17
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 600,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 193.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 30 earning 0",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 30 earning 9000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 9000,
+      "isPregnant": false,
+      "weeklyHours": 12
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 664.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 30 earning 16000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 16000,
+      "isPregnant": false,
+      "weeklyHours": 21
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 281.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 270.7900085449219,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 30 earning 24000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 24000,
+      "isPregnant": false,
+      "weeklyHours": 31
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 121.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 4548.0478515625,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 790.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 30 earning 36000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 36000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 2800.84765625,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 2140.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 30 earning 60000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 60000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 5020.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single parent, kids 3 and 8, earning 0",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single parent, kids 3 and 8, earning 14000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 14000,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5600.0,
+    "ctcValue": 1725.0001220703125,
+    "refundableCTC": 1725.0001220703125,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single parent, kids 3 and 8, earning 22000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 753.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7316.0,
+    "ctcValue": 2925.0,
+    "refundableCTC": 2925.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single parent, kids 3 and 8, earning 32000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 32000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 553.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5608.0341796875,
+    "ctcValue": 3400.0,
+    "refundableCTC": 3400.0,
+    "incomeTaxBeforeCredits": 785.0,
+    "cdcc": 785.0
+   }
+  },
+  {
+   "name": "PA single parent, kids 3 and 8, earning 48000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 48000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 217.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 2852.048095703125,
+    "eitc": 2238.43408203125,
+    "ctcValue": 4400.0,
+    "refundableCTC": 3152.0,
+    "incomeTaxBeforeCredits": 2508.0,
+    "cdcc": 1260.0
+   }
+  },
+  {
+   "name": "PA married couple, 3 kids, earning 18000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 10800.0,
+      "isPregnant": false,
+      "weeklyHours": 14
+     },
+     {
+      "age": 34,
+      "annualEarnings": 7200.0,
+      "isPregnant": false,
+      "weeklyHours": 9
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 1168.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT",
+     "ADULT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 8100.0,
+    "ctcValue": 2325.0,
+    "refundableCTC": 2325.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA married couple, 3 kids, earning 35000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 21000.0,
+      "isPregnant": false,
+      "weeklyHours": 27
+     },
+     {
+      "age": 34,
+      "annualEarnings": 14000.0,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 828.0,
+    "medicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT",
+     "ADULT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7422.2958984375,
+    "ctcValue": 5155.0,
+    "refundableCTC": 4875.0,
+    "incomeTaxBeforeCredits": 280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA married couple, 3 kids, earning 55000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 33000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 22000.0,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 394.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "acaPTC": 9924.9482421875,
+    "eitc": 3210.2958984375,
+    "ctcValue": 6600.0,
+    "refundableCTC": 4320.0,
+    "incomeTaxBeforeCredits": 2280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA married couple, 3 kids, earning 90000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 54000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 36000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 4832.9482421875,
+    "eitc": 0.0,
+    "ctcValue": 6600.0,
+    "refundableCTC": 160.0,
+    "incomeTaxBeforeCredits": 6440.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA pregnant woman 24 earning 21000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 24,
+      "annualEarnings": 21000,
+      "isPregnant": true,
+      "weeklyHours": 27
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 800,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 25.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "PREGNANT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 490.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA grandparent 67 earning 12000 with teen 17",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 67,
+      "annualEarnings": 12000,
+      "isPregnant": false,
+      "weeklyHours": 15
+     }
+    ],
+    "children": [
+     {
+      "age": 17
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 700,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 562.0,
+    "medicaid": [
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "SENIOR_OR_DISABLED",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 4080.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA adult 58 on unemployment 14000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 58,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 14000,
+    "monthlyRent": 650,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 73.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA couple 45/44, kid 15, job insurance, earning 52000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 45,
+      "annualEarnings": 30000,
+      "isPregnant": false,
+      "weeklyHours": 38
+     },
+     {
+      "age": 44,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 15
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1300,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": true
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 1096.76806640625,
+    "ctcValue": 2200.0,
+    "refundableCTC": 220.0,
+    "incomeTaxBeforeCredits": 1980.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA single adult 26, savings 9000, earning 11000",
+   "household": {
+    "state": "PA",
+    "county": "ALLEGHENY_COUNTY_PA",
+    "adults": [
+     {
+      "age": 26,
+      "annualEarnings": 11000,
+      "isPregnant": false,
+      "weeklyHours": 14
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 500,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 9000,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 653.2899780273438,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "PA young adult 20 earning 13000",
+   "household": {
+    "state": "PA",
+    "county": "PHILADELPHIA_COUNTY_PA",
+    "adults": [
+     {
+      "age": 20,
+      "annualEarnings": 13000,
+      "isPregnant": false,
+      "weeklyHours": 17
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 600,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 193.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "ADULT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 30 earning 0",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 30 earning 9000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 9000,
+      "isPregnant": false,
+      "weeklyHours": 12
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 664.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 30 earning 16000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 16000,
+      "isPregnant": false,
+      "weeklyHours": 21
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 281.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 6783.728515625,
+    "eitc": 270.7900085449219,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 30 earning 24000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 24000,
+      "isPregnant": false,
+      "weeklyHours": 31
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 87.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 6095.728515625,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 790.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 30 earning 36000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 36000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 4348.5283203125,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 2140.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 30 earning 60000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 30,
+      "annualEarnings": 60000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 900,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 995.728515625,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 5020.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single parent, kids 3 and 8, earning 0",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "PARENT",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single parent, kids 3 and 8, earning 14000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 14000,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 808.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 5600.0,
+    "ctcValue": 1725.0001220703125,
+    "refundableCTC": 1725.0001220703125,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single parent, kids 3 and 8, earning 22000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 753.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7316.0,
+    "ctcValue": 2925.0,
+    "refundableCTC": 2925.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single parent, kids 3 and 8, earning 32000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 32000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 553.0,
+    "medicaid": [
+     false,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true,
+     true
+    ],
+    "acaPTC": 6825.84423828125,
+    "eitc": 5608.0341796875,
+    "ctcValue": 3400.0,
+    "refundableCTC": 3400.0,
+    "incomeTaxBeforeCredits": 785.0,
+    "cdcc": 785.0
+   }
+  },
+  {
+   "name": "TX single parent, kids 3 and 8, earning 48000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 28,
+      "annualEarnings": 48000,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 3
+     },
+     {
+      "age": 8
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1200,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 300,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 4854.64453125,
+    "eitc": 2238.43408203125,
+    "ctcValue": 4400.0,
+    "refundableCTC": 3152.0,
+    "incomeTaxBeforeCredits": 2508.0,
+    "cdcc": 1260.0
+   }
+  },
+  {
+   "name": "TX married couple, 3 kids, earning 18000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 10800.0,
+      "isPregnant": false,
+      "weeklyHours": 14
+     },
+     {
+      "age": 34,
+      "annualEarnings": 7200.0,
+      "isPregnant": false,
+      "weeklyHours": 9
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 1168.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 8100.0,
+    "ctcValue": 2325.0,
+    "refundableCTC": 2325.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX married couple, 3 kids, earning 35000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 21000.0,
+      "isPregnant": false,
+      "weeklyHours": 27
+     },
+     {
+      "age": 34,
+      "annualEarnings": 14000.0,
+      "isPregnant": false,
+      "weeklyHours": 18
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 828.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "OLDER_CHILD",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 7422.2958984375,
+    "ctcValue": 5155.0,
+    "refundableCTC": 4875.0,
+    "incomeTaxBeforeCredits": 280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX married couple, 3 kids, earning 55000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 33000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 22000.0,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 271.0,
+    "medicaid": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "YOUNG_CHILD",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "acaPTC": 13257.4111328125,
+    "eitc": 3210.2958984375,
+    "ctcValue": 6600.0,
+    "refundableCTC": 4320.0,
+    "incomeTaxBeforeCredits": 2280.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX married couple, 3 kids, earning 90000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 36,
+      "annualEarnings": 54000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     },
+     {
+      "age": 34,
+      "annualEarnings": 36000.0,
+      "isPregnant": false,
+      "weeklyHours": 40
+     }
+    ],
+    "children": [
+     {
+      "age": 1
+     },
+     {
+      "age": 6
+     },
+     {
+      "age": 12
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1500,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 22577.478515625,
+    "eitc": 0.0,
+    "ctcValue": 6600.0,
+    "refundableCTC": 160.0,
+    "incomeTaxBeforeCredits": 6440.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX pregnant woman 24 earning 21000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 24,
+      "annualEarnings": 21000,
+      "isPregnant": true,
+      "weeklyHours": 27
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 800,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 25.0,
+    "medicaid": [
+     true
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "PREGNANT"
+    ],
+    "acaMedicaid": [
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 490.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX grandparent 67 earning 12000 with teen 17",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 67,
+      "annualEarnings": 12000,
+      "isPregnant": false,
+      "weeklyHours": 15
+     }
+    ],
+    "children": [
+     {
+      "age": 17
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 700,
+    "paysHeatingOrCooling": true,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 562.0,
+    "medicaid": [
+     false,
+     true
+    ],
+    "chip": [
+     false,
+     false
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "OLDER_CHILD"
+    ],
+    "acaMedicaid": [
+     false,
+     true
+    ],
+    "acaPTC": 0.0,
+    "eitc": 4080.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX adult 58 on unemployment 14000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 58,
+      "annualEarnings": 0,
+      "isPregnant": false,
+      "weeklyHours": 0
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 14000,
+    "monthlyRent": 650,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 73.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX couple 45/44, kid 15, job insurance, earning 52000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 45,
+      "annualEarnings": 30000,
+      "isPregnant": false,
+      "weeklyHours": 38
+     },
+     {
+      "age": 44,
+      "annualEarnings": 22000,
+      "isPregnant": false,
+      "weeklyHours": 28
+     }
+    ],
+    "children": [
+     {
+      "age": 15
+     }
+    ],
+    "annualUnemployment": 0,
+    "monthlyRent": 1300,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": true
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false,
+     false,
+     false
+    ],
+    "chip": [
+     false,
+     false,
+     true
+    ],
+    "medicaidCategory": [
+     "NONE",
+     "NONE",
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false,
+     false,
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 1096.76806640625,
+    "ctcValue": 2200.0,
+    "refundableCTC": 220.0,
+    "incomeTaxBeforeCredits": 1980.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX single adult 26, savings 9000, earning 11000",
+   "household": {
+    "state": "TX",
+    "county": "TRAVIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 26,
+      "annualEarnings": 11000,
+      "isPregnant": false,
+      "weeklyHours": 14
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 500,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 9000,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 0.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 653.2899780273438,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  },
+  {
+   "name": "TX young adult 20 earning 13000",
+   "household": {
+    "state": "TX",
+    "county": "HARRIS_COUNTY_TX",
+    "adults": [
+     {
+      "age": 20,
+      "annualEarnings": 13000,
+      "isPregnant": false,
+      "weeklyHours": 17
+     }
+    ],
+    "children": [],
+    "annualUnemployment": 0,
+    "monthlyRent": 600,
+    "paysHeatingOrCooling": false,
+    "monthlyChildCare": 0,
+    "savings": 0,
+    "offeredAffordableJobInsurance": false
+   },
+   "expected": {
+    "snapMonthly": 193.0,
+    "medicaid": [
+     false
+    ],
+    "chip": [
+     false
+    ],
+    "medicaidCategory": [
+     "NONE"
+    ],
+    "acaMedicaid": [
+     false
+    ],
+    "acaPTC": 0.0,
+    "eitc": 0.0,
+    "ctcValue": 0.0,
+    "refundableCTC": 0.0,
+    "incomeTaxBeforeCredits": 0.0,
+    "cdcc": 0.0
+   }
+  }
+ ]
+}

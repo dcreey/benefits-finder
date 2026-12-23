@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+# Build output
+.build/
+build/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+.swiftpm/
+# Python dev tool
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

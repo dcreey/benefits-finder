@@ -1,0 +1,16 @@
+[project]
+name = "benefits-finder-policyengine-reference"
+version = "0.1.0"
+description = "Dev tool for Benefits Finder: exports PolicyEngine US parameters for the app and computes reference results for made-up households. Not part of the app."
+requires-python = ">=3.12,<3.14"
+license = "AGPL-3.0-only"
+dependencies = [
+    # Pinned to a git commit: this commit's version (2.243.2) was not on PyPI when it was ported (PyPI's latest was 2.239.25).
+    "policyengine-us @ git+https://github.com/PolicyEngine/policyengine-us@616b95b01cfa824509b70574f165a1e113f53b91",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff.lint]
+select = ["F", "E9", "B"]

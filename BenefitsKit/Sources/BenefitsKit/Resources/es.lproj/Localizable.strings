@@ -1,0 +1,83 @@
+/* Benefits Finder — textos del motor de reglas (español). Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0. */
+
+"program.snap.name" = "SNAP (ayuda para alimentos)";
+"program.snap.summary" = "Dinero cada mes en una tarjeta para comprar comida. En California se llama CalFresh.";
+"program.medicaid.name" = "Medicaid";
+"program.medicaid.summary" = "Seguro médico gratis o de muy bajo costo.";
+"program.chip.name" = "CHIP (seguro médico para niños)";
+"program.chip.summary" = "Seguro médico de bajo costo para niños de familias que ganan demasiado para Medicaid.";
+"program.acaPTC.name" = "Crédito tributario para seguro médico";
+"program.acaPTC.summary" = "Baja el costo mensual de un plan de salud que compra en el Mercado de seguros de su estado (el crédito tributario de prima de la Ley de Cuidado de Salud Asequible).";
+"program.eitc.name" = "Crédito Tributario por Ingreso del Trabajo (EITC)";
+"program.eitc.summary" = "Dinero de vuelta al presentar su declaración de impuestos, para personas que trabajan y ganan ingresos bajos o moderados.";
+"program.ctc.name" = "Crédito Tributario por Hijos";
+"program.ctc.summary" = "Baja el impuesto que debe por cada hijo, y parte se le paga aunque no deba impuestos.";
+
+"engine.onDevice.name" = "En este teléfono (las reglas de PolicyEngine, traducidas a Swift)";
+"engine.api.name" = "Servidores de PolicyEngine (solo para comparar)";
+
+"person.adult" = "Adulto %d";
+"person.child" = "Niño %d";
+
+"snap.step.size" = "Personas en el hogar";
+"snap.step.grossIncome" = "Ingreso mensual antes de deducciones";
+"snap.step.standardDeduction" = "Deducción estándar";
+"snap.step.earnedDeduction" = "Deducción por ingreso del trabajo (20% del salario)";
+"snap.step.childCareDeduction" = "Costos de cuidado de niños";
+"snap.step.utilityAllowance" = "Cantidad estándar para servicios (se suma al alquiler)";
+"snap.step.shelterDeduction" = "Costos de vivienda por encima de la mitad del ingreso restante";
+"snap.step.netIncome" = "Ingreso neto mensual";
+"snap.step.grossLimit" = "Límite de ingreso bruto (130% de la línea de pobreza)";
+"snap.step.bbceGrossLimit" = "Límite de ingreso bruto en su estado";
+"snap.step.netLimit" = "Límite de ingreso neto (100% de la línea de pobreza)";
+"snap.step.maxAllotment" = "Lo máximo que recibe un hogar de este tamaño";
+"snap.step.expectedContribution" = "Menos el 30% del ingreso neto";
+"snap.step.minimum" = "Beneficio mínimo para 1 o 2 personas";
+"snap.step.result" = "Califica";
+
+"health.step.income" = "Ingreso del hogar en el año (MAGI)";
+"health.step.incomeShare" = "Ingreso como porcentaje de la línea de pobreza";
+"medicaid.category.infant" = "Califica como bebé, hasta este porcentaje de la línea de pobreza";
+"medicaid.category.youngChild" = "Califica como niño de 1 a 5 años, hasta este porcentaje de la línea de pobreza";
+"medicaid.category.olderChild" = "Califica como niño de 6 a 18 años, hasta este porcentaje de la línea de pobreza";
+"medicaid.category.pregnant" = "Califica por embarazo, hasta este porcentaje de la línea de pobreza";
+"medicaid.category.parent" = "Califica como padre o madre, hasta este porcentaje de la línea de pobreza";
+"medicaid.category.youngAdult" = "Califica como adulto joven (19 o 20 años), hasta este porcentaje de la línea de pobreza";
+"medicaid.category.adult" = "Califica como adulto de 19 a 64 años, hasta este porcentaje de la línea de pobreza";
+"medicaid.step.notEligible" = "No califica: el límite que aplica es";
+"chip.step.eligible" = "Califica para CHIP, hasta este porcentaje de la línea de pobreza";
+
+"aca.step.income" = "Ingreso del hogar en el año de cobertura";
+"aca.step.povertyShare" = "Ingreso como porcentaje de la línea de pobreza";
+"aca.step.belowPoverty" = "El ingreso está por debajo del límite inferior del crédito";
+"aca.step.abovePoverty" = "El ingreso está por encima del límite superior del crédito";
+"aca.step.applicablePercentage" = "Parte del ingreso que se espera que pague";
+"aca.step.expectedContribution" = "Su contribución anual esperada";
+"aca.step.benchmark" = "Costo anual del plan plata de referencia para quienes lo necesitan";
+"aca.step.premiumEstimated" = "La prima de referencia es un cálculo de PolicyEngine para su zona";
+"aca.step.premiumUprated" = "La prima de referencia se proyecta a partir de la del año pasado";
+"aca.step.result" = "Crédito: costo de referencia menos su contribución";
+"aca.step.allCovered" = "Todos en el hogar probablemente califican para Medicaid o CHIP";
+"aca.step.jobInsurance" = "A alguien le ofrecen un seguro asequible por su trabajo, lo que impide el crédito";
+"aca.step.familyTierState" = "Su estado calcula las primas de otra forma; esta app todavía no calcula el crédito allí";
+
+"eitc.step.children" = "Hijos que califican";
+"eitc.step.earnings" = "Ingresos del trabajo";
+"eitc.step.maximum" = "Lo máximo que puede recibir";
+"eitc.step.phasedIn" = "Crédito sobre sus ingresos";
+"eitc.step.phaseOutStart" = "El crédito empieza a bajar por encima de";
+"eitc.step.reduction" = "Reducción por el ingreso por encima de esa cantidad";
+"eitc.step.ageRule" = "Sin un hijo que califique, el crédito exige un adulto de 25 a 64 años";
+"eitc.step.result" = "Crédito estimado";
+
+"ctc.step.children" = "Hijos menores de 17 años";
+"ctc.step.maximum" = "Lo máximo que puede recibir (incluye $500 por dependientes mayores)";
+"ctc.step.taxBeforeCredits" = "Impuesto sobre el ingreso antes de créditos";
+"ctc.step.refundable" = "Parte que se le paga aunque no deba impuestos";
+"ctc.step.result" = "Crédito estimado";
+
+"note.snap.assumptions" = "Supone que todos son ciudadanos, que nadie estudia ni recibe beneficios por discapacidad y que el ingreso es igual cada mes. Algunos adultos sin hijos deben cumplir requisitos de trabajo.";
+"note.medicaid.assumptions" = "Solo cubre los grupos que se basan en el ingreso. Las personas de 65 años o más o con discapacidades pueden calificar de otras formas. Algunos estados usan sus propias tablas en dólares, que pueden variar un poco.";
+"note.chip.assumptions" = "Supone que los niños no tienen otro seguro médico.";
+"note.aca.assumptions" = "Supone que todos los que no califican para Medicaid o CHIP compran el plan plata de referencia. El crédito real depende del plan y de su ingreso final.";
+"note.tax.assumptions" = "Supone que todos tienen número de Seguro Social, sin ingresos de inversiones ni de trabajo por cuenta propia, y la deducción estándar. Estos créditos se reciben al presentar la declaración de impuestos.";

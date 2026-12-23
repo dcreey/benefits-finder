@@ -1,0 +1,83 @@
+/* Benefits Finder — rules engine text (English). Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0. */
+
+"program.snap.name" = "SNAP (food assistance)";
+"program.snap.summary" = "Money each month on a card for groceries. Called CalFresh in California.";
+"program.medicaid.name" = "Medicaid";
+"program.medicaid.summary" = "Free or very low-cost health coverage.";
+"program.chip.name" = "CHIP (children's health insurance)";
+"program.chip.summary" = "Low-cost health coverage for children in families that earn too much for Medicaid.";
+"program.acaPTC.name" = "Health insurance tax credit";
+"program.acaPTC.summary" = "Lowers the monthly cost of a health plan you buy on your state's Marketplace (the Affordable Care Act's premium tax credit).";
+"program.eitc.name" = "Earned Income Tax Credit (EITC)";
+"program.eitc.summary" = "Money back when you file your taxes, for people who work and earn low to moderate incomes.";
+"program.ctc.name" = "Child Tax Credit";
+"program.ctc.summary" = "Lowers the tax you owe for each child, and part of it is paid to you even if you owe no tax.";
+
+"engine.onDevice.name" = "On this phone (PolicyEngine's rules, ported to Swift)";
+"engine.api.name" = "PolicyEngine's servers (comparison only)";
+
+"person.adult" = "Adult %d";
+"person.child" = "Child %d";
+
+"snap.step.size" = "People in the household";
+"snap.step.grossIncome" = "Income per month before deductions";
+"snap.step.standardDeduction" = "Standard deduction";
+"snap.step.earnedDeduction" = "Earned income deduction (20% of wages)";
+"snap.step.childCareDeduction" = "Child care costs";
+"snap.step.utilityAllowance" = "Standard utility allowance (counted with rent)";
+"snap.step.shelterDeduction" = "Housing costs above half of remaining income";
+"snap.step.netIncome" = "Net income per month";
+"snap.step.grossLimit" = "Gross income limit (130% of poverty line)";
+"snap.step.bbceGrossLimit" = "Gross income limit in your state";
+"snap.step.netLimit" = "Net income limit (100% of poverty line)";
+"snap.step.maxAllotment" = "Most a household this size can get";
+"snap.step.expectedContribution" = "Minus 30% of net income";
+"snap.step.minimum" = "Minimum benefit for 1 or 2 people";
+"snap.step.result" = "Qualifies";
+
+"health.step.income" = "Household income for the year (MAGI)";
+"health.step.incomeShare" = "Income as a share of the poverty line";
+"medicaid.category.infant" = "Qualifies as a baby, up to this share of the poverty line";
+"medicaid.category.youngChild" = "Qualifies as a child aged 1 to 5, up to this share of the poverty line";
+"medicaid.category.olderChild" = "Qualifies as a child aged 6 to 18, up to this share of the poverty line";
+"medicaid.category.pregnant" = "Qualifies as pregnant, up to this share of the poverty line";
+"medicaid.category.parent" = "Qualifies as a parent, up to this share of the poverty line";
+"medicaid.category.youngAdult" = "Qualifies as a young adult (19 or 20), up to this share of the poverty line";
+"medicaid.category.adult" = "Qualifies as an adult aged 19 to 64, up to this share of the poverty line";
+"medicaid.step.notEligible" = "Not eligible: the limit that applies is";
+"chip.step.eligible" = "Qualifies for CHIP, up to this share of the poverty line";
+
+"aca.step.income" = "Household income for the coverage year";
+"aca.step.povertyShare" = "Income as a share of the poverty line";
+"aca.step.belowPoverty" = "Income is below the credit's lower limit";
+"aca.step.abovePoverty" = "Income is above the credit's upper limit";
+"aca.step.applicablePercentage" = "Share of income you're expected to pay";
+"aca.step.expectedContribution" = "Your expected yearly contribution";
+"aca.step.benchmark" = "Yearly cost of the benchmark silver plan for those who need it";
+"aca.step.premiumEstimated" = "The benchmark premium is PolicyEngine's estimate for your area";
+"aca.step.premiumUprated" = "The benchmark premium is projected from last year's";
+"aca.step.result" = "Credit: benchmark cost minus your contribution";
+"aca.step.allCovered" = "Everyone in the household likely qualifies for Medicaid or CHIP instead";
+"aca.step.jobInsurance" = "Someone is offered affordable insurance through a job, which rules out the credit";
+"aca.step.familyTierState" = "Your state prices plans differently; this app doesn't estimate the credit there yet";
+
+"eitc.step.children" = "Qualifying children";
+"eitc.step.earnings" = "Earnings";
+"eitc.step.maximum" = "Most you can get";
+"eitc.step.phasedIn" = "Credit on your earnings";
+"eitc.step.phaseOutStart" = "Credit starts to shrink above";
+"eitc.step.reduction" = "Reduction for income above that";
+"eitc.step.ageRule" = "Without a qualifying child, the credit needs an adult aged 25 to 64";
+"eitc.step.result" = "Estimated credit";
+
+"ctc.step.children" = "Children under 17";
+"ctc.step.maximum" = "Most you can get (includes $500 for older dependents)";
+"ctc.step.taxBeforeCredits" = "Income tax before credits";
+"ctc.step.refundable" = "Part paid to you even if you owe no tax";
+"ctc.step.result" = "Estimated credit";
+
+"note.snap.assumptions" = "Assumes everyone is a citizen, no one is a student or receives disability benefits, and income is the same every month. Some adults without children must meet work rules.";
+"note.medicaid.assumptions" = "Covers the income-based groups only. People 65 and older or with disabilities may qualify in other ways. Some states use their own dollar tables, which can differ slightly.";
+"note.chip.assumptions" = "Assumes the children have no other health insurance.";
+"note.aca.assumptions" = "Assumes everyone not eligible for Medicaid or CHIP buys the benchmark silver plan. The real credit depends on the plan and your final income.";
+"note.tax.assumptions" = "Assumes everyone has a Social Security number, no investment or self-employment income, and the standard deduction. You get these credits by filing a tax return.";

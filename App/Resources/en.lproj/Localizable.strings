@@ -92,6 +92,8 @@
 "about.title" = "About";
 "about.body" = "Benefits Finder is a free, open-source project of the Useful AI Lab. No AI decides who qualifies: the app follows published rules, step by step.";
 "about.license" = "Licensed under the GNU AGPL v3.0, like PolicyEngine's rules it builds on. You can get the source code and change it.";
+"about.source" = "Source code (GitHub)";
+"about.licenseLink" = "License: GNU AGPL v3.0";
 
 "compare.title" = "Compare with PolicyEngine's servers";
 "compare.toggle" = "Compare with a PolicyEngine server";

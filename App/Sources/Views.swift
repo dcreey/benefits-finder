@@ -471,6 +471,8 @@ struct SettingsView: View {
                     Link("policyengine-us (GitHub)", destination: URL(string: "https://github.com/PolicyEngine/policyengine-us")!)
                     Link("Useful AI Lab", destination: URL(string: "https://usefulailab.org/projects/benefits-finder")!)
                     Text(model.t("about.license")).font(.footnote)
+                    Link(model.t("about.source"), destination: URL(string: "https://github.com/dcreey/benefits-finder")!)
+                    Link(model.t("about.licenseLink"), destination: URL(string: "https://github.com/dcreey/benefits-finder/blob/main/LICENSE")!)
                     if let e = model.engine {
                         Text(model.t("results.rules").replacingOccurrences(of: "%@", with: e.info.rulesVersion)).font(.footnote).foregroundStyle(.secondary)
                     }

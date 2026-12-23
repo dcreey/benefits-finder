@@ -76,6 +76,18 @@ uv run python make_golden.py            # hand-picked households -> Tests/.../Fi
 uv run python make_golden.py --random 240 2026   # random households -> golden-random.json
 ```
 
+## TestFlight
+
+`tools/release_testflight.sh` archives, exports and uploads one build (needs the lab's App Store Connect API key on the Mac):
+
+```sh
+ASC_KEY_ID=... ASC_ISSUER_ID=... tools/release_testflight.sh
+```
+
+- Raise `CURRENT_PROJECT_VERSION` in `project.yml` first; Apple rejects a repeated build number.
+- It refuses to run with uncommitted changes or when `main` isn't pushed, so the source of every build handed out is public, as the AGPL expects.
+- The app's About screen links to this repository and the license.
+
 ## Comparing with PolicyEngine's servers (off by default)
 
 The rules engine sits behind a Swift protocol (`BenefitsEngine`). A second engine, `PolicyEngineAPIEngine`, sends the same household to a PolicyEngine household API server and reads its answer.
@@ -92,7 +104,7 @@ $0 a month to run:
 - Everything runs on the phone.
 - The parameters ship inside the app.
 
-Publishing on the App Store would need an Apple Developer account ($99 a year), which the lab doesn't have for this project yet.
+Test builds go to TestFlight under the lab's existing Apple Developer account; this app adds no cost to it.
 
 ## Documents
 

@@ -69,7 +69,7 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
 - **UI testing was by launch arguments, not taps.** Xcode's first-launch setup hasn't been run on this Mac, so simulator UI tests and `xcrun simctl` don't work. Screens were reached through launch arguments. Typing into the questionnaire by hand and VoiceOver haven't been tested.
 - **The API comparison engine is untested end to end.** It needs a running PolicyEngine household API, which wasn't started: it needs about 4 GB and a Docker pull. The request body is unit-tested.
 - **Some apply links weren't confirmed.** Three blocked automated checks: BenefitsCal, Florida KidCare and myBenefits NY (SOURCES.md).
-- **Not on the App Store:** no Apple Developer account, and the AGPL question below.
+- **Not on the App Store:** TestFlight builds only (`tools/release_testflight.sh`). App Store release waits on the AGPL question below.
 
 ## What a human expert must check
 
@@ -93,4 +93,4 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
 4. More states, starting with the rest of the large ones (GA, NC, OH, MI, NJ), and state EITCs.
 5. Automate upstream re-syncs: a scheduled workflow that bumps the commit, re-exports, regenerates the golden files and opens a pull request showing differences. Free on GitHub Actions.
 6. UI tests once the simulator test runner works. An accessibility pass.
-7. Apple Developer account and TestFlight for counselor testing.
+7. TestFlight builds for counselor testing (the upload script is in `tools/`).

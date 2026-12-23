@@ -92,6 +92,8 @@
 "about.title" = "Acerca de";
 "about.body" = "El Buscador de beneficios es un proyecto gratuito y de código abierto de Useful AI Lab. Ninguna IA decide quién califica: la app sigue reglas publicadas, paso a paso.";
 "about.license" = "Con licencia GNU AGPL v3.0, igual que las reglas de PolicyEngine en las que se basa. Puede obtener el código fuente y cambiarlo.";
+"about.source" = "Código fuente (GitHub)";
+"about.licenseLink" = "Licencia: GNU AGPL v3.0";
 
 "compare.title" = "Comparar con los servidores de PolicyEngine";
 "compare.toggle" = "Comparar con un servidor de PolicyEngine";

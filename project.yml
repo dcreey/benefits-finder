@@ -24,12 +24,18 @@ targets:
         CFBundleLocalizations: [en, es]
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: org.usefulailab.benefitsfinder
+        # Raise CURRENT_PROJECT_VERSION for every TestFlight upload: Apple rejects a repeated build number.
         MARKETING_VERSION: '0.1.0'
         CURRENT_PROJECT_VERSION: '1'
         SWIFT_VERSION: '6.0'
         GENERATE_INFOPLIST_FILE: NO
         TARGETED_DEVICE_FAMILY: '1'
+        DEVELOPMENT_TEAM: C84MKW6B2K
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

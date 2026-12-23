@@ -8,6 +8,8 @@ An iPhone app (SwiftUI) that estimates which public benefits and tax credits a h
 - The upstream commit is recorded in `tools/policyengine-reference/pyproject.toml`, the parameter bundle's `meta`, each ported file's header and the golden fixtures. Moving it means: update the pin, re-run `export_parameters.py` and `make_golden.py` (and `--random 240 2026`), and fix any differences `swift test` reports.
 - Ported files keep PolicyEngine's copyright notice and name their source files. Keep that when editing.
 - App text: `App/Resources/<lang>.lproj` (app) and `BenefitsKit/Sources/BenefitsKit/Resources/<lang>.lproj` (rules steps and notes). Every key in English and Spanish; `RulesTests` checks the engine's keys.
+- TestFlight: `tools/release_testflight.sh` (key ID and issuer ID from `ASC_KEY_ID` / `ASC_ISSUER_ID`, never committed). Raise `CURRENT_PROJECT_VERSION` in `project.yml` for each upload. It refuses a dirty tree or unpushed main. Icon: `tools/make_icon.swift`; `App/Resources/PrivacyInfo.xcprivacy` declares no tracking and no data collected; keep it true.
+- The optional API engine stays off by default and ships with no credentials.
 - Only made-up households. Never real personal data in fixtures, screenshots or tests.
 
 <!-- lab-rules:start -->

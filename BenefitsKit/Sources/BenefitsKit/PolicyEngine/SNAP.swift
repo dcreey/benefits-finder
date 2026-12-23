@@ -10,10 +10,11 @@
 // Copyright (C) PolicyEngine. Port Copyright (C) 2026 Useful AI Lab contributors.
 // Licensed under the GNU Affero General Public License v3.0 (see LICENSE).
 //
-// Not ported (the app doesn't ask, or assumes): immigration and student rules, work requirements and the ABAWD
-// time limit, disability benefits (only age 60+ makes a household "elderly or disabled"), medical expense,
-// child support and homeless deductions, limited and individual utility allowances, Alaska's regions, the
-// Maryland, DC and New Jersey minimum benefits, SSI/TANF cash categorical eligibility.
+// Not ported (the app doesn't ask, or assumes): immigration and student rules, exemptions from the ABAWD time
+// limit other than age, pregnancy, unemployment benefits and work, disability (only age 60+ makes a household
+// "elderly or disabled"), medical costs of people with disabilities, child support and homeless deductions,
+// limited and individual utility allowances, Alaska's regions, the Maryland, DC and New Jersey minimum benefits,
+// SSI and TANF cash assistance (and their categorical eligibility).
 
 import Foundation
 
@@ -32,8 +33,9 @@ enum SNAPRules {
         let group = Rules.stateGroup(state)
         let region = group == "CONTIGUOUS_US" ? "CONTIGUOUS_US" : group  // Alaska's rural regions not modeled
         // The time limit for able-bodied adults without dependents (7 U.S.C. 2015(o), as amended by P.L. 119-21):
-        // an adult it applies to who works under 80 hours a month is left out of the SNAP household. Their
-        // income still counts (7 CFR 273.11(c)). Policyengine-us treats the limit as already used up.
+        // an adult it applies to who works under 80 hours a month is left out of the SNAP household, and only a
+        // share of their income and of the household's expenses counts (7 CFR 273.11(c)(2); is_snap_prorated_income_member.py,
+        // snap_income_counted_share.py, snap_expense_counted_share.py). Policyengine-us treats the limit as already used up.
         let excluded = try workRuleExcluded(h, p)
         let n = h.size - excluded.count
         var steps: [Step] = []
@@ -44,9 +46,12 @@ enum SNAPRules {
             return SNAPResult(eligible: false, monthly: 0, steps: steps, workRuleExcluded: excluded)
         }
 
-        // Income (annual inputs spread evenly over the year).
-        let earned = h.annualEarnings / 12
-        let unearned = h.annualUnemployment / 12
+        // Income (annual inputs spread evenly over the year), with left-out members' income prorated.
+        let fraction = Double(n) / Double(h.size)
+        func share(_ ref: PersonRef) -> Double { excluded.contains(ref) ? fraction : 1 }
+        let earned = h.adults.enumerated().reduce(0) { $0 + $1.element.annualEarnings * share(.adult($1.offset)) } / 12
+        let unearned = h.annualUnemployment * share(.adult(0)) / 12
+        let expenseShare = max(1 - Double(excluded.count) * (1 - fraction) / Double(h.size), 0)
         let gross = earned + unearned
         steps.append(Step("snap.step.grossIncome", .money(gross)))
 
@@ -57,8 +62,17 @@ enum SNAPRules {
         let d = "gov.usda.snap.income.deductions"
         let standard = try p.number("\(d).standard.\(group).\(min(max(n, 1), 6))")
         let earnedDeduction = earned * (try p.number("\(d).earned_income"))
-        let careDeduction = h.monthlyChildCare
-        let preShelter = max(gross - standard - earnedDeduction - careDeduction, 0)
+        let careDeduction = h.monthlyChildCare * expenseShare
+        // Excess medical expense deduction for elderly members (snap_excess_medical_expense_deduction.py): costs
+        // above the disregard, or the state's standard amount if higher and there are any.
+        var medicalDeduction = 0.0
+        if elderlyOrDisabled && h.monthlyMedicalCostsOlder > 0 {
+            let m = "\(d).excess_medical_expense"
+            let excess = max(h.monthlyMedicalCostsOlder - (try p.number("\(m).disregard")), 0)
+            let standardMedical = excess > 0 ? ((try? p.number("\(m).standard.\(state)")) ?? 0) : 0
+            medicalDeduction = max(excess, standardMedical)
+        }
+        let preShelter = max(gross - standard - earnedDeduction - careDeduction - medicalDeduction, 0)
 
         // Standard utility allowance: for heating or cooling costs, or deemed in "heat and eat" states.
         let alwaysStandard = (try? p.bool("\(d).utility.always_standard.\(state)")) ?? false
@@ -74,7 +88,7 @@ enum SNAPRules {
             }
         }
         let s = "\(d).excess_shelter_expense"
-        let housing = h.monthlyRent + utility
+        let housing = h.monthlyRent * expenseShare + utility
         let uncappedShelter = max(housing - (try p.number("\(s).income_share_disregard")) * preShelter, 0)
         let shelterCap = try p.number("\(s).cap.\(region)")
         let shelter = elderlyOrDisabled ? uncappedShelter : min(uncappedShelter, shelterCap)
@@ -82,10 +96,11 @@ enum SNAPRules {
         steps.append(Step("snap.step.standardDeduction", .money(standard)))
         if earnedDeduction > 0 { steps.append(Step("snap.step.earnedDeduction", .money(earnedDeduction))) }
         if careDeduction > 0 { steps.append(Step("snap.step.childCareDeduction", .money(careDeduction))) }
+        if medicalDeduction > 0 { steps.append(Step("snap.step.medicalDeduction", .money(medicalDeduction))) }
         if utility > 0 { steps.append(Step("snap.step.utilityAllowance", .money(utility))) }
         if shelter > 0 { steps.append(Step("snap.step.shelterDeduction", .money(shelter))) }
 
-        let net = Rules.roundHalfUp(max(0, gross - (standard + earnedDeduction + careDeduction + shelter)))
+        let net = Rules.roundHalfUp(max(0, gross - (standard + earnedDeduction + careDeduction + medicalDeduction + shelter)))
         steps.append(Step("snap.step.netIncome", .money(net)))
 
         // Income standards (7 CFR 273.9(a)(3)): rate x monthly guideline, rounded up, with a separately rounded
@@ -187,6 +202,36 @@ enum SNAPRules {
             let exempt = exemptAge.amount(at: Double(adult.age)) != 0 || adult.isPregnant || receivesUI || employedExempt
             let working = adult.weeklyHours * 52 / 12 >= monthlyHours
             if !exempt && !working { out.append(.adult(i)) }
+        }
+        // Children aged 18 count as adults for this rule (they have no earnings or hours in this app).
+        for (i, child) in h.children.enumerated() where exemptAge.amount(at: Double(child.age)) == 0 {
+            out.append(.child(i))
+        }
+        return out
+    }
+
+    /// Adults subject to SNAP's general work rules or the ABAWD time limit. A SNAP household member subject to
+    /// either is exempt from Medicaid's work requirement (medicaid_community_engagement_pass_through_eligible.py).
+    static func subjectToWorkRules(_ h: Household, _ p: ParameterSnapshot) throws -> Set<PersonRef> {
+        let g = "gov.usda.snap.work_requirements.general"
+        let a = "gov.usda.snap.work_requirements.abawd"
+        let generalAge = try p.scale("\(g).age_threshold.exempted")
+        let youngChild = try p.number("\(g).age_threshold.caring_dependent_child")
+        let hasYoungChild = h.children.contains { Double($0.age) < youngChild }
+        let weeklyHoursThreshold = try p.number("\(g).weekly_hours_threshold")
+        let weeklyEarningsThreshold = (try p.number("gov.dol.minimum_wage")) * weeklyHoursThreshold
+        let abawdChild = try p.number("\(a).age_threshold.dependent")
+        let hasABAWDChild = (h.adults.map(\.age) + h.children.map(\.age)).contains { Double($0) < abawdChild }
+        let abawdAge = try p.scale("\(a).age_threshold.exempted")
+        var out = Set<PersonRef>()
+        for (i, adult) in h.adults.enumerated() {
+            let receivesUI = i == 0 && h.annualUnemployment > 0
+            let employed = adult.weeklyHours >= weeklyHoursThreshold || adult.annualEarnings / 52 >= weeklyEarningsThreshold
+            let nonAgeExempt = hasYoungChild || receivesUI || employed
+            let subjectGeneral = generalAge.amount(at: Double(adult.age)) == 0 && !nonAgeExempt
+            let abawdExempt = abawdAge.amount(at: Double(adult.age)) != 0 || adult.isPregnant || nonAgeExempt
+            let subjectABAWD = !hasABAWDChild && !abawdExempt
+            if subjectGeneral || subjectABAWD { out.insert(.adult(i)) }
         }
         return out
     }

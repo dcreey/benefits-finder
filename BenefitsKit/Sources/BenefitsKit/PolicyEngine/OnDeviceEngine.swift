@@ -83,7 +83,8 @@ public struct OnDeviceEngine: BenefitsEngine {
         }
         // Marketplace premium tax credit (coverage year; Medicaid/CHIP judged for that year).
         let acaP = try parameters.on("\(periods.acaYear)-01-01")
-        let acaHealth = try MedicaidRules.compute(h, year: acaP)
+        let passThrough = snap.monthly > 0 ? try SNAPRules.subjectToWorkRules(h, try parameters.on(periods.snapMonth)) : []
+        let acaHealth = try MedicaidRules.compute(h, year: acaP, snapPassThrough: passThrough)
         // Warn about the Medicaid work requirement that starts in the coverage year.
         let losesNextYear = acaHealth.people.filter { $0.workRule && medicaidPeople.contains($0.ref) }
         if !losesNextYear.isEmpty, let i = results.firstIndex(where: { $0.program == .medicaid }) {

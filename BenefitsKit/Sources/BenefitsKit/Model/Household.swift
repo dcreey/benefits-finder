@@ -73,10 +73,14 @@ public struct Household: Codable, Equatable, Sendable {
     public var savings: Double
     /// Someone can get health insurance through a job that the law counts as affordable.
     public var offeredAffordableJobInsurance: Bool
+    /// Out-of-pocket medical costs per month for household members 60 or older (premiums, including Medicare,
+    /// prescriptions, doctor bills). SNAP deducts part of them.
+    public var monthlyMedicalCostsOlder: Double
 
     public init(state: SupportedState, county: String? = nil, adults: [Adult], children: [Child] = [],
                 annualUnemployment: Double = 0, monthlyRent: Double = 0, paysHeatingOrCooling: Bool = false,
-                monthlyChildCare: Double = 0, savings: Double = 0, offeredAffordableJobInsurance: Bool = false) {
+                monthlyChildCare: Double = 0, savings: Double = 0, offeredAffordableJobInsurance: Bool = false,
+                monthlyMedicalCostsOlder: Double = 0) {
         self.state = state
         self.county = county
         self.adults = adults
@@ -87,6 +91,27 @@ public struct Household: Codable, Equatable, Sendable {
         self.monthlyChildCare = monthlyChildCare
         self.savings = savings
         self.offeredAffordableJobInsurance = offeredAffordableJobInsurance
+        self.monthlyMedicalCostsOlder = monthlyMedicalCostsOlder
+    }
+
+    enum CodingKeys: String, CodingKey {
+        case state, county, adults, children, annualUnemployment, monthlyRent, paysHeatingOrCooling, monthlyChildCare
+        case savings, offeredAffordableJobInsurance, monthlyMedicalCostsOlder
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        state = try c.decode(SupportedState.self, forKey: .state)
+        county = try c.decodeIfPresent(String.self, forKey: .county)
+        adults = try c.decode([Adult].self, forKey: .adults)
+        children = try c.decodeIfPresent([Child].self, forKey: .children) ?? []
+        annualUnemployment = try c.decodeIfPresent(Double.self, forKey: .annualUnemployment) ?? 0
+        monthlyRent = try c.decodeIfPresent(Double.self, forKey: .monthlyRent) ?? 0
+        paysHeatingOrCooling = try c.decodeIfPresent(Bool.self, forKey: .paysHeatingOrCooling) ?? false
+        monthlyChildCare = try c.decodeIfPresent(Double.self, forKey: .monthlyChildCare) ?? 0
+        savings = try c.decodeIfPresent(Double.self, forKey: .savings) ?? 0
+        offeredAffordableJobInsurance = try c.decodeIfPresent(Bool.self, forKey: .offeredAffordableJobInsurance) ?? false
+        monthlyMedicalCostsOlder = try c.decodeIfPresent(Double.self, forKey: .monthlyMedicalCostsOlder) ?? 0
     }
 
     public var size: Int { adults.count + children.count }

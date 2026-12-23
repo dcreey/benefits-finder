@@ -99,7 +99,8 @@ enum ACARules {
         steps.append(Step("aca.step.expectedContribution", .money(expectedContribution)))
 
         // Who would buy a Marketplace plan: everyone not eligible for Medicaid or CHIP.
-        let enrollees = coverage.people.filter { $0.medicaid == nil && !$0.chip && !$0.basicHealthProgram }
+        // People 65 and older are on Medicare instead (is_medicare_eligible).
+        let enrollees = coverage.people.filter { $0.medicaid == nil && !$0.chip && !$0.basicHealthProgram && $0.age < 65 }
         if enrollees.isEmpty {
             return ACAResult(status: .noEnrollees, annualCredit: 0, enrollees: [], steps: steps + [Step("aca.step.allCovered")])
         }

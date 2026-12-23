@@ -41,7 +41,9 @@ extension PersonRef {
 }
 
 enum MedicaidRules {
-    static func compute(_ h: Household, year p: ParameterSnapshot) throws -> HealthCoverageResult {
+    /// - Parameter snapPassThrough: adults exempt from the Medicaid work requirement because they get SNAP and are
+    ///   subject to its work rules.
+    static func compute(_ h: Household, year p: ParameterSnapshot, snapPassThrough: Set<PersonRef> = []) throws -> HealthCoverageResult {
         let state = h.state.rawValue
         let c = "gov.hhs.medicaid.eligibility.categories"
         // MAGI: for these households, adjusted gross income (wages plus unemployment benefits). Children have no income.
@@ -107,7 +109,7 @@ enum MedicaidRules {
                 let threshold = try p.number("\(w).monthly_hours_threshold")
                 let hours = h.adults.indices.contains(ref.adultIndex ?? -1) ? h.adults[ref.adultIndex!].weeklyHours * 52 / 12 : 0
                 let incomeOK = magi >= (try p.number("gov.dol.minimum_wage")) * threshold * 12
-                if !(hasChild || hours >= threshold || incomeOK) { category = nil; workRule = true }
+                if !(hasChild || hours >= threshold || incomeOK || snapPassThrough.contains(ref)) { category = nil; workRule = true }
             }
 
             // CHIP for children not eligible for Medicaid.

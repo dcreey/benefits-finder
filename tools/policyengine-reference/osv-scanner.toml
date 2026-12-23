@@ -1,0 +1,7 @@
+# Accepted vulnerabilities (lab rule 8). This folder is a developer-only tool that runs the pinned
+# policyengine-us to check the app's estimates; nothing here ships in the app.
+
+[[IgnoredVulns]]
+id = "GHSA-3r7g-mq96-7hhc"
+ignoreUntil = 2027-03-23T00:00:00Z
+reason = "PyTables (tables 3.11.1, required by policyengine-us) can run code when opening a malicious .h5 file. No fixed release yet. This dev tool never opens .h5 files from outside PolicyEngine's own pinned package, and the app doesn't include it. Re-check for a fixed release by the date above."

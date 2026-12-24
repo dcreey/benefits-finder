@@ -530,7 +530,7 @@
    "id": "nm-ctc",
    "jurisdiction": "NM",
    "name": {
-    "official": "New Mexico child income tax credit",
+    "official": "New Mexico Child Income Tax Credit",
     "plain": "State tax credit for families with children",
     "es": "Crédito tributario estatal para familias con hijos"
    },
@@ -541,14 +541,20 @@
    ],
    "who": "Families in New Mexico with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:NM:nm_ctc",
      "variable": "nm_ctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "New Mexico Taxation and Revenue Department",
+     "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+     "type": "agency"
+    },
     {
      "title": "New Mexico child income tax credit",
      "url": "https://realfile.tax.newmexico.gov/2025pit-rc-ins.pdf#page=10",
@@ -562,9 +568,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+    "site": "New Mexico Taxation and Revenue Department",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "For each qualifying child, an amount that falls as income rises ($656 at the lowest incomes), refundable (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "nm-eitc",

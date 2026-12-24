@@ -629,7 +629,7 @@
    "id": "co-ctc",
    "jurisdiction": "CO",
    "name": {
-    "official": "Colorado child tax credit",
+    "official": "Colorado Child Tax Credit",
     "plain": "State tax credit for families with children",
     "es": "Crédito tributario estatal para familias con hijos"
    },
@@ -640,14 +640,20 @@
    ],
    "who": "Families in Colorado with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:CO:co_ctc",
      "variable": "co_ctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "Colorado Department of Revenue",
+     "url": "https://tax.colorado.gov/income-tax-topics-child-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "Colorado child tax credit",
      "url": "https://tax.colorado.gov/sites/tax/files/documents/DR_0104CN_2022.pdf#page=1",
@@ -685,9 +691,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://tax.colorado.gov/income-tax-topics-child-tax-credit",
+    "site": "Colorado Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "benefit": {
+    "summary": "For each child under 6, an amount that depends on income ($1,200 at the lowest incomes), paid even if you owe no Colorado tax (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "co-eitc",

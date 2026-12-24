@@ -554,7 +554,7 @@
    "id": "vt-ctc",
    "jurisdiction": "VT",
    "name": {
-    "official": "Vermont child tax credit",
+    "official": "Vermont Child Tax Credit",
     "plain": "State tax credit for families with children",
     "es": "Crédito tributario estatal para familias con hijos"
    },
@@ -565,14 +565,20 @@
    ],
    "who": "Families in Vermont with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:VT:vt_ctc",
      "variable": "vt_ctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "Vermont Department of Taxes",
+     "url": "https://tax.vermont.gov/individuals/personal-income-tax/tax-credits",
+     "type": "agency"
+    },
     {
      "title": "Vermont child tax credit",
      "url": "https://legislature.vermont.gov/statutes/section/32/151/05830f",
@@ -610,9 +616,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://tax.vermont.gov/individuals/personal-income-tax/tax-credits",
+    "site": "Vermont Department of Taxes",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "$1,000 for each child 6 or under, reduced above $125,000 of income, refundable (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "vt-eitc",

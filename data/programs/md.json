@@ -570,14 +570,20 @@
    ],
    "who": "Families in Maryland with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:MD:md_ctc",
      "variable": "md_ctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "Comptroller of Maryland",
+     "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+     "type": "agency"
+    },
     {
      "title": "Maryland Child Tax Credit",
      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-751&enactments=false",
@@ -615,9 +621,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+    "site": "Comptroller of Maryland",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "$500 for each child under 6 (under 17 with a disability) for incomes up to $15,000, reduced above that and gone by $24,000 (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "md-eitc",

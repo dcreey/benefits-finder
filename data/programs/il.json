@@ -818,14 +818,20 @@
    ],
    "who": "Families in Illinois with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:IL:il_ctc",
      "variable": "il_ctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "Illinois Department of Revenue",
+     "url": "https://tax.illinois.gov/programs/eitc.html",
+     "type": "agency"
+    },
     {
      "title": "Illinois Child Tax Credit",
      "url": "https://www.ilga.gov/Documents/legislation/103/HB/10300HB4917.htm",
@@ -851,9 +857,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://tax.illinois.gov/programs/eitc.html",
+    "site": "Illinois Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "40% of your Illinois EITC if you have a child under 12 (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "il-eitc",

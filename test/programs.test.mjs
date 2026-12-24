@@ -61,3 +61,13 @@ test("every state and DC either has its state EITC in the calculator or a source
     assert.equal(STATE_EITC_STATES.includes(doc.jurisdiction), estimated.length === 1, doc.jurisdiction);
   }
 });
+
+test("every state child credit the calculator estimates has its record", async () => {
+  const { STATE_CTC } = await import("../rules/state-ctc.js");
+  const states = new Set([...Object.keys(STATE_CTC), "CA"]);
+  for (const { doc } of loadAll()) {
+    if (doc.jurisdiction === "US") continue;
+    const n = doc.programs.filter((p) => p.calculator.result === "stateCtc").length;
+    assert.equal(n, states.has(doc.jurisdiction) ? 1 : 0, doc.jurisdiction);
+  }
+});

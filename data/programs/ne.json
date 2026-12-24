@@ -713,7 +713,7 @@
    "id": "ne-refundable-ctc",
    "jurisdiction": "NE",
    "name": {
-    "official": "Nebraska refundable Child Tax Credit",
+    "official": "Nebraska Refundable Child Tax Credit",
     "plain": "State tax credit for families with children",
     "es": "Crédito tributario estatal para familias con hijos"
    },
@@ -724,14 +724,20 @@
    ],
    "who": "Families in Nebraska with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:NE:ne_refundable_ctc",
      "variable": "ne_refundable_ctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "Nebraska Department of Revenue",
+     "url": "https://revenue.nebraska.gov/about/forms/individual-income-tax-forms",
+     "type": "agency"
+    },
     {
      "title": "Nebraska refundable Child Tax Credit",
      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-7203",
@@ -769,9 +775,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://revenue.nebraska.gov/about/forms/individual-income-tax-forms",
+    "site": "Nebraska Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "For each child 5 or under, if the family paid for child care or its income is at or under the poverty line: $2,000 up to $75,000 of income, $1,000 up to $150,000 (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

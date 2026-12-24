@@ -1,0 +1,528 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "IA",
+ "jurisdiction_name": "Iowa",
+ "programs": [
+  {
+   "id": "ia-snap",
+   "jurisdiction": "IA",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Iowa",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Iowa with low incomes. Federal rules, with Iowa's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://hhsservices.iowa.gov/",
+    "site": "Iowa HHS Self Service Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa HHS Self Service Portal",
+     "url": "https://hhsservices.iowa.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ia-medicaid",
+   "jurisdiction": "IA",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Iowa",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Iowa with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://hhsservices.iowa.gov/",
+    "site": "Iowa HHS Self Service Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa HHS Self Service Portal",
+     "url": "https://hhsservices.iowa.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ia-chip",
+   "jurisdiction": "IA",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Iowa",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Iowa in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://hhsservices.iowa.gov/",
+    "site": "Iowa HHS Self Service Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa HHS Self Service Portal",
+     "url": "https://hhsservices.iowa.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ia-marketplace",
+   "jurisdiction": "IA",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Iowa (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Iowa who buy their own health insurance. Iowa uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ia-fip",
+   "jurisdiction": "IA",
+   "name": {
+    "official": "Iowa Family Investment Program",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Iowa. Iowa sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:IA:ia_fip",
+     "variable": "ia_fip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa TANF State Plan 2025, Section (3)",
+     "url": "https://hhs.iowa.gov/media/17445/download?inline#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ia-cca",
+   "jurisdiction": "IA",
+   "name": {
+    "official": "Iowa Child Care Assistance",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Iowa, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:IA:ia_cca",
+     "variable": "ia_cca",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "IAC 441-170.2(2)\"b\"(2) — Need for service (employment 32 hours per week)",
+     "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.170.pdf#page=6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS CCA Exit Program Family Fee Chart (effective July 1, 2024)",
+     "url": "https://hhs.iowa.gov/media/12445/download?inline=#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS CCA Exit Program Family Fee Chart (effective July 1, 2025)",
+     "url": "https://hhs.iowa.gov/media/16424/download?inline=#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS CCA Exit Program Family Fee Chart (effective July 1, 2026)",
+     "url": "https://hhs.iowa.gov/media/18656/download?inline#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa CCR&R Provider Rate Letter, Table 5, In-Home ($36.25 per half-day unit, effective July 1, 2024)",
+     "url": "https://hhs.iowa.gov/media/13646/download?inline#page=96",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ia-liheap",
+   "jurisdiction": "IA",
+   "name": {
+    "official": "Iowa Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Iowa that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:IA:ia_liheap",
+     "variable": "ia_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa LIHEAP FY26 Policy and Procedures Manual, Section 5.10 Eligibility Criteria (income 200% or below of the federal poverty guidelines), Appendix B Poverty Guidelines and Appendix I Payment Matrix (over 200% ineligible) #page 18,89,137",
+     "url": "https://hhs.iowa.gov/media/17262/download?inline#page=18",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa LIHEAP FFY2026 Detailed Model Plan, Section 2.1 note (threshold is 200% FPG; the printed 150.00% is an OLDC form limitation)",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/IA_Plan_2026.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS Low-Income Home Energy Assistance program page (at or below 200% of the 2025 federal poverty guidelines)",
+     "url": "https://hhs.iowa.gov/programs/programs-and-services/liheap",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa LIHEAP FY27 Policy and Procedures Manual, Appendix I Payment Matrix, item 2 Targeting Factors",
+     "url": "https://hhs.iowa.gov/media/19560/download?inline#page=147",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa FY2026 Benefit Matrix Heat-Crisis (LIHEAP Clearinghouse copy of Appendix I)",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/IA_BenefitMatrix_Heat-Crisis_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa LIHEAP FFY2026 Public Comment Draft State Plan, Payment Matrix attachment (flat $800 for deliverable fuel customers)",
+     "url": "https://hhs.iowa.gov/media/16690/download?inline#page=48",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ia-ssa",
+   "jurisdiction": "IA",
+   "name": {
+    "official": "Iowa State Supplementary Assistance",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Iowa who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:IA:ia_ssa",
+     "variable": "ia_ssa",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa HHS Employees' Manual 6-B (revised May 22, 2026), Blind Supplement",
+     "url": "https://hhs.iowa.gov/media/3987/download?inline=#page=20",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "441 IAC 52.1(4)",
+     "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.52.pdf#page=2",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA POMS SI 01415.058 F.2.a (TN 95, 08-26), Iowa recipient payment levels",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#f2a",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS General Letter 6-B-47 (effective January 1, 2026)",
+     "url": "https://hhs.iowa.gov/media/18744/download?inline#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS General Letter 6-B-46 (effective January 1, 2025) #page 1-2",
+     "url": "https://hhs.iowa.gov/media/15607/download#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa HHS General Letter 6-B-45 (effective January 1, 2024)",
+     "url": "https://hhs.iowa.gov/media/12206/download#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ia-ui",
+   "jurisdiction": "IA",
+   "name": {
+    "official": "Iowa Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Iowa Workforce Development"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Iowa who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ia_ui",
+     "variable": "ia_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa Code §96.3(4)(a)",
+     "url": "https://www.legis.iowa.gov/docs/code/2026/96.3.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa Administrative Code 871—24.2(1)(b)(9) #page 4-5",
+     "url": "https://www.legis.iowa.gov/docs/iac/chapter/871.24.pdf#page=4",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa Workforce Development Claimant Handbook - Monetary Eligibility",
+     "url": "https://workforce.iowa.gov/unemployment/resources/unemployment-insurance-claimant-handbook/monetary-eligibility",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa Code §96.4(4)(a)",
+     "url": "https://www.legis.iowa.gov/docs/code/2026/96.4.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa Workforce Development Unemployment Insurance Claimant Handbook 2023-2024",
+     "url": "https://workforce.iowa.gov/media/1908/download#page=11",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa Workforce Development - Iowans' Unemployment Benefits To Increase Starting July 7 (2024)",
+     "url": "https://workforce.iowa.gov/announcement/2024-07-05/iowans-unemployment-benefits-increase-starting-july-7",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ia-eitc",
+   "jurisdiction": "IA",
+   "name": {
+    "official": "Iowa earned income tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Iowa who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:IA:ia_eitc",
+     "variable": "ia_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Iowa earned income tax credit",
+     "url": "https://revenue.iowa.gov/sites/default/files/2022-01/IA1040%2841-001%29.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa earned income tax credit",
+     "url": "https://revenue.iowa.gov/media/2650/download?inline#page=88",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa earned income tax credit",
+     "url": "https://revenue.iowa.gov/sites/default/files/2023-01/2022IA1040%2841001%29.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Iowa earned income tax credit",
+     "url": "https://revenue.iowa.gov/media/2721/download?inline#page=87",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 IA1040 Iowa Income Tax Return, Line 61",
+     "url": "https://revenue.iowa.gov/sites/default/files/2022-01/IA1040%2841-001%29.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 IA1040 Income Tax Return instructions",
+     "url": "https://revenue.iowa.gov/media/2650/download?inline#page=88",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

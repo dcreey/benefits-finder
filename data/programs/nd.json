@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "ND",
+ "jurisdiction_name": "North Dakota",
+ "programs": [
+  {
+   "id": "nd-snap",
+   "jurisdiction": "ND",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in North Dakota",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in North Dakota with low incomes. Federal rules, with North Dakota's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://www.hhs.nd.gov/applyforhelp",
+    "site": "North Dakota Apply for Help",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Dakota Apply for Help",
+     "url": "https://www.hhs.nd.gov/applyforhelp",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "nd-medicaid",
+   "jurisdiction": "ND",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in North Dakota",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in North Dakota with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.hhs.nd.gov/applyforhelp",
+    "site": "North Dakota Apply for Help",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Dakota Apply for Help",
+     "url": "https://www.hhs.nd.gov/applyforhelp",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "nd-chip",
+   "jurisdiction": "ND",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in North Dakota",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in North Dakota in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.hhs.nd.gov/applyforhelp",
+    "site": "North Dakota Apply for Help",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Dakota Apply for Help",
+     "url": "https://www.hhs.nd.gov/applyforhelp",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "nd-marketplace",
+   "jurisdiction": "ND",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for North Dakota (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in North Dakota who buy their own health insurance. North Dakota uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "nd-north-dakota-expanded-free-meals",
+   "jurisdiction": "ND",
+   "name": {
+    "official": "North Dakota expanded free meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in North Dakota's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:ND:North Dakota expanded free meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nd-tanf",
+   "jurisdiction": "ND",
+   "name": {
+    "official": "North Dakota Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in North Dakota. North Dakota sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:ND:nd_tanf",
+     "variable": "nd_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Dakota TANF Manual, 400-19-55-20-15 - Countable Unearned Income Types",
+     "url": "https://www.nd.gov/dhs/policymanuals/40019/400_19_55_20_15.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Dakota TANF Manual, 400-19-55-25 - Disregard of Certain Income",
+     "url": "https://www.nd.gov/dhs/policymanuals/40019/400_19_55_25.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Dakota TANF Manual, 400-19-55-20-15, item 22 (2015 edition)",
+     "url": "https://www.nd.gov/dhs/policymanuals/40019/Archive%20Documents/2016%20-%20ML3482/400_19_55_20_15%20ML%203482.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nd-ccap",
+   "jurisdiction": "ND",
+   "name": {
+    "official": "North Dakota Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in North Dakota, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:ND:nd_ccap",
+     "variable": "nd_ccap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Dakota CCAP Policy Manual, Basis for Allowable Child Care Rate of Payments 400-28-100-30",
+     "url": "https://www.nd.gov/dhs/policymanuals/40028/40028.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DN 241 (10-2022) Sliding Fee Schedule, State Provider Rates",
+     "url": "https://ndlegis.gov/assembly/68-2023/testimony/SHUMSER-2190-20230118-13895-F-HOGAN_KATHY.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Dakota Legislative Council, Changes to the SMR - Full-Time Care, September 2026",
+     "url": "https://ndlegis.gov/sites/default/files/resource/program-evaluation-document/27.9251.01000.pdf#page=25",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Dakota HHS Child Care Assistance Program provider rates",
+     "url": "https://www.hhs.nd.gov/human-services/providers/ccap",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "45 CFR 98.45(k)",
+     "url": "https://www.ecfr.gov/current/title-45/section-98.45#p-98.45(k)",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Dakota HHS Individual Worksheet for Calculating Co-pay",
+     "url": "https://app.powerbigov.us/view?r=eyJrIjoiOGI5NDY4NzctM2QzOS00NWY4LWJjNTAtMDA5N2IxMmE5NTMyIiwidCI6IjJkZWEwNDY0LWRhNTEtNGE4OC1iYWUyLWIzZGI5NGJjMGM1NCJ9",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nd-liheap",
+   "jurisdiction": "ND",
+   "name": {
+    "official": "North Dakota Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in North Dakota that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:ND:nd_liheap",
+     "variable": "nd_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Energy Assistance Policy Manual 415-25-05-20-20, Unearned Income",
+     "url": "https://www.nd.gov/dhs/policymanuals/415/415_25_05_20_20.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Energy Assistance Policy Manual 415-25-05-50, Children's Earned Income",
+     "url": "https://www.nd.gov/dhs/policymanuals/415/415_25_05_50.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Energy Assistance Policy Manual 415-25-05-05, Deductions from Income",
+     "url": "https://www.nd.gov/dhs/policymanuals/415/415_25_05_05.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Energy Assistance Policy Manual 415-25-05-20-05, Earned Income",
+     "url": "https://www.nd.gov/dhs/policymanuals/415/415_25_05_20_05.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Energy Assistance Policy Manual 415-25-05-27-15, Treatment of Self-Employment Income",
+     "url": "https://www.nd.gov/dhs/policymanuals/415/415_25_05_27_15.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2026 North Dakota LIHEAP Income Limits Full Table",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/ND_BenefitMatrix_2026.xlsx",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nd-ui",
+   "jurisdiction": "ND",
+   "name": {
+    "official": "North Dakota Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Job Service North Dakota"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in North Dakota who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "nd_ui",
+     "variable": "nd_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Dakota Century Code § 52-06-05",
+     "url": "https://ndlegis.gov/cencode/t52c06.pdf#page=9",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

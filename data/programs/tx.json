@@ -1,0 +1,549 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "TX",
+ "jurisdiction_name": "Texas",
+ "programs": [
+  {
+   "id": "tx-snap",
+   "jurisdiction": "TX",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Texas",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Texas with low incomes. Federal rules, with Texas's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://www.yourtexasbenefits.com/",
+    "site": "Your Texas Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Your Texas Benefits",
+     "url": "https://www.yourtexasbenefits.com/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "tx-medicaid",
+   "jurisdiction": "TX",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Texas",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Texas with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.yourtexasbenefits.com/",
+    "site": "Your Texas Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Your Texas Benefits",
+     "url": "https://www.yourtexasbenefits.com/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "tx-chip",
+   "jurisdiction": "TX",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Texas",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Texas in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.yourtexasbenefits.com/",
+    "site": "Your Texas Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Your Texas Benefits",
+     "url": "https://www.yourtexasbenefits.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "tx-marketplace",
+   "jurisdiction": "TX",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Texas (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Texas who buy their own health insurance. Texas uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "tx-texas-reduced-price-meal-copay-coverage",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Texas's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:TX:Texas reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-tanf",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Texas. Texas sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:TX:tx_tanf",
+     "variable": "tx_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Texas Works Handbook - A-220 TANF Eligible Child",
+     "url": "https://www.hhs.texas.gov/handbooks/texas-works-handbook/a-220-tanf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas Works Handbook C-110, TANF (Current)",
+     "url": "https://www.hhs.texas.gov/handbooks/texas-works-handbook/c-110-tanf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas TANF Maximum Grant Amounts (2024-10-01)",
+     "url": "https://fhb.hhs.texas.gov/sites/default/files/documents/mepd-and-twh-Bulletin-24-12.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas TANF Maximum Grant Amounts (2019-10-01)",
+     "url": "https://www.hhs.texas.gov/sites/default/files/documents/laws-regulations/handbooks/twh/bulletin2020/19-08.pdf#page=6",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-ccs",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas Child Care Services",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Texas, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:TX:tx_ccs",
+     "variable": "tx_ccs",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-ceap",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas Comprehensive Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Texas that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:TX:tx_ceap",
+     "variable": "tx_ceap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Texas LIHEAP State Plan FY 2026, Section 1.9 (page 9)",
+     "url": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/docs/26-LIHEAP-Plan-Amend1.pdf#page=9",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas LIHEAP State Plan FY 2024, Section 2.1",
+     "url": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/ceap/docs/24-LIHEAP-Plan.pdf#page=9",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "10 TAC 6.307",
+     "url": "https://texreg.sos.state.tx.us/public/readtac$ext.TacPage?sl=R&app=9&p_dir=&p_rloc=&p_tloc=&p_ploc=&pg=1&p_tac=&ti=10&pt=1&ch=6&rl=307",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas LIHEAP State Plan FY 2026, Section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/TX_Plan_2026.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas LIHEAP State Plan FY 2027, Section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/TX_Plan_2027.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas LIHEAP State Plan FY 2025, Section 2.1",
+     "url": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/docs/25-LIHEAP-Plan-DRAFT_0.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-ssi-state-supplement",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas SSI state supplement",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Texas who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:TX:tx_ssi_state_supplement",
+     "variable": "tx_ssi_state_supplement",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-ui",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Texas Workforce Commission"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Texas who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tx_ui",
+     "variable": "tx_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Tex. Labor Code § 201.011(5)",
+     "url": "https://tcss.legis.texas.gov/resources/LA/htm/LA.201.htm#201.011",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "TWC Unemployment Benefit Services Glossary",
+     "url": "https://apps.twc.texas.gov/UBS/glossary.do",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Tex. Labor Code § 207.021(a)(7)",
+     "url": "https://tcss.legis.texas.gov/resources/LA/htm/LA.207.htm#207.021",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "TWC Unemployment Benefits Handbook",
+     "url": "https://www.twc.texas.gov/files/jobseekers/unemployment-benefits-handbook-twc.pdf#page=11",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "TWC Calculate and Report Earnings",
+     "url": "https://www.twc.texas.gov/files/jobseekers/calculate-report-earnings-twc.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "H.B. 931, 84th Leg., R.S. (2015)",
+     "url": "https://capitol.texas.gov/tlodocs/84R/billtext/html/HB00931F.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-fpp-benefit",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas Family Planning Program",
+    "plain": "Health coverage program",
+    "es": "Programa de cobertura médica"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Texas who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tx_fpp_benefit",
+     "variable": "tx_fpp_benefit",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Texas Women's Health Programs Report FY 2024 Page 4",
+     "url": "https://www.hhs.texas.gov/sites/default/files/documents/texas-womens-health-programs-report-2024.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas HHSC Family Planning Program Policy Manual §4140",
+     "url": "https://www.hhs.texas.gov/handbooks/family-planning-program-policy-manual/4100-client-eligibility-screening-process",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Texas HHSC Family Planning Program Policy Manual, Definition of Income, Revision 24-2",
+     "url": "https://fhb.hhs.texas.gov/sites/default/files/documents/fpppm-9000-definitions-of-income.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-dart-benefit",
+   "jurisdiction": "TX",
+   "locality": "Dallas County, TX",
+   "name": {
+    "official": "Texas Dallas Area Rapid Transit Benefit",
+    "plain": "Reduced transit fares",
+    "es": "Tarifas reducidas de transporte público"
+   },
+   "categories": [
+    "transportation"
+   ],
+   "who": "Riders in Dallas County, TX, Texas with low incomes, older adults or people with disabilities, depending on the program.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tx_dart_benefit",
+     "variable": "tx_dart_benefit_person",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tx-harris-rides-subsidy",
+   "jurisdiction": "TX",
+   "locality": "Harris County, TX",
+   "name": {
+    "official": "Harris County Transportation Subsidy",
+    "plain": "Reduced transit fares",
+    "es": "Tarifas reducidas de transporte público"
+   },
+   "categories": [
+    "transportation"
+   ],
+   "who": "Riders in Harris County, TX, Texas with low incomes, older adults or people with disabilities, depending on the program.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tx_harris_rides_subsidy",
+     "variable": "tx_harris_rides_subsidy",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Harris County RIDES Registration Information",
+     "url": "https://rides.harriscountytx.gov/Registration/Registration-Information",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Harris County RIDES",
+     "url": "https://rides.harriscountytx.gov/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

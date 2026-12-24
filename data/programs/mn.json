@@ -1,0 +1,610 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "MN",
+ "jurisdiction_name": "Minnesota",
+ "programs": [
+  {
+   "id": "mn-snap",
+   "jurisdiction": "MN",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Minnesota",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Minnesota with low incomes. Federal rules, with Minnesota's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://mnbenefits.mn.gov/",
+    "site": "MNbenefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MNbenefits",
+     "url": "https://mnbenefits.mn.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "mn-medicaid",
+   "jurisdiction": "MN",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Minnesota",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "Medical Assistance"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Minnesota with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.mnsure.org/",
+    "site": "MNsure",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MNsure",
+     "url": "https://www.mnsure.org/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "mn-chip",
+   "jurisdiction": "MN",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Minnesota",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Minnesota in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.mnsure.org/",
+    "site": "MNsure",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MNsure",
+     "url": "https://www.mnsure.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "mn-marketplace",
+   "jurisdiction": "MN",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "MNsure",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Minnesota who buy their own health insurance. Minnesota runs its own Marketplace.",
+   "apply": {
+    "url": "https://www.mnsure.org/",
+    "site": "MNsure",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MNsure",
+     "url": "https://www.mnsure.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "mn-basic-health-program",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "MinnesotaCare",
+    "plain": "Low-cost health coverage for adults who earn a little too much for Medicaid",
+    "es": "Seguro médico de bajo costo para adultos que ganan un poco más del límite de Medicaid"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Adults in Minnesota with incomes just above the Medicaid limit who don't have affordable coverage from a job.",
+   "apply": {
+    "url": "https://www.mnsure.org/",
+    "site": "MNsure",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "basicHealthProgram",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "is_basic_health_program_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MNsure",
+     "url": "https://www.mnsure.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "Income band from PolicyEngine's parameters."
+  },
+  {
+   "id": "mn-minnesota-reduced-price-meal-copay-coverage",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Minnesota's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:MN:Minnesota reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-minnesota-free-school-meals-for-kids",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota Free School Meals for Kids",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Minnesota's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:MN:Minnesota Free School Meals for Kids",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-mfip",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota Family Investment Program",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Minnesota. Minnesota sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:MN:mn_mfip",
+     "variable": "mn_mfip",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-ccap",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Minnesota, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:MN:mn_ccap",
+     "variable": "mn_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Minn. Stat. 142E.12, subd. 1(b) (employment and education requirements; formerly 119B.10)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/142E.12",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minn. Rules 9503.0005 (child care center infant, toddler, preschooler, and school age definitions)",
+     "url": "https://www.revisor.mn.gov/rules/9503.0005/",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minn. Rules 9502.0315 (family day care definitions)",
+     "url": "https://www.revisor.mn.gov/rules/9502.0315/",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minn. Stat. 142B.01, subd. 13 (toddler, preschooler, and school age definitions)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/142B.01",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minn. Stat. 142E.01, subd. 4 (Child)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/142E.01",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota CCAP Copayment schedules (DHS-6413L), effective Oct. 2, 2023",
+     "url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-6413L-ENG#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-eap",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Minnesota that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:MN:mn_eap",
+     "variable": "mn_eap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Minnesota EAP Policy Manual FFY26, Chapter 3, 2026 Maximum EAP Income Guidelines #page 88-89",
+     "url": "https://mn.gov/commerce-stat/pdfs/ffy26-eap-policy-manual.pdf#page=88",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota EAP Policy Manual FFY27, Chapter 3, 2027 Maximum EAP Income Guidelines",
+     "url": "https://mn.gov/commerce-stat/pdfs/ffy27-eap-policy-manual.pdf#page=90",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2026-01, poverty guidelines for optional use in FY26 and mandatory use in FY27",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-im2026-01-federal-poverty-guidelines-fpg-and-state-median-income-smi",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota FY2026 LIHEAP State Plan, section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/MN_Plan_2026.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota EAP Policy Manual FFY26 Appendix 4A Primary Heat Benefit Calculator, Backup Matrix Values!A42:C49",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/MN_BenefitMatrix_2026.xlsx",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-msa",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota Supplemental Aid",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Minnesota who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:MN:mn_msa",
+     "variable": "mn_msa",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Minn. Stat. § 256D.44 Subd. 1 (Use of standards; SSI COLA escalator)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/256D.44",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "MN DHS Combined Manual 0020.21 - MSA Assistance Standards (01/2026)",
+     "url": "https://www.dhs.state.mn.us/main/groups/county_access/documents/pub/mndhs-073585.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MN House Research Department - Minnesota Supplemental Aid (October 2024), MSA Assistance Standards table",
+     "url": "https://www.house.mn.gov/hrd/pubs/pap_MSA.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA State Assistance Programs for SSI Recipients, January 2011 - Minnesota, Table 1",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/mn.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minn. Stat. § 256P.02 Subd. 2 (Resource limit)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/256P.02",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minn. Stat. § 256D.425 Subd. 2(b) (Resource standards via § 256P.02)",
+     "url": "https://www.revisor.mn.gov/statutes/cite/256D.425",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-ui",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Minnesota Department of Employment and Economic Development"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Minnesota who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "mn_ui",
+     "variable": "mn_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Minnesota Statutes § 268.035, subd. 6",
+     "url": "https://www.revisor.mn.gov/statutes/2026/cite/268.035#stat.268.035.6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2015 First Special Session Laws, ch. 1, art. 6, § 1",
+     "url": "https://www.revisor.mn.gov/laws/2015/1/1/laws.2.2.0",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota Statutes § 268.085, subd. 1(6)",
+     "url": "https://www.revisor.mn.gov/statutes/2026/cite/268.085#stat.268.085.1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota DEED Information Handbook (October 2026 edition)",
+     "url": "https://mn.gov/uimn/assets/22c_tcm1068-193111.pdf#page=13",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota Statutes § 268.07, subd. 2",
+     "url": "https://www.revisor.mn.gov/statutes/2026/cite/268.07#stat.268.07.2",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota DEED 2025 UI Update (February 2025)",
+     "url": "https://www.lrl.mn.gov/archive/minutes/senate/2025/jobs/20250212/Jobs_20250212_2025-UI-Update-Presentation.pdf#page=23",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "mn-child-and-working-families-credits",
+   "jurisdiction": "MN",
+   "name": {
+    "official": "Minnesota child and working families credits",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Minnesota with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MN:mn_child_and_working_families_credits",
+     "variable": "mn_child_and_working_families_credits",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Minnesota child and working families credits",
+     "url": "https://www.revisor.mn.gov/statutes/cite/290.0661#stat.290.0661.4",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota child and working families credits",
+     "url": "https://www.revisor.mn.gov/statutes/cite/290.0671",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota child and working families credits",
+     "url": "https://www.revenue.state.mn.us/sites/default/files/2025-01/m1cwfc-23.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Minnesota child and working families credits",
+     "url": "https://www.revenue.state.mn.us/sites/default/files/2026-07/m1cwfc-25.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

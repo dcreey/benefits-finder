@@ -1,0 +1,582 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "OK",
+ "jurisdiction_name": "Oklahoma",
+ "programs": [
+  {
+   "id": "ok-snap",
+   "jurisdiction": "OK",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Oklahoma",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Oklahoma with low incomes. Federal rules, with Oklahoma's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "OKDHSLive",
+     "url": "https://www.okdhslive.org/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ok-medicaid",
+   "jurisdiction": "OK",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Oklahoma",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "SoonerCare"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Oklahoma with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "OKDHSLive",
+     "url": "https://www.okdhslive.org/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ok-chip",
+   "jurisdiction": "OK",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Oklahoma",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Oklahoma in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "OKDHSLive",
+     "url": "https://www.okdhslive.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ok-marketplace",
+   "jurisdiction": "OK",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Oklahoma (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Oklahoma who buy their own health insurance. Oklahoma uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ok-tanf",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Oklahoma. Oklahoma sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:OK:ok_tanf",
+     "variable": "ok_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Oklahoma TANF State Plan, Appendix C-1, Schedule IX-B",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-pdf-library/adult-and-family-services/OklahomaTANFPlan.pdf#page=26",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ok-ccs",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma Child Care Subsidy Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Oklahoma, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:OK:ok_ccs",
+     "variable": "ok_ccs",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "OKDHS Appendix C-4-B, Child Care Provider Rate Schedule",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-4-b.pdf#page=3",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "OKDHS Appendix C-4, Child Care Eligibility/Copayment Chart",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-4.pdf#page=2",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 340:40-5-1(8)-(9)",
+     "url": "https://okrules.elaws.us/oac/340:40-5-1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 340:40-7-3(a)",
+     "url": "https://okrules.elaws.us/oac/340:40-7-3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "OKDHS shutdown FAQ, Child Care Subsidy",
+     "url": "https://oklahoma.gov/okdhs/shutdown.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "OKDHS January 2026 child care subsidy updates",
+     "url": "https://oklahoma.gov/okdhs/newsroom/2026/january/comm01072026.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ok-liheap",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Oklahoma that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:OK:ok_liheap",
+     "variable": "ok_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "OKDHS Appendix C-7-A, Summer Cooling Program",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-7-a.pdf#page=2",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2026 Benefits Matrix",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/OK_BenefitMatrix_2026.docx",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2025 State Plan, Sections 3.5-3.7",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/OK_Plan_2025.pdf#page=12",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2026 State Plan, Sections 3.5-3.7",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/OK_Plan_2026.pdf#page=12",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2027 State Plan, Sections 3.5-3.7",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/OK_Plan_2027.pdf#page=16",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 340:20-1-20(d), September 2025 permanent adoption",
+     "url": "https://oklahoma.gov/content/dam/ok/en/omma/content/rulemaking-process/rules/Register_Volume-42_Issue-20.pdf#page=588",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ok-liheap-cooling",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma Low Income Home Energy Assistance Program summer cooling",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Oklahoma that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:OK:ok_liheap_cooling",
+     "variable": "ok_liheap_cooling",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "OKDHS Appendix C-7-A, Summer Cooling Program",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-7-a.pdf#page=2",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2026 Benefits Matrix",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/OK_BenefitMatrix_2026.docx",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2025 State Plan, Sections 3.5-3.7",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/OK_Plan_2025.pdf#page=12",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2026 State Plan, Sections 3.5-3.7",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/OK_Plan_2026.pdf#page=12",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma FY2027 State Plan, Sections 3.5-3.7",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/OK_Plan_2027.pdf#page=16",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 340:20-1-20(d), September 2025 permanent adoption",
+     "url": "https://oklahoma.gov/content/dam/ok/en/omma/content/rulemaking-process/rules/Register_Volume-42_Issue-20.pdf#page=588",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ok-ssp",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma State Supplemental Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Oklahoma who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:OK:ok_ssp",
+     "variable": "ok_ssp",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "OAC 317:35-5-42(g)(5)",
+     "url": "https://www.oklahoma.gov/ohca/policies-and-rules/xpolicy/medical-assistance-for-adults-and-children-eligibility/eligibility-and-countable-income/countable-income-and-resources/determination-of-countable-income-for-individuals-categorically-.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "OKDHS Appendix C-1 (7/1/2026), Schedule VIII.C",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf#page=4",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 340:15-1-2, definition of ineligible child, as proposed in OKDHS circulation WF 22-15 (January 18, 2022)",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-pdf-library/policy/proposed-policy/2022-perms/22-15%20Circulation.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ok-ui",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Oklahoma Employment Security Commission"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Oklahoma who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ok_ui",
+     "variable": "ok_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "40 O.S. § 1-231 #page 53-54",
+     "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os40.pdf#page=53",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma Employment Security Commission, Oklahoma Unemployment Insurance Weekly Claims Data",
+     "url": "https://oklahoma.gov/content/dam/ok/en/oesc/documents/labor-market/ok-weekly-claims-unemployment-insurance-nsa.xlsx",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma Employment Security Commission, Initial and Continued Claims Data",
+     "url": "https://oklahoma.gov/oesc/labor-market/claims-data.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma Employment Security Commission, Important Numbers for 2025",
+     "url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Important-Numbers-2025.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma Employment Security Commission, Important Numbers for 2026",
+     "url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma Employment Security Commission, Important Numbers for 2027",
+     "url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2027.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ok-eitc",
+   "jurisdiction": "OK",
+   "name": {
+    "official": "Oklahoma EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Oklahoma who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:OK:ok_eitc",
+     "variable": "ok_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Oklahoma EITC",
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/past-year/2025/511-EIC-2025.pdf",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma EITC",
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-EIC.pdf#page=1",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma EITC",
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-Pkt.pdf#page=13",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Oklahoma EITC",
+     "url": "https://www.oklegislature.gov/cf_pdf/2021-22%20ENR/hB/HB2962%20ENR.PDF",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 Form 511 instructions",
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/past-year/2021/511-Pkt-2021.pdf",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 Form 511 instructions",
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/past-year/2022/511-Pkt-2022.pdf",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

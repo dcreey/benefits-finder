@@ -63,7 +63,10 @@ def references(parameters, prefix, limit=6):
         for ref in (getattr(n, "metadata", None) or {}).get("reference") or []:
             if not isinstance(ref, dict):
                 continue
-            href, title = (ref.get("href") or "").strip(), (ref.get("title") or "").strip()
+            href, title = ref.get("href") or "", ref.get("title") or ""
+            if not isinstance(href, str) or not isinstance(title, str):
+                continue
+            href, title = href.strip(), title.strip()
             key = href.split("#")[0]
             if href.startswith("https://") and official(href) and key not in seen:
                 seen.add(key)
@@ -115,6 +118,36 @@ def main():
                 "variable": s.get("variable"), "parameter_prefix": prefix, "notes": s.get("notes"),
                 "legal_reference": s.get("reference"), "effective": str(s["effective"]) if s.get("effective") else None,
                 "sources": refs,
+            })
+    # State EITCs and child tax credits are part of PolicyEngine's state income tax entry, not listed one by one in
+    # programs.yaml: list each credit variable with its label and the references under the state's credits.
+    from make_golden import ALL_STATES, state_credit_variables
+    for state in ALL_STATES:
+        st = state.lower()
+        for name in state_credit_variables(system, state):
+            if name in ("wv_sctc",):  # West Virginia's senior citizens' property tax credit, not a child credit
+                continue
+            var = system.variables[name]
+            kind = "eitc" if re.search(r"eitc|earned_income", name) else "ctc"
+            credits = f"gov.states.{st}.tax.income.credits"
+            node = parameters
+            try:
+                for part in credits.split("."):
+                    node = getattr(node, part)
+                subtrees = [k for k in node.children if (kind == "eitc" and re.search(r"eitc|earned", k)) or
+                            (kind == "ctc" and re.search(r"ctc|child|young_child|working_famil|family", k))]
+            except AttributeError:
+                subtrees = []
+            own = var.reference if isinstance(var.reference, (list, tuple)) else ([var.reference] if var.reference else [])
+            refs = [{"title": var.label, "url": u} for u in own if isinstance(u, str) and u.startswith("https://") and official(u)]
+            for sub in subtrees:
+                refs += [r for r in references(parameters, f"{credits}.{sub}") if r not in refs]
+            entries.append({
+                "policyengine_id": f"state_income_tax:{state}:{name}", "parent": "state_income_tax", "credit": kind,
+                "name": var.label, "full_name": var.label, "jurisdiction": state, "locality": None,
+                "category": "Taxes", "agency": None, "status": "complete", "variable": name,
+                "parameter_prefix": f"{credits}.{subtrees[0]}" if subtrees else credits, "notes": None,
+                "sources": refs[:6],
             })
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({

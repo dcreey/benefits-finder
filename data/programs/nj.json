@@ -1,0 +1,725 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "NJ",
+ "jurisdiction_name": "New Jersey",
+ "programs": [
+  {
+   "id": "nj-snap",
+   "jurisdiction": "NJ",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in New Jersey",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in New Jersey with low incomes. Federal rules, with New Jersey's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://www.njhelps.gov/",
+    "site": "NJHelps",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NJHelps",
+     "url": "https://www.njhelps.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "nj-medicaid",
+   "jurisdiction": "NJ",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in New Jersey",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "NJ FamilyCare"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in New Jersey with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://njfamilycare.dhs.state.nj.us/",
+    "site": "NJ FamilyCare",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NJ FamilyCare",
+     "url": "https://njfamilycare.dhs.state.nj.us/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "nj-chip",
+   "jurisdiction": "NJ",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in New Jersey",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in New Jersey in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://njfamilycare.dhs.state.nj.us/",
+    "site": "NJ FamilyCare",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NJ FamilyCare",
+     "url": "https://njfamilycare.dhs.state.nj.us/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "nj-marketplace",
+   "jurisdiction": "NJ",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Get Covered New Jersey",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in New Jersey who buy their own health insurance. New Jersey runs its own Marketplace.",
+   "apply": {
+    "url": "https://nj.gov/getcoverednj/",
+    "site": "Get Covered New Jersey",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Get Covered New Jersey",
+     "url": "https://nj.gov/getcoverednj/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "nj-new-jersey-reduced-price-meal-copay-coverage-and-expanded-fr",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey reduced-price meal copay coverage and expanded free meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in New Jersey's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:NJ:New Jersey reduced-price meal copay coverage and expanded free meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-wfnj",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey WorkFirst",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in New Jersey. New Jersey sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:NJ:nj_wfnj",
+     "variable": "nj_wfnj",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New Jersey State Plan for TANF FFY 2024-2026",
+     "url": "https://www.nj.gov/humanservices/notices/documents/public-notices/Draft%20New%20Jersey%20State%20Plan%20for%20Temporary%20Assistance%20for%20Needy%20Families%20(TANF)%20FFY%202024%20-%20FFY%202026.pdf#page=22",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Jersey DHS August 2019 TANF increase",
+     "url": "https://www.nj.gov/humanservices/news/pressreleases/2019/approved/20190904.shtml",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-ccap",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in New Jersey, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:NJ:nj_ccap",
+     "variable": "nj_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CCDF State Plan for NJ FFY 2025-2027, Section 2.2.2d",
+     "url": "https://www.childcarenj.gov/ChildCareNJ/media/media_library/CCDF_State_Plan_for_New_Jersey_FFY25-27.pdf#page=21",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "CC-230 Maximum Child Care Payment Rates",
+     "url": "https://www.childcarenj.gov/ChildCareNJ/media/media_library/Max_CC_Payment_Rates.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "N.J.A.C. 10:15-1.3(a)2",
+     "url": "https://www.nj.gov/humanservices/notices/documents/rules-and-regulations/NJAC%2010_15%20CHILD%20CARE%20SERVICES.PDF#page=13",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "CCDF State Plan for NJ FFY 2019-2021, Section 3.1.1(b)-(c), upper age 18",
+     "url": "https://www.childcarenj.gov/getattachment/Resources/Reports/Child-Care-and-Development-Fund-(CCDF)-Plan-for-NJ-FFY-2019-2021.pdf?lang=en-US#page=98",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CCDF State Plan for NJ FFY 2022-2024, Section 3.1.1(b)-(c)",
+     "url": "https://www.childcarenj.gov/ChildCareNJ/media/media_library/CCDF_State_Plan_for_New_Jersey_FFY22-24.pdf#page=58",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "CC-236 Copayment Schedule",
+     "url": "https://www.childcarenj.gov/ChildCareNJ/media/media_library/Copayment_Schedule.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-liheap",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in New Jersey that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:NJ:nj_liheap",
+     "variable": "nj_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "FY2026 LIHEAP Handbook, section 3.4.A",
+     "url": "https://www.nj.gov/dca/dhcr/offices/docs/FY2026%20LIHEAP%20Handbook%20.pdf#page=13",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2027 LIHEAP Handbook, section 3.4.A",
+     "url": "https://www.nj.gov/dca/dhcr/offices/docs/FY2027%20LIHEAP%20Handbook.pdf#page=14",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2026 USF and LIHEAP (USFHEA) fact sheet",
+     "url": "https://nj.gov/dca/dhcr/offices/docs/FY2026%20USFHEA%20Factsheet%20-%20English.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2027 USF and LIHEAP (USFHEA) fact sheet",
+     "url": "https://nj.gov/dca/dhcr/offices/docs/FY2027%20USFHEA%20Factsheet%20-%20English.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP Information Memoranda, annual poverty guideline memoranda",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-information-memoranda",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2023-01, poverty guidelines for optional use in FFY 2023 and mandatory use in FFY 2024",
+     "url": "https://acf.gov/archive/ocs/policy-guidance/liheap-im-2023-01-federal-poverty-guidelines-optional-use-ffy-2023and",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-liheap-cooling",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey Low Income Home Energy Assistance Program medically necessary cooling assistance",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in New Jersey that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:NJ:nj_liheap_cooling",
+     "variable": "nj_liheap_cooling",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "FY2026 LIHEAP Handbook, section 3.4.A",
+     "url": "https://www.nj.gov/dca/dhcr/offices/docs/FY2026%20LIHEAP%20Handbook%20.pdf#page=13",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2027 LIHEAP Handbook, section 3.4.A",
+     "url": "https://www.nj.gov/dca/dhcr/offices/docs/FY2027%20LIHEAP%20Handbook.pdf#page=14",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2026 USF and LIHEAP (USFHEA) fact sheet",
+     "url": "https://nj.gov/dca/dhcr/offices/docs/FY2026%20USFHEA%20Factsheet%20-%20English.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2027 USF and LIHEAP (USFHEA) fact sheet",
+     "url": "https://nj.gov/dca/dhcr/offices/docs/FY2027%20USFHEA%20Factsheet%20-%20English.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP Information Memoranda, annual poverty guideline memoranda",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-information-memoranda",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2023-01, poverty guidelines for optional use in FFY 2023 and mandatory use in FFY 2024",
+     "url": "https://acf.gov/archive/ocs/policy-guidance/liheap-im-2023-01-federal-poverty-guidelines-optional-use-ffy-2023and",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-ssp",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in New Jersey who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:NJ:nj_ssp",
+     "variable": "nj_ssp",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "POMS SI 01415.058 J.2.b, New Jersey January 2026 couple payment levels",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#j2b",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-njhps",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey Health Plan Savings (NJHPS)",
+    "plain": "Help paying for health coverage",
+    "es": "Ayuda para pagar el seguro médico"
+   },
+   "agency": {
+    "name": "DOBI (Get Covered New Jersey)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in New Jersey who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "nj_njhps",
+     "variable": "nj_njhps",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Treasury Office of Tax Analysis Section 1332 methodology addendum, Table 2 (Enhanced subsidy schedule, 138% FPL floor)",
+     "url": "https://www.cms.gov/files/document/1332-ota-methodology-addendum-nj-pass-through.pdf#page=12",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Get Covered NJ - New Jersey Health Plan Savings",
+     "url": "https://www.nj.gov/getcoverednj/financialhelp/premiums/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "NJ DOBI FY2025-2026 Budget Discussion Points",
+     "url": "https://pub.njleg.state.nj.us/publications/budget/governors-budget/2026/dobi_response_2026.pdf#page=6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.L. 2020 c.61",
+     "url": "https://pub.njleg.gov/bills/2020/AL20/61_.HTM",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NJ DOBI 2027 Rate Filing Requirements, Section 2, item 7 (plan year 2026 subsidy amounts by FPL range)",
+     "url": "https://www.nj.gov/dobi/division_insurance/ihcseh/ratefilings/2027RateFilingRequirements.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-ui",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "NJ Department of Labor and Workforce Development"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in New Jersey who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "nj_ui",
+     "variable": "nj_ui",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "N.J.S.A. 43:21-3(c)(2)(A)",
+     "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/40032/41223?f=templates$fn=document-frameset.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NJDOL Division of Unemployment Insurance, Dependency Benefits",
+     "url": "https://www.nj.gov/labor/myunemployment/before/about/howtoapply/dependencybenefits.shtml",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "N.J.S.A. 43:21-19(d)",
+     "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/40032/41289?f=templates$fn=document-frameset.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.L.2001, c.17, s.2, amending R.S.43:21-19",
+     "url": "https://pub.njleg.gov/bills/2000/PL01/17_.HTM",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "N.J.S.A. 43:21-4(e)(4)(B)",
+     "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/40032/41225?f=templates$fn=document-frameset.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NJDOL rate information, contributions, and due dates",
+     "url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-ctc",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in New Jersey with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NJ:nj_ctc",
+     "variable": "nj_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New Jersey Child Tax Credit",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2021/1040i.pdf#page=44",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Jersey Child Tax Credit",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2022/1040i.pdf#page=44",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Jersey Child Tax Credit",
+     "url": "https://www.state.nj.us/treasury/taxation/pdf/current/1040i.pdf#page=46",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 Instructions for Form NJ-1040 (line 65)",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2022/1040i.pdf#page=44",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2023 NJ-1040 Instructions (line 65)",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2023/1040i.pdf#page=46",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2024 NJ-1040 Instructions (line 65)",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2024/1040i.pdf#page=46",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nj-eitc",
+   "jurisdiction": "NJ",
+   "name": {
+    "official": "New Jersey EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in New Jersey who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NJ:nj_eitc",
+     "variable": "nj_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New Jersey EITC",
+     "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/130_.HTM",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Jersey EITC",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2025/1040i.pdf#page=44",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.L. 2020, c.98, section 1a(4)",
+     "url": "https://pub.njleg.state.nj.us/Bills/2020/PL20/98_.HTM",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 NJ-1040 Instructions (line 58)",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2020/1040i.pdf#page=43",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.L. 2021, c.130, section 1a(4)",
+     "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/130_.HTM",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 NJ-1040 Instructions (line 57)",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2021/1040i.pdf#page=42",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

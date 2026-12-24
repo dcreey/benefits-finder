@@ -1,0 +1,673 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "RI",
+ "jurisdiction_name": "Rhode Island",
+ "programs": [
+  {
+   "id": "ri-snap",
+   "jurisdiction": "RI",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Rhode Island",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Rhode Island with low incomes. Federal rules, with Rhode Island's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://healthyrhode.ri.gov/",
+    "site": "HealthyRhode",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthyRhode",
+     "url": "https://healthyrhode.ri.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ri-medicaid",
+   "jurisdiction": "RI",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Rhode Island",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Rhode Island with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://healthyrhode.ri.gov/",
+    "site": "HealthyRhode",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthyRhode",
+     "url": "https://healthyrhode.ri.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ri-chip",
+   "jurisdiction": "RI",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Rhode Island",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Rhode Island in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://healthyrhode.ri.gov/",
+    "site": "HealthyRhode",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthyRhode",
+     "url": "https://healthyrhode.ri.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ri-marketplace",
+   "jurisdiction": "RI",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "HealthSource RI",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Rhode Island who buy their own health insurance. Rhode Island runs its own Marketplace.",
+   "apply": {
+    "url": "https://healthsourceri.com/",
+    "site": "HealthSource RI",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthSource RI",
+     "url": "https://healthsourceri.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ri-rhode-island-reduced-price-meal-copay-coverage",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Rhode Island's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:RI:Rhode Island reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-works",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island WORKS",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Rhode Island. Rhode Island sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:RI:ri_works",
+     "variable": "ri_works",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-ccap",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Rhode Island, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:RI:ri_ccap",
+     "variable": "ri_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-liheap",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Rhode Island that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:RI:ri_liheap",
+     "variable": "ri_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Rhode Island FY2026 State Plan, Section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/RI_Plan_2026.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Rhode Island FY2026 Income Eligibility Matrix",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/RI_BenefitMatrix_2026.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2026-01, poverty guidelines for optional use in FY26 and mandatory use in FY27",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-im2026-01-federal-poverty-guidelines-fpg-and-state-median-income-smi",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Rhode Island LIHEAP Manual, Section III.H Deductions from Income",
+     "url": "https://ripuc.ri.gov/eventsactions/docket/4290-DHS-DR-PUC%203-6%20attachment%20LIHEAP%20Manual%202020%20-%20Final.pdf#page=21",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Rhode Island DHS Draft Summary of the FFY2027 LIHEAP State Plan, Countable Income",
+     "url": "https://dhs.ri.gov/media/11711/download?language=en#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-ssp",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Rhode Island who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:RI:ri_ssp",
+     "variable": "ri_ssp",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "R.I. Gen. Laws § 40-6-27(a)(1)(iii), (iv), (v), (a)(3)",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE40/40-6/40-6-27.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "POMS SI BOS01415.012 B.1, Rhode Island residential care/assisted living (D)",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415012BOS",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "20 CFR 416.2025(b)(3)",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.2025#p-416.2025(b)(3)",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "POMS SI 01415.058 L.2, Rhode Island Category D federally administered January 2026 payment level",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#l2",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-ui",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Rhode Island Department of Labor and Training"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Rhode Island who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ri_ui",
+     "variable": "ri_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "R.I. Gen. Laws § 28-44-6(b)",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-44/28-44-6.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws § 28-44-11(b)(1)",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-44/28-44-11.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws § 28-12-3",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-12/28-12-3.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws § 28-44-9",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-44/28-44-9.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws § 28-42-3(26)",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-42/28-42-3.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "RI DLT Unemployment Insurance Benefit Rights, November 2025",
+     "url": "https://dlt.ri.gov/sites/g/files/xkgbur571/files/2025-11/FINAL%20UI%20Benefit%20Rights%20-%20Nov.%202025.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-rimap",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island Marketplace Affordability Program (RIMAP)",
+    "plain": "Help paying for health coverage",
+    "es": "Ayuda para pagar el seguro médico"
+   },
+   "agency": {
+    "name": "HealthSource RI"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Rhode Island who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ri_rimap",
+     "variable": "ri_rimap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "R.I. Gen. Laws 42-157.2-5(c)(3)(i)",
+     "url": "https://webserver.rilegislature.gov/statutes/TITLE42/42-157.2/42-157.2-5.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws 42-157.2-4(c)(1)",
+     "url": "https://webserver.rilegislature.gov/statutes/TITLE42/42-157.2/42-157.2-4.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws 42-157.2-7(a)",
+     "url": "https://webserver.rilegislature.gov/statutes/TITLE42/42-157.2/42-157.2-7.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2026-H 7127 Sub A as amended (P.L. 2026, ch. 84), Article 1 Section 1 (Individual Market Affordability appropriation) and Article 12 Section 18 (R.I. Gen. Laws 42-157.2-5) #page 5,340",
+     "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7127Aaa.pdf#page=5",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-ctc",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Rhode Island with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:RI:ri_ctc",
+     "variable": "ri_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Rhode Island Child Tax Credit",
+     "url": "https://webserver.rilegislature.gov/BillText/BillText26/HouseText26/H7127Aaa.html#:~:text=44-30-104.%20Child%20Tax%20Credit",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws § 44-30-103(b)(1)",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE44/44-30/44-VI/44-30-103.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 RI Schedule M, RI Modifications to Federal AGI, line 1v",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2022-12/2022%20RI%20Schedule%20M_w.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2026 R.I. H 7127 Substitute A as amended, Article 6, Section 4, § 44-30-104(a)(1)",
+     "url": "https://webserver.rilegislature.gov/BillText/BillText26/HouseText26/H7127Aaa.html#:~:text=%E2%80%9CChild%E2%80%9D%20means%20an%20individual%20who%20is%20eighteen%20years%20of%20age%20or%20under",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-eitc",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island earned income tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Rhode Island who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:RI:ri_eitc",
+     "variable": "ri_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "2016 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2016/Income/2016-Resident-Instructions_11302016.pdf#page=5",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2017 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2017/Income/2017-Resident-Instructions_v3.pdf#page=5",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2018 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2018/Income/2018-Resident-Instructions_12072018.pdf#page=6",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Rhode Island Public Laws 2017, chapter 451, section 21",
+     "url": "https://webserver.rilegislature.gov/PublicLaws/law17/law17451.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 RI-1040 Instructions",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-12/2025%201040R%20Instructions%20122025.pdf#page=7",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "R.I. Gen. Laws § 44-30-2.6.(c)(2)(N)",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE44/44-30/44-I/44-30-2.6.htm",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ri-refundable-eitc",
+   "jurisdiction": "RI",
+   "name": {
+    "official": "Rhode Island refundable earned income tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Rhode Island who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:RI:ri_refundable_eitc",
+     "variable": "ri_refundable_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Rhode Island refundable earned income tax credit",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE44/44-30/44-I/44-30-2.6.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2016 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2016/Income/2016-Resident-Instructions_11302016.pdf#page=5",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2017 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2017/Income/2017-Resident-Instructions_v3.pdf#page=5",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2018 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2018/Income/2018-Resident-Instructions_12072018.pdf#page=6",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Rhode Island Public Laws 2017, chapter 451, section 21",
+     "url": "https://webserver.rilegislature.gov/PublicLaws/law17/law17451.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 RI-1040 Instructions",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-12/2025%201040R%20Instructions%20122025.pdf#page=7",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

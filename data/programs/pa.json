@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "PA",
+ "jurisdiction_name": "Pennsylvania",
+ "programs": [
+  {
+   "id": "pa-snap",
+   "jurisdiction": "PA",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Pennsylvania",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Pennsylvania with low incomes. Federal rules, with Pennsylvania's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "COMPASS",
+     "url": "https://www.compass.dhs.pa.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "pa-medicaid",
+   "jurisdiction": "PA",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Pennsylvania",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "Medical Assistance"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Pennsylvania with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "COMPASS",
+     "url": "https://www.compass.dhs.pa.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "pa-chip",
+   "jurisdiction": "PA",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Pennsylvania",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Pennsylvania in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "COMPASS",
+     "url": "https://www.compass.dhs.pa.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "pa-marketplace",
+   "jurisdiction": "PA",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Pennie",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Pennsylvania who buy their own health insurance. Pennsylvania runs its own Marketplace.",
+   "apply": {
+    "url": "https://pennie.com/",
+    "site": "Pennie",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Pennie",
+     "url": "https://pennie.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "pa-pennsylvania-universal-free-breakfast-and-reduced-price-lunc",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania universal free breakfast and reduced-price lunch coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Pennsylvania's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:PA:Pennsylvania universal free breakfast and reduced-price lunch coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "pa-tanf",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Pennsylvania. Pennsylvania sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:PA:pa_tanf",
+     "variable": "pa_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "PA DHS TANF State Plan 2024",
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/services/assistance/documents/tanf/tanf-state-plan-effective-october-1-2024.pdf#page=13",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "pa-ccw",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania Child Care Works",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Pennsylvania, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:PA:pa_ccw",
+     "variable": "pa_ccw",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "pa-liheap",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Pennsylvania that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:PA:pa_liheap",
+     "variable": "pa_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Pennsylvania FY2027 LIHEAP State Plan, income eligibility #page 9,35",
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/services/assistance/documents/heating-assistance_liheap/2027-liheap-state-plan.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "55 Pa. Code § 601.31(1), income limit at application",
+     "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/055/chapter601/s601.31.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pennsylvania DHS 2024-25 LIHEAP season opening announcement",
+     "url": "https://www.pa.gov/agencies/dhs/newsroom/announces-start-of-the-2024-25-liheap-season",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pennsylvania DHS 2024-25 LIHEAP season extension announcement",
+     "url": "https://www.pa.gov/agencies/dhs/newsroom/extends-liheap-season-to-april-18",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pennsylvania DHS 2025-26 LIHEAP season opening announcement",
+     "url": "https://www.pa.gov/agencies/dhs/newsroom/shapiro-administration-announces-opening-of-2025-26-liheap-seaso",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pennsylvania DHS LIHEAP income requirements effective February 1, 2026",
+     "url": "https://www.pa.gov/services/dhs/apply-for-the-low-income-home-energy-assistance-program-liheap",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "pa-ssp",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Pennsylvania who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:PA:pa_ssp",
+     "variable": "pa_ssp",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "55 Pa. Code § 299.37, Optional SSP levels",
+     "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/055/chapter299/s299.37.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "POMS SI 01415.058 K.2.b, Couple payment levels for Pennsylvania (January 2026)",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#k2b",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "pa-ui",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "PA Department of Labor & Industry"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Pennsylvania who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "pa_ui",
+     "variable": "pa_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Pennsylvania Unemployment Compensation Law § 404(e)(3), 43 P.S. § 804(e)(3) (L&I 2022 reprint, not an official copy)",
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/uc_law.pdf#page=159",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "PA L&I, Calculating the Weekly Benefit Rate (UC benefit guide), Allowance for Dependents",
+     "url": "https://www.pa.gov/agencies/dli/resources/for-claimants-workers/benefits-information/benefit-guide.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "PA L&I, Am I Eligible for UC?",
+     "url": "https://www.pa.gov/agencies/dli/resources/for-claimants-workers/benefits-information/benefit-guide/eligibility-information.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "PA L&I, Eligibility FAQs, What is the waiting week?",
+     "url": "https://www.pa.gov/agencies/dli/resources/for-claimants-workers/benefits-information/using-the-uc-system/claimant-faqs/eligibility-faqs.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Act of Dec. 22, 2025, P.L. 333, No. 55, Section 3 (amending § 404(e)(2)(v)-(vi))",
+     "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=2025&ActNum=0055.&SessInd=0#page=3",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "L&I notice, Table Specified for the Determination of Rate and Amount of Benefits, 56 Pa.B. 448 (January 17, 2026)",
+     "url": "https://www.pacodeandbulletin.gov/Display/pabull?file=/secure/pabulletin/data/vol56/56-3/88.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "pa-eitc",
+   "jurisdiction": "PA",
+   "name": {
+    "official": "Pennsylvania Working Pennsylvanians Tax Credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Pennsylvania who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:PA:pa_eitc",
+     "variable": "pa_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Pennsylvania Working Pennsylvanians Tax Credit",
+     "url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0416/PN2576#page=50",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "PA House Bill 416 - Article XVI-W.2 Working Pennsylvanians Tax Credit, Section 1603-W.2(C)",
+     "url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0416/PN2576#page=50",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

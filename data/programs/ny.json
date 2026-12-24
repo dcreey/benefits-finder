@@ -1,0 +1,766 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "NY",
+ "jurisdiction_name": "New York",
+ "programs": [
+  {
+   "id": "ny-snap",
+   "jurisdiction": "NY",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in New York",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in New York with low incomes. Federal rules, with New York's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://mybenefits.ny.gov/",
+    "site": "myBenefits NY",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "myBenefits NY",
+     "url": "https://mybenefits.ny.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ny-medicaid",
+   "jurisdiction": "NY",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in New York",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in New York with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://nystateofhealth.ny.gov/",
+    "site": "NY State of Health",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NY State of Health",
+     "url": "https://nystateofhealth.ny.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ny-chip",
+   "jurisdiction": "NY",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in New York",
+    "plain": "Low-cost health coverage for children",
+    "also_known_as": [
+     "Child Health Plus"
+    ],
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in New York in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://nystateofhealth.ny.gov/",
+    "site": "NY State of Health",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NY State of Health",
+     "url": "https://nystateofhealth.ny.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ny-marketplace",
+   "jurisdiction": "NY",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "NY State of Health",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in New York who buy their own health insurance. New York runs its own Marketplace.",
+   "apply": {
+    "url": "https://nystateofhealth.ny.gov/",
+    "site": "NY State of Health",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NY State of Health",
+     "url": "https://nystateofhealth.ny.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ny-basic-health-program",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "Essential Plan",
+    "plain": "Low-cost health coverage for adults who earn a little too much for Medicaid",
+    "es": "Seguro médico de bajo costo para adultos que ganan un poco más del límite de Medicaid"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Adults in New York with incomes just above the Medicaid limit who don't have affordable coverage from a job.",
+   "apply": {
+    "url": "https://nystateofhealth.ny.gov/",
+    "site": "NY State of Health",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "basicHealthProgram",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "is_basic_health_program_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NY State of Health",
+     "url": "https://nystateofhealth.ny.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "Income band from PolicyEngine's parameters."
+  },
+  {
+   "id": "ny-new-york-reduced-price-meal-copay-coverage",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in New York's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:NY:New York reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-new-york-universal-free-school-meals",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York Universal Free School Meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in New York's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:NY:New York Universal Free School Meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-tanf",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in New York. New York sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:NY:ny_tanf",
+     "variable": "ny_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New York TANF State Plan 2024-2026",
+     "url": "https://otda.ny.gov/policy/tanf/TANF-State-Plan-2024-2026.pdf#page=77",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-ccap",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in New York, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:NY:ny_ccap",
+     "variable": "ny_ccap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "24-OCFS-LCM-22, §III.3, age groups for market rates, center-based and home-based provider sets",
+     "url": "https://ocfs.ny.gov/main/policies/external/2024/lcm/24-OCFS-LCM-22.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "NY Social Services Law 410-x(10)(a), effective April 1, 2025",
+     "url": "https://www.nysenate.gov/legislation/laws/SOS/410-X",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NYS Register, March 12, 2025, I.D. No. CFS-10-25-00002-P",
+     "url": "https://dos.ny.gov/system/files/documents/2025/03/031225.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "NYS Register, December 24, 2025, I.D. No. CFS-10-25-00002-A",
+     "url": "https://dos.ny.gov/system/files/documents/2025/12/december-24-2025-vol.xlvii-issue-51.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Monroe County approved 2024-2029 Child and Family Services Plan, Appendix N",
+     "url": "https://www.monroecounty.gov/files/hs/2024-2029%20Monroe_County_Child_Family_Services_Plan_Merged.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York City Council Committee on Education and Committee on Women and Gender Equity, September 21, 2023",
+     "url": "https://legistar.council.nyc.gov/View.ashx?GUID=43D12D7C-D5F5-4CDC-B300-422110951852&ID=12379758&M=F#page=22",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-heap",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in New York that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:NY:ny_heap",
+     "variable": "ny_heap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "HEAP Manual (edition dated 7/1/2021), Chapter 8 D.9(c)",
+     "url": "https://otda.ny.gov/programs/heap/HEAP-manual.pdf#page=37",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2026 LIHEAP State Plan, section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/NY_Plan_2026.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025-2026 HEAP monthly income guidelines",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/NY_BenefitMatrix_2026.docx",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 HHS poverty guidelines, 90 FR 5733, January 17, 2025",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-17/pdf/2025-01377.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2017 HEAP Desk Guide",
+     "url": "https://otda.ny.gov/policy/directives/2016/LCM/16-LCM-16-Attachment-1.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2021 HEAP Desk Guide",
+     "url": "https://otda.ny.gov/policy/directives/2020/LCM/20-LCM-11-Attachment-4.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-ssp",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York State Supplement Program",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in New York who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:NY:ny_ssp",
+     "variable": "ny_ssp",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "New York 2026 SSI and SSP maximum monthly benefit levels",
+     "url": "https://opwdd.ny.gov/system/files/documents/2025/11/25-inf-06-attachment-1.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York Social Services Law section 209(2)(a)-(b)",
+     "url": "https://www.nysenate.gov/legislation/laws/SOS/209",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-drive-clean-rebate",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York Drive Clean Rebate",
+    "plain": "Rebate for clean vehicles or home energy",
+    "es": "Reembolso para vehículos o energía limpia"
+   },
+   "categories": [
+    "energy",
+    "transportation"
+   ],
+   "who": "People in New York who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ny_drive_clean_rebate",
+     "variable": "ny_drive_clean_rebate",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NYSERDA Drive Clean Implementation Manual",
+     "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Programs/Drive-Clean-NY/implementation-manual.pdf#page=8",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-ui",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "New York State Department of Labor"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in New York who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ny_ui",
+     "variable": "ny_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "N.Y. Labor Law § 527(1)(d)",
+     "url": "https://www.nysenate.gov/legislation/laws/LAB/527",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NYSDOL How Your Weekly Unemployment Insurance Payment is Calculated",
+     "url": "https://dol.ny.gov/services/ui/pfg/mdl/calculation",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "N.Y. Labor Law § 652",
+     "url": "https://www.nysenate.gov/legislation/laws/LAB/652",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NYSDOL Your New York State Minimum Wage",
+     "url": "https://dol.ny.gov/minimum-wage",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "N.Y. Labor Law § 590(4)",
+     "url": "https://www.nysenate.gov/legislation/laws/LAB/590",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "N.Y. Labor Law § 525",
+     "url": "https://www.nysenate.gov/legislation/laws/LAB/525",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-ctc",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "NY CTC",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in New York with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NY:ny_ctc",
+     "variable": "ny_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "NY CTC",
+     "url": "https://www.nysenate.gov/legislation/laws/TAX/606",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York Department of Taxation Additional Empire State child credit payments - 2023",
+     "url": "https://www.tax.ny.gov/pit/empire-child-credit-payments.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Consolidated Laws of New York, Cahpter 60, Tax Article 22 Personal Income Tax, Section 606 Credits against tax (c-1)(4)(A) / (c-1)(5)(A)",
+     "url": "https://www.nysenate.gov/legislation/laws/TAX/606",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 Form IT-201-I Instructions",
+     "url": "https://www.tax.ny.gov/pdf/current_forms/it/it201i.pdf#page=25",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York Instructions for Form IT-201 Line 63",
+     "url": "https://www.tax.ny.gov/forms/html-instructions/2023/it/it201i-2023.htm#step-8",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York Instructions for Form IT-213",
+     "url": "https://www.tax.ny.gov/forms/html-instructions/2023/it/it213i-2023.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-eitc",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in New York who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NY:ny_eitc",
+     "variable": "ny_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New York EITC",
+     "url": "https://www.nysenate.gov/legislation/laws/TAX/606",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York EITC",
+     "url": "https://www.tax.ny.gov/pdf/2021/inc/it215i_2021.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York EITC",
+     "url": "https://www.tax.ny.gov/pdf/2020/inc/it215i_2020.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Tax Law 607(a), Part WWW of Chapter 58 of the Laws of 2020",
+     "url": "https://www.tax.ny.gov/legal/2020/pit-corp-changes.htm#decoupling",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 IT-215 Instructions",
+     "url": "https://www.tax.ny.gov/pdf/2021/inc/it215i_2021.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 PIT Changes - Recoupling",
+     "url": "https://www.tax.ny.gov/legal/2022/pit-corp-changes.htm#recoupling",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ny-supplemental-eitc",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York supplemental EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in New York who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NY:ny_supplemental_eitc",
+     "variable": "ny_supplemental_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New York supplemental EITC",
+     "url": "https://www.nysenate.gov/legislation/laws/TAX/606",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York supplemental EITC",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2021/S8009C#page=88",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Tax Law 607(a), Part WWW of Chapter 58 of the Laws of 2020",
+     "url": "https://www.tax.ny.gov/legal/2020/pit-corp-changes.htm#decoupling",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 IT-215 Instructions",
+     "url": "https://www.tax.ny.gov/pdf/2021/inc/it215i_2021.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 PIT Changes - Recoupling",
+     "url": "https://www.tax.ny.gov/legal/2022/pit-corp-changes.htm#recoupling",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Section 606 Credits against tax (d)",
+     "url": "https://www.nysenate.gov/legislation/laws/TAX/606",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

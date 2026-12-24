@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "AK",
+ "jurisdiction_name": "Alaska",
+ "programs": [
+  {
+   "id": "ak-snap",
+   "jurisdiction": "AK",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Alaska",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Alaska with low incomes. Federal rules, with Alaska's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+    "site": "Alaska Division of Public Assistance",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Alaska Division of Public Assistance",
+     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ak-medicaid",
+   "jurisdiction": "AK",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Alaska",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Alaska with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+    "site": "Alaska Division of Public Assistance",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Alaska Division of Public Assistance",
+     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ak-chip",
+   "jurisdiction": "AK",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Alaska",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Alaska in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+    "site": "Alaska Division of Public Assistance",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Alaska Division of Public Assistance",
+     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ak-marketplace",
+   "jurisdiction": "AK",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Alaska (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Alaska who buy their own health insurance. Alaska uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ak-atap",
+   "jurisdiction": "AK",
+   "name": {
+    "official": "Alaska Temporary Assistance Program",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Alaska. Alaska sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:AK:ak_atap",
+     "variable": "ak_atap",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ak-ccap",
+   "jurisdiction": "AK",
+   "name": {
+    "official": "Alaska Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Alaska, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:AK:ak_ccap",
+     "variable": "ak_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ak-hap",
+   "jurisdiction": "AK",
+   "name": {
+    "official": "Alaska Heating Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Alaska that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:AK:ak_hap",
+     "variable": "ak_hap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Census 2025 Alaska Places Gazetteer",
+     "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_02.txt",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "7 AAC 44.080(a) and Appendix A to 7 AAC 44",
+     "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=7.44.010&secEnd=7.44.9001",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 Census Redistricting Data (P.L. 94-171), Alaska geographic header",
+     "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Alaska/ak2020.pl.zip",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 Census ZIP Code Tabulation Area to tabulation block relationship file",
+     "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tabblock20_natl.txt",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ak-ssp",
+   "jurisdiction": "AK",
+   "name": {
+    "official": "Alaska Adult Public Assistance",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Alaska who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:AK:ak_ssp",
+     "variable": "ak_ssp",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ak-ui",
+   "jurisdiction": "AK",
+   "name": {
+    "official": "Alaska Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Alaska Department of Labor and Workforce Development"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Alaska who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ak_ui",
+     "variable": "ak_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Enrolled HB 302 (34th Alaska Legislature), sections 11 and 18, amending AS 23.20.350(f)(1)",
+     "url": "https://www.akleg.gov/basis/Bill/Text/34?Hsid=HB0302Z",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Alaska DOLWD Unemployment Insurance, notice of weekly benefit increases for new claims from January 3, 2027",
+     "url": "https://labor.alaska.gov/unemployment/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Alaska Statutes § 23.20.350(f)(1)",
+     "url": "https://www.akleg.gov/basis/statutes.asp#23.20.350",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Alaska DOLWD UI Benefits Calculator",
+     "url": "https://labor.alaska.gov/unemployment/calculator/index-2026-2027.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Alaska DOLWD news release 08-87, Unemployment Maximum Benefit to Increase Jan. 1 (2008)",
+     "url": "https://labor.alaska.gov/news/2008/news08-87.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Alaska DOLWD Unemployment Insurance General Information",
+     "url": "https://labor.alaska.gov/unemployment/ui-general-info.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

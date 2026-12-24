@@ -1,0 +1,665 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "DC",
+ "jurisdiction_name": "District of Columbia",
+ "programs": [
+  {
+   "id": "dc-snap",
+   "jurisdiction": "DC",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in District of Columbia",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in District of Columbia with low incomes. Federal rules, with District of Columbia's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://districtdirect.dc.gov/",
+    "site": "District Direct",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "District Direct",
+     "url": "https://districtdirect.dc.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "dc-medicaid",
+   "jurisdiction": "DC",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in District of Columbia",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in District of Columbia with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://districtdirect.dc.gov/",
+    "site": "District Direct",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "District Direct",
+     "url": "https://districtdirect.dc.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "dc-chip",
+   "jurisdiction": "DC",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in District of Columbia",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in District of Columbia in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://districtdirect.dc.gov/",
+    "site": "District Direct",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "District Direct",
+     "url": "https://districtdirect.dc.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "dc-marketplace",
+   "jurisdiction": "DC",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "DC Health Link",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in District of Columbia who buy their own health insurance. District of Columbia runs its own Marketplace.",
+   "apply": {
+    "url": "https://www.dchealthlink.com/",
+    "site": "DC Health Link",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "DC Health Link",
+     "url": "https://www.dchealthlink.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The site refuses automated checks, so the link was confirmed by an earlier manual check only; open it by hand before relying on it."
+  },
+  {
+   "id": "dc-basic-health-program",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "Basic Health Program",
+    "plain": "Low-cost health coverage for adults who earn a little too much for Medicaid",
+    "es": "Seguro médico de bajo costo para adultos que ganan un poco más del límite de Medicaid"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Adults in District of Columbia with incomes just above the Medicaid limit who don't have affordable coverage from a job.",
+   "apply": {
+    "url": "https://www.dchealthlink.com/",
+    "site": "DC Health Link",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "basicHealthProgram",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "is_basic_health_program_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "DC Health Link",
+     "url": "https://www.dchealthlink.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "PolicyEngine lists DC among the Basic Health Program states (gov.hhs.basic_health_program.eligibility.active_states). DC’s adult Medicaid limit is above the program’s income band, so the calculator normally shows Medicaid instead. DC’s own name and page for the program weren’t confirmed."
+  },
+  {
+   "id": "dc-district-of-columbia-healthy-schools-act-meals",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "District of Columbia Healthy Schools Act meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in District of Columbia's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:DC:District of Columbia Healthy Schools Act meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-tanf",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in District of Columbia. District of Columbia sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:DC:dc_tanf",
+     "variable": "dc_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "TANF for District Families",
+     "url": "https://dhs.dc.gov/service/tanf-district-families",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DC TANF State Plan 2021 | Section 4 (4)(a)",
+     "url": "https://dhs.dc.gov/sites/default/files/dc/sites/dhs/service_content/attachments/TANF_Announcement_StatePlan_ForComment_01072020.pdf#page=22",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "DC TANF State Plan 2024 | Section 4 (4)(a)",
+     "url": "https://dhs.dc.gov/sites/default/files/dc/sites/dhs/service_content/attachments/DC%20TANF%20State%20Plan_Oct-2023.pdf#page=22",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DC TANF State Plan 2026 | Section 4 (4)(e) #page 24-25",
+     "url": "https://dhs.dc.gov/sites/default/files/2026-09/DC%20TANF%20State%20Plan_October%202026_Final.pdf#page=24",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DC Code § 4-205.19f(g) - TANF work requirement sanctions",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-205.19f",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DC Department of Human Services, Temporary Cash Assistance for Needy Families",
+     "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-ccsp",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC Child Care Subsidy Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in District of Columbia, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:DC:dc_ccsp",
+     "variable": "dc_ccsp",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-liheap-payment",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in District of Columbia that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:DC:dc_liheap_payment",
+     "variable": "dc_liheap_payment",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "LIHEAP Information Memoranda, annual poverty guideline memoranda",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-information-memoranda",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2023-01, poverty guidelines for optional use in FFY 2023 and mandatory use in FFY 2024",
+     "url": "https://acf.gov/archive/ocs/policy-guidance/liheap-im-2023-01-federal-poverty-guidelines-optional-use-ffy-2023and",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "District of Columbia FY2026 LIHEAP State Plan, section 1.9",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/DC_Plan_2026.pdf#page=6",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "District of Columbia FY2027 LIHEAP State Plan, section 1.9",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/DC_Plan_2027.pdf#page=7",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "District of Columbia FY2025 LIHEAP State Plan, section 1.9",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/DC_Plan_2025.pdf#page=6",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-ossp",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC Optional State Supplemental Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in District of Columbia who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:DC:dc_ossp",
+     "variable": "dc_ossp",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-power",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC Program on Work, Employment, and Responsibility",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in District of Columbia who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "dc_power",
+     "variable": "dc_power",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-gac",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC General Assistance for Children",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in District of Columbia who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "dc_gac",
+     "variable": "dc_gac",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-ui",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "District of Columbia Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "District of Columbia Department of Employment Services"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in District of Columbia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "dc_ui",
+     "variable": "dc_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "D.C. Code § 51-107",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/51-107",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 87-424 § 6, effective April 1, 1962",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg46-2.pdf#page=3",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "District of Columbia Department of Employment Services, Information for Claimants",
+     "url": "https://unemployment.dc.gov/node/1544711",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "D.C. Law 10-15 § 104(b)(1), effective September 24, 1993",
+     "url": "https://code.dccouncil.gov/us/dc/council/laws/docs/10-15.pdf#page=15",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Act of August 31, 1954, 68 Stat. 993, ch. 1139, effective January 1, 1955",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg988.pdf#page=6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "D.C. Law 21-160 § 2112(b)(4)(A), applicable October 1, 2016",
+     "url": "https://code.dccouncil.gov/us/dc/council/laws/21-160",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-ctc",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in District of Columbia with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:DC:dc_ctc",
+     "variable": "dc_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "DC Child Tax Credit",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1806.17",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "D.C. Law 26-55, sections 7062 and 7063",
+     "url": "https://code.dccouncil.gov/us/dc/council/laws/26-55",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "D.C. Law 26-89, sections 2(j) and 6(b)",
+     "url": "https://code.dccouncil.gov/us/dc/council/laws/26-89",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "DC Attorney General, February 24, 2026 #page 1-2",
+     "url": "https://oag.dc.gov/sites/default/files/2026-02/AG-Opinion-Decoupling-Retroactivity-and-Validity-.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of the District of Columbia § 47-1806.17(b)(1)(B)",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1806.17#(b)(1)",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "dc-eitc",
+   "jurisdiction": "DC",
+   "name": {
+    "official": "DC EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in District of Columbia who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:DC:dc_eitc",
+     "variable": "dc_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "DC EITC",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1806.04",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of the District of Columbia § 47–1806.04 (f)(1)(D)(ii)",
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1806.04#(f)(1)(D)(ii)",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "D.C. Law 24-167, Fiscal Year 2023 Budget Support Act of 2022, § 7012",
+     "url": "https://code.dccouncil.gov/us/dc/council/laws/24-167",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "American Rescue Plan Act of 2021, Pub. L. 117-2, § 9622, 135 Stat. 153",
+     "url": "https://www.congress.gov/117/plaws/publ2/PLAW-117publ2.pdf#page=151",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 DC Form D-40 Booklet, Page 3, New for 2021, Earned Income Tax Credit",
+     "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/52926_D-40_12.21.21_Final_Rev011122.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 DC Form D-40 Booklet, Page 11, Taxpayers with a Qualifying Child",
+     "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2022_D-40_Booklet_Final_blk_01_23_23_Ordc.pdf#page=11",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

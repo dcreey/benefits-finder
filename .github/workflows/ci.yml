@@ -2,7 +2,9 @@ name: 'CI'
 
 # On every push to main and every pull request: SwiftLint (the mistake-only rules in .swiftlint.yml) on Linux, then on a
 # macOS machine the rules engine's tests (BenefitsKit: unit tests and the golden households checked against
-# policyengine-us) and a build of the app for the simulator.
+# policyengine-us) and a build of the app for the simulator. For the website: syntax, the JavaScript rules' golden
+# tests (every state and DC), the program dataset against its schema, every JSON file parses, the vendored kit is
+# unedited, the site builds, and the lab's phone check (every page fits a 375px phone). No dependencies to install.
 on:
   push:
     branches: ['main']
@@ -17,6 +19,40 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  web:
+    name: 'Website: tests and build'
+    runs-on: 'ubuntu-latest'
+    timeout-minutes: 15
+    steps:
+      - uses: 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce' # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 'Syntax'
+        run: 'npm run check'
+      - name: 'Tests (golden households, dataset, site)'
+        run: 'npm test'
+      - name: 'Dataset matches its schema'
+        run: 'node tools/validate-programs.mjs'
+      - name: 'JSON parses'
+        run: git ls-files '*.json' | xargs -I{} node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' {}
+      - name: 'Vendored kit is unedited'
+        run: 'node tools/vendor-kit.mjs --check site/vendor'
+      - name: 'Build'
+        run: 'sh build.sh && test -f dist/index.html && test -f dist/programs/us-snap/index.html && test -f dist/data/programs.csv'
+
+  phone:
+    permissions:
+      contents: 'read'
+    uses: 'dcreey/useful-ai-lab/.github/workflows/lab-site-checks.yml@7d1fd44073e969cd131110309c99fb083c4270c6' # v1.1.0
+    with:
+      build: 'sh build.sh'
+      folder: 'dist'
+      pages: '/ /?example=1 /?lang=es&example=1 /tx/ /ny/ /ca/ /programs/ /programs/us-snap/ /programs/tx-tanf/ /data/ /about/'
+
   lint:
     name: 'Lint: Swift'
     runs-on: 'ubuntu-latest'

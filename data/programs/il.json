@@ -1,0 +1,922 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "IL",
+ "jurisdiction_name": "Illinois",
+ "programs": [
+  {
+   "id": "il-snap",
+   "jurisdiction": "IL",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Illinois",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Illinois with low incomes. Federal rules, with Illinois's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://abe.illinois.gov/",
+    "site": "ABE Illinois",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "ABE Illinois",
+     "url": "https://abe.illinois.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "il-medicaid",
+   "jurisdiction": "IL",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Illinois",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Illinois with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://abe.illinois.gov/",
+    "site": "ABE Illinois",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "ABE Illinois",
+     "url": "https://abe.illinois.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "il-chip",
+   "jurisdiction": "IL",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Illinois",
+    "plain": "Low-cost health coverage for children",
+    "also_known_as": [
+     "All Kids"
+    ],
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Illinois in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://abe.illinois.gov/",
+    "site": "ABE Illinois",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "ABE Illinois",
+     "url": "https://abe.illinois.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "il-marketplace",
+   "jurisdiction": "IL",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Get Covered Illinois",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Illinois who buy their own health insurance. Illinois runs its own Marketplace.",
+   "apply": {
+    "url": "https://getcovered.illinois.gov/",
+    "site": "Get Covered Illinois",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Get Covered Illinois",
+     "url": "https://getcovered.illinois.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "il-tanf",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Illinois. Illinois sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:IL:il_tanf",
+     "variable": "il_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "586 - TANF Temporary Assistance For Needy Families",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=49833",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA POMS SI CHI00830.403 - Illinois TANF Payment Standards",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0500830403chi",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois DHS WAG 25-03-05, TANF Table of Monthly Allowances, Child-only, size 4",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=12673",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "COIN Act (SB3115/HB5135) - MR 18.17 Increase in TANF Payment Levels (October 2018 - 30% FPL)",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=112906",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MR 23.30 TANF Payment Level Increase/IED Levels (October 2023 - 35% FPL)",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=149890",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ill. Admin. Code tit. 89, § 112.10 - Citizenship (TANF)",
+     "url": "https://ftp.ilga.gov/JCAR/AdminCode/089/089001120B00100R.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-ccap",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Child Care Assistance Program (Illinois)",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Illinois, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:IL:il_ccap",
+     "variable": "il_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CCAP Eligibility",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=104995",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois CCDF Plan FFY 2025-2027 (Amendment 2), Section 2.2.1(b)-(c), upper age 18.00",
+     "url": "https://idec.illinois.gov/content/dam/soi/en/web/idec/documents/policies/ACF-118%20CCDF%20FFY%202025-2027%20For%20Illinois%20Amend%202.pdf#page=18",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDHS Important Parent Copayment Information, Table A, effective July 1, 2025",
+     "url": "https://www.dhs.state.il.us/OneNetLibrary/27897/documents/Forms/443455B%20CCAP%20Income%20and%20Copay%20Chart%20Eff%207.1.25.pdf#page=4",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDEC Important Parent Co-Payment Information, Table A, effective July 1, 2026",
+     "url": "https://idec.illinois.gov/content/dam/soi/en/web/idec/documents/pages/ccap-for-providers/IL444-3455B%20DEC%20-%20Important%20Parent%20Co-Payment%20Information%207.1.26.pdf#page=4",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDHS CCAP Policy 04.02.01, Applicability",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=54862",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDHS CCAP Policy 06.05.01, Payment Rates Effective 7/1/2025",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=173323",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-liheap",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Illinois that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:IL:il_liheap",
+     "variable": "il_liheap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Illinois DCEO Utility Bill Assistance",
+     "url": "https://dceo.illinois.gov/communityservices/utilitybillassistance.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois LIHEAP FY2026 Benefit Matrix #page 1-2",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/IL_BenefitMatrix_Heat-Cool_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois DCEO PY2027 application and income eligibility",
+     "url": "https://dceo.illinois.gov/communityservices/utilitybillassistance/howtoapply.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois DCEO Utility Bill Assistance FAQs Q2",
+     "url": "https://dceo.illinois.gov/communityservices/utilitybillassistance/faqs.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois FY2027 LIHEAP plan, section 2.4",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/IL_Plan_2027.pdf#page=10",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "305 ILCS 20/6(a), Supplemental Low-Income Energy Assistance Fund",
+     "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/030500200K6.htm",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-aabd",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Aid to the Aged, Blind or Disabled",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Illinois who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:IL:il_aabd",
+     "variable": "il_aabd",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-fpp",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois HFS Family Planning Program",
+    "plain": "Health coverage program",
+    "es": "Programa de cobertura médica"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Illinois who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_fpp",
+     "variable": "il_fpp_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "IDHS Program Standards",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=21741",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DHS MR",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=146077",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "42 CFR § 435.603(k) - Allows states to \"increase the family size of the individual by one\"",
+     "url": "https://www.ecfr.gov/current/title-42/section-435.603#p-435.603(k)",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "HFS Family Planning Program",
+     "url": "https://hfs.illinois.gov/medicalclients/familyplanning.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-ibccp",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Health Benefits for Persons with Breast or Cervical Cancer",
+    "plain": "Health coverage program",
+    "es": "Programa de cobertura médica"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Illinois who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_ibccp",
+     "variable": "il_bcc_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "305 ILCS 5/5-2(12) - Medical Assistance Eligibility",
+     "url": "https://www.ilga.gov/legislation/ilcs/documents/030500050K5-2.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDHS PM 06-20-02 - BCC Eligibility Criteria",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=33528",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-hbwd",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Health Benefits for Workers with Disabilities",
+    "plain": "Health coverage program",
+    "es": "Programa de cobertura médica"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Illinois who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_hbwd",
+     "variable": "il_hbwd",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Health Benefits for Workers with Disabilities Eligibility | HFS",
+     "url": "https://hfs.illinois.gov/medicalprograms/hbwd/eligibility.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "305 ILCS 5/5-2 - Classes of Persons Eligible (11)(c)",
+     "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/030500050K5-2.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois HFS, Health Benefits for Workers with Disabilities Premium Chart",
+     "url": "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalprograms/hbwd/documents/hfsweb004.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-ihwap",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Home Weatherization Assistance Program",
+    "plain": "Help with energy bills",
+    "es": "Ayuda con las facturas de energía"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Illinois.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_ihwap",
+     "variable": "il_ihwap_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "42 U.S.C. 6862(7) - Definition of low-income",
+     "url": "https://uscode.house.gov/us/usc/119-136/t42/s6862/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois DCEO Home Weatherization Assistance Program",
+     "url": "https://dceo.illinois.gov/communityservices/homeweatherization.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois 2023 DOE State Weatherization Plan, V.1.1",
+     "url": "https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/homeweatherization/documents/2024-doe-state-plan.pdf#page=15",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois 2025 DOE State Weatherization Plan, V.1.1",
+     "url": "https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/homeweatherization/documents/2025-doe-state-of-il-weatherization-plan.pdf#page=14",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois 2026 DOE State Weatherization Plan (draft), V.1.1",
+     "url": "https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/homeweatherization/documents/2026-ihwap-doe-state-plan-draft-v2.pdf#page=14",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "DOE Weatherization Program Notice 22-5",
+     "url": "https://www.energy.gov/sites/default/files/2022-09/wpn-22-5_v3.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-scretd",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Senior Citizens Real Estate Tax Deferral Program",
+    "plain": "Tax or fee relief",
+    "es": "Alivio de impuestos o cuotas"
+   },
+   "categories": [
+    "tax-credit"
+   ],
+   "who": "People in Illinois who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_scretd",
+     "variable": "il_scretd_deferral_amount",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "320 ILCS 30/2 - Senior Citizens Real Estate Tax Deferral Act - Definitions",
+     "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1454&ChapterID=31",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "320 ILCS 30/2(h) - Senior Citizens Real Estate Tax Deferral Act, household income",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/032000300K2.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "320 ILCS 25/3.07 - Senior Citizens and Persons with Disabilities Property Tax Relief Act, income",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/032000250K3.07.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois Department of Revenue PIO-64, What is included in household income",
+     "url": "https://tax.illinois.gov/research/publications/pio-64.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SB1821 - Public Act (Effective 2025)",
+     "url": "https://www.ilga.gov/legislation/BillStatus?DocNum=1821&GAID=18&DocTypeID=SB&LegId=160970&SessionID=114",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "320 ILCS 30/3 - Senior Citizens Real Estate Tax Deferral Act - Deferral of Taxes",
+     "url": "https://www.ilga.gov/legislation/ilcs/documents/032000300K3.htm",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-ipass-assist",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Tollway I-PASS Assist Program",
+    "plain": "Tax or fee relief",
+    "es": "Alivio de impuestos o cuotas"
+   },
+   "categories": [
+    "tax-credit"
+   ],
+   "who": "People in Illinois who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_ipass_assist",
+     "variable": "il_ipass_assist_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-bap",
+   "jurisdiction": "IL",
+   "locality": "Chicago",
+   "name": {
+    "official": "Illinois Chicago Department of Aging Benefit Access Program",
+    "plain": "Reduced transit fares",
+    "es": "Tarifas reducidas de transporte público"
+   },
+   "categories": [
+    "transportation"
+   ],
+   "who": "Riders in Chicago, Illinois with low incomes, older adults or people with disabilities, depending on the program.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_bap",
+     "variable": "il_bap_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Illinois Department on Aging Benefit Access Program",
+     "url": "https://ilaging.illinois.gov/benefitsaccess.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-cta-benefit",
+   "jurisdiction": "IL",
+   "locality": "Chicago",
+   "name": {
+    "official": "Illinois Chicago Transit Authority Benefit",
+    "plain": "Reduced transit fares",
+    "es": "Tarifas reducidas de transporte público"
+   },
+   "categories": [
+    "transportation"
+   ],
+   "who": "Riders in Chicago, Illinois with low incomes, older adults or people with disabilities, depending on the program.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_cta_benefit",
+     "variable": "il_cta_benefit",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-ui",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Illinois Department of Employment Security"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Illinois who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "il_ui",
+     "variable": "il_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "820 ILCS 405/401(I)(C)",
+     "url": "https://ftp.ilga.gov/ILCS/Ch%200820/Act%200405/082004050K401.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDES Claiming Dependents",
+     "url": "https://ides.illinois.gov/faqs/job-seekers/claiming-dependents-cli101l.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDES 2026 Table of Weekly Benefit Amounts #page 1,19",
+     "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/CLI110L.pdf#page=1",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "820 ILCS 405/1400.1",
+     "url": "https://ftp.ilga.gov/ILCS/Ch%200820/Act%200405/082004050K1400.1.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.A. 104-839",
+     "url": "https://ftp.ilga.gov/Public%20Acts/104/104-0839.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "820 ILCS 405/500(D)",
+     "url": "https://ftp.ilga.gov/ILCS/Ch%200820/Act%200405/082004050K500.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-ctc",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "Illinois Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Illinois with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:IL:il_ctc",
+     "variable": "il_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Illinois Child Tax Credit",
+     "url": "https://www.ilga.gov/Documents/legislation/103/HB/10300HB4917.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Section 35 ILCS 5/244 Child Tax Credit, (a)",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/003500050K244.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2024 Schedule IL-E/EIC Illinois Exemption and Earned Income Tax Credit",
+     "url": "https://taxarchive.illinois.gov/content/dam/soi/en/web/taxarchive/forms/income-tax/2024/individual/il-1040-schedule-il-e-eic.pdf#page=3",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 Schedule IL-E/EIC Illinois Exemption and Earned Income Tax Credit",
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040-schedule-il-e-eic.pdf#page=3",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "il-eitc",
+   "jurisdiction": "IL",
+   "name": {
+    "official": "IL EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Illinois who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:IL:il_eitc",
+     "variable": "il_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "IL EITC",
+     "url": "https://tax.illinois.gov/programs/eitc.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "IL EITC",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=003500050K212",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "35 ILCS 5/212 (Illinois Earned Income Tax Credit, including the age-18 minimum for filers without qualifying children added by P.A. 102-0700)",
+     "url": "https://www.ilga.gov/Legislation/ILCS/fulltext.asp?DocName=003500050K212&SeqStart=15400000&SeqEnd=16000000",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois Public Act 102-0700 (HB 4920) - Illinois EITC expansion to childless filers age 18+",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/Fulltext.asp?Name=102-0700&GA=102",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Illinois Department of Revenue - Illinois Earned Income Tax Credit eligibility",
+     "url": "https://tax.illinois.gov/programs/eitc.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "35 ILCS 5/212(b-5), (b-10), (b-15) - for taxable years beginning on or after January 1, 2023",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=003500050K212",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

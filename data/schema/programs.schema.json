@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://benefits.usefulailab.org/data/schema/programs.schema.json",
+  "title": "Benefits Finder program file",
+  "description": "One jurisdiction's public benefit programs: the federal government (US), a state, or DC. Every fact must come from an official source listed in the record; anything not checked is marked by `confidence`. Licensed CC BY 4.0 (see /data/).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "jurisdiction", "jurisdiction_name", "programs"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "jurisdiction": { "$ref": "#/$defs/jurisdiction" },
+    "jurisdiction_name": { "type": "string", "minLength": 2 },
+    "programs": { "type": "array", "items": { "$ref": "#/$defs/program" } }
+  },
+  "$defs": {
+    "jurisdiction": {
+      "type": "string",
+      "enum": ["US", "AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY"]
+    },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "url": { "type": "string", "pattern": "^https://[^\\s]+$" },
+    "category": {
+      "type": "string",
+      "enum": ["food", "health", "cash", "housing", "energy", "child-care", "tax-credit", "disability", "senior", "veterans", "education", "phone-internet", "transportation", "employment"]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url", "type"],
+      "properties": {
+        "title": { "type": "string", "minLength": 2 },
+        "url": { "$ref": "#/$defs/url" },
+        "type": { "type": "string", "enum": ["agency", "statute", "regulation", "state-plan", "form", "data", "application"] },
+        "via": { "type": "string", "enum": ["policyengine"], "description": "Present when the link was taken from PolicyEngine's parameter references and not opened by us." }
+      }
+    },
+    "link_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "result"],
+      "properties": {
+        "date": { "$ref": "#/$defs/date" },
+        "result": { "type": "string", "enum": ["ok", "blocked", "broken"], "description": "ok: the page loaded and its title matched; blocked: the site refuses automated checks (check by hand); broken: not found." }
+      }
+    },
+    "program": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "jurisdiction", "name", "categories", "who", "sources", "last_checked", "confidence", "calculator"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^(us|[a-z]{2})-[a-z0-9]+(-[a-z0-9]+)*$", "description": "Jurisdiction prefix, then a short slug. Never reuse an id for another program." },
+        "jurisdiction": { "$ref": "#/$defs/jurisdiction" },
+        "locality": { "type": "string", "description": "For a county or city program: where it runs." },
+        "status": { "type": "string", "enum": ["active", "ended"], "default": "active" },
+        "name": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["official", "plain"],
+          "properties": {
+            "official": { "type": "string", "minLength": 2 },
+            "plain": { "type": "string", "minLength": 2, "description": "What it is, in a few plain words." },
+            "also_known_as": { "type": "array", "items": { "type": "string" } },
+            "es": { "type": "string", "description": "Plain name in Spanish." }
+          }
+        },
+        "federal_program": { "type": "string", "pattern": "^us-[a-z0-9-]+$", "description": "For a state's version of a federal program: the federal record's id." },
+        "agency": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name"],
+          "properties": { "name": { "type": "string" }, "url": { "$ref": "#/$defs/url" } }
+        },
+        "categories": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/category" }, "uniqueItems": true },
+        "who": { "type": "string", "minLength": 10, "description": "Who it is for, in plain words." },
+        "eligibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "summary": { "type": "string" },
+            "income_limit": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["measure", "percent"],
+              "properties": {
+                "measure": { "type": "string", "enum": ["federal-poverty-guideline", "state-median-income", "area-median-income"] },
+                "percent": { "type": "number", "exclusiveMinimum": 0 },
+                "basis": { "type": "string", "enum": ["gross", "net", "magi", "countable"] },
+                "note": { "type": "string" }
+              }
+            },
+            "age": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": { "min": { "type": "integer", "minimum": 0 }, "max": { "type": "integer", "minimum": 0 }, "note": { "type": "string" } }
+            },
+            "household": { "type": "string" },
+            "assets": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": { "limit": { "type": "number", "minimum": 0 }, "note": { "type": "string" } }
+            }
+          }
+        },
+        "benefit": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "summary": { "type": "string" },
+            "amount": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["period"],
+              "properties": {
+                "min": { "type": "number", "minimum": 0 },
+                "max": { "type": "number", "minimum": 0 },
+                "period": { "type": "string", "enum": ["month", "year", "one-time"] },
+                "as_of": { "$ref": "#/$defs/date" },
+                "note": { "type": "string" }
+              }
+            }
+          }
+        },
+        "apply": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "url": { "$ref": "#/$defs/url" },
+            "site": { "type": "string", "description": "The site's own name, shown on the button." },
+            "phone": { "type": "string" },
+            "notes": { "type": "string" },
+            "check": { "$ref": "#/$defs/link_check" }
+          }
+        },
+        "calculator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["estimates"],
+          "properties": {
+            "estimates": { "type": "boolean", "description": "The Benefits Finder calculator estimates this program." },
+            "result": { "type": "string", "description": "The calculator's program key, when it estimates it." },
+            "policyengine": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id"],
+              "properties": {
+                "id": { "type": "string", "description": "Entry in policyengine-us programs.yaml (program, program:STATE:variable for state implementations)." },
+                "variable": { "type": "string" },
+                "status": { "type": "string", "enum": ["complete", "partial", "in_progress"] }
+              }
+            }
+          }
+        },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "last_checked": { "$ref": "#/$defs/date" },
+        "confidence": {
+          "type": "string",
+          "enum": ["confirmed", "partial", "unconfirmed"],
+          "description": "confirmed: every fact here was checked on an official page on last_checked. partial: the program and its official link were checked; some details come from federal rules or PolicyEngine's model and weren't checked on the agency's own page. unconfirmed: listed from a lead (such as PolicyEngine's model) and not checked yet; shown only as unconfirmed."
+        },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

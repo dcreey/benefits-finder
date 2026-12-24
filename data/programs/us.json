@@ -1,0 +1,2123 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "US",
+ "jurisdiction_name": "United States (federal)",
+ "programs": [
+  {
+   "id": "us-snap",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP)",
+    "plain": "Money for groceries each month",
+    "also_known_as": [
+     "food stamps",
+     "EBT"
+    ],
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families with low incomes. States run it and some give it their own name.",
+   "eligibility": {
+    "summary": "Gross income at or under 130% of the federal poverty guideline and net income at or under 100% for most households; most states use higher gross limits through broad-based categorical eligibility. Households with someone 60 or older or disabled have different rules. Adults 18 to 64 without children may face a time limit unless they work 80 hours a month.",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 130,
+     "basis": "gross",
+     "note": "Federal limit; most states set a higher limit."
+    }
+   },
+   "benefit": {
+    "summary": "Loaded monthly on an EBT card. The maximum depends on household size; a household gets the maximum minus 30% of its net income.",
+    "amount": {
+     "min": 0,
+     "max": 306,
+     "period": "month",
+     "as_of": "2026-12-01",
+     "note": "Maximum for one person in the 48 states and DC; more for larger households, Alaska and Hawaii."
+    }
+   },
+   "apply": {
+    "url": "https://www.fna.usda.gov/snap/state-directory",
+    "site": "SNAP State Directory",
+    "notes": "Apply with your state; the directory lists each state's site.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Supplemental Nutrition Assistance Program (SNAP)",
+     "url": "https://www.fna.usda.gov/snap/supplemental-nutrition-assistance-program",
+     "type": "agency"
+    },
+    {
+     "title": "SNAP FY2015 Resource Limit Memo",
+     "url": "https://www.fns.usda.gov/snap/fy-2015-snap-resource-limit-memo",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SNAP FY2018 Cost-of-Living Adjustments",
+     "url": "https://www.fns.usda.gov/snap/allotment/fy-2018-cost-of-living-adjustments",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SNAP FY2022 Maximum Allotments and Deductions",
+     "url": "https://fns-prod.azureedge.us/sites/default/files/media/file/FY22-Maximum-Allotments-Deductions.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SNAP FY2023 Cost-of-Living Adjustments",
+     "url": "https://www.fns.usda.gov/snap/fy-2023-cola",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-wic",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)",
+    "plain": "Healthy food and nutrition help for pregnant people, new parents, babies and young children",
+    "es": "Alimentos saludables para embarazadas, bebés y niños pequeños (WIC)"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food",
+    "health"
+   ],
+   "who": "Pregnant and postpartum people, infants, and children under 5 with low incomes who are at nutritional risk.",
+   "eligibility": {
+    "summary": "Household income at or under 185% of the federal poverty guideline, or getting SNAP, Medicaid or TANF.",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 185,
+     "basis": "gross"
+    },
+    "age": {
+     "max": 4,
+     "note": "Children until their 5th birthday."
+    }
+   },
+   "benefit": {
+    "summary": "Monthly food benefits for specific healthy foods, nutrition counseling, breastfeeding support and referrals."
+   },
+   "apply": {
+    "url": "https://www.fna.usda.gov/wic/eligibility",
+    "site": "USDA WIC",
+    "notes": "Apply through your state or local WIC agency.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "wic",
+     "variable": "wic",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "WIC",
+     "url": "https://www.fna.usda.gov/wic",
+     "type": "agency"
+    },
+    {
+     "title": "WIC Eligibility",
+     "url": "https://www.fna.usda.gov/wic/eligibility",
+     "type": "agency"
+    },
+    {
+     "title": "42 U.S. Code § 1786(b)(2) - Children",
+     "url": "https://uscode.house.gov/us/usc/t42/s1786/#b-2",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "7 CFR 246.2 - Definitions (Children)",
+     "url": "https://www.ecfr.gov/current/title-7/part-246/section-246.2",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "Public Law 117-43, Division A, section 118 (first quarter of FY 2022)",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ43/html/PLAW-117publ43.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Public Law 117-70, Division A, section 101(2)",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ70/html/PLAW-117publ70.htm",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-school-meals",
+   "jurisdiction": "US",
+   "name": {
+    "official": "National School Lunch Program and School Breakfast Program",
+    "plain": "Free or low-cost school meals",
+    "es": "Comidas escolares gratis o a bajo costo"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Children in schools that take part, with low family incomes or getting SNAP, TANF or FDPIR. Some states and schools serve free meals to every student.",
+   "eligibility": {
+    "summary": "Free meals at or under 130% of the federal poverty guideline, reduced-price meals at or under 185%; children in SNAP, TANF or FDPIR households qualify automatically.",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 185,
+     "basis": "gross",
+     "note": "Reduced price; free meals at 130%."
+    }
+   },
+   "benefit": {
+    "summary": "Free or reduced-price breakfast and lunch at school."
+   },
+   "apply": {
+    "notes": "Apply through your child's school or school district."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals",
+     "variable": "free_school_meals",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "National School Lunch Program",
+     "url": "https://www.fna.usda.gov/nslp",
+     "type": "agency"
+    },
+    {
+     "title": "School Breakfast Program",
+     "url": "https://www.fna.usda.gov/sbp/school-breakfast-program",
+     "type": "agency"
+    },
+    {
+     "title": "National School Lunch, Special Milk, and School Breakfast Programs, National Average Payments/Maximum Reimbursement Rates - 2015",
+     "url": "https://www.federalregister.gov/documents/2015/07/17/2015-17600/national-school-lunch-special-milk-and-school-breakfast-programs-national-average-paymentsmaximum",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "National School Lunch, Special Milk, and School Breakfast Programs, National Average Payments/Maximum Reimbursement Rates - 2016",
+     "url": "https://www.federalregister.gov/documents/2016/08/05/2016-18650/national-school-lunch-special-milk-and-school-breakfast-programs-national-average-paymentsmaximum",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "National School Lunch, Special Milk, and School Breakfast Programs, National Average Payments/Maximum Reimbursement Rates - 2017",
+     "url": "https://www.federalregister.gov/documents/2017/07/28/2017-15956/national-school-lunch-special-milk-and-school-breakfast-programs-national-average-paymentsmaximum",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "National School Lunch, Special Milk, and School Breakfast Programs, National Average Payments/Maximum Reimbursement Rates - 2018",
+     "url": "https://www.federalregister.gov/documents/2018/07/19/2018-15465/national-school-lunch-special-milk-and-school-breakfast-programs-national-average-paymentsmaximum",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-summer-ebt",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Summer Electronic Benefit Transfer for Children (Summer EBT)",
+    "plain": "Grocery money for school-age children in the summer",
+    "also_known_as": [
+     "SUN Bucks"
+    ],
+    "es": "Dinero para comida en el verano para niños en edad escolar"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "School-age children from families with low incomes, in the states and tribes that take part.",
+   "benefit": {
+    "summary": "A grocery benefit per child for the summer months, on an EBT card."
+   },
+   "apply": {
+    "notes": "Many children get it automatically; check with your state."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "summer_ebt",
+     "status": "in_progress"
+    }
+   },
+   "sources": [
+    {
+     "title": "Summer EBT",
+     "url": "https://www.fna.usda.gov/sebt",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-csfp",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Commodity Supplemental Food Program (CSFP)",
+    "plain": "Monthly food boxes for older adults",
+    "es": "Cajas de comida mensuales para personas mayores"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food",
+    "senior"
+   ],
+   "who": "People 60 or older with low incomes.",
+   "benefit": {
+    "summary": "A monthly package of food from USDA."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "csfp",
+     "variable": "csfp",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Commodity Supplemental Food Program",
+     "url": "https://www.fna.usda.gov/csfp/commodity-supplemental-food-program",
+     "type": "agency"
+    },
+    {
+     "title": "CSFP Final Caseload Assignments for the 2020 Caseload Cycle",
+     "url": "https://www.fns.usda.gov/csfp/final-caseload-assignments-2020-caseload-cycle",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CSFP Additional Caseload Assignments for the 2021 Caseload Cycle",
+     "url": "https://www.fns.usda.gov/csfp/additional-caseload-assignments-2021-caseload-cycle",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CSFP Caseload Assignments for the 2022 Caseload Cycle and Administrative Grants",
+     "url": "https://www.fns.usda.gov/csfp/caseload-assignments-2022-caseload-cycle-and-administrative-grants",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CSFP Caseload Assignments for the 2023 Caseload Cycle and Administrative Grants",
+     "url": "https://www.fns.usda.gov/csfp/caseload-assignments-2023-caseload-cycle-and-administrative-grants",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-fdpir",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Food Distribution Program on Indian Reservations (FDPIR)",
+    "plain": "Monthly food for households on or near Indian reservations",
+    "es": "Comida mensual para hogares en o cerca de reservas indígenas"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "Households with low incomes living on Indian reservations, and some nearby, including American Indian households in approved areas. It is an alternative to SNAP.",
+   "benefit": {
+    "summary": "A monthly package of USDA foods."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "fdpir",
+     "variable": "fdpir",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Food Distribution Program on Indian Reservations",
+     "url": "https://www.fna.usda.gov/fdpir/food-distribution-program-indian-reservations",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-tefap",
+   "jurisdiction": "US",
+   "name": {
+    "official": "The Emergency Food Assistance Program (TEFAP)",
+    "plain": "Free food through food banks and pantries",
+    "es": "Comida gratis en bancos de alimentos"
+   },
+   "agency": {
+    "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+    "url": "https://www.fna.usda.gov/"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People with low incomes; states set the rules. Food is given out through food banks, pantries and soup kitchens.",
+   "benefit": {
+    "summary": "USDA food given out by local food banks and pantries."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "The Emergency Food Assistance Program",
+     "url": "https://www.fna.usda.gov/tefap/emergency-food-assistance-program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-medicaid",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Medicaid",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "agency": {
+    "name": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.medicaid.gov/"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People with low incomes, including children, pregnant people, parents, older adults and people with disabilities. Many states also cover other adults with low incomes. States run it, many under their own name.",
+   "eligibility": {
+    "summary": "Income limits depend on the state and the group. In states that expanded Medicaid, adults 19 to 64 qualify with income up to 138% of the federal poverty guideline. Seniors and people with disabilities have other routes with asset tests."
+   },
+   "benefit": {
+    "summary": "Health coverage: doctor visits, hospital care, prescriptions and more, at little or no cost."
+   },
+   "apply": {
+    "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+    "site": "HealthCare.gov",
+    "notes": "Apply with your state's Medicaid agency or through the Marketplace.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    },
+    {
+     "title": "Medicaid.gov",
+     "url": "https://www.medicaid.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "42 U.S.C. § 1396d(y) — FMAP for the adult group",
+     "url": "https://uscode.house.gov/us/usc/t42/s1396d/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Patient Protection and Affordable Care Act of 2010, Pub. L. 111-148, § 2001(a)(3)",
+     "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590/text",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Families First Coronavirus Response Act, section 6008",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ127/pdf/PLAW-116publ127.pdf#page=32",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Consolidated Appropriations Act, 2023, section 5131",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ328/pdf/PLAW-117publ328.pdf#page=1491",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-chip",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP)",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "agency": {
+    "name": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.insurekidsnow.gov/"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children (and in some states pregnant people) in families that earn too much for Medicaid but can't afford private coverage.",
+   "benefit": {
+    "summary": "Health coverage for children, free or with low premiums and copays."
+   },
+   "apply": {
+    "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Insure Kids Now",
+     "url": "https://www.insurekidsnow.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    },
+    {
+     "title": "CMS, Oregon CHIP State Plan Amendments OR-24-0141 and OR-24-0140",
+     "url": "https://www.medicaid.gov/CHIP/Downloads/OR-24-0141andOR-24-0140.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Medicaid, Children's Health Insurance Program, & Basic Health Program Eligibility Levels as of December 2023 | CMS",
+     "url": "https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-childrens-health-insurance-program-basic-health-program-eligibility-levels",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Medicaid and CHIP Eligibility Levels as of April, 2018",
+     "url": "https://data.medicaid.gov/dataset/d7e4cccb-1c56-5b5d-acce-5e7744c6d3b4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana Navigator Training Resource Manual, Version 3.0 (January 2017) #page 104,108,236",
+     "url": "https://www.in.gov/idoi/files/NavManV3.0.pdf#page=104",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-aca-premium-tax-credit",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Premium Tax Credit",
+    "plain": "Help paying for health insurance from the Marketplace",
+    "es": "Crédito tributario para pagar el seguro médico del Mercado"
+   },
+   "agency": {
+    "name": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.medicare.gov/"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People who buy health insurance on HealthCare.gov or their state's Marketplace, with household income from 100% to 400% of the federal poverty guideline, who can't get affordable coverage through a job, Medicaid or CHIP.",
+   "eligibility": {
+    "summary": "For 2026 and later coverage, household income between 100% and 400% of the federal poverty guideline (the larger credits of 2021-2025 ended).",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 400,
+     "basis": "magi"
+    }
+   },
+   "benefit": {
+    "summary": "Lowers the monthly premium, paid in advance to the insurer or claimed on the tax return."
+   },
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "notes": "Some states run their own Marketplace.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Lower costs (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/lower-costs/",
+     "type": "agency"
+    },
+    {
+     "title": "The premium tax credit – the basics (IRS)",
+     "url": "https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics",
+     "type": "agency"
+    },
+    {
+     "title": "CMS State Specific Age Curve Variations - August 9, 2013 (Default column)",
+     "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-market-reforms/downloads/2017-state-specific-age-curve-variations-8-9-2013.pdf#page=1",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "CMS Market Rating Reforms State Specific Age Curve Variations",
+     "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-market-reforms/downloads/statespecagecrv053117.pdf",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "New York DFS 2017 individual rate filing - Exhibit 25 Rating Tiers",
+     "url": "https://myportal.dfs.ny.gov/documents/538523/10367891/Aetna%2BLife_IND_OFFX_AETN-130549431_Application.pdf/cb70f6f0-e73e-4d0a-a946-f5259ec21b55#page=77",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CMS Market Rating Reforms State Specific Age Curve Variations",
+     "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-market-reforms/state-rating",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-medicare",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Medicare",
+    "plain": "Health insurance for people 65 and older and some people with disabilities",
+    "es": "Seguro médico para personas de 65 años o más (Medicare)"
+   },
+   "agency": {
+    "name": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.medicare.gov/"
+   },
+   "categories": [
+    "health",
+    "senior",
+    "disability"
+   ],
+   "who": "People 65 or older, people under 65 who have received disability benefits for 24 months, and people with end-stage kidney disease or ALS.",
+   "benefit": {
+    "summary": "Hospital (Part A), medical (Part B) and drug (Part D) coverage."
+   },
+   "apply": {
+    "url": "https://www.medicare.gov/",
+    "site": "Medicare.gov",
+    "notes": "Most people sign up through Social Security.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "medicare",
+     "variable": "is_medicare_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Medicare.gov",
+     "url": "https://www.medicare.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "CY 2018 Medicare Advantage final rate announcement (April 3, 2017), Table 14",
+     "url": "https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats/downloads/announcement2018.pdf#page=121",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CY 2019 Medicare Advantage final rate announcement (April 2, 2018), Table 23",
+     "url": "https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/downloads/Announcement2019.pdf#page=196",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CY 2020 Medicare Advantage final rate announcement (April 1, 2019), Table 19",
+     "url": "https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Downloads/Announcement2020.pdf#page=175",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Final Contract Year 2021 Part C Benefits Review and Evaluation (April 8, 2020), Table 3 (HPMS weekly archive)",
+     "url": "https://www.cms.gov/files/zip/hpms-memo-wk-2-apr-6-10-2020.zip",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-medicare-savings-programs",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Medicare Savings Programs",
+    "plain": "Help paying Medicare premiums and costs",
+    "es": "Ayuda para pagar las primas y costos de Medicare"
+   },
+   "agency": {
+    "name": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.medicare.gov/"
+   },
+   "categories": [
+    "health",
+    "senior",
+    "disability"
+   ],
+   "who": "People with Medicare who have limited income and savings. States run them through Medicaid.",
+   "benefit": {
+    "summary": "Pays the Part B premium and, depending on the program, Part A premiums, deductibles, coinsurance and copays."
+   },
+   "apply": {
+    "notes": "Apply with your state's Medicaid agency."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Medicare Savings Programs",
+     "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-extra-help",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Extra Help with Medicare Prescription Drug Costs (Part D Low-Income Subsidy)",
+    "plain": "Help paying for Medicare prescription drugs",
+    "es": "Ayuda adicional para pagar medicamentos de Medicare"
+   },
+   "agency": {
+    "name": "Social Security Administration",
+    "url": "https://www.ssa.gov/"
+   },
+   "categories": [
+    "health",
+    "senior",
+    "disability"
+   ],
+   "who": "People with Medicare who have limited income and resources.",
+   "benefit": {
+    "summary": "Lowers Part D premiums, deductibles and copays."
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "site": "Social Security",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "medicare_part_d_lis",
+     "variable": "part_d_lis",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Extra Help with Medicare prescription drug plan costs",
+     "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+     "type": "agency"
+    },
+    {
+     "title": "HHS prior poverty guidelines and Federal Register notices",
+     "url": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines/prior-hhs-poverty-guidelines-federal-register-references",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HHS Annual Update of the Poverty Guidelines, 80 FR 3236",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2015-01-22/pdf/2015-01120.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CMS, 2015 Medicare Part D Low-Income Subsidy (LIS) Income and Resource Standards #page 1-2",
+     "url": "https://www.cms.gov/files/document/2015-lis-income-and-resourcespdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "42 U.S.C. § 1395w-114(a)(3)(A)(ii) - Subsidy eligible individual defined",
+     "url": "https://uscode.house.gov/us/usc/t42/s1395w-114/#a-3-A-ii",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-ssi",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Supplemental Security Income (SSI)",
+    "plain": "Monthly payments for people with disabilities or 65 and older with little income",
+    "es": "Pagos mensuales para personas con discapacidad o mayores de 65 años con pocos ingresos (SSI)"
+   },
+   "agency": {
+    "name": "Social Security Administration",
+    "url": "https://www.ssa.gov/"
+   },
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People who are 65 or older, blind, or disabled (including children), with limited income and resources.",
+   "benefit": {
+    "summary": "A monthly payment; many states add a supplement."
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi",
+     "variable": "ssi",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Supplemental Security Income (SSI)",
+     "url": "https://www.ssa.gov/ssi",
+     "type": "agency"
+    },
+    {
+     "title": "SSI Federal Payment Amounts",
+     "url": "https://www.ssa.gov/oact/cola/SSIamts.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2027 Cost-of-Living Adjustment (COLA) Fact Sheet",
+     "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "42 U.S.C. § 1382(e)(1)(B) - Benefits for individuals in medical treatment facilities",
+     "url": "https://uscode.house.gov/us/usc/t42/s1382/#e-1-B",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "20 CFR § 416.414 - Amount of benefits; eligible individual or eligible couple in a medical treatment facility",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.414",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-ssdi",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Social Security Disability Insurance (SSDI)",
+    "plain": "Monthly payments for people who can't work because of a disability",
+    "es": "Pagos mensuales por discapacidad del Seguro Social"
+   },
+   "agency": {
+    "name": "Social Security Administration",
+    "url": "https://www.ssa.gov/"
+   },
+   "categories": [
+    "cash",
+    "disability"
+   ],
+   "who": "People who worked long enough in jobs covered by Social Security and have a disability expected to last at least a year or to result in death, and some of their family members.",
+   "benefit": {
+    "summary": "A monthly payment based on past earnings."
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/disability",
+    "site": "Social Security",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Disability benefits",
+     "url": "https://www.ssa.gov/disability",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-social-security-retirement",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Social Security retirement and survivors benefits",
+    "plain": "Monthly retirement payments based on work history",
+    "es": "Beneficios de jubilación del Seguro Social"
+   },
+   "agency": {
+    "name": "Social Security Administration",
+    "url": "https://www.ssa.gov/"
+   },
+   "categories": [
+    "cash",
+    "senior"
+   ],
+   "who": "People who worked and paid Social Security taxes, from age 62, and their spouses, children and survivors.",
+   "benefit": {
+    "summary": "A monthly payment based on lifetime earnings and the age you start."
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/retirement",
+    "site": "Social Security",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "social_security",
+     "variable": "social_security",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Retirement benefits",
+     "url": "https://www.ssa.gov/retirement",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-tanf",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Temporary Assistance for Needy Families (TANF)",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños (TANF)"
+   },
+   "agency": {
+    "name": "U.S. Department of Health and Human Services, Administration for Children and Families",
+    "url": "https://acf.gov/"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes, and pregnant people in some states. Each state runs its own program, with its own name, limits and work rules.",
+   "benefit": {
+    "summary": "Monthly cash and services such as job training. Amounts are set by each state."
+   },
+   "apply": {
+    "notes": "Apply with your state's human services agency."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "State TANF programs",
+     "url": "https://acf.gov/ofa/programs-services/TANF/state",
+     "type": "agency"
+    },
+    {
+     "title": "8 USC 1613(b)(1) - Exceptions to five-year limited eligibility",
+     "url": "https://uscode.house.gov/us/usc/t8/s1613/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "8 USC 1641(b)(4) - \"Qualified alien\" includes aliens paroled into the United States under INA 212(d)(5) for at least one year",
+     "url": "https://uscode.house.gov/us/usc/t8/s1641/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.L. 117-43 § 2502(b)(1) (135 Stat. 377) — Afghan humanitarian parolee benefit eligibility",
+     "url": "https://www.congress.gov/117/plaws/publ43/PLAW-117publ43.pdf#page=35",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "P.L. 117-128 § 401 — Additional Ukraine Supplemental Appropriations Act, 2022 (Ukrainian humanitarian parolees treated as refugees for federal benefits)",
+     "url": "https://www.congress.gov/117/plaws/publ128/PLAW-117publ128.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-liheap",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Low Income Home Energy Assistance Program (LIHEAP)",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de calefacción y aire acondicionado"
+   },
+   "agency": {
+    "name": "U.S. Department of Health and Human Services, Administration for Children and Families",
+    "url": "https://acf.gov/"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes that pay for home energy. States, territories and tribes run it.",
+   "eligibility": {
+    "summary": "Federal rules allow income up to 150% of the federal poverty guideline or 60% of the state median income, whichever is higher; states may set lower limits. Households getting SNAP, SSI or TANF can qualify automatically.",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 150,
+     "basis": "gross",
+     "note": "Or 60% of state median income, if higher. States may set lower limits."
+    }
+   },
+   "benefit": {
+    "summary": "Usually a payment to the utility; also crisis help and, in some states, cooling and repairs."
+   },
+   "apply": {
+    "notes": "Apply with your state or local LIHEAP office."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap",
+     "variable": "liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Low Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://acf.gov/ocs/programs/liheap",
+     "type": "agency"
+    },
+    {
+     "title": "42 U.S.C. 8624(b)(2)(B)",
+     "url": "https://uscode.house.gov/us/usc/t42/s8624/#b-2-B",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP Statute and Regulations, Section 2605(b)(2)(B)",
+     "url": "https://acf.gov/ocs/law-regulation/liheap-statute-and-regulations",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-weatherization",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Weatherization Assistance Program (WAP)",
+    "plain": "Free home repairs that save energy",
+    "es": "Reparaciones gratis en el hogar para ahorrar energía"
+   },
+   "agency": {
+    "name": "U.S. Department of Energy",
+    "url": "https://www.energy.gov/"
+   },
+   "categories": [
+    "energy",
+    "housing"
+   ],
+   "who": "Households with low incomes, with priority for older adults, people with disabilities and families with children. Local agencies do the work.",
+   "benefit": {
+    "summary": "Insulation, sealing, heating and cooling repairs and other energy-saving work, at no cost."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Weatherization Assistance Program",
+     "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-lifeline",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Lifeline",
+    "plain": "A discount on phone or internet service",
+    "es": "Descuento en el servicio de teléfono o internet (Lifeline)"
+   },
+   "agency": {
+    "name": "Federal Communications Commission",
+    "url": "https://www.fcc.gov/"
+   },
+   "categories": [
+    "phone-internet"
+   ],
+   "who": "Households with income at or under 135% of the federal poverty guideline, or getting SNAP, Medicaid, SSI, federal housing aid, the Veterans Pension or certain tribal programs.",
+   "eligibility": {
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 135,
+     "basis": "gross"
+    }
+   },
+   "benefit": {
+    "summary": "A monthly discount on one phone or internet plan per household; more on tribal lands."
+   },
+   "apply": {
+    "url": "https://www.usac.org/lifeline/",
+    "site": "USAC Lifeline",
+    "notes": "Apply through the National Verifier run by USAC for the FCC, or through a phone company.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "lifeline",
+     "variable": "lifeline",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Lifeline (FCC)",
+     "url": "https://www.fcc.gov/lifeline-consumers",
+     "type": "agency"
+    },
+    {
+     "title": "Lifeline (USAC)",
+     "url": "https://www.usac.org/lifeline/",
+     "type": "agency"
+    },
+    {
+     "title": "77 FR 12967",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2012-03-02/pdf/2012-4978.pdf#page=17",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Lifeline Program for Low-Income Consumers",
+     "url": "https://www.fcc.gov/general/lifeline-program-low-income-consumers",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-acp",
+   "jurisdiction": "US",
+   "status": "ended",
+   "name": {
+    "official": "Affordable Connectivity Program (ACP)",
+    "plain": "Internet discount (ended in 2024)",
+    "es": "Descuento de internet (terminó en 2024)"
+   },
+   "agency": {
+    "name": "Federal Communications Commission",
+    "url": "https://www.fcc.gov/"
+   },
+   "categories": [
+    "phone-internet"
+   ],
+   "who": "The program stopped taking applications and ended in June 2024 when its funding ran out. Lifeline still offers a phone or internet discount.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "acp",
+     "variable": "acp",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Affordable Connectivity Program",
+     "url": "https://www.fcc.gov/acp",
+     "type": "agency"
+    },
+    {
+     "title": "47 USC 1752: Benefit for broadband service (a)(7)(A)",
+     "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title47-section1752&edition=prelim",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Federal Communications Commission, Release 399712A1",
+     "url": "https://docs.fcc.gov/public/attachments/DOC-399712A1.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-head-start",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Head Start and Early Head Start",
+    "plain": "Free preschool and early childhood programs",
+    "es": "Preescolar gratis y programas para niños pequeños"
+   },
+   "agency": {
+    "name": "U.S. Department of Health and Human Services, Administration for Children and Families",
+    "url": "https://acf.gov/"
+   },
+   "categories": [
+    "child-care",
+    "education"
+   ],
+   "who": "Children from birth to 5 in families with low incomes, children in foster care, children who are homeless, and families getting TANF or SSI; pregnant people in Early Head Start.",
+   "benefit": {
+    "summary": "Free early learning, health, nutrition and family services."
+   },
+   "apply": {
+    "url": "https://headstart.gov/center-locator",
+    "site": "Head Start Center Locator",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "head_start",
+     "variable": "head_start",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Office of Head Start",
+     "url": "https://acf.gov/ohs",
+     "type": "agency"
+    },
+    {
+     "title": "Head Start Center Locator",
+     "url": "https://headstart.gov/center-locator",
+     "type": "agency"
+    },
+    {
+     "title": "45 CFR 1302.12(b)(2)(ii)",
+     "url": "https://www.ecfr.gov/current/title-45/section-1302.12#p-1302.12(b)(2)(ii)",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "U.S. Department of Health & Human Services Head Start Policy and Regulations, 1302.12 Determining, verifying, and documenting eligibility. (b)",
+     "url": "https://eclkc.ohs.acf.hhs.gov/policy/45-cfr-chap-xiii/1302-12-determining-verifying-documenting-eligibility",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "Head Start Program Facts Fiscal Year 2022",
+     "url": "https://headstart.gov/program-data/article/head-start-program-facts-fiscal-year-2022",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Head Start Program Facts Fiscal Year 2023",
+     "url": "https://headstart.gov/program-data/article/head-start-program-facts-fiscal-year-2023",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-ccdf",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Child Care and Development Fund (CCDF)",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "agency": {
+    "name": "U.S. Department of Health and Human Services, Administration for Children and Families",
+    "url": "https://acf.gov/"
+   },
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families, or families in school or training, with low incomes and children under 13. States run the programs under their own names and limits.",
+   "eligibility": {
+    "summary": "Federal law allows family income up to 85% of the state median income; states usually set lower limits.",
+    "income_limit": {
+     "measure": "state-median-income",
+     "percent": 85,
+     "note": "Federal maximum; states usually set lower limits."
+    }
+   },
+   "benefit": {
+    "summary": "A subsidy paid to the child care provider; families may pay a copayment."
+   },
+   "apply": {
+    "url": "https://childcare.gov/",
+    "site": "Childcare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Office of Child Care",
+     "url": "https://acf.gov/occ",
+     "type": "agency"
+    },
+    {
+     "title": "Childcare.gov",
+     "url": "https://childcare.gov/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-housing-choice-vouchers",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Housing Choice Voucher Program (Section 8)",
+    "plain": "Help paying rent in a private home or apartment",
+    "es": "Ayuda para pagar el alquiler (Sección 8)"
+   },
+   "agency": {
+    "name": "U.S. Department of Housing and Urban Development",
+    "url": "https://www.hud.gov/"
+   },
+   "categories": [
+    "housing"
+   ],
+   "who": "Families with very low incomes, older adults and people with disabilities. Local public housing agencies run it, and most have waiting lists.",
+   "eligibility": {
+    "summary": "Generally income at or under 50% of the area median income; most vouchers go to families under 30%.",
+    "income_limit": {
+     "measure": "area-median-income",
+     "percent": 50,
+     "note": "Most vouchers go to families under 30%."
+    }
+   },
+   "benefit": {
+    "summary": "The voucher pays part of the rent; the family usually pays about 30% of its income."
+   },
+   "apply": {
+    "notes": "Apply with your local public housing agency."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "section_8",
+     "variable": "hud_hap",
+     "status": "in_progress"
+    }
+   },
+   "sources": [
+    {
+     "title": "Housing Choice Voucher Program",
+     "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers",
+     "type": "agency"
+    },
+    {
+     "title": "24 CFR § 5.611(a)(1) - Adjusted income.",
+     "url": "https://www.ecfr.gov/current/title-24/section-5.611#p-5.611(a)(1)",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "HUD Notice PIH 2026-15, Appendix A - HOTMA compliance dates",
+     "url": "https://www.hud.gov/sites/dfiles/hudclips/documents/PIH-2026-15.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HUD CY2026 Inflation-Adjusted Values (Table 1)",
+     "url": "https://www.huduser.gov/portal/sites/default/files/datasets/inflationary-adjustments/CY2026-Revised-Amounts-And-Passbook-Rate.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "42 USC § 1437a(b)(5)(D) - Health and medical expenses",
+     "url": "https://uscode.house.gov/us/usc/t42/s1437a/",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-public-housing",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Public Housing",
+    "plain": "Rental housing owned by local housing agencies",
+    "es": "Vivienda pública"
+   },
+   "agency": {
+    "name": "U.S. Department of Housing and Urban Development",
+    "url": "https://www.hud.gov/"
+   },
+   "categories": [
+    "housing"
+   ],
+   "who": "Families with low incomes, older adults and people with disabilities.",
+   "benefit": {
+    "summary": "Rent is usually about 30% of income."
+   },
+   "apply": {
+    "notes": "Apply with your local public housing agency."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Public Housing Program",
+     "url": "https://www.hud.gov/helping-americans/public-housing",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-pell-grant",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Federal Pell Grant",
+    "plain": "College grants that don't have to be paid back",
+    "es": "Becas para la universidad que no se devuelven (Pell)"
+   },
+   "agency": {
+    "name": "U.S. Department of Education, Federal Student Aid",
+    "url": "https://studentaid.gov/"
+   },
+   "categories": [
+    "education"
+   ],
+   "who": "Undergraduate students with financial need (and some in teacher certification programs).",
+   "benefit": {
+    "summary": "A grant toward tuition and costs, based on need, cost of attendance and enrollment."
+   },
+   "apply": {
+    "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+    "site": "FAFSA",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "pell_grant",
+     "variable": "pell_grant",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Federal Pell Grants",
+     "url": "https://studentaid.gov/understand-aid/types/grants/pell",
+     "type": "agency"
+    },
+    {
+     "title": "2023-2024 Federal Pell Grant Payment and Disbursement Schedules",
+     "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2023-01-26/2023-2024-federal-pell-grant-payment-and-disbursement-schedules",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2024-2025 Federal Pell Grant Maximum and Minimum Award Amounts",
+     "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2024-01-31/2024-2025-federal-pell-grant-maximum-and-minimum-award-amounts-updated-april-5-2024",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "20 U.S.C. 1070a(b)(1)(B)",
+     "url": "https://uscode.house.gov/us/usc/t20/s1070a/#b-1-B",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "THE EFC FORMULA, 2022–2023, line 49",
+     "url": "https://fsapartners.ed.gov/sites/default/files/2021-08/2223EFCFormulaGuide.pdf#page=10",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-eitc",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Earned Income Tax Credit (EITC)",
+    "plain": "Money back at tax time for people who work",
+    "es": "Crédito Tributario por Ingreso del Trabajo (EITC)"
+   },
+   "agency": {
+    "name": "Internal Revenue Service",
+    "url": "https://www.irs.gov/"
+   },
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People who work and earn low to moderate incomes, especially families with children. Workers without children qualify from age 25 to 64.",
+   "benefit": {
+    "summary": "A refundable credit: you get it even if you owe no tax.",
+    "amount": {
+     "min": 0,
+     "max": 8231,
+     "period": "year",
+     "as_of": "2026-01-01",
+     "note": "Tax year 2026, three or more children; $664 with no children."
+    }
+   },
+   "apply": {
+    "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+    "site": "IRS Free File",
+    "notes": "Claim it on your federal tax return. Free help: IRS Free File and VITA.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "eitc",
+    "policyengine": {
+     "id": "federal_income_tax",
+     "variable": "income_tax",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Earned Income Tax Credit (EITC)",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+     "type": "agency"
+    },
+    {
+     "title": "IRS Topic no. 452, Alimony and separate maintenance",
+     "url": "https://www.irs.gov/taxtopics/tc452",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 116-136, sec. 2204 (CARES Act)",
+     "url": "https://www.congress.gov/116/plaws/publ136/PLAW-116publ136.pdf#page=65",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 116-260, div. EE, sec. 212 (Consolidated Appropriations Act, 2021) #page 1888-1889",
+     "url": "https://www.congress.gov/116/plaws/publ260/PLAW-116publ260.pdf#page=1888",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 Instructions for Form 1040, line 10b",
+     "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2020.pdf#page=30",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-ctc",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Child Tax Credit",
+    "plain": "A tax credit for each child under 17",
+    "es": "Crédito Tributario por Hijos"
+   },
+   "agency": {
+    "name": "Internal Revenue Service",
+    "url": "https://www.irs.gov/"
+   },
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families with children under 17 who have Social Security numbers; a smaller credit for other dependents.",
+   "benefit": {
+    "summary": "Lowers the tax you owe; part of it is refundable if you have earnings.",
+    "amount": {
+     "max": 2200,
+     "period": "year",
+     "as_of": "2026-01-01",
+     "note": "Per child, tax year 2026."
+    }
+   },
+   "apply": {
+    "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+    "site": "IRS Free File",
+    "notes": "Claim it on your federal tax return.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "ctc",
+    "policyengine": {
+     "id": "federal_income_tax",
+     "variable": "income_tax",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Child Tax Credit and Credit for Other Dependents",
+     "url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents",
+     "type": "agency"
+    },
+    {
+     "title": "IRS Topic no. 452, Alimony and separate maintenance",
+     "url": "https://www.irs.gov/taxtopics/tc452",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 116-136, sec. 2204 (CARES Act)",
+     "url": "https://www.congress.gov/116/plaws/publ136/PLAW-116publ136.pdf#page=65",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 116-260, div. EE, sec. 212 (Consolidated Appropriations Act, 2021) #page 1888-1889",
+     "url": "https://www.congress.gov/116/plaws/publ260/PLAW-116publ260.pdf#page=1888",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 Instructions for Form 1040, line 10b",
+     "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2020.pdf#page=30",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-cdcc",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Child and Dependent Care Credit",
+    "plain": "A tax credit for child care costs",
+    "es": "Crédito por Cuidado de Hijos y Dependientes"
+   },
+   "agency": {
+    "name": "Internal Revenue Service",
+    "url": "https://www.irs.gov/"
+   },
+   "categories": [
+    "tax-credit",
+    "child-care"
+   ],
+   "who": "People who pay for care of a child under 13 (or a dependent who can't care for themselves) so they can work or look for work.",
+   "benefit": {
+    "summary": "A share of care costs, up to a limit per child, that lowers the tax you owe. It isn't refundable."
+   },
+   "apply": {
+    "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+    "site": "IRS Free File",
+    "notes": "Claim it on your federal tax return.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "cdcc",
+    "policyengine": {
+     "id": "federal_income_tax",
+     "variable": "income_tax",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Child and Dependent Care Credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information",
+     "type": "agency"
+    },
+    {
+     "title": "IRS Topic no. 452, Alimony and separate maintenance",
+     "url": "https://www.irs.gov/taxtopics/tc452",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 116-136, sec. 2204 (CARES Act)",
+     "url": "https://www.congress.gov/116/plaws/publ136/PLAW-116publ136.pdf#page=65",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Pub. L. 116-260, div. EE, sec. 212 (Consolidated Appropriations Act, 2021) #page 1888-1889",
+     "url": "https://www.congress.gov/116/plaws/publ260/PLAW-116publ260.pdf#page=1888",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 Instructions for Form 1040, line 10b",
+     "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2020.pdf#page=30",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-savers-credit",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Retirement Savings Contributions Credit (Saver's Credit)",
+    "plain": "A tax credit for saving for retirement",
+    "es": "Crédito por aportes a ahorros para la jubilación"
+   },
+   "agency": {
+    "name": "Internal Revenue Service",
+    "url": "https://www.irs.gov/"
+   },
+   "categories": [
+    "tax-credit"
+   ],
+   "who": "People 18 or older with low to moderate incomes who put money in a retirement account, who aren't full-time students or claimed as a dependent.",
+   "benefit": {
+    "summary": "A share of retirement contributions that lowers the tax you owe."
+   },
+   "apply": {
+    "notes": "Claim it on your federal tax return."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Retirement Savings Contributions Credit (Saver's Credit)",
+     "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-savers-credit",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-education-credits",
+   "jurisdiction": "US",
+   "name": {
+    "official": "American Opportunity Tax Credit and Lifetime Learning Credit",
+    "plain": "Tax credits for college costs",
+    "es": "Créditos tributarios por gastos de educación universitaria"
+   },
+   "agency": {
+    "name": "Internal Revenue Service",
+    "url": "https://www.irs.gov/"
+   },
+   "categories": [
+    "tax-credit",
+    "education"
+   ],
+   "who": "Students, or people paying for a student, with qualified college or training costs.",
+   "benefit": {
+    "summary": "Lowers the tax you owe for tuition and related costs; part of the American Opportunity credit is refundable."
+   },
+   "apply": {
+    "notes": "Claim it on your federal tax return."
+   },
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "education_tax_credits",
+     "variable": "american_opportunity_credit",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Education credits – AOTC and LLC",
+     "url": "https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc",
+     "type": "agency"
+    },
+    {
+     "title": "26 U.S. Code § 25A(g)(8)",
+     "url": "https://uscode.house.gov/us/usc/t26/s25A/#g-8",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "26 U.S. Code § 24(h)(7)",
+     "url": "https://uscode.house.gov/us/usc/t26/s24/#h-7",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 Instructions for Form 8863, Credit Limit Worksheet, line 5",
+     "url": "https://www.irs.gov/pub/irs-pdf/i8863.pdf#page=8",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 Instructions for Form 8863, Credit Limit Worksheet, line 5",
+     "url": "https://www.irs.gov/pub/irs-prior/i8863--2021.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-va-pension",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Veterans Pension",
+    "plain": "Monthly payments for wartime veterans with limited income",
+    "es": "Pensión para veteranos"
+   },
+   "agency": {
+    "name": "U.S. Department of Veterans Affairs",
+    "url": "https://www.va.gov/"
+   },
+   "categories": [
+    "veterans",
+    "cash",
+    "senior",
+    "disability"
+   ],
+   "who": "Wartime veterans with limited income and net worth who are 65 or older or have a disability, and their survivors (Survivors Pension).",
+   "benefit": {
+    "summary": "A monthly payment that brings income up to a set level."
+   },
+   "apply": {
+    "url": "https://www.va.gov/pension/",
+    "site": "VA.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "VA Pension Benefits",
+     "url": "https://www.va.gov/pension/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-va-disability-compensation",
+   "jurisdiction": "US",
+   "name": {
+    "official": "VA Disability Compensation",
+    "plain": "Monthly payments for veterans with service-connected conditions",
+    "es": "Compensación por discapacidad de VA"
+   },
+   "agency": {
+    "name": "U.S. Department of Veterans Affairs",
+    "url": "https://www.va.gov/"
+   },
+   "categories": [
+    "veterans",
+    "cash",
+    "disability"
+   ],
+   "who": "Veterans with an illness or injury caused or made worse by military service.",
+   "benefit": {
+    "summary": "A tax-free monthly payment based on the disability rating."
+   },
+   "apply": {
+    "url": "https://www.va.gov/disability/",
+    "site": "VA.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "VA Disability Compensation",
+     "url": "https://www.va.gov/disability/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-va-health-care",
+   "jurisdiction": "US",
+   "name": {
+    "official": "VA Health Care",
+    "plain": "Health care for veterans",
+    "es": "Atención médica para veteranos"
+   },
+   "agency": {
+    "name": "U.S. Department of Veterans Affairs",
+    "url": "https://www.va.gov/"
+   },
+   "categories": [
+    "veterans",
+    "health"
+   ],
+   "who": "Veterans who served in the active military and meet service requirements; costs depend on income and disability.",
+   "benefit": {
+    "summary": "Health care through VA facilities and community providers."
+   },
+   "apply": {
+    "url": "https://www.va.gov/health-care/",
+    "site": "VA.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "VA Health Care",
+     "url": "https://www.va.gov/health-care/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  },
+  {
+   "id": "us-unemployment-insurance",
+   "jurisdiction": "US",
+   "name": {
+    "official": "Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Seguro de desempleo"
+   },
+   "agency": {
+    "name": "U.S. Department of Labor",
+    "url": "https://www.dol.gov/"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers who lost their job through no fault of their own and meet their state's work and earnings rules. Each state runs its own program.",
+   "benefit": {
+    "summary": "Weekly payments for a limited time, based on past earnings."
+   },
+   "apply": {
+    "notes": "Apply with your state's unemployment agency."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Unemployment insurance (U.S. Department of Labor)",
+     "url": "https://www.dol.gov/general/topic/unemployment-insurance",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+  }
+ ]
+}

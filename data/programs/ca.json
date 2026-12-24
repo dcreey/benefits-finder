@@ -1,0 +1,1370 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "CA",
+ "jurisdiction_name": "California",
+ "programs": [
+  {
+   "id": "ca-snap",
+   "jurisdiction": "CA",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in California",
+    "plain": "Money for groceries each month",
+    "also_known_as": [
+     "CalFresh"
+    ],
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in California with low incomes. Federal rules, with California's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ca-medicaid",
+   "jurisdiction": "CA",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in California",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "Medi-Cal"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in California with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ca-chip",
+   "jurisdiction": "CA",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in California",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in California in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ca-marketplace",
+   "jurisdiction": "CA",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Covered California",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in California who buy their own health insurance. California runs its own Marketplace.",
+   "apply": {
+    "url": "https://www.coveredca.com/",
+    "site": "Covered California",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Covered California",
+     "url": "https://www.coveredca.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ca-california-universal-meals",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California universal meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in California's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:CA:California universal meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-tanf",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California CalWORKs Cash Benefit",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in California. California sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:CA:ca_tanf",
+     "variable": "ca_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-calworks-child-care",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California CalWORKs Child Care",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in California, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:CA:ca_calworks_child_care",
+     "variable": "ca_calworks_child_care",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-liheap-utility-heating",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Home Energy Assistance Program utility heating component",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in California that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:CA:ca_liheap_utility_heating",
+     "variable": "ca_liheap_utility_heating",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "California FY2026 LIHEAP State Plan",
+     "url": "https://www.csd.ca.gov/Shared%20Documents/2026-Final-LIHEAP-State-Plan.pdf#page=219",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "California FY2027 LIHEAP State Plan, 2027 WPO Payment Tables #page 200-201",
+     "url": "https://www.csd.ca.gov/Shared%20Documents/2027-Final-LIHEAP-State-Plan.pdf#page=200",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "CSD 43 Energy Intake Form (Rev. 10/2022), Pay Bill and Wood, Propane or Fuel Oil Service (WPO) sections",
+     "url": "https://www.eldoradocounty.ca.gov/files/assets/county/v/1/documents/services/assistance-programs/heap-application-new.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-state-supplement",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in California who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:CA:ca_state_supplement",
+     "variable": "ca_state_supplement",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Eligibility and Assistance Standards Chapter 49-025 (.1)",
+     "url": "https://www.cdss.ca.gov/Portals/9/CAPI/CAPI_Regulations-Accessible.pdf#page=19",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Welfare and Institutions Code Division 9, Part 3, Chapter 3, Article 5, Section 12200 (d)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=12200",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Supplemental Security Income (SSI) in California",
+     "url": "https://www.ssa.gov/pubs/EN-05-11125.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services, SSI Total Monthly Payment Amounts 2026",
+     "url": "https://cdss.ca.gov/Portals/13/SHD/ParaRegIndex/SSI%20Monthly%20Payment%20Amounts%202026.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA POMS SI 01415.058 - Federally Administered Optional Supplementary Payment Programs for January 2026, California couple payment levels",
+     "url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0501415058#b2b",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA POMS SI 01415.057 - Federally Administered Optional Supplementary Payment Programs for January 2025, California couple payment levels",
+     "url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0501415057#b2b",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-premium-subsidy",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Premium Subsidy (Individual Market Assistance)",
+    "plain": "Help paying for health coverage",
+    "es": "Ayuda para pagar el seguro médico"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in California who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_premium_subsidy",
+     "variable": "ca_premium_subsidy",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CA Gov. Code Section 100800(c) (Exchange adopts annual program design upon appropriation)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=100800.",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "CA Gov. Code Section 100825",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=100825.",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-cvrp",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Clean Vehicle Rebate Project",
+    "plain": "Rebate for clean vehicles or home energy",
+    "es": "Reembolso para vehículos o energía limpia"
+   },
+   "categories": [
+    "energy",
+    "transportation"
+   ],
+   "who": "People in California who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_cvrp",
+     "variable": "ca_cvrp",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Air Resources Board Clean Vehicle Rebate Project",
+     "url": "https://ww2.arb.ca.gov/our-work/programs/clean-vehicle-rebate-project",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Air Resources Board Proposed FY 2024-25 Funding Plan",
+     "url": "https://ww2.arb.ca.gov/sites/default/files/2024-10/Proposed%20Funding%20Plan%20Fiscal%20Yearl%202024-25.pdf#page=40",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-capi",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Cash Assistance Program for Immigrants",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_capi",
+     "variable": "ca_capi",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Eligibility and Assistance Standards Chapter 49-050 (.12)",
+     "url": "https://www.cdss.ca.gov/Portals/9/CAPI/CAPI_Regulations-Accessible.pdf#page=44",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Welfare and Institutions Code Section 18941",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=18941",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services, All County Information Notice I-23-19, CAPI payment standards effective June 1, 2019",
+     "url": "https://www.cdss.ca.gov/Portals/9/ACIN/2019/I-23_19.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services, All County Information Notice I-59-25, CAPI payment standards for January 2026",
+     "url": "https://cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACINs/2025/I-59_25.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-la-infant-supplement",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Infant Supplement",
+    "plain": "Payments for new and expecting parents",
+    "es": "Pagos para padres nuevos y futuros"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "Parents in California who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "la_infant_supplement",
+     "variable": "ca_la_infant_supplement",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Welfare and Institutions Code, Section 11465",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=11465.",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services All County Letter 15-58",
+     "url": "https://www.cdss.ca.gov/lettersnotices/EntRes/getinfo/acl/2015/15-58.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services All County Letter 16-57",
+     "url": "https://www.cdss.ca.gov/lettersnotices/EntRes/getinfo/acl/2016/16-57.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services All County Letter 26-44",
+     "url": "https://cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2026/26-44.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-la-expectant-parent",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Expectant Parent Payment",
+    "plain": "Reduced transit fares",
+    "es": "Tarifas reducidas de transporte público"
+   },
+   "categories": [
+    "transportation"
+   ],
+   "who": "Riders in California with low incomes, older adults or people with disabilities, depending on the program.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "la_expectant_parent",
+     "variable": "ca_la_expectant_parent_payment",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Welfare and Institutions Code, Section 11465",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=11465.",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services All County Letter 21-123",
+     "url": "https://cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2021/21-123.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services All County Letter 26-44",
+     "url": "https://cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2026/26-44.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Department of Social Services All County Letter 21-123",
+     "url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2021/21-123.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-care",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Alternate Rates for Energy",
+    "plain": "Help with energy bills",
+    "es": "Ayuda con las facturas de energía"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in California.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "care",
+     "variable": "ca_care",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Public Utilities Code 739.1(c)(1)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=739.1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "CPUC CARE/FERA Program",
+     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CPUC Decision 08-11-031, CARE categorical eligibility programs approved in D.06-12-038",
+     "url": "https://docs.cpuc.ca.gov/word_pdf/FINAL_DECISION/93648.pdf#page=36",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CPUC Resolution E-3375, Low-Income Ratepayer Assistance program under D.89-07-062 and D.89-09-044, discount beginning November 1, 1989",
+     "url": "https://files.cpuc.ca.gov/gopher-data/energy_division/BandH/Scanned%20Resolutions/E-3375.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CPUC Decision 01-06-010, Summary, discount increase for electric and gas customers",
+     "url": "https://docs.cpuc.ca.gov/word_pdf/FINAL_DECISION/7673.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-fera",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "Family Electric Rate Assistance Program",
+    "plain": "Help with energy bills",
+    "es": "Ayuda con las facturas de energía"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in California.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "fera",
+     "variable": "ca_fera",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Public Utilities Code 739.12(b)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=739.12",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "CPUC CARE/FERA Program",
+     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SB 1130 (Stats. 2024, Ch. 457), Section 1",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1130",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "CPUC Draft Resolution E-5448, one- and two-person households eligible from June 1, 2025",
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M596/K024/596024420.PDF#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-ui",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "California Employment Development Department"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in California who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_ui",
+     "variable": "ca_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Unemployment Insurance Code Section 1276",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=1276.",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "EDD Benefit Determination Guide MI 15",
+     "url": "https://edd.ca.gov/en/UIBDG/Miscellaneous_MI_15",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Employer's Guide (DE 44 Rev. 52, 4-26)",
+     "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf#page=90",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Unemployment Insurance Code Section 1253(d)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=1253.",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "EDD Benefit Determination Guide MI 20",
+     "url": "https://edd.ca.gov/en/UIBDG/Miscellaneous_MI_20",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "For Your Benefit (DE 2320 Rev. 67, 1-24)",
+     "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2320.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-ez-save",
+   "jurisdiction": "CA",
+   "locality": "Los Angeles County",
+   "name": {
+    "official": "Los Angeles Department of Water and Power EZ-SAVE Program",
+    "plain": "Help with energy bills",
+    "es": "Ayuda con las facturas de energía"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Los Angeles County, California.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ez_save",
+     "variable": "ca_la_ez_save",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-la-general-relief",
+   "jurisdiction": "CA",
+   "locality": "Los Angeles County",
+   "name": {
+    "official": "Los Angeles County General Relief",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Los Angeles County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "la_general_relief",
+     "variable": "la_general_relief",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "GR Housing Subsidy and Case Management Program",
+     "url": "https://dpss.lacounty.gov/en/cash/gr/housing.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-marin-general-relief",
+   "jurisdiction": "CA",
+   "locality": "Marin County",
+   "name": {
+    "official": "Marin County General Relief",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Marin County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_marin_general_relief",
+     "variable": "ca_marin_general_relief",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Marin County HHS, General Relief Cash Assistance",
+     "url": "https://hhs.marincounty.gov/services/get-cash-assistance-myself-general-relief/general-relief-cash-assistance",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Marin County, County General Relief Transitions to Board-Approved Standards of Aid Regulations (effective July 1, 2025)",
+     "url": "https://www.marincounty.gov/news-releases/county-general-relief-transitions-board-approved-standards-aid-regulations",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-oc-general-relief",
+   "jurisdiction": "CA",
+   "locality": "Orange County",
+   "name": {
+    "official": "Orange County General Relief",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Orange County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_oc_general_relief",
+     "variable": "ca_oc_general_relief",
+     "status": "partial"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-riv-general-relief",
+   "jurisdiction": "CA",
+   "locality": "Riverside County",
+   "name": {
+    "official": "Riverside County General Relief",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Riverside County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_riv_general_relief",
+     "variable": "ca_riv_general_relief",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-riv-liheap",
+   "jurisdiction": "CA",
+   "locality": "Riverside County",
+   "name": {
+    "official": "Riverside County LIHEAP",
+    "plain": "Help with energy bills",
+    "es": "Ayuda con las facturas de energía"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Riverside County, California.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_riv_liheap",
+     "variable": "ca_riv_liheap_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "LIHEAP Information Memoranda, annual poverty guideline memoranda",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-information-memoranda",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2024-02, Attachment 2, poverty guidelines for mandatory use in FY25",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM%202024-02_Att2FPGTables_States.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2026-01, poverty guidelines for optional use in FY26 and mandatory use in FY27",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-im2026-01-federal-poverty-guidelines-fpg-and-state-median-income-smi",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-share",
+   "jurisdiction": "CA",
+   "locality": "Riverside County",
+   "name": {
+    "official": "Riverside Public Utilities Sharing Households Assist Riverside's Energy Program",
+    "plain": "Help with energy bills",
+    "es": "Ayuda con las facturas de energía"
+   },
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Riverside County, California.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "share",
+     "variable": "ca_riv_share_payment",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "SHARE Program Guidelines",
+     "url": "https://riversideca.gov/utilities/residents/assistance-programs/share-english",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Riverside Public Utilities SHARE Program Application (REV 7/2026), SHARE Program Guidelines",
+     "url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/images/RPU%20SHARE%20Program%20Applications_ENG_7-26_Fillable.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-sbd-general-relief",
+   "jurisdiction": "CA",
+   "locality": "San Bernardino County",
+   "name": {
+    "official": "San Bernardino County General Relief",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in San Bernardino County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_sbd_general_relief",
+     "variable": "ca_sbd_general_relief",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "San Bernardino County Transitional Assistance Department, General Relief 101 brochure (May 2022, earliest broader non-citizen wording)",
+     "url": "https://wp.sbcounty.gov/tad/wp-content/uploads/sites/25/2022/06/gr000101.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "San Bernardino County Transitional Assistance Department, General Relief 101 brochure (June 2025)",
+     "url": "https://wp.sbcounty.gov/tad/wp-content/uploads/sites/25/2025/06/gr000101-4.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Welfare and Institutions Code Section 17000",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=17000.",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-ala-general-assistance",
+   "jurisdiction": "CA",
+   "locality": "Alameda County",
+   "name": {
+    "official": "Alameda County General Assistance",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Alameda County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_ala_general_assistance",
+     "variable": "ca_ala_general_assistance",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Alameda County GA-Regulations",
+     "url": "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/GA-Policies/GA-Regulations.pdf#page=28",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-smc-general-assistance",
+   "jurisdiction": "CA",
+   "locality": "San Mateo County",
+   "name": {
+    "official": "San Mateo County General Assistance",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in San Mateo County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_smc_general_assistance",
+     "variable": "ca_smc_general_assistance",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "7 CFR 273.9(d)(2), CalFresh (SNAP) Earned Income Deduction",
+     "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-273/subpart-D/section-273.9#p-273.9(d)(2)",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-scc-general-assistance",
+   "jurisdiction": "CA",
+   "locality": "Santa Clara County",
+   "name": {
+    "official": "Santa Clara County General Assistance",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Santa Clara County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_scc_general_assistance",
+     "variable": "ca_scc_general_assistance",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-cc-general-assistance",
+   "jurisdiction": "CA",
+   "locality": "Contra Costa County",
+   "name": {
+    "official": "Contra Costa County General Assistance",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Contra Costa County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_cc_general_assistance",
+     "variable": "ca_cc_general_assistance",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-sf-caap",
+   "jurisdiction": "CA",
+   "locality": "San Francisco County",
+   "name": {
+    "official": "San Francisco County Adult Assistance Programs (CAAP)",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in San Francisco County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ca_sf_caap",
+     "variable": "ca_sf_caap",
+     "status": "partial"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-sf-wftc",
+   "jurisdiction": "CA",
+   "locality": "San Francisco",
+   "name": {
+    "official": "San Francisco Working Families Tax Credit",
+    "plain": "Local tax credit for people who work",
+    "es": "Crédito tributario local para personas que trabajan"
+   },
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Working people with low to moderate incomes in San Francisco, California.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "sf_wftc",
+     "variable": "sf_wftc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "San Francisco Working Families Credits Application, Tax Year 2023",
+     "url": "https://www.sf.gov/news--san-francisco-launches-free-tax-preparation-assistance-and-local-tax-credit-program-and",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-eitc",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "CalEITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in California who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:CA:ca_eitc",
+     "variable": "ca_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CalEITC",
+     "url": "https://www.ftb.ca.gov/forms/2023/2023-3514-instructions.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CalEITC",
+     "url": "https://www.ftb.ca.gov/forms/2024/2024-3514-booklet.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "CalEITC",
+     "url": "https://www.ftb.ca.gov/forms/2025/2025-3514-booklet.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California legal code 17052(a)(2)(B)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=17052",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Earned Income Tax Credit and Young Child Tax Credit Report | Economic and Statistical Research Bureau",
+     "url": "https://www.ftb.ca.gov/about-ftb/data-reports-plans/California-Earned-Income-Tax-Credit-and-Young-Child-Tax-credit-Report.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2022 Budget Act, 7730-001-0001 (5) [page 337]",
+     "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202120220AB178&version=20210AB17895CHP",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ca-yctc",
+   "jurisdiction": "CA",
+   "name": {
+    "official": "California Young Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in California with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:CA:ca_yctc",
+     "variable": "ca_yctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "California Young Child Tax Credit",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=17052.1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Young Child Tax Credit",
+     "url": "https://www.ftb.ca.gov/forms/2019/2019-3514-instructions.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Young Child Tax Credit",
+     "url": "https://www.ftb.ca.gov/forms/2020/2020-3514-instructions.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Young Child Tax Credit",
+     "url": "https://www.ftb.ca.gov/forms/2021/2021-3514-instructions.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Young Child Tax Credit",
+     "url": "https://www.ftb.ca.gov/forms/2021/2021-3514.pdf#page=3",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "California Young Child Tax Credit",
+     "url": "https://www.ftb.ca.gov/forms/2022/2022-3514-instructions.html",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

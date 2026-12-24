@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "MS",
+ "jurisdiction_name": "Mississippi",
+ "programs": [
+  {
+   "id": "ms-snap",
+   "jurisdiction": "MS",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Mississippi",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Mississippi with low incomes. Federal rules, with Mississippi's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://www.access.ms.gov/",
+    "site": "Mississippi Common Web Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Mississippi Common Web Portal",
+     "url": "https://www.access.ms.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ms-medicaid",
+   "jurisdiction": "MS",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Mississippi",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Mississippi with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.access.ms.gov/",
+    "site": "Mississippi Common Web Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Mississippi Common Web Portal",
+     "url": "https://www.access.ms.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ms-chip",
+   "jurisdiction": "MS",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Mississippi",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Mississippi in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.access.ms.gov/",
+    "site": "Mississippi Common Web Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Mississippi Common Web Portal",
+     "url": "https://www.access.ms.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ms-marketplace",
+   "jurisdiction": "MS",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Mississippi (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Mississippi who buy their own health insurance. Mississippi uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ms-tanf",
+   "jurisdiction": "MS",
+   "name": {
+    "official": "Mississippi Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Mississippi. Mississippi sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:MS:ms_tanf",
+     "variable": "ms_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MDHS TANF Policy Manual, Volume III (July 2019), Chapter 4 - Earned Income Disregards and Chapter 6 - Budgeting Net Monthly Earned Income #page 370,470",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2019/07/TANF-Manual-Revised_7.19.pdf#page=370",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Miss. Admin. Code tit. 18, pt. 13, TANF Policy Manual, Volume III, Chapter 4 - Earned Income Disregards and Chapter 6 - Budgeting Net Monthly Earned Income #page 362,469",
+     "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000330c.pdf#page=362",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDHS TANF Eligibility Flyer (2018) - Shows 185% Requirements",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2018/02/MDHS_TANF-Eligibility-Flyer.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDHS Historic TANF Increase Announcement (confirms no change since 1999)",
+     "url": "https://www.mdhs.ms.gov/post/historic-tanf-increase-delivered-to-mississippi-tanf-recipients-beginning-today/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi Department of Human Services - Applying for TANF (Gross Income Limits, values derived by dividing by 1.85)",
+     "url": "https://www.mdhs.ms.gov/help/tanf/applying-for-tanf/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SB 2759 (2021) - TANF Benefit Increase (first person from $110 to $200)",
+     "url": "https://billstatus.ls.state.ms.us/documents/2021/html/SB/2700-2799/SB2759SG.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ms-ccpp",
+   "jurisdiction": "MS",
+   "name": {
+    "official": "Mississippi Child Care Payment Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Mississippi, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:MS:ms_ccpp",
+     "variable": "ms_ccpp",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Mississippi CCPP Policy Manual, Definitions (Infant",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2026/01/CCPP-Policy-Manual_Final_1142025.pdf#page=13",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi CCPP FY 2027 Co-payment Chart #page 1-3",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2026/10/2027-Copayment-Chart.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi CCPP Family Co-Payment Fee Scale (effective November 1, 2021)",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2021/11/Copay-Table-Update-11_01_21.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi CCDF State Plan FFY 2025-2027, Section 3.1 Family Co-payments (pp. 39-40)",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2025/01/ACF-118-CCDF-FFY-2025-2027-For-Mississippi.pdf#page=39",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2024 Mississippi Child Care Market Rate Survey, metropolitan-status classification (NCHS 2013 Urban-Rural Scheme)",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2024/06/Mississippi-Child-Care-Market-Rate-Survey-2024.pdf#page=24",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "NCHS 2013 Urban-Rural Classification Scheme for Counties",
+     "url": "https://www.cdc.gov/nchs/data_access/urban_rural.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ms-liheap",
+   "jurisdiction": "MS",
+   "name": {
+    "official": "Mississippi Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Mississippi that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:MS:ms_liheap",
+     "variable": "ms_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Mississippi LIHEAP Policy Manual, Rule 6.1 D, Rule 6.11 D(3) and Rule 6.11 J(1), pages 22, 30 and 33",
+     "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000693c.pdf#page=22",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi FY2026 benefit matrix, Electric column, pages 1-6",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/MS_BenefitMatrix_Heat-Cool_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi FY2027 LIHEAP State Plan, 2027 LIHEAP Benefit Matrix, Electric column #page 49-52",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2026/10/FY-2027-LIHEAP-State-Plan-Final-Unmarked.pdf#page=49",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2026-01, poverty guidelines for optional use in FY26 and mandatory use in FY27",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-im2026-01-federal-poverty-guidelines-fpg-and-state-median-income-smi",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi FY2025 LIHEAP benefit matrix, household size 3",
+     "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/MS_BenefitMatrix_2025.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ms-wd",
+   "jurisdiction": "MS",
+   "name": {
+    "official": "Mississippi Working Disabled",
+    "plain": "Health coverage program",
+    "es": "Programa de cobertura médica"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Mississippi who meet the program's rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ms_wd",
+     "variable": "ms_wd_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Mississippi Division of Medicaid Administrative Code Part 104, Income",
+     "url": "https://www.medicaid.ms.gov/wp-content/uploads/2014/01/Admin-Code-Part-104.pdf#page=23",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi Division of Medicaid, Eligibility Policy and Procedures Manual, Chapter 400, Working Disabled",
+     "url": "https://medicaid.ms.gov/wp-content/uploads/2025/07/Chapter-400-ABD-and-MAGI-Eligibility-Criteria-and-Budgeting.-Revised-July-2025v2.pdf#page=32",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi Division of Medicaid, Working Disabled",
+     "url": "https://medicaid.ms.gov/medicaid-coverage/who-qualifies-for-coverage/working-disabled/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Mississippi Division of Medicaid, Appendix A-5 Sliding Scale for Working Disabled Premiums",
+     "url": "https://medicaid.ms.gov/wp-content/uploads/2026/03/Appendix-A-5-WD-Premiums-for-March-2026.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ms-ui",
+   "jurisdiction": "MS",
+   "name": {
+    "official": "Mississippi Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Mississippi Department of Employment Security"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Mississippi who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ms_ui",
+     "variable": "ms_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Miss. Code Ann. § 71-5-511(e), Mississippi Employment Security Law (MDES compilation)",
+     "url": "https://mdes.ms.gov/media/456617/mdes_lawsandregulation_web_02152024.pdf#page=88",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDES Benefit Eligibility Requirements",
+     "url": "https://mdes.ms.gov/unemployment-claims/benefit-information/benefit-eligibility-requirements/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDES Table of Weekly Benefit Amounts and Maximum Amounts, form UI-505.A (R-7/2009)",
+     "url": "https://mdes.ms.gov/media/7140/Benefit_Chart1.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDES UI Claimant Handbook",
+     "url": "https://mdes.ms.gov/unemployment-claims/benefit-information/ui-claimant-handbook/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDES Unemployment FAQs",
+     "url": "https://mdes.ms.gov/unemployment-faqs/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "MDES Properly Report Earnings",
+     "url": "https://mdes.ms.gov/unemployment-claims/benefit-information/properly-report-earnings/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

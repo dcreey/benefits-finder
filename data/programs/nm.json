@@ -1,0 +1,627 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "NM",
+ "jurisdiction_name": "New Mexico",
+ "programs": [
+  {
+   "id": "nm-snap",
+   "jurisdiction": "NM",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in New Mexico",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in New Mexico with low incomes. Federal rules, with New Mexico's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://yes.nm.gov/",
+    "site": "YES New Mexico",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "YES New Mexico",
+     "url": "https://yes.nm.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "nm-medicaid",
+   "jurisdiction": "NM",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in New Mexico",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in New Mexico with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://yes.nm.gov/",
+    "site": "YES New Mexico",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "YES New Mexico",
+     "url": "https://yes.nm.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "nm-chip",
+   "jurisdiction": "NM",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in New Mexico",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in New Mexico in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://yes.nm.gov/",
+    "site": "YES New Mexico",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "YES New Mexico",
+     "url": "https://yes.nm.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "nm-marketplace",
+   "jurisdiction": "NM",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "beWellnm",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in New Mexico who buy their own health insurance. New Mexico runs its own Marketplace.",
+   "apply": {
+    "url": "https://bewellnm.com/",
+    "site": "beWellnm",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "beWellnm",
+     "url": "https://bewellnm.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "nm-new-mexico-reduced-price-meal-copay-coverage",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in New Mexico's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:NM:New Mexico reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-new-mexico-healthy-universal-school-meals",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico Healthy Universal School Meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in New Mexico's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:NM:New Mexico Healthy Universal School Meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-works",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico Works",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in New Mexico. New Mexico sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:NM:nm_works",
+     "variable": "nm_works",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "TANF Final State Plan 2024-2026, Section 9.8",
+     "url": "https://www.hca.nm.gov/sites/default/files/wp/TANF-Final-State-Plan-2024-to-2026.pdf#page=21",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "NM Works Fact Sheet (2017)",
+     "url": "https://www.hsd.state.nm.us/wp-content/uploads/FileLinks/f13cd6ab72d244089c5bf80111f07524/Temporary_Assistance_to_Needy_Families__TANF__Fact_Sheet_2017.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-ccap",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico Child Care Assistance Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in New Mexico, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:NM:nm_ccap",
+     "variable": "nm_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "LFC Policy Brief, New Mexico Childcare Assistance Eligibility Changes (Dec 9 2025), p.2 (copay waiver expired 2023-07-01 for >200% FPL; no copays from 2025-11-01)",
+     "url": "https://www.nmlegis.gov/handouts/ALFC%20120825%20Item%208%20Policy%20Brief%20Child%20Care%20Update.pdf#page=2",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "8.15.2.13.B NMAC (before 2022-11-01)",
+     "url": "https://www.srca.nm.gov/parts/title08/08.015.0002.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "8.9.3.13 and 8.9.3.24 NMAC (2022-11-01 to 2026-09-08)",
+     "url": "https://www.srca.nm.gov/parts/title08/08.009.0003.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "45 CFR 98.20(a)(2)(ii) (federal CCDF asset limit)",
+     "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-98/subpart-C/section-98.20",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "2026 New Mexico Laws, Chapter 63 (SB 241), Section 4(B), under age nineteen if under court supervision",
+     "url": "https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0241.pdf#page=7",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico Legislature session dates, 2026 ordinary effective date",
+     "url": "https://www.nmlegis.gov/Publications/Session_Dates.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-liheap",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in New Mexico that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:NM:nm_liheap",
+     "variable": "nm_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "8.150.100.9 D NMAC",
+     "url": "https://www.srca.nm.gov/parts/title08/08.150.0100.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "8.150.520.14 and 8.150.520.15 NMAC",
+     "url": "https://www.srca.nm.gov/parts/title08/08.150.0520.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico FY2026 LIHEAP State Plan, Section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/NM_Plan_2026.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico FY2027 LIHEAP State Plan, Section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/NM_Plan_2027.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico LIHEAP FFY2026 Heating and Cooling Point and Income Guide, income eligibility guidelines",
+     "url": "https://www.hca.nm.gov/sites/default/files/wp/Heating-and-Cooling-Point-and-Income-Guide-2026.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico LIHEAP FFY2027 Point and Income Guidelines, income guidelines",
+     "url": "https://www.hca.nm.gov/sites/default/files/2026-11/NM%20LIHEAP%20FFY%202027%20Point%20and%20Income%20Guidelines.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-ssi-state-supplement",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico SSI state supplement",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in New Mexico who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:NM:nm_ssi_state_supplement",
+     "variable": "nm_ssi_state_supplement",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-premium-assistance",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "Health Insurance Marketplace Affordability Program",
+    "plain": "Help paying for health coverage",
+    "es": "Ayuda para pagar el seguro médico"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in New Mexico who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "nm_premium_assistance",
+     "variable": "nm_premium_assistance",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "PY2027 MAP Policy and Procedures Manual, Calculating Monthly New Mexico Premium Assistance Payments",
+     "url": "https://www.hca.nm.gov/health-insurance-marketplace-affordability-program/#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico SB 317 (2021) Section 4(A)",
+     "url": "https://www.nmlegis.gov/Sessions/21%20Regular/final/SB0317.pdf#page=6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "NMSA 1978 Section 59A-23F-12(A)(2)(b), as amended by Laws 2025 (1st S.S.) ch. 1 Section 2",
+     "url": "https://www.nmlegis.gov/Sessions/25%20Special/final/HB0002.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "45 CFR 155.20, definition of lawfully present #page 3-4",
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec155-20.pdf#page=3",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "45 CFR 155.305(a)(1)",
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec155-305.pdf#page=1",
+     "type": "regulation",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-ui",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "New Mexico Department of Workforce Solutions"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in New Mexico who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "nm_ui",
+     "variable": "nm_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New Mexico DWS Your Unemployment Insurance claimant handbook",
+     "url": "https://www.dws.nm.gov/Portals/0/DM/UI/Unemployment_Insurance_Handbook.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "U.S. DOL ETA Significant Provisions of State UI Laws, July 2025",
+     "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2025.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "U.S. DOL ETA Significant Provisions of State UI Laws, January 2026",
+     "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/January2026.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-ctc",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico child income tax credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in New Mexico with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NM:nm_ctc",
+     "variable": "nm_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "New Mexico child income tax credit",
+     "url": "https://realfile.tax.newmexico.gov/2025pit-rc-ins.pdf#page=10",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico Taxation and Revenue Department, FYI-109, 2026 Inflation Adjustments, page 3, Tax Year 2026 Child Income Tax Credit Income Table",
+     "url": "https://realfile.tax.newmexico.gov/FYI-109.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nm-eitc",
+   "jurisdiction": "NM",
+   "name": {
+    "official": "New Mexico EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in New Mexico who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NM:nm_eitc",
+     "variable": "nm_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "26 U.S.C. 32(c)(1)(A)(ii)(II) (2015 edition)",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title26/html/USCODE-2015-title26-subtitleA-chap1-subchapA-partIV-subpartC-sec32.htm",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2017 IRS Publication 596, Rule 11",
+     "url": "https://www.irs.gov/pub/irs-prior/p596--2017.pdf#page=16",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 New Mexico HB 291, Sections 2(B) and 4 #page 6-7",
+     "url": "https://www.nmlegis.gov/Sessions/21%20Regular/final/HB0291.pdf#page=6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico Laws 2008, Second Special Session, Chapter 4, House Bill 4, Sections 1-2",
+     "url": "https://www.nmlegis.gov/Sessions/08%20Special/final/HB0004.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "New Mexico Laws 2019, Chapter 270, House Bill 6, Sections 13 and 59A #page 40,105",
+     "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/HB0006.pdf#page=40",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

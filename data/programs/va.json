@@ -1,0 +1,740 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "VA",
+ "jurisdiction_name": "Virginia",
+ "programs": [
+  {
+   "id": "va-snap",
+   "jurisdiction": "VA",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Virginia",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Virginia with low incomes. Federal rules, with Virginia's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "va-medicaid",
+   "jurisdiction": "VA",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Virginia",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Virginia with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "va-chip",
+   "jurisdiction": "VA",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Virginia",
+    "plain": "Low-cost health coverage for children",
+    "also_known_as": [
+     "FAMIS"
+    ],
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Virginia in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "va-marketplace",
+   "jurisdiction": "VA",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Virginia's Insurance Marketplace",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Virginia who buy their own health insurance. Virginia runs its own Marketplace.",
+   "apply": {
+    "url": "https://www.marketplace.virginia.gov/",
+    "site": "Virginia's Insurance Marketplace",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia's Insurance Marketplace",
+     "url": "https://www.marketplace.virginia.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "va-tanf",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Virginia. Virginia sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:VA:va_tanf",
+     "variable": "va_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia TANF Manual Section 302 - Child Support Disregard",
+     "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/tanfx2fview/tanf/Chapter-300---Need-and-Amount-of-Assistance.pdf#page=61",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia TANF Manual Section 305.1 A.2.b and 305.3 B.4 #page 32,52",
+     "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/tanfview/tanf/Chapter-300---Need-and-Amount-of-Assistance.pdf#page=32",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia TANF Manual, Section 502.1 A.2 - Minimum Payment",
+     "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/tanfview/tanf/Chapter-500---Authorization-and-Payment.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia TANF Interim Working Group Report - January 2023",
+     "url": "https://rga.lis.virginia.gov/Published/2023/RD81/PDF#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HB1400 Conference Report 335#1c - January 2016 TANF Standards Increase (+2.5%)",
+     "url": "https://budget.lis.virginia.gov/amendment/2015/1/HB1400/Introduced/CR/335/1c/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SB1100 Budget Amendment 340#1s - 2019 TANF Standards Increase (+5%)",
+     "url": "https://budget.lis.virginia.gov/amendment/2019/1/SB1100/Introduced/CA/340/1s/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-ccsp",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Child Care Subsidy Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Virginia, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:VA:va_ccsp",
+     "variable": "va_ccsp",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "8VAC20-790-30",
+     "url": "https://law.lis.virginia.gov/admincode/title8/agency20/chapter790/section30/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Child Care Subsidy Program Guidance Manual Section 1.1",
+     "url": "https://ris.dls.virginia.gov/uploads/22VAC40/dibr/VDOE%20Child%20Care%20Program%20Guidance%20Manual%205.3.2023-20240822104447.pdf#page=20",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "8VAC20-790-20(A)",
+     "url": "https://law.lis.virginia.gov/admincode/title8/agency20/chapter790/section20/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia CCDF State Plan FFY 2025-2027, Section 2.2.1(b)-(c), upper age 17.00",
+     "url": "https://www.childcare.virginia.gov/home/showpublisheddocument/55566/638647472799800000#page=16",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 Appropriation Act (HB1600, Chapter 725), Item 125.10 B.4",
+     "url": "https://budget.lis.virginia.gov/item/2025/1/HB1600/Chapter/1/125.10/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Child Care Subsidy Program (CCSP) Copayment Scale (Effective July 1, 2025)",
+     "url": "https://www.childcare.virginia.gov/home/showpublisheddocument/65775/638937831784030000",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-eap",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Virginia that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:VA:va_eap",
+     "variable": "va_eap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia Energy Assistance Manual, Volume IX, Chapter B.6.c Income Disregard/Medical Deduction and Chapter D.5 Benefit Determinations #page 31,52",
+     "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/eap/Complete_Manual.pdf#page=31",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP Clearinghouse Virginia FY2026 benefit matrix, Appendix B (01/03, vulnerability \"Elderly (60 and over)\")",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/VA_BenefitMatrix_2026.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "22VAC40-680-10 Definitions (\"Elderly person\")",
+     "url": "https://law.lis.virginia.gov/admincode/title22/agency40/chapter680/section10/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP FY2024 Virginia Detailed Model Plan, Section 2.5 (FFY2023 dollar value per matrix point $4.226444)",
+     "url": "https://liheapch.acf.gov/docs/2024/state-plans/VA_Plan_2024.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP FY2025 Virginia Detailed Model Plan, Section 2.5 (FFY2024 dollar value per matrix point $4.957075)",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/VA_Plan_2025.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP FY2026 Virginia Detailed Model Plan, Section 2.5 (FFY2025 dollar value per matrix point $4.531665)",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/VA_Plan_2026.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-eap-cooling",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Energy Assistance Program Cooling Assistance electric bill payment",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Virginia that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:VA:va_eap_cooling",
+     "variable": "va_eap_cooling",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia Energy Assistance Manual, Volume IX, Chapter J.6 Authorizations, J.7.g Payment of Electric Bill and J.8 Cooling Assistance Benefits #page 123,127-129",
+     "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/eap/Complete_Manual.pdf#page=123",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "22VAC40-680-63(C) Eligibility criteria; benefits",
+     "url": "https://law.lis.virginia.gov/admincode/title22/agency40/chapter680/section63/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP Clearinghouse Virginia FY2026 benefit matrix, income limits note (the 150% limits \"were used for Cooling Assistance in June of 2025\")",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/VA_BenefitMatrix_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-ag",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Auxiliary Grant",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Virginia who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:VA:va_ag",
+     "variable": "va_ag",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia Auxiliary Grant Manual, Supportive Housing, AG rate and approved provider listing",
+     "url": "https://townhall.virginia.gov/l/GetFile.cfm?File=C:%5CTownHall%5Cdocroot%5CGuidanceDocs%5C262%5CGDoc_DARS_5346_v2.pdf#page=542",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia Auxiliary Grant January 2026 rate letter",
+     "url": "https://www.dss.virginia.gov/media/vdss/licensing/documents/assisted-living-facilities/additional-resources/ARC2026_ag_rate_letter.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2026 Appropriation Act, Item 332 A",
+     "url": "https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/1/332/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Va. Code § 51.5-160(C)",
+     "url": "https://law.lis.virginia.gov/vacode/title51.5/chapter14/section51.5-160/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2025 Appropriation Act, Item 328 A",
+     "url": "https://budget.lis.virginia.gov/item/2025/1/HB1600/Chapter/1/328/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "22VAC30-80-50",
+     "url": "https://law.lis.virginia.gov/admincode/title22/agency30/chapter80/section50/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-ui",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Virginia Employment Commission"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Virginia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "va_ui",
+     "variable": "va_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia Employment Commission, Benefit Table #page 1-18",
+     "url": "https://vec.virginia.gov/sites/default/files/bentable.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of Virginia § 60.2-612(A)(9)",
+     "url": "https://law.lis.virginia.gov/vacode/title60.2/chapter6/section60.2-612/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia Employment Commission, Major Legislative Changes 1991 to 2019",
+     "url": "https://vec.virginia.gov/sites/default/files/documents/Major%20Legislative%20Changes%201991%20to%202019.pdf#page=4",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia Employment Commission, Claimant Handbook",
+     "url": "https://www.vec.virginia.gov/sites/default/files/documents/VEC%20Claimant%20Handbook.pdf#page=8",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia Employment Commission, How are my benefits computed?",
+     "url": "https://vec.virginia.gov/FAQs/unemployment/how-are-my-benefits-computed",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of Virginia § 60.2-607",
+     "url": "https://law.lis.virginia.gov/vacode/title60.2/chapter6/section60.2-607/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-eitc",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia Earned Income Tax Credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Virginia who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:VA:va_eitc",
+     "variable": "va_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia Earned Income Tax Credit",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2022-760-instructions.pdf#page=32",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia Earned Income Tax Credit",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2025-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia Earned Income Tax Credit",
+     "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-339.8/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2026 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2026-760-instructions.pdf#page=32",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of Virginia § 58.1-339.8.B.1",
+     "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-339.8/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2025 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2025-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-non-refundable-eitc",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia non-refundable EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Virginia who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:VA:va_non_refundable_eitc",
+     "variable": "va_non_refundable_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia non-refundable EITC",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2022-760-instructions.pdf#page=32",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2026 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2026-760-instructions.pdf#page=32",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of Virginia § 58.1-339.8.B.1",
+     "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-339.8/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2025 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2025-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2024 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2024-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2023 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2023-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "va-refundable-eitc",
+   "jurisdiction": "VA",
+   "name": {
+    "official": "Virginia refundable earned income tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Virginia who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:VA:va_refundable_eitc",
+     "variable": "va_refundable_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Virginia refundable earned income tax credit",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2022-760-instructions.pdf#page=32",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2026 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2026-760-instructions.pdf#page=32",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of Virginia § 58.1-339.8.B.1",
+     "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-339.8/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2025 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2025-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2024 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2024-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Virginia 2023 Form 760 Resident Individual Income Tax Instructions",
+     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2023-760-instructions.pdf#page=31",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

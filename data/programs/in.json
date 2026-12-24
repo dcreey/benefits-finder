@@ -1,0 +1,503 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "IN",
+ "jurisdiction_name": "Indiana",
+ "programs": [
+  {
+   "id": "in-snap",
+   "jurisdiction": "IN",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Indiana",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Indiana with low incomes. Federal rules, with Indiana's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://fssabenefits.in.gov/",
+    "site": "FSSA Benefits Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "FSSA Benefits Portal",
+     "url": "https://fssabenefits.in.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "in-medicaid",
+   "jurisdiction": "IN",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Indiana",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Indiana with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://fssabenefits.in.gov/",
+    "site": "FSSA Benefits Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "FSSA Benefits Portal",
+     "url": "https://fssabenefits.in.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "in-chip",
+   "jurisdiction": "IN",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Indiana",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Indiana in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://fssabenefits.in.gov/",
+    "site": "FSSA Benefits Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "FSSA Benefits Portal",
+     "url": "https://fssabenefits.in.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "in-marketplace",
+   "jurisdiction": "IN",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Indiana (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Indiana who buy their own health insurance. Indiana uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "in-tanf",
+   "jurisdiction": "IN",
+   "name": {
+    "official": "Indiana Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Indiana. Indiana sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:IN:in_tanf",
+     "variable": "in_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "FSSA DFR - About TANF",
+     "url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/about-tanf/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FSSA SNAP/TANF Program Policy Manual, Section 3050.10.00 (maximum benefits effective 7/1/2025)",
+     "url": "https://www.in.gov/fssa/dfr/files/3000.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "in-ccdf",
+   "jurisdiction": "IN",
+   "name": {
+    "official": "Indiana Child Care and Development Fund Voucher Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Indiana, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:IN:in_ccdf",
+     "variable": "in_ccdf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Indiana CCDF Provider Manual, CCDF Reimbursement Rate Categories",
+     "url": "https://www.in.gov/fssa/carefinder/files/CCDF-Provider-Manual.pdf#page=11",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana CCDF Policy Manual, Section 1.8 Assets Greater Than One Million Dollars",
+     "url": "https://www.in.gov/fssa/carefinder/files/CCDF-Policy-Manual.pdf#page=31",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana CCDF Sliding Fee Schedule with Copays 2026",
+     "url": "https://www.in.gov/fssa/carefinder/files/CCDFSlidingFeeSchedule_withCopays_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Income to Get on CCDF",
+     "url": "https://www.in.gov/fssa/carefinder/files/Income-Get-on-CCDF.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "OECOSL bulletin, New CCDF Reimbursement Rates and Expanded Income Eligibility (127% to 150% FPL eff. Aug 1, 2023)",
+     "url": "https://www.in.gov/fssa/carefinder/system-updates-2023",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Income to Stay On CCDF",
+     "url": "https://www.in.gov/fssa/carefinder/files/Income-Stay-On-CCDF.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "in-eap",
+   "jurisdiction": "IN",
+   "name": {
+    "official": "Indiana Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Indiana that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:IN:in_eap",
+     "variable": "in_eap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Indiana PY2026 EAP Intake and Operations Manual, Section 8.11, page 77",
+     "url": "https://www.in.gov/ihcda/files/Indiana-LIHEAP-Intake-and-Operations-Program-Manual-PY2026.pdf#page=77",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana PY2027 EAP Intake and Operations Manual, Section 8.11 #page 71-72",
+     "url": "https://www.in.gov/ihcda/files/Indiana%20LIHEAP%20Intake%20and%20Operations%20Program%20Manual%20PY2027%20Final2.pdf#page=71",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana PY2025-26 EAP Benefit Matrix, page 1",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/IN_BenefitMatrix_Heat-Crisis_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana PY2024-25 EAP Benefit Matrix, page 1",
+     "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/IN_BenefitMatrix_2025.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2024-02, Attachment 2, poverty guidelines for mandatory use in FY25",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM%202024-02_Att2FPGTables_States.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "in-ssp",
+   "jurisdiction": "IN",
+   "name": {
+    "official": "Indiana State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Indiana who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:IN:in_ssp",
+     "variable": "in_ssp",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "in-ui",
+   "jurisdiction": "IN",
+   "name": {
+    "official": "Indiana Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Indiana Department of Workforce Development"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Indiana who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "in_ui",
+     "variable": "in_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Indiana Code § 22-4-14-5, 2025 compilation",
+     "url": "https://iga.in.gov/ic/2025/Title_22/Article_4/Chapter_14.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana Code § 22-4-14-5, 2026 compilation",
+     "url": "https://iga.in.gov/ic/2026/Title_22/Article_4/Chapter_14.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana DWD Unemployment Insurance Claimant Handbook",
+     "url": "https://www.in.gov/dwd/files/Claimant_Handbook%20early%20July%202026.pdf#page=11",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana HEA 1186 (2015), Section 6",
+     "url": "https://iga.in.gov/pdf-documents/119/2015/house/bills/HB1186/HB1186.06.ENRH.pdf#page=13",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana Code § 22-4-12-4(a), 2026 compilation",
+     "url": "https://iga.in.gov/ic/2026/Title_22/Article_4/Chapter_12.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Indiana Code § 22-4-5-1(b), 2026 compilation",
+     "url": "https://iga.in.gov/ic/2026/Title_22/Article_4/Chapter_5.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "in-eitc",
+   "jurisdiction": "IN",
+   "name": {
+    "official": "Indiana earned income tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Indiana who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:IN:in_eitc",
+     "variable": "in_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Indiana earned income tax credit",
+     "url": "https://iga.in.gov/laws/2021/ic/titles/6#6-3.1-21",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "IC 6-3.1-21 - Indiana Earned Income Tax Credit (2021 childless override)",
+     "url": "https://iga.in.gov/laws/2021/ic/titles/6#6-3.1-21",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "IC 6-3-1-11 - Indiana definition of Internal Revenue Code (fixes the federal-law reference date for the decoupled branch)",
+     "url": "https://iga.in.gov/laws/2024/ic/titles/6#6-3-1-11",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "2023 IT-40 Individual Income Tax Booklet (Indiana EITC discussion)",
+     "url": "https://forms.in.gov/Download.aspx?id=15792#page=31",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2025 IT-40 Income Tax Form Instruction Booklet",
+     "url": "https://forms.in.gov/Download.aspx?id=16915#page=30",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2026 IT-40 Income Tax Form Instruction Booklet",
+     "url": "https://forms.in.gov/Download.aspx?id=17336#page=31",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

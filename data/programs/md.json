@@ -1,0 +1,814 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "MD",
+ "jurisdiction_name": "Maryland",
+ "programs": [
+  {
+   "id": "md-snap",
+   "jurisdiction": "MD",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Maryland",
+    "plain": "Money for groceries each month",
+    "also_known_as": [
+     "Food Supplement Program"
+    ],
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Maryland with low incomes. Federal rules, with Maryland's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://benefits.maryland.gov/home/",
+    "site": "Maryland Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Maryland Benefits",
+     "url": "https://benefits.maryland.gov/home/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "md-medicaid",
+   "jurisdiction": "MD",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Maryland",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Maryland with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.marylandhealthconnection.gov/",
+    "site": "Maryland Health Connection",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Maryland Health Connection",
+     "url": "https://www.marylandhealthconnection.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "md-chip",
+   "jurisdiction": "MD",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Maryland",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Maryland in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.marylandhealthconnection.gov/",
+    "site": "Maryland Health Connection",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Maryland Health Connection",
+     "url": "https://www.marylandhealthconnection.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "md-marketplace",
+   "jurisdiction": "MD",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Maryland Health Connection",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Maryland who buy their own health insurance. Maryland runs its own Marketplace.",
+   "apply": {
+    "url": "https://www.marylandhealthconnection.gov/",
+    "site": "Maryland Health Connection",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Maryland Health Connection",
+     "url": "https://www.marylandhealthconnection.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The site refuses automated checks, so the link was confirmed by an earlier manual check only; open it by hand before relying on it."
+  },
+  {
+   "id": "md-maryland-reduced-price-meal-copay-coverage",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Maryland's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:MD:Maryland reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-tca",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland Temporary Cash Assistance",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Maryland. Maryland sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:MD:md_tca",
+     "variable": "md_tca",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-child-care-subsidies",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland Child Care Scholarship",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Maryland, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:MD:md_child_care_subsidies",
+     "variable": "md_child_care_subsidies",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-meap",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Maryland that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:MD:md_meap",
+     "variable": "md_meap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "OHEP Operations Manual (May 2025), ineligible household members",
+     "url": "https://dhs.maryland.gov/documents/OHEP/OHEP-Operations-Manual.pdf#page=108",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "COMAR 07.03.21.04E(3), excluded earnings of a child or full-time student",
+     "url": "https://regs.maryland.gov/us/md/exec/comar/07.03.21.04#E(3)",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2026 OHEP Income Guidelines",
+     "url": "https://dhs.maryland.gov/documents/OHEP/Advisory%20Board/Income-Guidelines-FY2026-Updated-7.9.2025.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2025 MEAP Benefit Matrix, income band table",
+     "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/MD_BenefitMatrix_2025.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "ACF LIHEAP IM 2025-02, Attachment 4, 60 percent SMI by household size, PDF pages 2, 5",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_SMIStateTable_Att4.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2026 LIHEAP State Plan, section 1.9, PDF pages 6, 7",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/MD_Plan_2026.pdf#page=6",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-paa",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland Public Assistance to Adults",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Maryland who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:MD:md_paa",
+     "variable": "md_paa",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "COMAR 07.03.07.04(A)(1) Need Requirements",
+     "url": "https://regs.maryland.gov/us/md/exec/comar/07.03.07.04",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland DHS-FIA Action Transmittal 22-09, FFY22 COLA Mass Mod",
+     "url": "https://dhs.maryland.gov/documents/FIA/Action%20Transmittals-AT%20-%20Information%20Memo-IM/AT-IM2022/22-09%20AT-%20COLA%20Mass%20Mod%20FFY22.pdf#page=3",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland DHS-FIA Action Transmittal 22-28, Increase in Personal Needs Allowance",
+     "url": "https://dhs.maryland.gov/documents/FIA/Action%20Transmittals-AT%20-%20Information%20Memo-IM/AT-IM2022/22-28%20AT%20-%20INCREASE%20IN%20PERSONAL%20NEEDS%20ALLOWANCE.pdf#page=1",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland DHS-FIA Information Memo 24-05, June 2023 Mass Modification",
+     "url": "https://dhs.maryland.gov/documents/FIA/Action%20Transmittals-AT%20-%20Information%20Memo-IM/AT-IM2024/24-05%20IM%20-%20JUNE%202023%20MASS%20MODIFICATION.pdf#page=2",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland DHS-FIA Information Memo 26-04, 2025 PNA Increase",
+     "url": "https://dhs.maryland.gov/documents/FIA/Action%20Transmittals-AT%20-%20Information%20Memo-IM/AT-IM2026/26-04%20IM%202025%20PNA%20Increase.pdf#page=2",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "COMAR 07.03.07.09A Amount of Grant",
+     "url": "https://regs.maryland.gov/us/md/exec/comar/07.03.07.09",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-premium-assistance",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland State-Based Health Insurance Subsidies Program",
+    "plain": "Help paying for health coverage",
+    "es": "Ayuda para pagar el seguro médico"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Maryland who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "md_premium_assistance",
+     "variable": "md_premium_assistance",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HGO Combined MHBE and MIA briefing to HGO and Finance (10-16-2025), state subsidy design table",
+     "url": "https://mgaleg.maryland.gov/meeting_material/2025/hgo%20-%20134051066649659653%20-%20Combined%20MHBE.MIA%20slides_10.16.2025%20briefing%20to%20HGO&Finance.pdf#page=58",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "MIA 2026 ACA Approved Rates State Subsidy Program Impact, Exhibit 2a",
+     "url": "https://insurance.maryland.gov/Documents/newscenter/newsreleases/2026-ACA-Approved-Rates-State-Subsidy-Program-Impact.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Md. Insurance Article § 31-125(D)",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=31-125&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "COMAR 14.35.21.04D (State-Based Subsidies; Board parameter-setting deadline)",
+     "url": "https://regs.maryland.gov/us/md/exec/comar/14.35.21",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ch.468 of 2025 §2 (program abrogation if federal enhanced APTC is extended)",
+     "url": "https://mgaleg.maryland.gov/2025RS/chapters_noln/Ch_468_hb1082T.pdf#page=7",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-ui",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Maryland Department of Labor"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Maryland who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "md_ui",
+     "variable": "md_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Maryland Labor and Employment Article § 8-804(a)(1)",
+     "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gle/8-804.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland Department of Labor, Unemployment Insurance in Maryland claimant guide",
+     "url": "https://labor.maryland.gov/employment/clmtguide/uiclmtpamphlet.pdf#page=17",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "1991 Laws of Maryland Ch. 8, § 2, Labor and Employment § 8-804",
+     "url": "https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000806/pdf/am806--703.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Md. Code, Labor and Employment § 8-803(a)(2)(ii)",
+     "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gle/8-803.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland Department of Labor, Monetary Eligibility Decisions Digest",
+     "url": "https://labor.maryland.gov/uiappeals/decisions/8-802.shtml",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2010 Md. Laws ch. 2, §§ 4 and 12 #page 10,25",
+     "url": "https://mgaleg.maryland.gov/2010rs/chapters_noln/ch_2_sb0107t.pdf#page=10",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-montgomery-county-eitc",
+   "jurisdiction": "MD",
+   "locality": "Montgomery County, MD",
+   "name": {
+    "official": "Montgomery County Earned Income Tax Credit",
+    "plain": "Local tax credit for people who work",
+    "es": "Crédito tributario local para personas que trabajan"
+   },
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Working people with low to moderate incomes in Montgomery County, MD, Maryland.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "montgomery_county_eitc",
+     "variable": "md_montgomery_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "2023 Montgomery County Earned Income Credit EIC Refund",
+     "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=44684",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "COUNTY COUNCIL FOR MONTGOMERY COUNTY, MARYLAND - Resolution 20-184",
+     "url": "https://apps.montgomerycountymd.gov/ccllims/DownloadFilePage?FileName=11869_1_25039_Resolution_20-184_Adopted_20230525.pdf#page=28",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2020 - 2022 Expedited Finance Working Families Income Bill 14-21 Supplement Amendments",
+     "url": "https://assets.montgomerycountymd.gov/files/EIS-EBill14-21.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-ctc",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "Maryland Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Maryland with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MD:md_ctc",
+     "variable": "md_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Maryland Child Tax Credit",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-751&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland Child Tax Credit",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2025/resident-booklet.pdf#page=27",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland Child Tax Credit",
+     "url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_604_hb0352e.pdf#page=169",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2025 Resident Tax Forms and Instructions - Child Tax Credit",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2025/resident-booklet.pdf#page=27",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2024 Resident Tax Forms and Instructions",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2024/Resident-Booklet.pdf#page=27",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2023 Resident Tax Forms and Instructions",
+     "url": "https://www.marylandtaxes.gov/forms/23_forms/Resident-Booklet.pdf#page=25",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-eitc",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "MD total EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Maryland who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MD:md_eitc",
+     "variable": "md_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MD total EITC",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Md. Code, Tax-Gen. § 10-704(d)",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2025 Resident Tax Forms and Instructions - Local Earned Income Credit Worksheet (19B)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2025/resident-booklet.pdf#page=26",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2024 State & Local Tax Forms & Instructions - Line 22 - Earned Income Credit",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2024/Resident-Booklet.pdf#page=14",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2023 State & Local Tax Forms & Instructions Maryland",
+     "url": "https://www.marylandtaxes.gov/forms/23_forms/Resident-Booklet.pdf#page=21",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 Maryland Resident Booklet Individual",
+     "url": "https://interactive.marylandtaxes.gov/Individuals/iFile_ChooseForm/PriorYearForms/Resident_Booklet_2021.pdf#page=19",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-non-refundable-eitc",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "MD EITC non-refundable State tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Maryland who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MD:md_non_refundable_eitc",
+     "variable": "md_non_refundable_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MD EITC non-refundable State tax credit",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Md. Code, Tax-Gen. § 10-704(d)",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2025 Resident Tax Forms and Instructions - Local Earned Income Credit Worksheet (19B)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2025/resident-booklet.pdf#page=26",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2024 State & Local Tax Forms & Instructions - Line 22 - Earned Income Credit",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2024/Resident-Booklet.pdf#page=14",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2023 State & Local Tax Forms & Instructions Maryland",
+     "url": "https://www.marylandtaxes.gov/forms/23_forms/Resident-Booklet.pdf#page=21",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 Maryland Resident Booklet Individual",
+     "url": "https://interactive.marylandtaxes.gov/Individuals/iFile_ChooseForm/PriorYearForms/Resident_Booklet_2021.pdf#page=19",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "md-refundable-eitc",
+   "jurisdiction": "MD",
+   "name": {
+    "official": "MD EITC refundable State tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Maryland who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MD:md_refundable_eitc",
+     "variable": "md_refundable_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MD EITC refundable State tax credit",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Md. Code, Tax-Gen. § 10-704(d)",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2025 Resident Tax Forms and Instructions - Local Earned Income Credit Worksheet (19B)",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2025/resident-booklet.pdf#page=26",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Maryland 2024 State & Local Tax Forms & Instructions - Line 22 - Earned Income Credit",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2024/Resident-Booklet.pdf#page=14",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2023 State & Local Tax Forms & Instructions Maryland",
+     "url": "https://www.marylandtaxes.gov/forms/23_forms/Resident-Booklet.pdf#page=21",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "2021 Maryland Resident Booklet Individual",
+     "url": "https://interactive.marylandtaxes.gov/Individuals/iFile_ChooseForm/PriorYearForms/Resident_Booklet_2021.pdf#page=19",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

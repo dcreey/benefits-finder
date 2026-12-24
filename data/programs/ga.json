@@ -1,0 +1,594 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "GA",
+ "jurisdiction_name": "Georgia",
+ "programs": [
+  {
+   "id": "ga-snap",
+   "jurisdiction": "GA",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Georgia",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Georgia with low incomes. Federal rules, with Georgia's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://gateway.ga.gov/",
+    "site": "Georgia Gateway",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Gateway",
+     "url": "https://gateway.ga.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ga-medicaid",
+   "jurisdiction": "GA",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Georgia",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Georgia with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://gateway.ga.gov/",
+    "site": "Georgia Gateway",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Gateway",
+     "url": "https://gateway.ga.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ga-chip",
+   "jurisdiction": "GA",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Georgia",
+    "plain": "Low-cost health coverage for children",
+    "also_known_as": [
+     "PeachCare for Kids"
+    ],
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Georgia in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://gateway.ga.gov/",
+    "site": "Georgia Gateway",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Gateway",
+     "url": "https://gateway.ga.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ga-marketplace",
+   "jurisdiction": "GA",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Georgia Access",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Georgia who buy their own health insurance. Georgia runs its own Marketplace.",
+   "apply": {
+    "url": "https://georgiaaccess.gov/",
+    "site": "Georgia Access",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Access",
+     "url": "https://georgiaaccess.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ga-tanf",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Georgia. Georgia sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:GA:ga_tanf",
+     "variable": "ga_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia DFCS TANF Policy Manual, Section 1210 (Grandparents Raising Grandchildren), Basic Eligibility Criteria",
+     "url": "https://pamms.dhs.ga.gov/dfcs/tanf/1210/#basic-eligibility-criteria",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia DFCS TANF Manual Transmittal 79, cover letter (February 12, 2025) #page 1-2",
+     "url": "https://pamms.dhs.ga.gov/dfcs/tanf/_attachments/cover-letter-mt-79.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "PAMMS TANF Policy Manual - Section 1205 Assistance Units",
+     "url": "https://pamms.dhs.ga.gov/dfcs/tanf/1205/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "PAMMS TANF Policy Manual - Section 1630 Budgeting the Income of an Ineligible Spouse",
+     "url": "https://pamms.dhs.ga.gov/dfcs/tanf/1630/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia DFCS TANF Manual Transmittal 72, cover letter (April 18, 2023)",
+     "url": "https://pamms.dhs.ga.gov/dfcs/tanf/_attachments/cover-letter-mt-72.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "PAMMS TANF Policy Manual - Section 1318 Deprivation Based on Incapacity",
+     "url": "https://pamms.dhs.ga.gov/dfcs/tanf/1318/",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-caps",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Childcare and Parent Services",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Georgia, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:GA:ga_caps",
+     "variable": "ga_caps",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia CAPS Policy Manual, Section 6.8.1 (State-Approved Activities)",
+     "url": "https://caps.decal.ga.gov/assets/downloads/CAPS/0-CAPS_Policy-Manual.pdf#page=33",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia CCDF Plan FFY 2025-2027, Section 2.2.2(d) (Reason for care - minimum weekly hours)",
+     "url": "https://www.decal.ga.gov/documents/attachments/CCDFStatePlan25-27.pdf#page=19",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia CAPS Appendix C - Reimbursement Rates (effective March 2, 2026)",
+     "url": "https://caps.decal.ga.gov/assets/downloads/CAPS/AppendixC-CAPS%20Reimbursement%20Rates.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia CAPS Appendix D - Family Fee Assessment Chart (effective March 2, 2026)",
+     "url": "https://caps.decal.ga.gov/assets/downloads/CAPS/AppendixD-Family%20Fee%20Assessment%20Chart.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia DECAL, Letter to CAPS Child Care Providers (June 18, 2018), limits before and from May 30, 2018",
+     "url": "https://caps.decal.ga.gov/assets/downloads/CAPS_Letter_from_Elisabetta_Kasfir_6-18-2018.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia CAPS Policy CAPS/00-7, revision history (May 30, 2018), income threshold moved from the policy to Appendix A",
+     "url": "https://caps.decal.ga.gov/assets/downloads/CAPS/07-CAPS_Policy-Priority%20Groups.pdf#page=10",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-liheap",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Georgia that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:GA:ga_liheap",
+     "variable": "ga_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Benefit Matrix, FY2025 income guidelines, step 2 (cooling benefit, Level I and Level II)",
+     "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/GA_BenefitMatrix_2025.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Benefit Matrix, FY2026 income guidelines, step 2 (cooling benefit, Level I and Level II)",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/GA_BenefitMatrix_Heat-Cool_2026.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia FY2025 LIHEAP State Plan, section 3.6",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/GA_Plan_2025.pdf#page=11",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia FY2026 LIHEAP State Plan, section 3.6",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/GA_Plan_2026.pdf#page=11",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia FY2027 LIHEAP State Plan, section 3.6",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/GA_Plan_2027.pdf#page=11",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2024-02, Attachment 2, poverty guidelines for mandatory use in FY25",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM%202024-02_Att2FPGTables_States.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-liheap-cooling",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Low Income Home Energy Assistance Program regular cooling assistance",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Georgia that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:GA:ga_liheap_cooling",
+     "variable": "ga_liheap_cooling",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Benefit Matrix, FY2025 income guidelines, step 2 (cooling benefit, Level I and Level II)",
+     "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/GA_BenefitMatrix_2025.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Benefit Matrix, FY2026 income guidelines, step 2 (cooling benefit, Level I and Level II)",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/GA_BenefitMatrix_Heat-Cool_2026.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia FY2025 LIHEAP State Plan, section 3.6",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/GA_Plan_2025.pdf#page=11",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia FY2026 LIHEAP State Plan, section 3.6",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/GA_Plan_2026.pdf#page=11",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia FY2027 LIHEAP State Plan, section 3.6",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/GA_Plan_2027.pdf#page=11",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2024-02, Attachment 2, poverty guidelines for mandatory use in FY25",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM%202024-02_Att2FPGTables_States.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-ssp",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Georgia who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:GA:ga_ssp",
+     "variable": "ga_ssp",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-power-iqd",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Power Income-Qualified Discount (Rider Schedule IQD-1)",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Georgia who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ga_power_iqd",
+     "variable": "ga_power_iqd",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Georgia Public Service Commission, Docket No. 29849, Order Adopting Stipulation, decided December 19, 2023 and filed January 31, 2024, item 16",
+     "url": "https://psc.ga.gov/search/facts-document/?documentId=217284",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia LIHEAP Policy Manual, January 2022, sections 1200.1-1200.7 #page 62-69",
+     "url": "https://liheapch.acf.gov/sites/default/files/webfiles/docs/2023/manuals/GA_PolicyManual_2023.pdf#page=62",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-ui",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Georgia Department of Labor"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Georgia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ga_ui",
+     "variable": "ga_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "O.C.G.A. § 34-8-193(d)(3)",
+     "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t34-%28v26%29-pdf.pdf#page=70",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Department of Labor Get Unemployment Assistance",
+     "url": "https://dol.georgia.gov/get-unemployment-assistance",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Rule 300-2-4-.13",
+     "url": "https://rules.sos.ga.gov/GAC/300-2-4",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Department of Labor September 2025 unemployment rate",
+     "url": "https://dol.georgia.gov/press-releases/2025-12-11/georgia-maintains-34-unemployment-rate-september",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Department of Labor notice of unavailable October 2025 rate",
+     "url": "https://dol.georgia.gov/press-releases/2026-01-07/georgia-unemployment-rate-remains-below-national-average-35",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Georgia Department of Labor revised April 2026 unemployment rate",
+     "url": "https://dol.georgia.gov/press-releases/2026-06-18/georgia-surpasses-5-million-jobs-sets-new-records-labor-force-and",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ga-ctc",
+   "jurisdiction": "GA",
+   "name": {
+    "official": "Georgia Child Tax Credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Georgia with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:GA:ga_ctc",
+     "variable": "ga_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

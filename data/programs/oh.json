@@ -1,0 +1,548 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "OH",
+ "jurisdiction_name": "Ohio",
+ "programs": [
+  {
+   "id": "oh-snap",
+   "jurisdiction": "OH",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Ohio",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Ohio with low incomes. Federal rules, with Ohio's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://benefits.ohio.gov/",
+    "site": "Ohio Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Benefits",
+     "url": "https://benefits.ohio.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "oh-medicaid",
+   "jurisdiction": "OH",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Ohio",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Ohio with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://benefits.ohio.gov/",
+    "site": "Ohio Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Benefits",
+     "url": "https://benefits.ohio.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "oh-chip",
+   "jurisdiction": "OH",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Ohio",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Ohio in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://benefits.ohio.gov/",
+    "site": "Ohio Benefits",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Benefits",
+     "url": "https://benefits.ohio.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "oh-marketplace",
+   "jurisdiction": "OH",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Ohio (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Ohio who buy their own health insurance. Ohio uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "oh-ohio-reduced-price-meal-copay-coverage",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Ohio's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:OH:Ohio reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "oh-owf",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio Works First",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Ohio. Ohio sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:OH:oh_owf",
+     "variable": "oh_owf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio TANF State Plan",
+     "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/OWF/tanf/2024%20TANF%20State%20Plan%20Combined.pdf#page=4",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "oh-child-care-subsidies",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio Child Care Assistance Program (Publicly Funded Child Care)",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Ohio, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:OH:oh_child_care_subsidies",
+     "variable": "oh_child_care_subsidies",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "OAC 5180:6-1-10(D)(1)-(2)",
+     "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:6-1-10",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 5180:2-16-01(P),(DD),(T),(W) — Definitions",
+     "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/5180/2/16/5180$2-16-01_20221211.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 5180:2-16-05(A)(3)(a) — Copayment",
+     "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/5180/2/16/5180$2-16-05_20221211.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 5180:2-16-05 Appendix A — Copayment Calculation Table",
+     "url": "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5180/2/16/5180$2-16-05_PH_FF_A_APP5_20221201_0903.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 5180:6-1-10 Appendix A — Maximum reimbursement ceilings (county rate category map)",
+     "url": "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5180/6/1/5180$6-1-10_PH_FF_N_APP1_20251020_1028.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "OAC 5180:6-1-02 — Publicly funded child care application and qualification requirements",
+     "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:6-1-02",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "oh-liheap",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Ohio that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:OH:oh_liheap",
+     "variable": "oh_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Energy Assistance Programs Application, July 2023-May 2024",
+     "url": "https://dam.assets.ohio.gov/image/upload/development.ohio.gov/individual/energyassistance/2023-2024-Heap-Application-ES-BW.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Energy Assistance Programs Application, July 2024-May 2025",
+     "url": "https://clevelandohio.gov/sites/clevelandohio/files/aging/2024-2025_HEAP_application_B_W_1.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Energy Assistance Programs Application, July 2025-May 2026",
+     "url": "https://www.clevelandohio.gov/sites/clevelandohio/files/aging/Home%20repair%20Applications/2025-2026_HEAP_application_B_W.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2024-02, Attachment 2, poverty guidelines for mandatory use in FY25",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM%202024-02_Att2FPGTables_States.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2026-01, poverty guidelines for optional use in FY26 and mandatory use in FY27",
+     "url": "https://acf.gov/ocs/policy-guidance/liheap-im2026-01-federal-poverty-guidelines-fpg-and-state-median-income-smi",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "oh-rss",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio Residential State Supplement",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Ohio who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:OH:oh_rss",
+     "variable": "oh_rss",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Administrative Code 5122-36-05(B)",
+     "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5122-36-05",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Medicaid Eligibility Procedure Letter 175",
+     "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/About%20Us/PoliciesGuidelines/MEPL/MEPL-175.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Administrative Code 5122-36-02(A)(1)",
+     "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5122-36-02",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Administrative Code 5122-36-02(A), effective July 15, 2017",
+     "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/5122/0/36/5122-36-02_20170715.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "oh-ui",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Ohio Department of Job and Family Services"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Ohio who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "oh_ui",
+     "variable": "oh_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Revised Code § 4141.30(E)(1)",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-4141.30",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Unemployment Program Policy, Dependency Status",
+     "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/EBS/Programs%20Rules%20and%20Resources/OUIO/Dependency_Status_Final.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Revised Code 4141.29(B)",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-4141.29",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Revised Code 4141.01(R)(1)",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-4141.01",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "ODJFS How UI Benefits are Calculated",
+     "url": "https://jfs.ohio.gov/unemployment-services/for-workers/resources/how-ui-benefits-are-calculated",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "ODJFS Qualifying Week, Average Weekly Wage, and Weekly Benefit Amount",
+     "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/EBS/Programs%20Rules%20and%20Resources/OUIO/Qualifying_Week_AWW_and_WBA_FINAL.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "oh-eitc",
+   "jurisdiction": "OH",
+   "name": {
+    "official": "Ohio Earned Income Credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Ohio who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:OH:oh_eitc",
+     "variable": "oh_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Ohio Earned Income Credit",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.71",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Earned Income Credit",
+     "url": "https://tax.ohio.gov/static/forms/ohio_individual/individual/2022/it1040-sd100-instruction-booklet.pdf#page=21",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Revised Code Section 5747.71 | Earned income tax credit",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.71",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio 2022 Instructions for Filing Original and Amended - Line 13",
+     "url": "https://tax.ohio.gov/static/forms/ohio_individual/individual/2022/it1040-sd100-instruction-booklet.pdf#page=21",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Income Tax Form 2023 Instructions (line 13)",
+     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/ohio_individual/individual/2023/it1040-sd100-instructionbooklet.pdf#page=29",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Ohio Income Tax Form 2024 Instructions (line 13)",
+     "url": "https://dam.assets.ohio.gov/image/upload/v1735920104/tax.ohio.gov/forms/ohio_individual/individual/2024/it1040-booklet.pdf#page=29",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

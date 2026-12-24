@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "TN",
+ "jurisdiction_name": "Tennessee",
+ "programs": [
+  {
+   "id": "tn-snap",
+   "jurisdiction": "TN",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Tennessee",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Tennessee with low incomes. Federal rules, with Tennessee's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://onedhs.tn.gov/",
+    "site": "One DHS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "One DHS",
+     "url": "https://onedhs.tn.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "tn-medicaid",
+   "jurisdiction": "TN",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Tennessee",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "TennCare"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Tennessee with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://onedhs.tn.gov/",
+    "site": "One DHS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "One DHS",
+     "url": "https://onedhs.tn.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "tn-chip",
+   "jurisdiction": "TN",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Tennessee",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Tennessee in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://onedhs.tn.gov/",
+    "site": "One DHS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "One DHS",
+     "url": "https://onedhs.tn.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "tn-marketplace",
+   "jurisdiction": "TN",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Tennessee (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Tennessee who buy their own health insurance. Tennessee uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "tn-ff",
+   "jurisdiction": "TN",
+   "name": {
+    "official": "Tennessee Families First",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Tennessee. Tennessee sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:TN:tn_ff",
+     "variable": "tn_ff",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tn-ccap",
+   "jurisdiction": "TN",
+   "name": {
+    "official": "Tennessee Child Care Certificate Program (Smart Steps)",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Tennessee, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:TN:tn_ccap",
+     "variable": "tn_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Tennessee CCDF State Plan FFY 2025-2027, Section 2.2.2",
+     "url": "https://www.tn.gov/content/dam/tn/human-services/documents/CCDF%20State%20Plan%20FFY%202025-2027%20Tennessee.pdf#page=26",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "TDHS Child Care Certificate Program Provider Weekly Reimbursement Rates, Infant 6 weeks to 13 months (effective October 1, 2024)",
+     "url": "https://www.tn.gov/content/dam/tn/human-services/documents/Current%20state%20rate%20and%20QRIS%20bonus%20table.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "TDHS Income Eligibility Limits and Parent Co-Pay Fees, copay waived at or below 150% FPL (effective June 1, 2024)",
+     "url": "https://www.tn.gov/content/dam/tn/human-services/documents/Income%20Eligibility%20and%20Co-Pay%20Chart_June_1_2024.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "TDHS Update on Child Care Funding (150% FPL waiver ended September 30, 2025)",
+     "url": "https://www.tn.gov/humanservices/for-families/child-care-services/update-on-child-care-funding.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "TDHS Income Eligibility Limits and Parent Co-Pay Fees, 5% of countable monthly gross household income (effective October 1, 2025)",
+     "url": "https://www.tn.gov/content/dam/tn/human-services/documents/Income%20Eligibility%20Limits%20and%20CoPay%20Chart%2010.1.25.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "TDHS Child Care Certificate Program Provider Weekly Reimbursement Rates, Top Tier Counties note (effective January 1, 2026)",
+     "url": "https://www.tn.gov/content/dam/tn/human-services/documents/Reimbursement_Rate_Chart_1.1.26.pdf",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tn-liheap",
+   "jurisdiction": "TN",
+   "name": {
+    "official": "Tennessee Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Tennessee that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:TN:tn_liheap",
+     "variable": "tn_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Tennessee FY2026 LIHEAP State Plan, Section 2.1",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/TN_Plan_2026.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "tn-ui",
+   "jurisdiction": "TN",
+   "name": {
+    "official": "Tennessee Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Tennessee Department of Labor and Workforce Development"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Tennessee who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tn_ui",
+     "variable": "tn_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Tenn. Code Ann. § 50-7-301(d)(4)",
+     "url": "https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume2_2025.pdf#page=292",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Tennessee Department of Labor and Workforce Development, Employment Security",
+     "url": "https://www.tn.gov/workforce/divisions/employmentsecurity.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Tennessee Department of Labor and Workforce Development, September 2025 unemployment rate (December 11, 2025)",
+     "url": "https://www.tn.gov/workforce/general-resources/news/2025/12/11/tennessee-unemployment-rate-holds-steady-in-september.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Tennessee Department of Labor and Workforce Development, May 2026 unemployment rate (June 18, 2026)",
+     "url": "https://www.tn.gov/workforce/general-resources/news/2026/6/18/statewide-unemployment-holds-firm-for-fourth-straight-month.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "US Bureau of Labor Statistics, September 2025 seasonally adjusted unemployment rates (December 17, 2025)",
+     "url": "https://www.bls.gov/opub/ted/2025/18-states-had-unemployment-rate-increases-from-september-2024-to-september-2025.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "US Bureau of Labor Statistics, May 2026 seasonally adjusted unemployment rates (June 29, 2026)",
+     "url": "https://www.bls.gov/opub/ted/2026/unemployment-rates-were-lower-in-6-states-over-the-year-ended-may-2026.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

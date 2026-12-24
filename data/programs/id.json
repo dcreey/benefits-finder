@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "ID",
+ "jurisdiction_name": "Idaho",
+ "programs": [
+  {
+   "id": "id-snap",
+   "jurisdiction": "ID",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Idaho",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Idaho with low incomes. Federal rules, with Idaho's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://idalink.idaho.gov/",
+    "site": "idalink",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "idalink",
+     "url": "https://idalink.idaho.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "id-medicaid",
+   "jurisdiction": "ID",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Idaho",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Idaho with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://idalink.idaho.gov/",
+    "site": "idalink",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "idalink",
+     "url": "https://idalink.idaho.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "id-chip",
+   "jurisdiction": "ID",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Idaho",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Idaho in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://idalink.idaho.gov/",
+    "site": "idalink",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "idalink",
+     "url": "https://idalink.idaho.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "id-marketplace",
+   "jurisdiction": "ID",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Your Health Idaho",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Idaho who buy their own health insurance. Idaho runs its own Marketplace.",
+   "apply": {
+    "url": "https://yourhealthidaho.org/",
+    "site": "Your Health Idaho",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Your Health Idaho",
+     "url": "https://yourhealthidaho.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "id-tafi",
+   "jurisdiction": "ID",
+   "name": {
+    "official": "Temporary Assistance for Families in Idaho",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Idaho. Idaho sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:ID:id_tafi",
+     "variable": "id_tafi",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "id-iccp",
+   "jurisdiction": "ID",
+   "name": {
+    "official": "Idaho Child Care Program",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Idaho, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:ID:id_iccp",
+     "variable": "id_iccp",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Idaho Child Care Program Local Market Rates, effective July 1, 2025",
+     "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?dbid=0&id=19508&repo=PUBLIC-DOCUMENTS",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDAPA 16.06.12.105.03, Child's Age Requirement",
+     "url": "https://adminrules.idaho.gov/rules/current/16/160612.pdf#page=12",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDAPA 16.06.12.105.03.a-b, Child's Age Requirement",
+     "url": "https://files.dfm.idaho.gov/dfm-admin-website/rules/current/16/160612.pdf#page=12",
+     "type": "regulation",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Child Care Copay Chart, effective October 1, 2025",
+     "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?dbid=0&id=4671&repo=PUBLIC-DOCUMENTS",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Department of Health and Welfare, Idaho Child Care Program",
+     "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/idaho-child-care-program",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho CCDF Plan FFY 2022-2024, sec. 4.4.1(c)(i), part time is 24 or fewer and full time is 25 or more qualifying activity hours per week",
+     "url": "https://acf.gov/sites/default/files/documents/occ/4.4.1c-FFY2022.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "id-liheap",
+   "jurisdiction": "ID",
+   "name": {
+    "official": "Idaho Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Idaho that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:ID:id_liheap",
+     "variable": "id_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Idaho FY2026 LIHEAP State Plan",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/ID_Plan_2026.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Department of Health and Welfare, monthly limits effective October 1, 2025",
+     "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/home-heating-and-utility-assistance/apply-heating-assistance",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho FY2027 LIHEAP State Plan",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/ID_Plan_2027.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho PY26 LIHEAP Benefit Determination Chart PDF, PY23 LIHEAP Benefit Matrix Summary",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/ID_BenefitMatrix_Heating_2026.pdf#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Office of Energy and Mineral Resources utility directory",
+     "url": "https://oemr.idaho.gov/utilities/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY2025 Idaho LIHEAP State Plan, sections 2.5 and 2.6",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/ID_Plan_2025.pdf#page=9",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "id-aabd",
+   "jurisdiction": "ID",
+   "name": {
+    "official": "Idaho AABD cash assistance",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Idaho who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:ID:id_aabd",
+     "variable": "id_aabd",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "id-ui",
+   "jurisdiction": "ID",
+   "name": {
+    "official": "Idaho Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Idaho Department of Labor"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Idaho who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "id_ui",
+     "variable": "id_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Idaho Code § 72-1367(3)",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title72/T72CH13/SECT72-1367/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho DOL Administrative Order No. 648",
+     "url": "https://www.labor.idaho.gov/wp-content/uploads/publications/Admin/AO-648-Min-WBA-Memo-Final.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Code § 72-1312",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title72/T72CH13/SECT72-1312/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Code § 72-1329",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title72/T72CH13/SECT72-1329/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho DOL Administrative Order No. 674",
+     "url": "https://www.labor.idaho.gov/wp-content/uploads/2024/06/AO-674.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho DOL Administrative Order No. 683",
+     "url": "https://www.labor.idaho.gov/wp-content/uploads/2024/12/AO.683.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "id-ctc",
+   "jurisdiction": "ID",
+   "name": {
+    "official": "Idaho child tax credit worksheet amount",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Idaho with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:ID:id_ctc",
+     "variable": "id_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Idaho child tax credit worksheet amount",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH30/SECT63-3029L/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Session Laws 2018, Chapter 46, House Bill 463, Section 6",
+     "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2018/legislation/H0463.pdf#page=7",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Idaho Session Laws 2018, Chapter 351, House Bill 675, Sections 2-3 #page 1-2",
+     "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2018/legislation/H0675.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "IDAHO STATUTES - TITLE 63 - 067 - SECTION 63-3029L (1)",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH30/SECT63-3029L/",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Form 40 2022 Individual Income Tax Return",
+     "url": "https://tax.idaho.gov/wp-content/uploads/forms/EFO00089/EFO00089_12-30-2022.pdf#page=6",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Form 40 2023 Individual Income Tax Return",
+     "url": "https://tax.idaho.gov/wp-content/uploads/forms/EFO00089/EFO00089_08-23-2023.pdf#page=6",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

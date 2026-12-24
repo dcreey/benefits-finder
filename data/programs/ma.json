@@ -1,0 +1,689 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "MA",
+ "jurisdiction_name": "Massachusetts",
+ "programs": [
+  {
+   "id": "ma-snap",
+   "jurisdiction": "MA",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Massachusetts",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Massachusetts with low incomes. Federal rules, with Massachusetts's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://dtaconnect.eohhs.mass.gov/",
+    "site": "DTA Connect",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "DTA Connect",
+     "url": "https://dtaconnect.eohhs.mass.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "ma-medicaid",
+   "jurisdiction": "MA",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Massachusetts",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "MassHealth"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Massachusetts with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://www.mahealthconnector.org/",
+    "site": "Massachusetts Health Connector",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Massachusetts Health Connector",
+     "url": "https://www.mahealthconnector.org/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "ma-chip",
+   "jurisdiction": "MA",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Massachusetts",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Massachusetts in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://www.mahealthconnector.org/",
+    "site": "Massachusetts Health Connector",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Massachusetts Health Connector",
+     "url": "https://www.mahealthconnector.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "ma-marketplace",
+   "jurisdiction": "MA",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Massachusetts Health Connector",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Massachusetts who buy their own health insurance. Massachusetts runs its own Marketplace.",
+   "apply": {
+    "url": "https://www.mahealthconnector.org/",
+    "site": "Massachusetts Health Connector",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Massachusetts Health Connector",
+     "url": "https://www.mahealthconnector.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ma-massachusetts-universal-meals",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts universal meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Massachusetts's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:MA:Massachusetts universal meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-tafdc",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Transitional Aid to Families with Dependent Children",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Massachusetts. Massachusetts sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:MA:ma_tafdc",
+     "variable": "ma_tafdc",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-ccfa",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts Child Care Financial Assistance",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Massachusetts, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:MA:ma_ccfa",
+     "variable": "ma_ccfa",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-liheap",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Massachusetts that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:MA:ma_liheap",
+     "variable": "ma_liheap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Massachusetts HEAP FY 2026 Cold Relief Brochure",
+     "url": "https://www.mass.gov/doc/fy-2026-cold-relief-brochure-0/download#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts Department of Public Utilities, Energy Burden Inquiry, six tiers matching the HEAP definitions",
+     "url": "https://www.mass.gov/info-details/energy-burden-inquiry",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HEAP Income Eligibility and Benefit Chart for program year 2025",
+     "url": "https://liheapch.acf.gov/tables/subsidize.htm#MA",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "FY25 Model Plan Proposed Changes_Detail Form",
+     "url": "https://liheapch.acf.gov/docs/2025/state-plans/MA_Plan_2025.pdf#page=8",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Fiscal Year 2026 Home Energy Assistance Program (HEAP) Income Eligibility and Benefit Levels",
+     "url": "https://www.mass.gov/info-details/learn-about-home-energy-assistance-heap",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Executive Office of Housing and Livable Communities, Enrollment Now Open for Massachusetts Home Energy Assistance Program",
+     "url": "https://www.mass.gov/news/enrollment-now-open-for-massachusetts-home-energy-assistance-program",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-state-supplement",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts State Supplementary Payment",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Massachusetts who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:MA:ma_state_supplement",
+     "variable": "ma_state_supplement",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-mbta-reduced-fare",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts Bay Transportation Authority Reduced Fare Program",
+    "plain": "Reduced transit fares",
+    "es": "Tarifas reducidas de transporte público"
+   },
+   "categories": [
+    "transportation"
+   ],
+   "who": "Riders in Massachusetts with low incomes, older adults or people with disabilities, depending on the program.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "mbta_reduced_fare",
+     "variable": "ma_mbta_income_eligible_reduced_fare_eligible",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-eaedc",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Emergency Aid to the Elderly, Disabled, and Children",
+    "plain": "Cash assistance",
+    "es": "Ayuda en efectivo"
+   },
+   "categories": [
+    "cash"
+   ],
+   "who": "People with very low incomes in Massachusetts who meet the program's rules (often adults without children, or older or disabled people).",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ma_eaedc",
+     "variable": "ma_eaedc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Emergency Aid to the Elderly Disabled and Children (EAEDC) Living Arrangement",
+     "url": "https://www.mass.gov/lists/emergency-aid-to-the-elderly-disabled-and-children-eaedc-living-arrangement",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Emergency Aid to the Elderly Disabled and Children (EAEDC) Grant Calculation",
+     "url": "https://www.mass.gov/lists/emergency-aid-to-the-elderly-disabled-and-children-eaedc-grant-calculation",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "DTA Online Guide Transmittal 2025-10, TAFDC & EAEDC Grant Increase (April 1, 2025 effective date; PNA for living arrangements C and E excluded from increase)",
+     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/olg%20docs/olgtm/2025/10.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts DTA EAEDC Table of Standards of Assistance, 106 CMR 704.440(E)",
+     "url": "https://www.mass.gov/doc/eaedc-table-of-standards-of-assistance-as-referenced-at-106-cmr-704440-0/download#page=2",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts DTA Online Guide, Rest Homes EAEDC Living Arrangement E",
+     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/%21SSL%21/WebHelp/EAEDC/Financial_Req/RH_LivingArrE.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-connector-care",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts ConnectorCare",
+    "plain": "Help paying for health coverage",
+    "es": "Ayuda para pagar el seguro médico"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Massachusetts who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ma_connector_care",
+     "variable": "ma_connector_care",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "956 CMR 12.04(3)(a)2 and (b)1-2",
+     "url": "https://www.mass.gov/doc/956-cmr-12-eligibility-enrollment-and-hearing-process-for-connector-programs/download#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "M.G.L. c.176Q s.3(b), premium assistance at or below 300% of the federal poverty guidelines",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter176Q/Section3",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "St. 2023 c.28 s.81, ConnectorCare Expansion Pilot",
+     "url": "https://budget.digital.mass.gov/summary/fy24/outside-section/section-81-connector-care-pilot-program/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "St. 2026 c.137 (FY2027 General Appropriation Act) s.92 (4-year pilot) and s.102 (fourth year of the pilot)",
+     "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2026/Chapter137",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Executive Office for Administration and Finance, FY2027 Budget Brief, Health Care Insurance (pilot through December 2027)",
+     "url": "https://budget.digital.mass.gov/govbudget/fy27/budbriefpdf/bb10_fy27_health_care_insurance.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "M.G.L. c. 176Q",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter176Q",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-ui",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "Massachusetts Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Massachusetts Department of Unemployment Assistance"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Massachusetts who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ma_ui",
+     "variable": "ma_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "M.G.L. c. 151A, § 29(c)",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151a/Section29",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts DUA, How Unemployment Insurance Benefits Are Determined",
+     "url": "https://www.mass.gov/info-details/how-unemployment-insurance-benefits-are-determined",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts DUA Employer's Guide to Unemployment Insurance",
+     "url": "https://www.mass.gov/doc/the-employers-guide-to-unemployment-insurance/download#page=24",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts General Laws, Chapter 151A, Section 1(c)",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts General Laws, Chapter 151A, Section 30(a)",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section30",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts Department of Economic Research, Twelve-month average unemployment rates",
+     "url": "https://lmi.dua.eol.mass.gov/LMI/Data/Index/12MonthAvg.xlsx",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-child-and-family-credit-or-dependent-care-credit",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "MA dependent or dependent care credit",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in Massachusetts with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MA:ma_child_and_family_credit_or_dependent_care_credit",
+     "variable": "ma_child_and_family_credit_or_dependent_care_credit",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MA dependent or dependent care credit",
+     "url": "https://www.mass.gov/info-details/mass-general-laws-c62-ss-6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Form 1 2023 Massachusetts Resident Income Tax (line 46)",
+     "url": "https://www.mass.gov/doc/2023-form-1-instructions/download#page=17",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Form 1 2024 Massachusetts Resident Income Tax - Line 46",
+     "url": "https://www.mass.gov/doc/2024-form-1-instructions/download#page=16",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts General Laws Part I Title IX Chapter 62 Section 6 (x)",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62/Section6",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts Session Laws Chapter 50 of the Acts of 2023 Sections 21, 22, 45 and 49",
+     "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2023/Chapter50",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts Session Laws Chapter 24 of the Acts of 2021 Sections 29 and 141",
+     "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2021/Chapter24",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "ma-eitc",
+   "jurisdiction": "MA",
+   "name": {
+    "official": "MA EITC",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Massachusetts who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:MA:ma_eitc",
+     "variable": "ma_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "MA EITC",
+     "url": "https://www.mass.gov/info-details/mass-general-laws-c62-ss-6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts FY2018 Tax Expenditure Budget, item 1.605",
+     "url": "https://budget.digital.mass.gov/bb/h1/fy18h1/tax_18/items/htax1605.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts Acts of 2015, Chapter 52, sections 1 and 5",
+     "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2015/Chapter52",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Form 1 2017 Massachusetts Resident Income Tax instructions, line 42",
+     "url": "https://www.mass.gov/files/documents/2018/01/18/dor-2017-inc-form-1-inst.pdf#page=16",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts Acts of 2018, Chapter 154, sections 30 and 111",
+     "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2018/Chapter154",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Massachusetts TIR 18-13, section I.A",
+     "url": "https://www.mass.gov/technical-information-release/tir-18-13-tax-provisions-in-the-fiscal-year-2019-budget-and-an-act-relative-to-economic-development-in-the-commonwealth",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "HI",
+ "jurisdiction_name": "Hawaii",
+ "programs": [
+  {
+   "id": "hi-snap",
+   "jurisdiction": "HI",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in Hawaii",
+    "plain": "Money for groceries each month",
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in Hawaii with low incomes. Federal rules, with Hawaii's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://pais-benefits.dhs.hawaii.gov/",
+    "site": "Hawaii PAIS Benefits Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Hawaii PAIS Benefits Portal",
+     "url": "https://pais-benefits.dhs.hawaii.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "hi-medicaid",
+   "jurisdiction": "HI",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in Hawaii",
+    "plain": "Free or low-cost health coverage",
+    "also_known_as": [
+     "Med-QUEST"
+    ],
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in Hawaii with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://pais-benefits.dhs.hawaii.gov/",
+    "site": "Hawaii PAIS Benefits Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Hawaii PAIS Benefits Portal",
+     "url": "https://pais-benefits.dhs.hawaii.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "hi-chip",
+   "jurisdiction": "HI",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in Hawaii",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in Hawaii in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://pais-benefits.dhs.hawaii.gov/",
+    "site": "Hawaii PAIS Benefits Portal",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Hawaii PAIS Benefits Portal",
+     "url": "https://pais-benefits.dhs.hawaii.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "hi-marketplace",
+   "jurisdiction": "HI",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for Hawaii (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in Hawaii who buy their own health insurance. Hawaii uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "hi-hawaii-reduced-price-meal-copay-coverage-and-expanded-free-m",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii reduced-price meal copay coverage and expanded free meals",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in Hawaii's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:HI:Hawaii reduced-price meal copay coverage and expanded free meals",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "hi-tanf",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii Temporary Assistance for Needy Families",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in Hawaii. Hawaii sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:HI:hi_tanf",
+     "variable": "hi_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Hawaii TANF State Plan 10.2.2 (Effective October 1, 2023)",
+     "url": "https://humanservices.hawaii.gov/wp-content/uploads/2024/12/Hawaii_TANF_State_Plan_Signed_Certified-Eff_20231001.pdf#page=20",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii DHS BESSD Section 346-51.5 HRS TANF Report to the 33rd Legislature (March 20, 2025) - allowance increased from 48% to 62% of the standard of need effective March 1, 2025",
+     "url": "https://humanservices.hawaii.gov/wp-content/uploads/2024/11/RYamane_2025-HRS-Sect-346-51.5-TANF-Legislative-Report-DHS-BESSD-signed.pdf#page=5",
+     "type": "statute",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "hi-ccap",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii Child Care Subsidy",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in Hawaii, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:HI:hi_ccap",
+     "variable": "hi_ccap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HAR 17-798.2-9(a)(1)",
+     "url": "https://humanservices.hawaii.gov/bessd/files/2013/01/HAR-17-798.2-Child-Care-Services-Rules.pdf#page=14",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HAR 17-798.3-2 (an infant and toddler center serves children six weeks to thirty-six months of age)",
+     "url": "https://humanservices.hawaii.gov/bessd/files/2021/09/CHAPTER-17-798.3-Child-Care-Payments.pdf#page=9",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii DHS Child Care Gross Income Eligibility Limits and Sliding Fee Scale (Exhibit II), effective 2020-01-02",
+     "url": "https://childcaresubsidyapplication.dhs.hawaii.gov/Child-Care-Gross-Income-Eligibility-Limits-and-Sliding-Fee-Scale",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii Child Care and Development Fund Plan FFY 2025–2027, section 3.2.1(b)(ii)",
+     "url": "https://humanservices.hawaii.gov/bessd/files/2024/11/ACF-118-CCDF-FFY-2025-2027-For-Hawaii.pdf#page=39",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "hi-liheap",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii Low Income Home Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in Hawaii that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:HI:hi_liheap",
+     "variable": "hi_liheap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "Hawaii FY2026 LIHEAP State Plan, section 1.4",
+     "url": "https://liheapch.acf.gov/docs/2026/state-plans/HI_Plan_2026.pdf#page=5",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii FY2027 LIHEAP State Plan, section 1.4",
+     "url": "https://liheapch.acf.gov/docs/2027/state-plans/HI_Plan_2027.pdf#page=5",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii FY2027 H-HEAP plan packet, draft Policies and Procedures, section 2.8",
+     "url": "https://humanservices.hawaii.gov/wp-content/uploads/2026/09/H-HEAP-Model-Plan-for-DHS-Website.pdf#page=63",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii draft FY2026 Policies and Procedures, section 5.5",
+     "url": "https://humanservices.hawaii.gov/wp-content/uploads/2025/07/Model-Plan-Packet-2026.pdf#page=67",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii FY2026 H-HEAP benefit matrix",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/HI_BenefitMatrix_2026.pdf#page=3",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "State Median Income by Household Size for Mandatory Use in LIHEAP for FY 2027",
+     "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_Att4SMITable_States_FY2027.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "hi-oss",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii Optional State Supplementation",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in Hawaii who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:HI:hi_oss",
+     "variable": "hi_oss",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "SSA POMS SI SF01415.210 A - Hawaii Optional State Supplementation – Current Living Arrangements",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415210SF#a",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii Administrative Rules § 11-800-6(b) - Required license or certificate of approval",
+     "url": "https://health.hawaii.gov/opppd/files/2026/09/chapter-11-800-HAR-effective-2018.11.13.pdf#page=10",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii Revised Statutes § 577-1 - Age of majority",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0577/HRS_0577-0001.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA State Assistance Programs for SSI Recipients, January 2011 - Hawaii Table 1",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/hi.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA POMS SI 01415.055 - Federally Administered Optional Supplemental Payment Programs for January 2023",
+     "url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0501415055#e",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "SSA POMS SI 01415.056 - Federally Administered Optional Supplementary Payment Programs for January 2024",
+     "url": "https://secure.ssa.gov/apps10/poms.nsf/lnx/0501415056#e",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "hi-ui",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "Hawaii Department of Labor and Industrial Relations"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in Hawaii who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "hi_ui",
+     "variable": "hi_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HRS §383-29(a)(5)",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0383/HRS_0383-0029.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "1991 Hawaii Session Laws, Act 68, section 5, HRS §383-29(a)(5)",
+     "url": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1991/SLH1991_Act68.pdf#page=7",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii DLIR Unemployment Insurance FAQs",
+     "url": "https://labor.hawaii.gov/ui/faq/",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HRS §383-24",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0383/HRS_0383-0024.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii DLIR Unemployment Insurance Claimant Handbook (Rev. 1.26)",
+     "url": "https://labor.hawaii.gov/ui/files/2026/01/DLIR-UI-Claimant-Handbook-Rev1.26-with-BABEL.pdf#page=24",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "HRS §383-23",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0383/HRS_0383-0023.htm",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "hi-eitc",
+   "jurisdiction": "HI",
+   "name": {
+    "official": "Hawaii earned income tax credit",
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
+   },
+   "federal_program": "us-eitc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "People in Hawaii who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:HI:hi_eitc",
+     "variable": "hi_eitc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "Hawaii earned income tax credit",
+     "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0235/HRS_0235-0055_0007_0005.htm",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii earned income tax credit",
+     "url": "https://files.hawaii.gov/tax/forms/2022/n356_i.pdf#page=1",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii Income Tax Law, Chapter 235, Section 235-55.75",
+     "url": "https://files.hawaii.gov/tax/legal/hrs/hrs_235.pdf#page=49",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "2018 Hawaii N-11 Instructions, What's new (Act 107, SLH 2017)",
+     "url": "https://files.hawaii.gov/tax/forms/2018/n11ins.pdf#page=2",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii Tax Form N-356 2022",
+     "url": "https://files.hawaii.gov/tax/forms/2022/n356_i.pdf",
+     "type": "form",
+     "via": "policyengine"
+    },
+    {
+     "title": "Hawaii Tax Form N-356 2023",
+     "url": "https://files.hawaii.gov/tax/forms/2023/n356_i.pdf",
+     "type": "form",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

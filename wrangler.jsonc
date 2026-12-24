@@ -1,0 +1,7 @@
+// Cloudflare Workers static site: `sh build.sh` fills dist/, Cloudflare publishes it on each push to main.
+// dist/_headers sets the security headers. No Worker code runs: files only.
+{
+  "name": "benefits-finder",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}

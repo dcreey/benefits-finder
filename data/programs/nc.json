@@ -1,0 +1,532 @@
+{
+ "schema_version": 1,
+ "jurisdiction": "NC",
+ "jurisdiction_name": "North Carolina",
+ "programs": [
+  {
+   "id": "nc-snap",
+   "jurisdiction": "NC",
+   "federal_program": "us-snap",
+   "name": {
+    "official": "Supplemental Nutrition Assistance Program (SNAP) in North Carolina",
+    "plain": "Money for groceries each month",
+    "also_known_as": [
+     "Food and Nutrition Services"
+    ],
+    "es": "Dinero para comprar comida cada mes (SNAP)"
+   },
+   "categories": [
+    "food"
+   ],
+   "who": "People and families in North Carolina with low incomes. Federal rules, with North Carolina's own choices on income limits and deductions.",
+   "apply": {
+    "url": "https://epass.nc.gov/",
+    "site": "ePASS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "snap",
+    "policyengine": {
+     "id": "snap",
+     "variable": "snap",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "ePASS",
+     "url": "https://epass.nc.gov/",
+     "type": "application"
+    },
+    {
+     "title": "SNAP State Directory of Resources",
+     "url": "https://www.fna.usda.gov/snap/state-directory",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+  },
+  {
+   "id": "nc-medicaid",
+   "jurisdiction": "NC",
+   "federal_program": "us-medicaid",
+   "name": {
+    "official": "Medicaid in North Carolina",
+    "plain": "Free or low-cost health coverage",
+    "es": "Seguro médico gratis o de bajo costo (Medicaid)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "People in North Carolina with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
+   "apply": {
+    "url": "https://epass.nc.gov/",
+    "site": "ePASS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "medicaid",
+    "policyengine": {
+     "id": "medicaid",
+     "variable": "medicaid",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "ePASS",
+     "url": "https://epass.nc.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial",
+   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+  },
+  {
+   "id": "nc-chip",
+   "jurisdiction": "NC",
+   "federal_program": "us-chip",
+   "name": {
+    "official": "Children's Health Insurance Program (CHIP) in North Carolina",
+    "plain": "Low-cost health coverage for children",
+    "es": "Seguro médico de bajo costo para niños (CHIP)"
+   },
+   "categories": [
+    "health"
+   ],
+   "who": "Children in North Carolina in families that earn too much for Medicaid.",
+   "apply": {
+    "url": "https://epass.nc.gov/",
+    "site": "ePASS",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "chip",
+    "policyengine": {
+     "id": "chip",
+     "variable": "chip",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "ePASS",
+     "url": "https://epass.nc.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "partial"
+  },
+  {
+   "id": "nc-marketplace",
+   "jurisdiction": "NC",
+   "federal_program": "us-aca-premium-tax-credit",
+   "name": {
+    "official": "Health Insurance Marketplace for North Carolina (HealthCare.gov)",
+    "plain": "Where to buy health insurance and get the premium tax credit",
+    "es": "Donde comprar seguro médico con el crédito tributario"
+   },
+   "categories": [
+    "health",
+    "tax-credit"
+   ],
+   "who": "People in North Carolina who buy their own health insurance. North Carolina uses HealthCare.gov.",
+   "apply": {
+    "url": "https://www.healthcare.gov/",
+    "site": "HealthCare.gov",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": true,
+    "result": "acaPTC",
+    "policyengine": {
+     "id": "aca_subsidies",
+     "variable": "aca_ptc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "nc-north-carolina-reduced-price-meal-copay-coverage",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina reduced-price meal copay coverage",
+    "plain": "Free or lower-cost school meals paid by the state",
+    "es": "Comidas escolares gratis o más baratas pagadas por el estado"
+   },
+   "federal_program": "us-school-meals",
+   "categories": [
+    "food",
+    "education"
+   ],
+   "who": "Students in North Carolina's public schools.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "school_meals:NC:North Carolina reduced-price meal copay coverage",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nc-tanf",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina Work First",
+    "plain": "Cash help for families with children",
+    "es": "Ayuda en efectivo para familias con niños"
+   },
+   "federal_program": "us-tanf",
+   "categories": [
+    "cash"
+   ],
+   "who": "Families with children and very low incomes in North Carolina. North Carolina sets the income limits, amounts and work rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "tanf:NC:nc_tanf",
+     "variable": "nc_tanf",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Carolina TANF State Plan 2016-2019",
+     "url": "https://www.ncdhhs.gov/documents/files/dss/dcdl/economicservices/efs-wf-29-2015a/download#page=34",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina TANF State Plan 2019-2022",
+     "url": "https://www.ncdhhs.gov/documents/files/dss/publications/acf-approved-2019-2022-tanf-state-plan/download#page=16",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "NORTH CAROLINA'S TEMPORARY ASSISTANCE FOR NEEDY FAMILIES STATE PLAN - P.L. 104-193",
+     "url": "https://www.ncdhhs.gov/2022-2025-tanf-state-plan-final-signedpdf/open#page=12",
+     "type": "state-plan",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina TANF State Plan FFY 2026-2028, Financial Rules 8",
+     "url": "https://www.ncdhhs.gov/efs-wf-06-2025a2/open#page=19",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina TANF State Plan 2019-2022",
+     "url": "https://www.ncdhhs.gov/documents/files/dss/2019-2022-tanf-state-plan-draft/download#page=18",
+     "type": "state-plan",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nc-scca",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina Subsidized Child Care Assistance",
+    "plain": "Help paying for child care",
+    "es": "Ayuda para pagar el cuidado de niños"
+   },
+   "federal_program": "us-ccdf",
+   "categories": [
+    "child-care"
+   ],
+   "who": "Working families with low incomes in North Carolina, and families in school or training, with children under 13.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ccdf:NC:nc_scca",
+     "variable": "nc_scca",
+     "status": "complete"
+    }
+   },
+   "sources": [],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nc-lieap",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina Low Income Energy Assistance Program",
+    "plain": "Help paying heating and cooling bills",
+    "es": "Ayuda para pagar las facturas de energía"
+   },
+   "federal_program": "us-liheap",
+   "categories": [
+    "energy"
+   ],
+   "who": "Households with low incomes in North Carolina that pay for home energy.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "liheap:NC:nc_lieap",
+     "variable": "nc_lieap",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Carolina Energy Programs Manual, Section 300.09 B.3, pages 12-13",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/EP-300-5.1.2026.pdf#page=12",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Food and Nutrition Services Manual, FNS 300.02 sources of income chart, pages 5, 21 and 26",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/fns-300-sources-of-income.pdf#page=5",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Energy Programs Manual Change Notice 05-2025, FY2026 federal poverty level effective October 1, 2025, page 1",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/EP-CN-05-2025.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Energy Programs Manual Change Notice 03-2026, FY2027 federal poverty level effective October 1, 2026, page 1",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/EP-CN-03-2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Energy Programs Manual, Change 5-2026, Section 300.12 A and the Section 300.12 B chart #page 19-20",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/EP-300_12.1.2026.pdf#page=19",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina FY2026 heating benefit matrix, pages 1-3",
+     "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/NC_BenefitMatrix_Heat-Cool_2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nc-sa",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina State-County Special Assistance",
+    "plain": "Extra monthly payment added to SSI",
+    "es": "Pago mensual adicional al SSI"
+   },
+   "federal_program": "us-ssi",
+   "categories": [
+    "cash",
+    "disability",
+    "senior"
+   ],
+   "who": "People in North Carolina who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "ssi_state_supplement:NC:nc_sa",
+     "variable": "nc_sa",
+     "status": "partial"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Carolina General Statutes § 108A-41(b)(1)",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_108A/GS_108A-41.pdf#page=1",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Special Assistance Manual SA-3100 II.A.1 and III.C #page 6,10",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/Special-Assistance-Manual-Rev-June-2026.pdf#page=6",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina General Statutes § 108A-42.1(a)",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_108A/GS_108A-42.1.pdf",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "Social Security Administration 2027 Cost-of-Living Adjustment (COLA) Fact Sheet",
+     "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Change Notice EFS-SA-CN-01-2026 I",
+     "url": "https://policies.ncdhhs.gov/wp-content/uploads/EFS-SA-CN-01-2026.pdf#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nc-ui",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina Unemployment Insurance",
+    "plain": "Weekly payments after losing a job",
+    "es": "Pagos semanales después de perder el trabajo"
+   },
+   "agency": {
+    "name": "North Carolina Division of Employment Security"
+   },
+   "categories": [
+    "employment",
+    "cash"
+   ],
+   "who": "Workers in North Carolina who lost their job through no fault of their own and meet the state's earnings rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "nc_ui",
+     "variable": "nc_ui",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "N.C. Gen. Stat. § 96-14.3(a)",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_96/GS_96-14.3.html",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina DES Unemployment Benefits FAQs",
+     "url": "https://www.des.nc.gov/need-help/faqs/ui",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Commerce September 2025 employment release",
+     "url": "https://www.commerce.nc.gov/news/press-releases/2025/12/11/north-carolinas-september-employment-figures-released",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Commerce March 2026 statewide employment release",
+     "url": "https://www.commerce.nc.gov/supplemental-release-march-2026-statewide-employment-numbers/open#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Commerce October 2026 statewide employment release",
+     "url": "https://www.commerce.nc.gov/supplemental-release-october-2026-statewide-employment-numbers/open#page=1",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "BLS State Employment and Unemployment, September 2025, Table 1",
+     "url": "https://www.bls.gov/news.release/archives/laus_12112025.pdf#page=10",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  },
+  {
+   "id": "nc-ctc",
+   "jurisdiction": "NC",
+   "name": {
+    "official": "North Carolina credit for children",
+    "plain": "State tax credit for families with children",
+    "es": "Crédito tributario estatal para familias con hijos"
+   },
+   "federal_program": "us-ctc",
+   "categories": [
+    "tax-credit",
+    "cash"
+   ],
+   "who": "Families in North Carolina with children who meet the credit's age and income rules.",
+   "calculator": {
+    "estimates": false,
+    "policyengine": {
+     "id": "state_income_tax:NC:nc_ctc",
+     "variable": "nc_ctc",
+     "status": "complete"
+    }
+   },
+   "sources": [
+    {
+     "title": "North Carolina credit for children",
+     "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/credit-children",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Department of Revenue - Credit for Children",
+     "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/credit-children",
+     "type": "agency",
+     "via": "policyengine"
+    },
+    {
+     "title": "Code of North Carolina | § 105-153.10 Repealed by Session Laws.",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-153.10.html",
+     "type": "statute",
+     "via": "policyengine"
+    },
+    {
+     "title": "North Carolina Department of Revenue - 2017 Individual Income Tax Instructions",
+     "url": "https://www.ncdor.gov/documents/files/2017-d-401-individual-income-tax-instructions/open",
+     "type": "agency",
+     "via": "policyengine"
+    }
+   ],
+   "last_checked": "2026-12-23",
+   "confidence": "unconfirmed",
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+  }
+ ]
+}

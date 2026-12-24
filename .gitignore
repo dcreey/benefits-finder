@@ -13,3 +13,6 @@ xcuserdata/
 __pycache__/
 *.pyc
 .DS_Store
+# Website build output
+dist/
+node_modules/

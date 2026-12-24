@@ -21,7 +21,9 @@ export function compare(file) {
   let checked = 0;
   let documented = 0;
   for (const c of golden.cases) {
-    const allowed = knownDifferences[c.name] || new Set();
+    const allowed = new Set(knownDifferences[c.name] || []);
+    // PolicyEngine itemized federal deductions (DECISIONS D32): the port always takes the standard deduction.
+    if (c.expected.itemizes) for (const f of ["incomeTax", "cdcc", "ctc", "refundableCTC"]) allowed.add(f);
     const report = E.estimate(c.household);
     const d = E.details(c.household);
     const result = (prog) => report.results.find((r) => r.program === prog);
@@ -73,6 +75,7 @@ const files = [
   "BenefitsKit/Tests/BenefitsKitTests/Fixtures/golden-random.json",
   "test/fixtures/golden-states.json",
   "test/fixtures/golden-state-eitc.json",
+  "test/fixtures/golden-state-ctc.json",
 ];
 for (const file of files) {
   test(`matches PolicyEngine: ${path.basename(file)}`, { skip: !fs.existsSync(path.join(ROOT, file)) && "fixture not generated" }, () => {

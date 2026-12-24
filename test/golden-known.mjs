@@ -3,12 +3,10 @@ export const knownDifferences = {};
 // A Delaware couple may file separately on one return; PolicyEngine does when it lowers their tax, which also lowers
 // the non-refundable EITC. The port figures the joint return only (DECISIONS D32).
 knownDifferences["DE sweep couple, kids 1, 6 and 12, earning 32000"] = new Set(["stateEitc"]);
-// PolicyEngine itemizes federal deductions for these Maryland families even though the standard deduction is larger:
+// Where PolicyEngine itemizes federal deductions (expected.itemizes; golden.test.mjs allows the federal tax fields to
+// differ): for some Maryland families with child care it itemizes even though the standard deduction is larger, because
 // the federal tax it then owes raises the federal child care credit, and Maryland's refundable child care credit is a
-// share of that. The port always takes the standard deduction (DECISIONS D31).
-for (const e of [2000, 7000, 12000, 17000, 22000]) {
-  knownDifferences[`MD sweep parent, kid 2, earning ${e}`] = new Set(["incomeTax", "cdcc", "ctc", "refundableCTC"]);
-}
+// share of that. The port always takes the standard deduction (DECISIONS D32).
 
 // Medicaid pathways the port leaves out on purpose (non-MAGI groups). A Medicaid difference is allowed only for a
 // person PolicyEngine puts in one of these.
@@ -41,8 +39,3 @@ extraChecks.push((c, report, d, { check }) => {
     check(program, r?.annualValue ?? 0, want);
   }
 });
-
-// PolicyEngine itemizes this household's federal deductions because that raises Maryland's credit, which is a
-// share of the federal care credit (tax_unit_itemizes compares federal plus state tax). Real filers rarely do this,
-// and the site doesn't model state income tax.
-knownDifferences["MD single parent, kids 3 and 8, earning 14000"] = new Set(["incomeTax", "cdcc"]);

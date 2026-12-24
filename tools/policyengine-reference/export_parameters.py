@@ -131,6 +131,27 @@ TAX_SUBTREES = [
     "gov.states.mn.tax.income.credits.cwfc",
     "gov.states.ok.tax.income.credits.earned_income",
     "gov.states.wa.tax.income.credits.working_families_tax_credit",
+    # State income tax, for the credits it limits (rules/state-income-tax.js)
+    "gov.states.oh.tax.income.rates",
+    "gov.states.oh.tax.income.base_adjustment",
+    "gov.states.oh.tax.income.exemptions",
+    "gov.states.oh.tax.income.agi_threshold",
+    "gov.states.oh.tax.income.credits.eitc",
+    "gov.states.ut.tax.income.rate",
+    "gov.states.ut.tax.income.credits.taxpayer",
+    "gov.states.ut.tax.income.credits.earned_income",
+    "gov.states.sc.tax.income.rates",
+    "gov.states.sc.tax.income.deductions.sciad",
+    "gov.states.sc.tax.income.deductions.dependent_exemption",
+    "gov.states.sc.tax.income.deductions.young_child",
+    "gov.states.sc.tax.income.exemptions.senior",
+    "gov.states.sc.tax.income.credits.cdcc",
+    "gov.states.sc.tax.income.credits.eitc",
+    "gov.states.mo.tax.income.rates",
+    "gov.states.mo.tax.income.minimum_taxable_income",
+    "gov.states.mo.tax.income.deductions.federal_income_tax",
+    "gov.states.mo.tax.income.exemptions",
+    "gov.states.mo.tax.income.credits.wftc",
 ]
 
 # Federal rules some states freeze at a past date: Oklahoma's EITC uses 2020 law, Washington's age test the law of

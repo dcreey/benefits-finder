@@ -147,5 +147,17 @@
   "stateCtc.step.caEitcNeeded": "Needs CalEITC, which this household doesn't get",
   "stateCtc.step.maximum": "Largest credit",
   "stateCtc.step.reduction": "Reduction for earnings above the phase-out start",
-  "stateCtc.step.result": "Estimated state child credit"
+  "stateCtc.step.result": "Estimated state child credit",
+  "program.stateEitc.summaryCapped": "Your state's credit for people who work. It lowers the state income tax you owe, but isn't paid out beyond that.",
+  "program.stateEitc.name.MO": "Missouri Working Families Tax Credit",
+  "note.stateEitc.capped": "This credit can only lower your state income tax. The state tax here is estimated from your wages and unemployment benefits with the standard deduction; other income, deductions or credits change it.",
+  "stateEitc.step.potential": "State credit before the tax limit",
+  "stateEitc.step.creditsBefore": "Other state credits that come first",
+  "stateEitc.step.seniorCreditFirst": "The state's property tax credit for people 65 and over comes first, and this site doesn't estimate it yet",
+  "stateTax.step.exemptions": "State exemptions",
+  "stateTax.step.deductions": "State deductions and exemptions",
+  "stateTax.step.taxable": "State taxable income",
+  "stateTax.step.tax": "State income tax before credits",
+  "stateTax.step.belowFilingThreshold": "Income is below the level where the state charges income tax",
+  "stateTax.step.taxpayerCredit": "State taxpayer credit"
 }

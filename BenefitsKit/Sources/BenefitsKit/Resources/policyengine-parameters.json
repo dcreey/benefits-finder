@@ -7921,6 +7921,80 @@
        }
       }
      },
+     "mo": {
+      "tax": {
+       "income": {
+        "credits": {
+         "wftc": {
+          "dependent_filers_excluded": true,
+          "investment_income_limit": 4400,
+          "match": 0.2
+         }
+        },
+        "deductions": {
+         "federal_income_tax": {
+          "cap": {
+           "HEAD_OF_HOUSEHOLD": 5000,
+           "JOINT": 10000,
+           "SEPARATE": 5000,
+           "SINGLE": 5000,
+           "SURVIVING_SPOUSE": 5000
+          },
+          "ignored_credits": [
+           "recovery_rebate_credit",
+           "refundable_ctc"
+          ],
+          "rate": {
+           "_scale": true,
+           "amounts": [
+            0.35,
+            0.25,
+            0.15,
+            0.05,
+            0.0
+           ],
+           "thresholds": [
+            0,
+            25001,
+            50001,
+            100001,
+            125001
+           ]
+          }
+         }
+        },
+        "exemptions": {
+         "head_of_household": 1400
+        },
+        "minimum_taxable_income": 1313,
+        "rates": {
+         "_scale": true,
+         "rates": [
+          0.0,
+          0.02,
+          0.025,
+          0.03,
+          0.035,
+          0.04,
+          0.045,
+          0.047,
+          0.047
+         ],
+         "thresholds": [
+          0.0,
+          1348,
+          2696,
+          4044,
+          5392,
+          6740,
+          8088,
+          9436,
+          "inf"
+         ]
+        }
+       }
+      }
+     },
      "mt": {
       "tax": {
        "income": {
@@ -7991,6 +8065,61 @@
        }
       }
      },
+     "oh": {
+      "tax": {
+       "income": {
+        "agi_threshold": 26050,
+        "base_adjustment": {
+         "_scale": true,
+         "amounts": [
+          0,
+          0
+         ],
+         "thresholds": [
+          "-inf",
+          100000
+         ]
+        },
+        "credits": {
+         "eitc": {
+          "rate": 0.3
+         }
+        },
+        "exemptions": {
+         "personal": {
+          "amount": {
+           "_scale": true,
+           "amounts": [
+            2400,
+            2150,
+            1900,
+            0
+           ],
+           "thresholds": [
+            0,
+            40001,
+            80001,
+            500000
+           ]
+          }
+         }
+        },
+        "rates": {
+         "_scale": true,
+         "rates": [
+          0.0127448,
+          0.0275,
+          0.10375000000000001
+         ],
+         "thresholds": [
+          0,
+          26050,
+          "inf"
+         ]
+        }
+       }
+      }
+     },
      "ok": {
       "tax": {
        "income": {
@@ -8057,6 +8186,109 @@
           "refundable_percent": 1
          }
         }
+       }
+      }
+     },
+     "sc": {
+      "tax": {
+       "income": {
+        "credits": {
+         "cdcc": {
+          "max_care_expense_year_offset": 0,
+          "rate": 0.07
+         },
+         "eitc": {
+          "max": 200,
+          "rate": 1.25
+         }
+        },
+        "deductions": {
+         "dependent_exemption": {
+          "amount": 5040.0
+         },
+         "sciad": {
+          "amount": {
+           "HEAD_OF_HOUSEHOLD": 22500,
+           "JOINT": 30000,
+           "SEPARATE": 15000,
+           "SINGLE": 15000,
+           "SURVIVING_SPOUSE": 30000
+          },
+          "in_effect": true,
+          "phase_out": {
+           "start": {
+            "HEAD_OF_HOUSEHOLD": 60000,
+            "JOINT": 80000,
+            "SEPARATE": 40000,
+            "SINGLE": 40000,
+            "SURVIVING_SPOUSE": 80000
+           },
+           "width": {
+            "HEAD_OF_HOUSEHOLD": 82500,
+            "JOINT": 110000,
+            "SEPARATE": 55000,
+            "SINGLE": 55000,
+            "SURVIVING_SPOUSE": 110000
+           }
+          }
+         },
+         "young_child": {
+          "amount": 5040.0,
+          "ineligible_age": 6
+         }
+        },
+        "exemptions": {
+         "senior": {
+          "age_threshold": 65,
+          "amount": 15000,
+          "spouse_amount": 15000
+         }
+        },
+        "rates": {
+         "_scale": true,
+         "rates": [
+          0.0199,
+          0.0521,
+          0.235
+         ],
+         "thresholds": [
+          0,
+          30000,
+          "inf"
+         ]
+        }
+       }
+      }
+     },
+     "ut": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "rate": 0.2
+         },
+         "taxpayer": {
+          "cpi": 319.205,
+          "in_effect": true,
+          "income_tax_removal": {
+           "cap": "inf",
+           "deducted_only": true
+          },
+          "personal_exemption": 2167,
+          "phase_out": {
+           "rate": 0.013,
+           "threshold": {
+            "HEAD_OF_HOUSEHOLD": 28045,
+            "JOINT": 37392,
+            "SEPARATE": 18696,
+            "SINGLE": 18696,
+            "SURVIVING_SPOUSE": 37392
+           }
+          },
+          "rate": 0.06
+         }
+        },
+        "rate": 0.0445
        }
       }
      },

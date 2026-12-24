@@ -30,6 +30,29 @@
 // JavaScript port: Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0.
 import { step, money, percent, count } from "./common.js";
 import { OWN_FORMULA, californiaYCTC } from "./state-eitc-formulas.js";
+import { STATE_TAX } from "./state-income-tax.js";
+
+/** Credits limited by state income tax: the credit before the limit, and the credits the state applies before it.
+ * Sources: oh_eitc.py, oh_eitc_potential.py; ut_eitc.py, ut_eitc_potential.py; sc_eitc.py, sc_eitc_potential.py,
+ * sc_cdcc.py, sc_cdcc_potential.py; mo_wftc.py, mo_wftc_potential.py, mo_wftc_eligible.py, mo_wftc_liability_cap.py;
+ * and the ordered lists gov.states.<st>.tax.income.credits.non_refundable
+ * (variables/gov/states/tax/income/non_refundable_credit_cap.py). */
+const CAPPED = {
+  OH: (h, p, tax) => ({ rate: p.number("gov.states.oh.tax.income.credits.eitc.rate") }),
+  UT: (h, p, tax) => ({ rate: p.number("gov.states.ut.tax.income.credits.earned_income.rate"), cap: tax.earned }),
+  SC: (h, p, tax) => {
+    const c = "gov.states.sc.tax.income.credits";
+    // South Carolina's child care credit comes first: 7% of care costs, up to the federal limits.
+    const cd = "gov.irs.credits.cdcc";
+    const kids = Math.min(h.children.filter((k) => k.age < p.numberOr(`${cd}.eligibility.child_age`, 13)).length, p.number(`${cd}.eligibility.max`));
+    const earningsLimit = h.adults.length === 2 ? Math.min(h.adults[0].annualEarnings, h.adults[1].annualEarnings) : tax.earned;
+    const care = Math.min(h.monthlyChildCare * 12, p.number(`${cd}.max`) * kids, earningsLimit);
+    return { rate: p.number(`${c}.eitc.rate`), max: p.number(`${c}.eitc.max`), round: 10, before: care * p.number(`${c}.cdcc.rate`) };
+  },
+  MO: (h, p, tax) => ({ rate: p.number("gov.states.mo.tax.income.credits.wftc.match"),
+    // Missouri's property tax credit (for renters and owners 65 and over) comes first; it isn't ported.
+    unknownBefore: h.adults.some((a) => a.age >= 65) }),
+};
 
 const base = (st) => `gov.states.${st}.tax.income.credits`;
 
@@ -69,7 +92,7 @@ function ageExpansion(st, p) {
   }
 }
 
-export const STATE_EITC_STATES = [...Object.keys(RATE), ...Object.keys(OWN_FORMULA)].sort();
+export const STATE_EITC_STATES = [...Object.keys(RATE), ...Object.keys(OWN_FORMULA), ...Object.keys(CAPPED)].sort();
 
 /** Names for credits that aren't called an EITC in their state (program.stateEitc.name.<ST> in the strings). */
 const OWN_NAME = new Set(["CA", "MN", "WA"]);
@@ -88,9 +111,31 @@ export function computeStateCredits(h, p, tax, P) {
     if (h.state === "CA") { const y = californiaYCTC(h, p, tax, { ...r, credit }); if (y) out.push(y); }
     return out;
   }
+  if (CAPPED[h.state]) {
+    out.push(cappedEITC(h, p, tax));
+    return out;
+  }
   const simple = computeStateEITC(h, p, tax);
   if (simple) out.push(simple);
   return out;
+}
+
+/** A state EITC that only reduces state income tax (non-refundable). */
+function cappedEITC(h, p, tax) {
+  const c = CAPPED[h.state](h, p, tax);
+  let potential = tax.eitc * c.rate;
+  if (c.round) potential = Math.round(potential * c.round) / c.round;
+  potential = Math.min(potential, c.max ?? Infinity, c.cap ?? Infinity);
+  const st = STATE_TAX[h.state](h, p, tax);
+  const before = Math.min(c.before ?? 0, st.tax);
+  const room = Math.max(0, st.tax - before);
+  const credit = Math.max(0, Math.min(potential, room));
+  const steps = [step("stateEitc.step.federal", money(tax.eitc)), step("stateEitc.step.rate", percent(c.rate)), step("stateEitc.step.potential", money(potential)),
+    ...st.steps, ...(before > 0 ? [step("stateEitc.step.creditsBefore", money(before))] : []), step("stateEitc.step.result", money(credit))];
+  const base = { program: "stateEitc", people: [], steps, notes: ["note.stateEitc.capped", "note.stateEitc.assumptions"], summaryKey: "program.stateEitc.summaryCapped",
+    ...(h.state === "MO" ? { nameKey: "program.stateEitc.name.MO" } : {}) };
+  if (c.unknownBefore && potential > 0) return { ...base, eligibility: "notEstimated", annualValue: null, steps: [...steps.slice(0, -1), step("stateEitc.step.seniorCreditFirst")] };
+  return { ...base, eligibility: credit > 0 ? "likely" : "unlikely", annualValue: credit };
 }
 
 /** A state EITC that is a refundable share of the federal credit, or null. */

@@ -147,5 +147,17 @@
   "stateCtc.step.caEitcNeeded": "Necesita CalEITC, que este hogar no recibe",
   "stateCtc.step.maximum": "Crédito más alto",
   "stateCtc.step.reduction": "Reducción por ganancias por encima del inicio de la reducción",
-  "stateCtc.step.result": "Crédito estatal por hijos estimado"
+  "stateCtc.step.result": "Crédito estatal por hijos estimado",
+  "program.stateEitc.summaryCapped": "El crédito de su estado para personas que trabajan. Reduce el impuesto estatal sobre el ingreso que debe, pero no se paga más allá de eso.",
+  "program.stateEitc.name.MO": "Crédito Tributario para Familias Trabajadoras de Misuri",
+  "note.stateEitc.capped": "Este crédito solo puede reducir su impuesto estatal sobre el ingreso. El impuesto estatal aquí se estima a partir de sus salarios y beneficios por desempleo con la deducción estándar; otros ingresos, deducciones o créditos lo cambian.",
+  "stateEitc.step.potential": "Crédito estatal antes del límite por impuestos",
+  "stateEitc.step.creditsBefore": "Otros créditos estatales que se aplican primero",
+  "stateEitc.step.seniorCreditFirst": "Primero se aplica el crédito estatal por impuestos a la propiedad para personas de 65 años o más, que este sitio todavía no estima",
+  "stateTax.step.exemptions": "Exenciones estatales",
+  "stateTax.step.deductions": "Deducciones y exenciones estatales",
+  "stateTax.step.taxable": "Ingreso estatal sujeto a impuestos",
+  "stateTax.step.tax": "Impuesto estatal sobre el ingreso antes de créditos",
+  "stateTax.step.belowFilingThreshold": "El ingreso está por debajo del nivel en que el estado cobra impuesto sobre el ingreso",
+  "stateTax.step.taxpayerCredit": "Crédito estatal para contribuyentes"
 }

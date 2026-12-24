@@ -94,7 +94,9 @@ ${body}
 // ---------------------------------------------------------------- program helpers
 /** For a state record with no confirmed application page: the federal program's official page for finding the
  *  state's office (never a guessed state link). */
-function finder(p) { const f = p.federal_program && byId[p.federal_program]; return !p.apply?.url && f?.apply?.url ? f.apply : null; }
+// Only federal pages that really list each state's office or program qualify.
+const FINDERS = new Set(["us-tanf", "us-liheap", "us-ccdf", "us-head-start", "us-snap", "us-housing-choice-vouchers", "us-public-housing", "us-unemployment-insurance", "us-summer-ebt"]);
+function finder(p) { const f = p.federal_program && FINDERS.has(p.federal_program) && byId[p.federal_program]; return !p.apply?.url && f?.apply?.url ? f.apply : null; }
 const isLocal = (p) => !!p.locality;
 function programLink(p) { return `/programs/${p.id}/`; }
 function confidenceBadge(p) { return `<span class="badge conf-${p.confidence}" title="${esc(CONFIDENCE[p.confidence])}">${p.confidence === "confirmed" ? "Checked" : p.confidence === "partial" ? "Partly checked" : "Unconfirmed"}</span>`; }

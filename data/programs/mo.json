@@ -460,7 +460,8 @@
    ],
    "last_checked": "2026-12-23",
    "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
+   "federal_program": "us-unemployment-insurance"
   }
  ]
 }

@@ -1098,8 +1098,8 @@
     "summary": "Monthly cash and services such as job training. Amounts are set by each state."
    },
    "apply": {
-    "url": "https://acf.gov/ofa/programs-services/TANF/state",
-    "site": "State TANF programs (ACF)",
+    "url": "https://acf.gov/ofa/data/map/about/help-for-families",
+    "site": "ACF: state and tribal TANF contacts",
     "notes": "Each state runs its own TANF program; this federal page lists the states.",
     "check": {
      "date": "2026-12-24",
@@ -1142,6 +1142,11 @@
      "url": "https://www.congress.gov/117/plaws/publ128/PLAW-117publ128.pdf",
      "type": "agency",
      "via": "policyengine"
+    },
+    {
+     "title": "ACF: state and tribal TANF contacts",
+     "url": "https://acf.gov/ofa/data/map/about/help-for-families",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",
@@ -1177,8 +1182,8 @@
     "summary": "Usually a payment to the utility; also crisis help and, in some states, cooling and repairs."
    },
    "apply": {
-    "url": "https://acf.gov/ocs/programs/liheap",
-    "site": "LIHEAP (ACF)",
+    "url": "https://acf.gov/ocs/data/map/liheap-map-state-and-territory-contact-listing",
+    "site": "ACF: LIHEAP state and territory contacts",
     "notes": "Apply with your state or local LIHEAP office; the federal program page points to them.",
     "check": {
      "date": "2026-12-24",
@@ -1210,6 +1215,11 @@
      "url": "https://acf.gov/ocs/law-regulation/liheap-statute-and-regulations",
      "type": "regulation",
      "via": "policyengine"
+    },
+    {
+     "title": "ACF: LIHEAP state and territory contacts",
+     "url": "https://acf.gov/ocs/data/map/liheap-map-state-and-territory-contact-listing",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",

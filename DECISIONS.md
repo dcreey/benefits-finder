@@ -143,8 +143,16 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 - Medicare Savings Programs are listed with medicare.gov's page.
 
 **D29. Programs the calculator doesn't estimate link to an official page, never a guessed one.**
-- Where a state's own application page for TANF, LIHEAP, child care, school meals and so on hasn't been confirmed, the site links to the federal agency's page for finding the state's office. Examples: ACF's list of state TANF programs, ACF's LIHEAP page, USDA's school lunch page, HUD's housing agency contacts.
+- Where a state's own application page hasn't been confirmed, the site links to a federal page only if that page really lists each state's office or program. Those pages are:
+  - ACF's state and tribal TANF contacts
+  - ACF's LIHEAP state contacts
+  - childcare.gov
+  - the Head Start locator
+  - USDA's SNAP state directory and Summer EBT page
+  - HUD's voucher and housing agency pages
+  - the Labor Department's unemployment page
 - The page says plainly that it is a federal finder.
+- Other records with no confirmed page link only to their own program page, with "ask the agency". These include state tax credits, SSI state supplements and state school-meal programs.
 - The state record stays `unconfirmed`, and the finder link isn't written into it.
 
 **D30. WIC, school meals, Lifeline, TANF and LIHEAP stay "check with the agency" for now.**

@@ -462,6 +462,7 @@ function peRecords() {
       if (!m) { console.warn(`no category for ${e.policyengine_id}; skipped`); continue; }
       [, categories, plain, es] = m;
       who = m[4](e.locality ? `${e.locality}, ${name}` : name);
+      if (/_ui$/.test(e.policyengine_id) && !e.locality) federalProgram = "us-unemployment-insurance";
     }
     const id = `${st.toLowerCase()}-${slug(String(idPart).replace(new RegExp(`^${st.toLowerCase()}_`), ""))}`;
     out.push({

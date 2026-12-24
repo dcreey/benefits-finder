@@ -450,14 +450,20 @@
    ],
    "who": "People in Indiana who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:IN:in_eitc",
      "variable": "in_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Indiana Department of Revenue: filing a return",
+     "url": "https://www.in.gov/dor/i-am-a/individual/file-my-taxes/",
+     "type": "agency"
+    },
     {
      "title": "Indiana earned income tax credit",
      "url": "https://iga.in.gov/laws/2021/ic/titles/6#6-3.1-21",
@@ -495,9 +501,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.in.gov/dor/i-am-a/individual/file-my-taxes/",
+    "site": "Indiana Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "10% of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

@@ -115,5 +115,14 @@
   "aca.step.familyTierState": "Su estado fija los precios de otra manera; este sitio todavía no estima el crédito allí",
   "medicaid.step.seniorNotEstimated": "Las personas de 65 años o más podrían calificar por Medicaid para mayores o personas con discapacidad, que este sitio todavía no estima. Pregunte en el enlace de abajo.",
   "engine.web.name": "En su navegador (las reglas de PolicyEngine, traducidas a JavaScript)",
-  "program.snap.summary": "Dinero cada mes en una tarjeta para comprar comida. Muchos estados le dan su propio nombre."
+  "program.snap.summary": "Dinero cada mes en una tarjeta para comprar comida. Muchos estados le dan su propio nombre.",
+  "program.stateEitc.name": "Crédito Tributario por Ingreso del Trabajo de {state}",
+  "program.stateEitc.summary": "Su estado agrega una parte del EITC federal, que se paga al presentar su declaración estatal aunque no deba impuestos estatales.",
+  "stateEitc.step.federal": "Crédito Tributario por Ingreso del Trabajo federal",
+  "stateEitc.step.children": "Hijos que califican",
+  "stateEitc.step.rate": "Parte del crédito federal que paga el estado",
+  "stateEitc.step.result": "Crédito estatal estimado",
+  "stateEitc.step.ageExpansion": "Su estado también paga a trabajadores sin hijos fuera de las edades federales (25 a 64), con su propio cálculo que este sitio todavía no estima",
+  "note.stateEitc.assumptions": "Supone que vive todo el año en el estado y presenta una declaración estatal de impuestos. Lo recibe al presentar su declaración estatal; hay ayuda gratuita en los sitios VITA.",
+  "results.check.finder": "El enlace es la página federal para encontrar la oficina de su estado."
 }

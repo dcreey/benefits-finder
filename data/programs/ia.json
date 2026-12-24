@@ -475,14 +475,20 @@
    ],
    "who": "People in Iowa who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:IA:ia_eitc",
      "variable": "ia_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Iowa Department of Revenue: Iowa Earned Income Tax Credit (IA 1040 instructions)",
+     "url": "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/1040-expanded-instructions/iowa-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "Iowa earned income tax credit",
      "url": "https://revenue.iowa.gov/sites/default/files/2022-01/IA1040%2841-001%29.pdf#page=2",
@@ -520,9 +526,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/1040-expanded-instructions/iowa-earned-income-tax-credit",
+    "site": "Iowa Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "15% of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

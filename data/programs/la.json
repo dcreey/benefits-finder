@@ -503,14 +503,20 @@
    ],
    "who": "People in Louisiana who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:LA:la_eitc",
      "variable": "la_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Louisiana Department of Revenue",
+     "url": "https://revenue.louisiana.gov/",
+     "type": "agency"
+    },
     {
      "title": "Louisiana Earned Income Tax Credit",
      "url": "https://www.legis.la.gov/legis/Law.aspx?d=453085",
@@ -548,9 +554,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://revenue.louisiana.gov/",
+    "site": "Louisiana Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "5% of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

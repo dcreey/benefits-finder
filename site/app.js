@@ -211,16 +211,19 @@ function stepValue(v) {
 function programName(r, st) {
   const s = index.states[st] || {};
   if (r.program === "basicHealthProgram" && s.bhp) return s.bhp.name;
+  if (r.program === "stateEitc") return t("program.stateEitc.name", { state: index.stateNames[st] });
   const base = t(`program.${r.program}.name`);
   const aka = s[r.program]?.aka;
   return aka && !base.includes(aka) ? `${base} (${aka})` : base;
 }
+const APPLY_KEY = { snap: "snap", medicaid: "medicaid", chip: "chip", acaPTC: "marketplace", basicHealthProgram: "bhp", stateEitc: "stateEitc" };
 function applyLinks(r, st) {
   const s = index.states[st] || {};
-  const key = { snap: "snap", medicaid: "medicaid", chip: "chip", acaPTC: "marketplace", basicHealthProgram: "bhp" }[r.program];
+  const key = APPLY_KEY[r.program];
   const out = [];
   if (key && s[key]?.url) out.push({ ...s[key], label: t("detail.apply", { site: s[key].site }) });
   const fed = index.federal[r.program];
+  if (r.program === "stateEitc") out.push({ url: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", label: t("detail.vita") });
   if (["eitc", "ctc", "cdcc"].includes(r.program)) {
     out.push({ url: "https://www.irs.gov/e-file-do-your-taxes-for-free", label: t("detail.freeFile") });
     out.push({ url: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", label: t("detail.vita") });
@@ -253,7 +256,7 @@ function showResults(push) {
     const people = r.people?.length ? r.people.map((p) => PERSON(p, h)).join(", ") : null;
     const steps = el("ol", { class: "steps" }, ...r.steps.map((s) => el("li", {}, el("span", { text: (s.person ? `${PERSON(s.person, h)}: ` : "") + t(s.key) }), s.value ? el("strong", { text: stepValue(s.value) }) : null)));
     const links = applyLinks(r, st);
-    const stateRec = index.states[st]?.[{ snap: "snap", medicaid: "medicaid", chip: "chip", acaPTC: "marketplace", basicHealthProgram: "bhp" }[r.program]];
+    const stateRec = index.states[st]?.[APPLY_KEY[r.program]];
     list.append(el("li", { class: `result ${r.eligibility}` },
       el("div", { class: "result-head" }, el("h3", { text: programName(r, st) }), el("span", { class: `badge ${r.eligibility}`, text: t(`status.${r.eligibility}`) })),
       value ? el("p", { class: "value", text: value }) : null,
@@ -287,6 +290,7 @@ function otherPrograms(h) {
   for (const o of items) {
     const name = lang === "es" && o.es ? `${o.name} — ${o.es}` : `${o.name} — ${o.plain}`;
     ul.append(el("li", { class: o.confidence }, o.url ? el("a", { href: o.url, rel: "noopener", text: name }) : el("a", { href: `/programs/${o.id}/`, text: name }),
+      o.finder ? el("span", { class: "help", text: ` ${t("results.check.finder")}` }) : null,
       o.confidence === "unconfirmed" ? el("span", { class: "help", text: ` ${t("results.check.unconfirmed")}` }) : null));
   }
   wrap.append(ul, el("p", {}, el("a", { href: `/${h.state.toLowerCase()}/`, text: t("results.check.more", { state: index.stateNames[h.state] }) })));

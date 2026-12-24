@@ -107,7 +107,7 @@ Publishing (not done yet): `wrangler.jsonc` describes a Cloudflare Workers stati
 
 ```sh
 cd tools/policyengine-reference && uv sync
-uv run python make_golden.py --states 3 2027 > ../../test/fixtures/golden-states.json   # 3 random per state, seed 2027
+uv run python make_golden.py --states 3 2027   # writes test/fixtures/golden-states.json (3 random per state, seed 2027)
 ```
 
 Differences that are understood are listed, with reasons, in `test/golden-known.mjs`.

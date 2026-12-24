@@ -672,14 +672,20 @@
    ],
    "who": "People in New Jersey who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:NJ:nj_eitc",
      "variable": "nj_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "NJ Division of Taxation: NJEITC",
+     "url": "https://www.nj.gov/treasury/taxation/eitc/eitcinfo.shtml",
+     "type": "agency"
+    },
     {
      "title": "New Jersey EITC",
      "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/130_.HTM",
@@ -717,9 +723,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.nj.gov/treasury/taxation/eitc/eitcinfo.shtml",
+    "site": "NJ Division of Taxation",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "40% of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

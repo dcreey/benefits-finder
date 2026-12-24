@@ -115,5 +115,14 @@
   "aca.step.familyTierState": "Your state prices plans differently; this site doesn't estimate the credit there yet",
   "medicaid.step.seniorNotEstimated": "People 65 or older may qualify through senior or disability Medicaid, which this site doesn't estimate yet. Ask at the link below.",
   "engine.web.name": "In your browser (PolicyEngine's rules, ported to JavaScript)",
-  "program.snap.summary": "Money each month on a card for groceries. Many states give it their own name."
+  "program.snap.summary": "Money each month on a card for groceries. Many states give it their own name.",
+  "program.stateEitc.name": "{state} Earned Income Tax Credit",
+  "program.stateEitc.summary": "Your state adds a share of the federal EITC, paid when you file your state tax return even if you owe no state tax.",
+  "stateEitc.step.federal": "Federal Earned Income Tax Credit",
+  "stateEitc.step.children": "Qualifying children",
+  "stateEitc.step.rate": "State's share of the federal credit",
+  "stateEitc.step.result": "Estimated state credit",
+  "stateEitc.step.ageExpansion": "Your state also pays workers without children outside the federal age limits (25 to 64), with its own calculation this site doesn't estimate yet",
+  "note.stateEitc.assumptions": "Assumes a full-year resident who files a state income tax return. You get it by filing your state return; free help is at VITA sites.",
+  "results.check.finder": "The link is the federal page for finding your state's office."
 }

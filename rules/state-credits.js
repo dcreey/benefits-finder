@@ -1,0 +1,93 @@
+// State earned income tax credits that are a share of the federal EITC and paid in full even when no state tax is
+// owed (refundable). Ported from policyengine-us at commit 616b95b01cfa824509b70574f165a1e113f53b91:
+//   variables/gov/states/co/tax/income/credits/eitc/co_eitc.py          (match × federal EITC)
+//   variables/gov/states/hi/tax/income/credits/hi_eitc.py
+//   variables/gov/states/ia/tax/income/credits/earned_income/ia_eitc.py
+//   variables/gov/states/il/tax/income/credits/il_eitc.py
+//   variables/gov/states/in/tax/income/credits/in_eitc.py
+//   variables/gov/states/la/tax/income/credits/la_eitc.py
+//   variables/gov/states/ma/tax/income/credits/ma_eitc.py
+//   variables/gov/states/me/tax/income/credits/me_eitc.py               (rate with / without a qualifying child)
+//   variables/gov/states/mi/tax/income/credits/mi_eitc.py
+//   variables/gov/states/mt/tax/income/credits/mt_eitc.py
+//   variables/gov/states/ne/tax/income/credits/ne_eitc.py
+//   variables/gov/states/nj/tax/income/credits/eitc/nj_eitc.py
+//   variables/gov/states/nm/tax/income/credits/nm_eitc.py
+//   variables/gov/states/or/tax/income/credits/eitc/or_eitc.py          (higher match with a child under 3)
+//   variables/gov/states/pa/tax/income/credits/pa_eitc.py
+//   variables/gov/states/ri/tax/income/credits/ri_refundable_eitc.py
+//   variables/gov/states/va/tax/income/credits/va_refundable_eitc.py
+//   variables/gov/states/vt/tax/income/credits/vt_eitc.py               (enhanced structure: rate by number of children)
+//   variables/gov/states/wi/tax/income/credits/wi_earned_income_credit.py (fraction by number of children)
+// and their parameters under gov/states/<st>/tax/income/credits/. Values come from policyengine-parameters.json.
+//
+// Where a state also pays workers the federal credit leaves out (childless adults under 25, or over 64), this port
+// doesn't estimate it for them: the result is "check with the agency" (PolicyEngine computes a separate federal-style
+// credit for them, not ported). Indiana computes its credit under federal law as of a fixed date (decoupled); for the
+// households here that equals 10% of the current federal credit, which the golden tests check.
+//
+// Copyright (C) 2024 PolicyEngine. Licensed under the GNU Affero General Public License v3.0.
+// JavaScript port: Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0.
+import { step, money, percent, count } from "./common.js";
+
+const base = (st) => `gov.states.${st}.tax.income.credits`;
+
+/** Each state's share of the federal EITC for this household, from PolicyEngine's parameters. */
+const RATE = {
+  CO: (p) => p.number(`${base("co")}.eitc.match`),
+  HI: (p) => p.number(`${base("hi")}.eitc.match`),
+  IA: (p) => p.number(`${base("ia")}.earned_income.fraction`),
+  IL: (p) => p.number(`${base("il")}.eitc.match`),
+  IN: (p) => p.number(`${base("in")}.earned_income.match_rate`),
+  LA: (p) => p.number(`${base("la")}.eitc.match`),
+  MA: (p) => p.number(`${base("ma")}.eitc.match`),
+  ME: (p, k) => p.number(`${base("me")}.eitc.rate.${k.children > 0 ? "with_qualifying_child" : "no_qualifying_child"}`),
+  MI: (p) => p.number(`${base("mi")}.eitc.match`),
+  MT: (p) => p.number(`${base("mt")}.eitc.match`),
+  NE: (p) => p.number(`${base("ne")}.eitc.fraction`),
+  NJ: (p) => p.number(`${base("nj")}.eitc.match`),
+  NM: (p) => p.number(`${base("nm")}.eitc.match`),
+  OR: (p, k) => p.number(`${base("or")}.eitc.match.${k.youngestAge < p.number(`${base("or")}.eitc.old_child_age`) ? "has_young_child" : "no_young_child"}`),
+  PA: (p) => p.number(`${base("pa")}.eitc.match`),
+  RI: (p) => p.number(`${base("ri")}.eitc.match`) * p.number(`${base("ri")}.eitc.refundable_percent`),
+  VA: (p) => p.number(`${base("va")}.eitc.match.refundable`),
+  VT: (p, k) => (p.bool(`${base("vt")}.eitc.enhanced_structure.in_effect`) ? p.scale(`${base("vt")}.eitc.enhanced_structure.rate`).amount(k.children) : p.number(`${base("vt")}.eitc.match`)),
+  WI: (p, k) => p.scale(`${base("wi")}.earned_income.fraction`).amount(k.children),
+};
+
+/** The ages a state's own rules add for workers without a qualifying child, where PolicyEngine models them. */
+function ageExpansion(st, p) {
+  const b = base(st.toLowerCase());
+  switch (st) {
+    case "CO": return { min: p.number(`${b}.eitc.under_25_expansion.min_age`), max: p.number(`${b}.eitc.under_25_expansion.max_age`) };
+    case "IL": return p.bool(`${b}.eitc.expansion_in_effect`) ? { min: p.number(`${b}.eitc.childless_min_age`), max: Infinity } : null;
+    case "ME": return { min: p.number(`${b}.eitc.eligibility.age.min`), max: p.number(`${b}.eitc.eligibility.age.max`) };
+    case "NJ": return { min: p.number(`${b}.eitc.eligibility.age.min`), max: p.number(`${b}.eitc.eligibility.age.max`) };
+    case "NM": return { min: p.number(`${b}.eitc.eligibility.age.min`), max: Infinity };
+    default: return null;
+  }
+}
+
+export const STATE_EITC_STATES = Object.keys(RATE);
+
+/** The state EITC result, or null if the state's credit isn't one this port estimates. `tax` is computeTaxCredits'. */
+export function computeStateEITC(h, p, tax) {
+  const rate = RATE[h.state];
+  if (!rate) return null;
+  const k = { children: tax.eitcChildren, youngestAge: Math.min(...h.children.map((c) => c.age), Infinity) };
+  const steps = [step("stateEitc.step.federal", money(tax.eitc))];
+  const notes = ["note.stateEitc.assumptions"];
+  if (tax.eitc <= 0 && tax.eitcChildren === 0) {
+    // Federal EITC zero for a worker without children: a state that covers other ages may still pay.
+    const ex = ageExpansion(h.state, p);
+    const outsideFederalAges = h.adults.some((a) => a.age < 25 || a.age > 64);
+    if (ex && tax.earned > 0 && outsideFederalAges && h.adults.some((a) => a.age >= ex.min && a.age <= ex.max)) {
+      steps.push(step("stateEitc.step.ageExpansion"));
+      return { program: "stateEitc", eligibility: "notEstimated", annualValue: null, people: [], steps, notes };
+    }
+  }
+  const r = rate(p, k);
+  const credit = Math.max(0, tax.eitc * r);
+  steps.push(step("stateEitc.step.children", count(tax.eitcChildren)), step("stateEitc.step.rate", percent(r)), step("stateEitc.step.result", money(credit)));
+  return { program: "stateEitc", eligibility: credit > 0 ? "likely" : "unlikely", annualValue: credit, people: [], steps, notes };
+}

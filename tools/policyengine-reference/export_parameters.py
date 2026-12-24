@@ -38,6 +38,26 @@ PERIODS = {
 
 # Only the subtrees the Swift port reads.
 SUBTREES = [
+    # Phase 2: state EITCs that are a share of the federal EITC (rules/state-credits.js)
+    "gov.states.co.tax.income.credits.eitc",
+    "gov.states.hi.tax.income.credits.eitc",
+    "gov.states.ia.tax.income.credits.earned_income",
+    "gov.states.il.tax.income.credits.eitc",
+    "gov.states.in.tax.income.credits.earned_income",
+    "gov.states.la.tax.income.credits.eitc",
+    "gov.states.ma.tax.income.credits.eitc",
+    "gov.states.me.tax.income.credits.eitc",
+    "gov.states.mi.tax.income.credits.eitc",
+    "gov.states.mt.tax.income.credits.eitc",
+    "gov.states.ne.tax.income.credits.eitc",
+    "gov.states.nj.tax.income.credits.eitc",
+    "gov.states.nm.tax.income.credits.eitc",
+    "gov.states.or.tax.income.credits.eitc",
+    "gov.states.pa.tax.income.credits.eitc",
+    "gov.states.ri.tax.income.credits.eitc",
+    "gov.states.va.tax.income.credits.eitc.match",
+    "gov.states.vt.tax.income.credits.eitc",
+    "gov.states.wi.tax.income.credits.earned_income",
     "gov.hhs.fpg",
     "gov.usda.elderly_age_threshold",
     "gov.usda.snap.max_allotment",

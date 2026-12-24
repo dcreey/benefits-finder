@@ -12,6 +12,7 @@ import { computeSNAP, subjectToWorkRules } from "./snap.js";
 import { computeMedicaid } from "./medicaid.js";
 import { computeACA } from "./aca.js";
 import { computeTaxCredits } from "./tax-credits.js";
+import { computeStateEITC } from "./state-credits.js";
 
 export class Engine {
   /** @param parameters parsed policyengine-parameters.json; @param geography parsed aca-geography.json */
@@ -99,6 +100,8 @@ export class Engine {
     if (h.monthlyChildCare > 0 && h.children.length) {
       results.push({ program: "cdcc", eligibility: tax.cdcc > 0 ? "likely" : "unlikely", annualValue: tax.cdcc, people: [], steps: tax.cdccSteps, notes: ["note.tax.assumptions"] });
     }
+    const stateEitc = computeStateEITC(h, d.p.tax, tax);
+    if (stateEitc) results.push(stateEitc);
     for (const ext of this.extensions) results.push(...ext(d, results));
     const total = results.filter((r) => r.eligibility === "likely" && typeof r.annualValue === "number").reduce((a, r) => a + r.annualValue, 0);
     return { rulesVersion: this.rulesVersion, periods: d.periods, results, totalAnnualValue: total };

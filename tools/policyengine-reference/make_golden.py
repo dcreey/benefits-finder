@@ -292,7 +292,11 @@ def run(h, state_credits=False):
         "cdcc": calc("capped_cdcc", tax_year)[0],
     }
     if state_credits:
-        out["stateCredits"] = {v: calc(v, tax_year)[0] for v in state_credit_variables(sim.tax_benefit_system, h["state"])}
+        # Tax-unit credits have one value (the household is one tax unit); a person-level credit (Montana's EITC,
+        # given to the head) is added up over the people.
+        system = sim.tax_benefit_system
+        out["stateCredits"] = {v: (float(sum(calc(v, tax_year))) if system.variables[v].entity.key == "person" else calc(v, tax_year)[0])
+                               for v in state_credit_variables(system, h["state"])}
     return out
 
 

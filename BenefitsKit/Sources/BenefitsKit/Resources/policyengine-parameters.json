@@ -7359,6 +7359,23 @@
        "permanent_fund_dividend": 1000
       }
      },
+     "co": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.25,
+          "under_25_expansion": {
+           "eligible_at_max_age": true,
+           "homeless_or_foster_min_age": 18,
+           "max_age": 24,
+           "min_age": 19
+          }
+         }
+        }
+       }
+      }
+     },
      "dc": {
       "dhs": {
        "snap": {
@@ -7378,6 +7395,87 @@
        }
       }
      },
+     "hi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "ia": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "fraction": 0.15
+         }
+        }
+       }
+      }
+     },
+     "il": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "childless_min_age": 18,
+          "expansion_in_effect": true,
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "in": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "childless": {
+           "in_effect": false,
+           "max_age": 64,
+           "maximum": 0,
+           "min_age": 25,
+           "phase_in_rate": 0,
+           "phase_out_rate": 0,
+           "phase_out_start": 0
+          },
+          "decoupled": true,
+          "investment_income_limit": 3800,
+          "match_rate": 0.1,
+          "max_children": 3,
+          "static_conformity_in_effect": true
+         }
+        }
+       }
+      }
+     },
+     "la": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.05
+         }
+        }
+       }
+      }
+     },
+     "ma": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
      "md": {
       "usda": {
        "snap": {
@@ -7390,10 +7488,105 @@
        }
       }
      },
+     "me": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": 24,
+            "min": 18
+           }
+          },
+          "rate": {
+           "no_qualifying_child": 0.5,
+           "with_qualifying_child": 0.25
+          }
+         }
+        }
+       }
+      }
+     },
+     "mi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.3
+         }
+        }
+       }
+      }
+     },
+     "mt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "ne": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "fraction": 0.1
+         }
+        }
+       }
+      }
+     },
      "nj": {
       "snap": {
        "amount": 95,
        "in_effect": true
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": "inf",
+            "min": 18
+           },
+           "table_phaseout_end": {
+            "_scale": true,
+            "amounts": [
+             19540,
+             26820
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "nm": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "min": 18
+           }
+          },
+          "match": 0.25
+         }
+        }
+       }
       }
      },
      "or": {
@@ -7414,6 +7607,108 @@
          "income_limit": 3.05,
          "max_age": 19,
          "max_household_size": 20
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "has_young_child": 0.17,
+           "no_young_child": 0.14
+          },
+          "old_child_age": 3
+         }
+        }
+       }
+      }
+     },
+     "pa": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.1
+         }
+        }
+       }
+      }
+     },
+     "ri": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.16,
+          "refundable_percent": 1
+         }
+        }
+       }
+      }
+     },
+     "va": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "non_refundable": 0.2,
+           "refundable": 0.2
+          }
+         }
+        }
+       }
+      }
+     },
+     "vt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "enhanced_structure": {
+           "in_effect": true,
+           "rate": {
+            "_scale": true,
+            "amounts": [
+             1.0,
+             0.38
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.38
+         }
+        }
+       }
+      }
+     },
+     "wi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "apply_federal_investment_income_limit": true,
+          "fraction": {
+           "_scale": true,
+           "amounts": [
+            0,
+            0.04,
+            0.11,
+            0.34
+           ],
+           "thresholds": [
+            0,
+            1,
+            2,
+            3
+           ]
+          },
+          "investment_income_limit": 3800
+         }
         }
        }
       }
@@ -15710,6 +16005,23 @@
        "permanent_fund_dividend": 1000
       }
      },
+     "co": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.25,
+          "under_25_expansion": {
+           "eligible_at_max_age": true,
+           "homeless_or_foster_min_age": 18,
+           "max_age": 24,
+           "min_age": 19
+          }
+         }
+        }
+       }
+      }
+     },
      "dc": {
       "dhs": {
        "snap": {
@@ -15729,6 +16041,87 @@
        }
       }
      },
+     "hi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "ia": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "fraction": 0.15
+         }
+        }
+       }
+      }
+     },
+     "il": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "childless_min_age": 18,
+          "expansion_in_effect": true,
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "in": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "childless": {
+           "in_effect": false,
+           "max_age": 64,
+           "maximum": 0,
+           "min_age": 25,
+           "phase_in_rate": 0,
+           "phase_out_rate": 0,
+           "phase_out_start": 0
+          },
+          "decoupled": true,
+          "investment_income_limit": 3800,
+          "match_rate": 0.1,
+          "max_children": 3,
+          "static_conformity_in_effect": true
+         }
+        }
+       }
+      }
+     },
+     "la": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.05
+         }
+        }
+       }
+      }
+     },
+     "ma": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
      "md": {
       "usda": {
        "snap": {
@@ -15741,10 +16134,105 @@
        }
       }
      },
+     "me": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": 24,
+            "min": 18
+           }
+          },
+          "rate": {
+           "no_qualifying_child": 0.5,
+           "with_qualifying_child": 0.25
+          }
+         }
+        }
+       }
+      }
+     },
+     "mi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.3
+         }
+        }
+       }
+      }
+     },
+     "mt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "ne": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "fraction": 0.1
+         }
+        }
+       }
+      }
+     },
      "nj": {
       "snap": {
        "amount": 95,
        "in_effect": true
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": "inf",
+            "min": 18
+           },
+           "table_phaseout_end": {
+            "_scale": true,
+            "amounts": [
+             19540,
+             26820
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "nm": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "min": 18
+           }
+          },
+          "match": 0.25
+         }
+        }
+       }
       }
      },
      "or": {
@@ -15765,6 +16253,108 @@
          "income_limit": 3.05,
          "max_age": 19,
          "max_household_size": 20
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "has_young_child": 0.17,
+           "no_young_child": 0.14
+          },
+          "old_child_age": 3
+         }
+        }
+       }
+      }
+     },
+     "pa": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.1
+         }
+        }
+       }
+      }
+     },
+     "ri": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.16,
+          "refundable_percent": 1
+         }
+        }
+       }
+      }
+     },
+     "va": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "non_refundable": 0.2,
+           "refundable": 0.2
+          }
+         }
+        }
+       }
+      }
+     },
+     "vt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "enhanced_structure": {
+           "in_effect": true,
+           "rate": {
+            "_scale": true,
+            "amounts": [
+             1.0,
+             0.38
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.38
+         }
+        }
+       }
+      }
+     },
+     "wi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "apply_federal_investment_income_limit": true,
+          "fraction": {
+           "_scale": true,
+           "amounts": [
+            0,
+            0.04,
+            0.11,
+            0.34
+           ],
+           "thresholds": [
+            0,
+            1,
+            2,
+            3
+           ]
+          },
+          "investment_income_limit": 3800
+         }
         }
        }
       }
@@ -23858,6 +24448,23 @@
        "permanent_fund_dividend": 1000
       }
      },
+     "co": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.25,
+          "under_25_expansion": {
+           "eligible_at_max_age": true,
+           "homeless_or_foster_min_age": 18,
+           "max_age": 24,
+           "min_age": 19
+          }
+         }
+        }
+       }
+      }
+     },
      "dc": {
       "dhs": {
        "snap": {
@@ -23877,6 +24484,87 @@
        }
       }
      },
+     "hi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "ia": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "fraction": 0.15
+         }
+        }
+       }
+      }
+     },
+     "il": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "childless_min_age": 18,
+          "expansion_in_effect": true,
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "in": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "childless": {
+           "in_effect": false,
+           "max_age": 64,
+           "maximum": 0,
+           "min_age": 25,
+           "phase_in_rate": 0,
+           "phase_out_rate": 0,
+           "phase_out_start": 0
+          },
+          "decoupled": true,
+          "investment_income_limit": 3800,
+          "match_rate": 0.1,
+          "max_children": 3,
+          "static_conformity_in_effect": true
+         }
+        }
+       }
+      }
+     },
+     "la": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.05
+         }
+        }
+       }
+      }
+     },
+     "ma": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
      "md": {
       "usda": {
        "snap": {
@@ -23889,10 +24577,105 @@
        }
       }
      },
+     "me": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": 24,
+            "min": 18
+           }
+          },
+          "rate": {
+           "no_qualifying_child": 0.5,
+           "with_qualifying_child": 0.25
+          }
+         }
+        }
+       }
+      }
+     },
+     "mi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.3
+         }
+        }
+       }
+      }
+     },
+     "mt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "ne": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "fraction": 0.1
+         }
+        }
+       }
+      }
+     },
      "nj": {
       "snap": {
        "amount": 95,
        "in_effect": true
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": "inf",
+            "min": 18
+           },
+           "table_phaseout_end": {
+            "_scale": true,
+            "amounts": [
+             19540,
+             26820
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "nm": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "min": 18
+           }
+          },
+          "match": 0.25
+         }
+        }
+       }
       }
      },
      "or": {
@@ -23913,6 +24696,108 @@
          "income_limit": 3.05,
          "max_age": 19,
          "max_household_size": 20
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "has_young_child": 0.17,
+           "no_young_child": 0.14
+          },
+          "old_child_age": 3
+         }
+        }
+       }
+      }
+     },
+     "pa": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.1
+         }
+        }
+       }
+      }
+     },
+     "ri": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.16,
+          "refundable_percent": 1
+         }
+        }
+       }
+      }
+     },
+     "va": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "non_refundable": 0.2,
+           "refundable": 0.2
+          }
+         }
+        }
+       }
+      }
+     },
+     "vt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "enhanced_structure": {
+           "in_effect": true,
+           "rate": {
+            "_scale": true,
+            "amounts": [
+             1.0,
+             0.38
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.38
+         }
+        }
+       }
+      }
+     },
+     "wi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "apply_federal_investment_income_limit": true,
+          "fraction": {
+           "_scale": true,
+           "amounts": [
+            0,
+            0.04,
+            0.11,
+            0.34
+           ],
+           "thresholds": [
+            0,
+            1,
+            2,
+            3
+           ]
+          },
+          "investment_income_limit": 3800
+         }
         }
        }
       }
@@ -31988,6 +32873,23 @@
        "permanent_fund_dividend": 1000
       }
      },
+     "co": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.25,
+          "under_25_expansion": {
+           "eligible_at_max_age": true,
+           "homeless_or_foster_min_age": 18,
+           "max_age": 24,
+           "min_age": 19
+          }
+         }
+        }
+       }
+      }
+     },
      "dc": {
       "dhs": {
        "snap": {
@@ -32007,6 +32909,87 @@
        }
       }
      },
+     "hi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "ia": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "fraction": 0.15
+         }
+        }
+       }
+      }
+     },
+     "il": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "childless_min_age": 18,
+          "expansion_in_effect": true,
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "in": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "childless": {
+           "in_effect": false,
+           "max_age": 64,
+           "maximum": 0,
+           "min_age": 25,
+           "phase_in_rate": 0,
+           "phase_out_rate": 0,
+           "phase_out_start": 0
+          },
+          "decoupled": true,
+          "investment_income_limit": 3800,
+          "match_rate": 0.1,
+          "max_children": 3,
+          "static_conformity_in_effect": true
+         }
+        }
+       }
+      }
+     },
+     "la": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.05
+         }
+        }
+       }
+      }
+     },
+     "ma": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
      "md": {
       "usda": {
        "snap": {
@@ -32019,10 +33002,105 @@
        }
       }
      },
+     "me": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": 24,
+            "min": 18
+           }
+          },
+          "rate": {
+           "no_qualifying_child": 0.5,
+           "with_qualifying_child": 0.25
+          }
+         }
+        }
+       }
+      }
+     },
+     "mi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.3
+         }
+        }
+       }
+      }
+     },
+     "mt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.2
+         }
+        }
+       }
+      }
+     },
+     "ne": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "fraction": 0.1
+         }
+        }
+       }
+      }
+     },
      "nj": {
       "snap": {
        "amount": 95,
        "in_effect": true
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "max": "inf",
+            "min": 18
+           },
+           "table_phaseout_end": {
+            "_scale": true,
+            "amounts": [
+             20164,
+             27684
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.4
+         }
+        }
+       }
+      }
+     },
+     "nm": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "eligibility": {
+           "age": {
+            "min": 18
+           }
+          },
+          "match": 0.25
+         }
+        }
+       }
       }
      },
      "or": {
@@ -32043,6 +33121,108 @@
          "income_limit": 3.05,
          "max_age": 19,
          "max_household_size": 20
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "has_young_child": 0.17,
+           "no_young_child": 0.14
+          },
+          "old_child_age": 3
+         }
+        }
+       }
+      }
+     },
+     "pa": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.1
+         }
+        }
+       }
+      }
+     },
+     "ri": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.16,
+          "refundable_percent": 1
+         }
+        }
+       }
+      }
+     },
+     "va": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": {
+           "non_refundable": 0.2,
+           "refundable": 0.2
+          }
+         }
+        }
+       }
+      }
+     },
+     "vt": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "enhanced_structure": {
+           "in_effect": true,
+           "rate": {
+            "_scale": true,
+            "amounts": [
+             1.0,
+             0.38
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "match": 0.38
+         }
+        }
+       }
+      }
+     },
+     "wi": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "apply_federal_investment_income_limit": true,
+          "fraction": {
+           "_scale": true,
+           "amounts": [
+            0,
+            0.04,
+            0.11,
+            0.34
+           ],
+           "thresholds": [
+            0,
+            1,
+            2,
+            3
+           ]
+          },
+          "investment_income_limit": 3800
+         }
         }
        }
       }

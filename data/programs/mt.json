@@ -493,14 +493,20 @@
    ],
    "who": "People in Montana who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:MT:mt_eitc",
      "variable": "mt_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Montana Department of Revenue",
+     "url": "https://revenue.mt.gov/",
+     "type": "agency"
+    },
     {
      "title": "Montana EITC",
      "url": "https://leg.mt.gov/bills/mca/title_0150/chapter_0300/part_0230/section_0180/0150-0300-0230-0180.html",
@@ -538,9 +544,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://revenue.mt.gov/",
+    "site": "Montana Department of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "20% of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

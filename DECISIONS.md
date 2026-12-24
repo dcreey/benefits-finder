@@ -122,3 +122,36 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 **D26. The website is English and Spanish; the database pages are English.**
 - The calculator, its results and the privacy text are in both languages (`?lang=es` and a switch).
 - State, directory and program pages are generated in English, with Spanish program names where the record has them. Translating 700 generated pages is left for later.
+
+## State credits and other programs (phases 2 and 3)
+
+**D27. State EITCs: only those that are a share of the federal credit, and refundable.**
+- The calculator estimates 19 state EITCs: CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VA, VT and WI. Each is a rate times the federal EITC. The rate comes from PolicyEngine's parameters; it varies by number of children in ME, VT and WI, and is higher with a child under 3 in OR.
+- All are paid even when no state tax is owed, so the result doesn't depend on state income tax, which the site doesn't model.
+- Each is checked against PolicyEngine's variable in every golden household of its state.
+- A worker without children outside the federal ages (under 25, or over 64), in a state that covers more ages (CO, IL, ME, NJ, NM), gets "check with the agency". PolicyEngine computes a separate credit for them that isn't ported.
+- Left as "check with the agency", listed per state with their PolicyEngine citations:
+  - credits with their own schedules: CA CalEITC and Young Child Tax Credit, MN Child and Working Families Credits, WA Working Families Tax Credit, DC
+  - credits limited by state tax or with a non-refundable part: CT, DE, KS, MD, NY, OK, SC, OH, UT, VA's non-refundable option
+  - every state child tax credit
+- Porting them needs state income tax for each state. That is a large job, and errors there would be costly, so it was stopped and documented.
+
+**D28. Senior and disability Medicaid not ported.**
+- It needs answers the questionnaire doesn't ask: disability, assets beyond savings, Medicare, and SSI receipt.
+- Each state also has its own income and asset rules. PolicyEngine models them (`is_optional_senior_or_disabled_for_medicaid` and related variables).
+- The documented golden differences remain, and those people still get "check with the agency".
+- Medicare Savings Programs are listed with medicare.gov's page.
+
+**D29. Programs the calculator doesn't estimate link to an official page, never a guessed one.**
+- Where a state's own application page for TANF, LIHEAP, child care, school meals and so on hasn't been confirmed, the site links to the federal agency's page for finding the state's office. Examples: ACF's list of state TANF programs, ACF's LIHEAP page, USDA's school lunch page, HUD's housing agency contacts.
+- The page says plainly that it is a federal finder.
+- The state record stays `unconfirmed`, and the finder link isn't written into it.
+
+**D30. WIC, school meals, Lifeline, TANF and LIHEAP stay "check with the agency" for now.**
+- PolicyEngine models all five, but they rest on inputs that it imputes or that this questionnaire lacks:
+  - WIC: nutritional risk and breastfeeding
+  - school meals: school enrollment, and the state's own reimbursement tiers
+  - Lifeline: participation in other programs and the household's phone service
+  - TANF: 51 separate state programs, each with its own code
+  - LIHEAP: state benefit tables
+- Each is listed in the results ("Other programs to check in <state>") when the household's answers make it relevant, with an official link.

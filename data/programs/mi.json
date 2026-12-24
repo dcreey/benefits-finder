@@ -480,14 +480,20 @@
    ],
    "who": "People in Michigan who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:MI:mi_eitc",
      "variable": "mi_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Michigan Treasury: EITC for Working Families",
+     "url": "https://www.michigan.gov/treasury/news/2025/01/31/michigan-earned-income-tax-credit-for-working-families-lowers-tax-bill-or-provides-refund",
+     "type": "agency"
+    },
     {
      "title": "INCOME TAX ACT OF 1967 - Section 206.272, (1)",
      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-206-272",
@@ -519,9 +525,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page was found through a web search of the agency site but refuses automated checks, so open it by hand; the rate is PolicyEngine’s, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.michigan.gov/treasury/news/2025/01/31/michigan-earned-income-tax-credit-for-working-families-lowers-tax-bill-or-provides-refund",
+    "site": "Michigan Treasury",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "benefit": {
+    "summary": "30% of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

@@ -468,14 +468,20 @@
    ],
    "who": "People in Maine who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:ME:me_eitc",
      "variable": "me_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Maine Revenue Services: 1040ME",
+     "url": "https://www.maine.gov/revenue/taxes/income-estate-tax/individual-income-tax-1040me",
+     "type": "agency"
+    },
     {
      "title": "36 M.R.S. § 5219-S(6) - \"eligible individual\" also includes an individual without a qualifying child who is at least 18 and has not attained 25 years of age",
      "url": "https://legislature.maine.gov/statutes/36/title36sec5219-S.html",
@@ -507,9 +513,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.maine.gov/revenue/taxes/income-estate-tax/individual-income-tax-1040me",
+    "site": "Maine Revenue Services",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "25% (50% without a qualifying child) of your federal Earned Income Tax Credit, paid even if you owe no state income tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

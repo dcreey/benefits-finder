@@ -23,7 +23,7 @@ export const STATE_EITC_VARIABLE = {
   MT: "mt_eitc", NE: "ne_eitc", NJ: "nj_eitc", NM: "nm_eitc", OR: "or_eitc", PA: "pa_eitc", RI: "ri_eitc", VA: "va_eitc",
   VT: "vt_eitc", WI: "wi_earned_income_credit",
   CA: "ca_eitc", CT: "ct_eitc", DC: "dc_eitc", KS: "ks_total_eitc", MN: "mn_child_and_working_families_credits", OK: "ok_eitc",
-  WA: "wa_working_families_tax_credit", OH: "oh_eitc", UT: "ut_eitc", SC: "sc_eitc", MO: "mo_wftc",
+  WA: "wa_working_families_tax_credit", OH: "oh_eitc", UT: "ut_eitc", SC: "sc_eitc", MO: "mo_wftc", NY: "ny_eitc",
 };
 export const STATE_CTC_VARIABLE = { CA: "ca_yctc" };
 extraChecks.push((c, report, d, { check }) => {

@@ -93,4 +93,17 @@ export const STATE_TAX = {
     }
     return { tax: due, steps: [step("stateTax.step.deductions", money(deductions)), step("stateTax.step.taxable", money(unitTaxable)), step("stateTax.step.tax", money(due))] };
   },
+
+  // New York: variables/gov/states/ny/tax/income/ (ny_agi.py, taxable_income/ny_taxable_income.py,
+  // ny_standard_deduction.py, ny_exemptions.py, ny_main_income_tax.py). The supplemental tax on incomes over
+  // $107,650 isn't ported: New York's EITC only needs this figure where the household credit is paid, far below that.
+  NY(h, p, tax) {
+    const b = income("ny");
+    const fs = tax.filingStatus;
+    const deductions = p.number(`${b}.deductions.standard.amount.${fs}`) + h.children.length * p.number(`${b}.exemptions.dependent`);
+    const taxable = Math.max(0, tax.agi - deductions);
+    const schedule = { SINGLE: "single", JOINT: "joint", HEAD_OF_HOUSEHOLD: "head_of_household" }[fs];
+    const due = p.scale(`${b}.main.${schedule}`).marginal(taxable);
+    return { tax: due, steps: [step("stateTax.step.deductions", money(deductions)), step("stateTax.step.taxable", money(taxable)), step("stateTax.step.tax", money(due))] };
+  },
 };

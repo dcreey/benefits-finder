@@ -159,5 +159,6 @@
   "stateTax.step.taxable": "State taxable income",
   "stateTax.step.tax": "State income tax before credits",
   "stateTax.step.belowFilingThreshold": "Income is below the level where the state charges income tax",
-  "stateTax.step.taxpayerCredit": "State taxpayer credit"
+  "stateTax.step.taxpayerCredit": "State taxpayer credit",
+  "stateEitc.step.nyHouseholdCredit": "New York household credit used first"
 }

@@ -9,6 +9,7 @@
 //   MN  variables/gov/states/mn/tax/income/credits/ (mn_child_and_working_families_credits.py, mn_cwfc_*.py,
 //       mn_wfc_eligible.py)
 //   OK  variables/gov/states/ok/tax/income/credits/eitc/ok_eitc.py and federal_credit/ (federal EITC frozen at 2020)
+//   NY  variables/gov/states/ny/tax/income/credits/ (ny_eitc.py, ny_household_credit.py, ny_household_credit_potential.py)
 //   WA  variables/gov/states/wa/tax/income/credits/wa_working_families_tax_credit*.py
 //   policyengine_us/tools/state_eitc_helpers.py (calculate_eitc_max_agi_limit, demographic eligibility)
 // and their parameters under gov/states/<st>/tax/income/credits/. Values come from policyengine-parameters.json.
@@ -19,6 +20,7 @@
 // Copyright (C) 2024 PolicyEngine. Licensed under the GNU Affero General Public License v3.0.
 // JavaScript port: Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0.
 import { step, money, percent, count } from "./common.js";
+import { STATE_TAX } from "./state-income-tax.js";
 
 const credits = (st) => `gov.states.${st}.tax.income.credits`;
 const adultsAged = (h, min, max) => h.adults.some((a) => a.age >= min && Math.floor(a.age) <= max);
@@ -125,6 +127,19 @@ export const OWN_FORMULA = {
     const reduction = Math.max(0, Math.max(tax.earned, tax.agi) - threshold) * rate;
     return { credit: Math.max(0, wfc + ctc - reduction), steps: [step("stateEitc.step.mnWorking", money(wfc)), step("stateEitc.step.mnChild", money(ctc)),
       step("stateEitc.step.phaseOutStart", money(threshold)), step("stateEitc.step.reduction", money(reduction))] };
+  },
+
+  NY(h, p, tax) {
+    // 30% of the federal credit, less the household credit the filer can use (it can't exceed New York tax).
+    const b = credits("ny");
+    const match = p.number(`${b}.eitc.match`);
+    const hc = `${b}.household_credit`;
+    const people = h.adults.length + h.children.length;
+    const household = tax.filingStatus === "SINGLE" ? p.scale(`${hc}.single`).amount(tax.agi, true)
+      : Math.max(0, p.scale(`${hc}.non_single.base`).amount(tax.agi, true) + p.scale(`${hc}.non_single.additional`).amount(tax.agi, true) * (people - 1));
+    const st = STATE_TAX.NY(h, p, tax);
+    const used = Math.min(st.tax, household);
+    return { credit: Math.max(0, tax.eitc * match - used), steps: [step("stateEitc.step.rate", percent(match)), ...st.steps, step("stateEitc.step.nyHouseholdCredit", money(used))] };
   },
 
   WA(h, p, tax, P) {

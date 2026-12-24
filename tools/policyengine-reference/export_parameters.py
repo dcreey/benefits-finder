@@ -152,6 +152,11 @@ TAX_SUBTREES = [
     "gov.states.mo.tax.income.deductions.federal_income_tax",
     "gov.states.mo.tax.income.exemptions",
     "gov.states.mo.tax.income.credits.wftc",
+    "gov.states.ny.tax.income.main",
+    "gov.states.ny.tax.income.deductions.standard",
+    "gov.states.ny.tax.income.exemptions",
+    "gov.states.ny.tax.income.credits.eitc",
+    "gov.states.ny.tax.income.credits.household_credit",
 ]
 
 # Federal rules some states freeze at a past date: Oklahoma's EITC uses 2020 law, Washington's age test the law of

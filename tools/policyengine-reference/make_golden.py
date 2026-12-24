@@ -7,6 +7,7 @@
 # tests run the on-device port on the same households and compare.
 # Every household here is invented. Usage: uv run python make_golden.py
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -196,6 +197,28 @@ def all_state_random_cases(per_state, seed):
     return out
 
 
+EITC_SWEEP_STATES = ["CA", "CT", "DC", "DE", "KS", "MD", "MN", "MO", "NY", "OH", "OK", "RI", "SC", "UT", "VA", "WA"]
+EITC_SWEEP_OUT = HERE.parent.parent / "test" / "fixtures" / "golden-state-eitc.json"
+
+
+def eitc_sweep_cases():
+    """An earnings grid in the states whose EITC has its own schedule or is limited by state tax: phase-ins,
+    plateaus and phase-outs, for five family shapes."""
+    out = []
+    for state in EITC_SWEEP_STATES:
+        c1, c2 = state_counties(state)
+        for e in range(2000, 70001, 5000):
+            out.append((f"{state} sweep single 30 earning {e}", household(state, c1, [(30, e)], rent=900)))
+            out.append((f"{state} sweep single 22 earning {e}", household(state, c2, [(22, e)], rent=700)))
+            out.append((f"{state} sweep parent, kid 2, earning {e}",
+                        household(state, c2, [(27, e)], [2], rent=1000, childcare=400)))
+            out.append((f"{state} sweep parent, kids 5 and 10, earning {e}",
+                        household(state, c1, [(33, e)], [5, 10], rent=1200, heating=True)))
+            out.append((f"{state} sweep couple, kids 1, 6 and 12, earning {e}",
+                        household(state, c1, [(38, e * 0.7), (36, e * 0.3)], [1, 6, 12], rent=1500, heating=True)))
+    return out
+
+
 def state_credit_variables(system, state):
     """The state's EITC and child tax credit variables in PolicyEngine (from the state's refundable and
     non-refundable credit lists), for phase 2's golden checks."""
@@ -208,12 +231,32 @@ def state_credit_variables(system, state):
         param = getattr(credits, kind, None) if credits is not None else None
         if param is not None:
             for name in param(f"{PERIODS['tax_year']}-01-01"):
-                if re.search(r"eitc|ctc|earned_income|working_famil|child_and_family", name):
+                if re.search(r"eitc|ctc|earned_income|working_famil|child_and_family|wftc", name):
                     names.add(name)
-    for name in (f"{st}_eitc", f"{st}_ctc", f"{st}_refundable_eitc", f"{st}_non_refundable_eitc"):
+    for name in (f"{st}_eitc", f"{st}_ctc", f"{st}_refundable_eitc", f"{st}_non_refundable_eitc") + STATE_CREDIT_EXTRA.get(st, ()):
         if name in system.variables:
             names.add(name)
     return sorted(names)
+
+
+# Totals and parts the website's port is checked against, beyond the state's credit lists.
+STATE_CREDIT_EXTRA = {
+    "ks": ("ks_total_eitc", "ks_nonrefundable_eitc"),
+    "oh": ("oh_eitc_potential",), "sc": ("sc_eitc_potential", "sc_cdcc"), "ut": ("ut_eitc_potential",),
+    "mo": ("mo_wftc", "mo_wftc_potential", "mo_wftc_liability_cap", "mo_property_tax_credit"),
+    "de": ("de_personal_credit", "de_aged_personal_credit", "de_cdcc", "de_non_refundable_eitc_potential"),
+    "md": ("md_non_refundable_eitc_potential", "md_cdcc", "md_poverty_line_credit"),
+    "ny": ("ny_household_credit",), "va": ("va_non_refundable_eitc_potential",), "ok": ("ok_federal_eitc",),
+}
+
+
+def state_tax_variables(system, state):
+    """The state's tax figures that its non-refundable credits are limited by, and the steps to them."""
+    st = state.lower()
+    names = [f"{st}_agi", f"{st}_taxable_income", f"{st}_income_tax_before_credits",
+             f"{st}_income_tax_before_non_refundable_credits", f"{st}_income_tax_before_non_refundable_credits_unit",
+             f"{st}_income_tax_before_refundable_credits", f"{st}_income_tax"]
+    return ["adjusted_gross_income"] + [n for n in names if n in system.variables]
 
 
 def situation(h, years):
@@ -295,8 +338,10 @@ def run(h, state_credits=False):
         # Tax-unit credits have one value (the household is one tax unit); a person-level credit (Montana's EITC,
         # given to the head) is added up over the people.
         system = sim.tax_benefit_system
-        out["stateCredits"] = {v: (float(sum(calc(v, tax_year))) if system.variables[v].entity.key == "person" else calc(v, tax_year)[0])
-                               for v in state_credit_variables(system, h["state"])}
+        def total(v):
+            return float(sum(calc(v, tax_year))) if system.variables[v].entity.key == "person" else calc(v, tax_year)[0]
+        out["stateCredits"] = {v: total(v) for v in state_credit_variables(system, h["state"])}
+        out["stateTax"] = {v: total(v) for v in state_tax_variables(system, h["state"])}
     return out
 
 
@@ -304,7 +349,10 @@ def main():
     args = sys.argv[1:]
     out = OUT
     extended = False
-    if args and args[0] == "--states":
+    if args and args[0] == "--state-eitc":
+        selected, only, extended = eitc_sweep_cases(), None, True
+        out = EITC_SWEEP_OUT
+    elif args and args[0] == "--states":
         # Every state and DC: python make_golden.py --states [per-state random count] [seed]
         per_state = int(args[1]) if len(args) > 1 else 3
         seed = int(args[2]) if len(args) > 2 else 2027
@@ -317,11 +365,12 @@ def main():
     else:
         only = args[0] if args else None
         selected = cases()
+    selected = [(name, h) for name, h in selected if not only or only in name]
+    from multiprocessing import Pool
+    with Pool(int(os.environ.get("GOLDEN_JOBS", "6"))) as pool:
+        expected_all = pool.starmap(run, [(h, extended) for _, h in selected], chunksize=4)
     results = []
-    for name, h in selected:
-        if only and only not in name:
-            continue
-        expected = run(h, state_credits=extended)
+    for (name, h), expected in zip(selected, expected_all):
         results.append({"name": name, "household": h, "expected": expected})
         print(name, json.dumps({k: v for k, v in expected.items() if k != "medicaidCategory"}), flush=True)
     if only:

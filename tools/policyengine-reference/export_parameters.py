@@ -121,6 +121,25 @@ SUBTREES = [
     "gov.aca.family_tier_dependent_child_age_threshold",
 ]
 
+# Read only on the tax-year date (state credits; rules/state-credits.js, state-eitc-formulas.js, state-income-tax.js).
+TAX_SUBTREES = [
+    "gov.states.ca.tax.income.credits.earned_income",
+    "gov.states.ca.tax.income.credits.young_child",
+    "gov.states.ct.tax.income.credits.eitc",
+    "gov.states.dc.tax.income.credits.eitc",
+    "gov.states.ks.tax.income.credits.eitc_fraction",
+    "gov.states.mn.tax.income.credits.cwfc",
+    "gov.states.ok.tax.income.credits.earned_income",
+    "gov.states.wa.tax.income.credits.working_families_tax_credit",
+]
+
+# Federal rules some states freeze at a past date: Oklahoma's EITC uses 2020 law, Washington's age test the law of
+# June 9, 2022. Each date gets a snapshot with only these subtrees.
+FROZEN = {
+    "2020-01-01": ["gov.irs.credits.eitc"],
+    "2022-06-09": ["gov.irs.credits.eitc.eligibility"],
+}
+
 
 def plain(value):
     """A JSON-safe copy of a parameter value. Infinity becomes a string."""
@@ -170,10 +189,10 @@ def put(target, dotted, value):
     target[parts[-1]] = value
 
 
-def snapshot(parameters, on):
+def snapshot(parameters, on, paths=None):
     at = parameters(on)
     out = {}
-    for path in SUBTREES:
+    for path in paths or (SUBTREES + (TAX_SUBTREES if on == f"{PERIODS['tax_year']}-01-01" else [])):
         put(out, path, dump(get(at, path)))
     return out
 
@@ -238,7 +257,7 @@ def main():
             "note": "Values evaluated by PolicyEngine's own parameter loader (including its uprating) on each snapshot date.",
         },
         "periods": PERIODS,
-        "snapshots": {d: snapshot(parameters, d) for d in dates},
+        "snapshots": {**{d: snapshot(parameters, d) for d in dates}, **{d: snapshot(parameters, d, paths) for d, paths in FROZEN.items()}},
     }
     RESOURCES.mkdir(parents=True, exist_ok=True)
     out = RESOURCES / "policyengine-parameters.json"

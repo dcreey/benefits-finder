@@ -211,19 +211,20 @@ function stepValue(v) {
 function programName(r, st) {
   const s = index.states[st] || {};
   if (r.program === "basicHealthProgram" && s.bhp) return s.bhp.name;
-  if (r.program === "stateEitc") return t("program.stateEitc.name", { state: index.stateNames[st] });
+  if (r.nameKey) return t(r.nameKey);
+  if (r.program === "stateEitc" || r.program === "stateCtc") return t(`program.${r.program}.name`, { state: index.stateNames[st] });
   const base = t(`program.${r.program}.name`);
   const aka = s[r.program]?.aka;
   return aka && !base.includes(aka) ? `${base} (${aka})` : base;
 }
-const APPLY_KEY = { snap: "snap", medicaid: "medicaid", chip: "chip", acaPTC: "marketplace", basicHealthProgram: "bhp", stateEitc: "stateEitc" };
+const APPLY_KEY = { snap: "snap", medicaid: "medicaid", chip: "chip", acaPTC: "marketplace", basicHealthProgram: "bhp", stateEitc: "stateEitc", stateCtc: "stateCtc" };
 function applyLinks(r, st) {
   const s = index.states[st] || {};
   const key = APPLY_KEY[r.program];
   const out = [];
   if (key && s[key]?.url) out.push({ ...s[key], label: t("detail.apply", { site: s[key].site }) });
   const fed = index.federal[r.program];
-  if (r.program === "stateEitc") out.push({ url: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", label: t("detail.vita") });
+  if (r.program === "stateEitc" || r.program === "stateCtc") out.push({ url: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", label: t("detail.vita") });
   if (["eitc", "ctc", "cdcc"].includes(r.program)) {
     out.push({ url: "https://www.irs.gov/e-file-do-your-taxes-for-free", label: t("detail.freeFile") });
     out.push({ url: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", label: t("detail.vita") });
@@ -260,7 +261,7 @@ function showResults(push) {
     list.append(el("li", { class: `result ${r.eligibility}` },
       el("div", { class: "result-head" }, el("h3", { text: programName(r, st) }), el("span", { class: `badge ${r.eligibility}`, text: t(`status.${r.eligibility}`) })),
       value ? el("p", { class: "value", text: value }) : null,
-      el("p", { class: "summary", text: t(`program.${r.program}.summary`) }),
+      el("p", { class: "summary", text: t(r.summaryKey || `program.${r.program}.summary`) }),
       people ? el("p", {}, el("span", { class: "label", text: `${t("detail.who")}: ` }), people) : null,
       el("details", {}, el("summary", { text: t("detail.how") }), steps,
         el("h4", { text: t("detail.assumptions") }), el("ul", { class: "notes" }, ...r.notes.map((n) => el("li", { text: t(n) })))),

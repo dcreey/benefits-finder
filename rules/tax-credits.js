@@ -85,6 +85,7 @@ export function computeTaxCredits(h, p) {
   const childlessAgeOK = h.adults.some((a) => a.age >= minAge && a.age <= maxAge);
   let eitc = 0;
   let eitcMaximum = 0;
+  let eitcPhasedIn = 0;
   if (eitcChildren > 0 || childlessAgeOK) {
     const n = Math.min(eitcChildren, 3);
     const maximum = p.scale(`${e}.max`).amount(n);
@@ -93,6 +94,7 @@ export function computeTaxCredits(h, p) {
     const reduction = p.scale(`${e}.phase_out.rate`).amount(n) * Math.max(0, Math.max(earned, agi) - start);
     eitc = Math.max(0, Math.min(phasedIn, Math.max(0, maximum - reduction)));
     eitcMaximum = maximum;
+    eitcPhasedIn = phasedIn;
     eitcSteps.push(step("eitc.step.maximum", money(maximum)), step("eitc.step.phasedIn", money(phasedIn)),
       step("eitc.step.phaseOutStart", money(start)), step("eitc.step.reduction", money(reduction)));
   } else {
@@ -127,7 +129,7 @@ export function computeTaxCredits(h, p) {
   const ctcSteps = [step("ctc.step.children", count(childAmounts.length)), step("ctc.step.maximum", money(maximum)),
     step("ctc.step.taxBeforeCredits", money(tax)), step("ctc.step.refundable", money(refundable)), step("ctc.step.result", money(ctcValue))];
   return {
-    filingStatus, agi, earned, taxableIncome: taxable, incomeTaxBeforeCredits: tax, eitc, eitcMaximum, eitcChildren, eitcSteps,
+    filingStatus, agi, earned, taxableIncome: taxable, incomeTaxBeforeCredits: tax, eitc, eitcMaximum, eitcPhasedIn, eitcChildren, eitcSteps,
     ctcValue, ctcMaximum: maximum, refundableCTC: refundable, ctcSteps, ctcChildren: childAmounts.length, cdcc, cdccSteps,
   };
 }

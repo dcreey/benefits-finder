@@ -2,7 +2,7 @@
  "meta": {
   "commit": "616b95b01cfa824509b70574f165a1e113f53b91",
   "copyright": "Copyright (C) PolicyEngine. Licensed under the GNU Affero General Public License v3.0.",
-  "exported": "2026-12-23",
+  "exported": "2026-12-24",
   "note": "Values evaluated by PolicyEngine's own parameter loader (including its uprating) on each snapshot date.",
   "source": "policyengine-us (https://github.com/PolicyEngine/policyengine-us)",
   "version": "2.243.2"
@@ -15,6 +15,119 @@
   "tax_year": 2026
  },
  "snapshots": {
+  "2020-01-01": {
+   "gov": {
+    "irs": {
+     "credits": {
+      "eitc": {
+       "eligibility": {
+        "age": {
+         "max": 64,
+         "min": 25,
+         "min_qualified_youth": 25,
+         "min_student": 25
+        },
+        "qualifying_child_without_identification_bar": true,
+        "separate_filer": false
+       },
+       "max": {
+        "_scale": true,
+        "amounts": [
+         538,
+         3584,
+         5920,
+         6660
+        ],
+        "thresholds": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       "phase_in_rate": {
+        "_scale": true,
+        "amounts": [
+         0.0765,
+         0.34,
+         0.4,
+         0.45
+        ],
+        "thresholds": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       "phase_out": {
+        "joint_bonus": {
+         "_scale": true,
+         "amounts": [
+          5890,
+          5890
+         ],
+         "thresholds": [
+          0,
+          1
+         ]
+        },
+        "max_investment_income": 3650,
+        "rate": {
+         "_scale": true,
+         "amounts": [
+          0.0765,
+          0.1598,
+          0.2106,
+          0.2106
+         ],
+         "thresholds": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        "start": {
+         "_scale": true,
+         "amounts": [
+          8790,
+          19330,
+          19330,
+          19330
+         ],
+         "thresholds": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "2022-06-09": {
+   "gov": {
+    "irs": {
+     "credits": {
+      "eitc": {
+       "eligibility": {
+        "age": {
+         "max": 64,
+         "min": 25,
+         "min_student": 25
+        },
+        "qualifying_child_without_identification_bar": false,
+        "separate_filer": true
+       }
+      }
+     }
+    }
+   }
+  },
   "2026-01-01": {
    "gov": {
     "aca": {
@@ -7359,6 +7472,111 @@
        "permanent_fund_dividend": 1000
       }
      },
+     "ca": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "adjustment": {
+           "factor": 0.85
+          },
+          "earned_income_amount": {
+           "_scale": true,
+           "amounts": [
+            4818.4376706586145,
+            7234.376060774294,
+            10154.797948697613
+           ],
+           "thresholds": [
+            0,
+            1,
+            2
+           ]
+          },
+          "eligibility": {
+           "age": {
+            "max": "inf",
+            "min": 18
+           },
+           "itin_eligible": true,
+           "max_investment_income": 4976.605652553223
+          },
+          "phase_in": {
+           "rate": {
+            "_scale": true,
+            "amounts": [
+             0.0765,
+             0.34,
+             0.4,
+             0.45
+            ],
+            "thresholds": [
+             0,
+             1,
+             2,
+             3
+            ]
+           }
+          },
+          "phase_out": {
+           "final": {
+            "end": 32901,
+            "start": {
+             "_scale": true,
+             "amounts": [
+              260.0,
+              656.0
+             ],
+             "thresholds": [
+              0,
+              1
+             ]
+            }
+           },
+           "rate": {
+            "_scale": true,
+            "amounts": [
+             0.0765,
+             0.34,
+             0.4,
+             0.45
+            ],
+            "thresholds": [
+             0,
+             1,
+             2,
+             3
+            ]
+           },
+           "start": {
+            "_scale": true,
+            "amounts": [
+             4818.4376706586145,
+             7234.376060774294,
+             10154.797948697613
+            ],
+            "thresholds": [
+             0,
+             1,
+             2
+            ]
+           }
+          }
+         },
+         "young_child": {
+          "amount": 1229.1616370763984,
+          "ineligible_age": 6,
+          "loss_threshold": 36843.83578250869,
+          "phase_out": {
+           "amount": 21.71,
+           "increment": 100,
+           "start": 28351.35231019363
+          }
+         }
+        }
+       }
+      }
+     },
      "co": {
       "tax": {
        "income": {
@@ -7376,6 +7594,21 @@
        }
       }
      },
+     "ct": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc": {
+          "match": 0.4,
+          "qualifying_child_bonus": {
+           "amount": 250,
+           "in_effect": true
+          }
+         }
+        }
+       }
+      }
+     },
      "dc": {
       "dhs": {
        "snap": {
@@ -7387,6 +7620,21 @@
       },
       "tax": {
        "income": {
+        "credits": {
+         "eitc": {
+          "itin_eligible": true,
+          "qualifying_child_tin_required": true,
+          "with_children": {
+           "match": 0.85
+          },
+          "without_children": {
+           "phase_out": {
+            "rate": 0.0848,
+            "start": 23828.895918918537
+           }
+          }
+         }
+        },
         "snap": {
          "temporary_local_benefit": {
           "rate": 0
@@ -7454,6 +7702,15 @@
        }
       }
      },
+     "ks": {
+      "tax": {
+       "income": {
+        "credits": {
+         "eitc_fraction": 0.17
+        }
+       }
+      }
+     },
      "la": {
       "tax": {
        "income": {
@@ -7514,6 +7771,151 @@
         "credits": {
          "eitc": {
           "match": 0.3
+         }
+        }
+       }
+      }
+     },
+     "mn": {
+      "tax": {
+       "income": {
+        "credits": {
+         "cwfc": {
+          "ctc": {
+           "age_limit": 18,
+           "amount": 1800
+          },
+          "phase_out": {
+           "rate": {
+            "ctc_ineligible_with_qualifying_older_children": 0.09,
+            "main": 0.12
+           },
+           "threshold": {
+            "joint": 38770,
+            "other": 32680
+           }
+          },
+          "wfc": {
+           "additional": {
+            "age_threshold": 18,
+            "amount": {
+             "_scale": true,
+             "amounts": [
+              0,
+              1020,
+              2330,
+              2770
+             ],
+             "thresholds": [
+              0,
+              1,
+              2,
+              3
+             ]
+            }
+           },
+           "eligible": {
+            "childless_adult_age": {
+             "maximum": 64,
+             "minimum": 19
+            },
+            "separated_spouse_exception": true
+           },
+           "phase_in": {
+            "_scale": true,
+            "rates": [
+             0.04,
+             0.0
+            ],
+            "thresholds": [
+             0,
+             9690
+            ]
+           },
+           "pre_cwfc_legislation": {
+            "phase_in": {
+             "earnings_maximum": {
+              "_scale": true,
+              "amounts": [
+               7570,
+               12650,
+               20750,
+               21170
+              ],
+              "thresholds": [
+               0,
+               1,
+               2,
+               3
+              ]
+             },
+             "rate": {
+              "_scale": true,
+              "amounts": [
+               0.039,
+               0.0935,
+               0.11,
+               0.125
+              ],
+              "thresholds": [
+               0,
+               1,
+               2,
+               3
+              ]
+             }
+            },
+            "phase_out": {
+             "rate": {
+              "_scale": true,
+              "amounts": [
+               0.02,
+               0.06,
+               0.105,
+               0.105
+              ],
+              "thresholds": [
+               0,
+               1,
+               2,
+               3
+              ]
+             },
+             "threshold": {
+              "joint": {
+               "_scale": true,
+               "amounts": [
+                15430,
+                30290,
+                34770,
+                35090
+               ],
+               "thresholds": [
+                0,
+                1,
+                2,
+                3
+               ]
+              },
+              "other": {
+               "_scale": true,
+               "amounts": [
+                9240,
+                24110,
+                28590,
+                28900
+               ],
+               "thresholds": [
+                0,
+                1,
+                2,
+                3
+               ]
+              }
+             }
+            }
+           }
+          }
          }
         }
        }
@@ -7584,6 +7986,17 @@
            }
           },
           "match": 0.25
+         }
+        }
+       }
+      }
+     },
+     "ok": {
+      "tax": {
+       "income": {
+        "credits": {
+         "earned_income": {
+          "eitc_fraction": 0.05
          }
         }
        }
@@ -7681,6 +8094,61 @@
            }
           },
           "match": 0.38
+         }
+        }
+       }
+      }
+     },
+     "wa": {
+      "tax": {
+       "income": {
+        "credits": {
+         "working_families_tax_credit": {
+          "age_expansion": {
+           "in_effect": false,
+           "min_age": 0
+          },
+          "amount": {
+           "_scale": true,
+           "amounts": [
+            345,
+            675,
+            1020,
+            1360
+           ],
+           "thresholds": [
+            0,
+            1,
+            2,
+            3
+           ]
+          },
+          "maximum_qualifying_income": {
+           "cash_assistance_need_standard": {
+            "1": 3816,
+            "2": 6044,
+            "3": 7433,
+            "4": 9579,
+            "5": 11481
+           },
+           "in_effect": false,
+           "max_assistance_unit_size": 0
+          },
+          "min_amount": 50,
+          "phase_out": {
+           "start_below_eitc": {
+            "_scale": true,
+            "amounts": [
+             2500,
+             5000
+            ],
+            "thresholds": [
+             0,
+             1
+            ]
+           }
+          },
+          "waives_separated_spouse_rule": true
          }
         }
        }

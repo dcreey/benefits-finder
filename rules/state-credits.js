@@ -29,6 +29,7 @@
 // Copyright (C) 2024 PolicyEngine. Licensed under the GNU Affero General Public License v3.0.
 // JavaScript port: Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0.
 import { step, money, percent, count } from "./common.js";
+import { OWN_FORMULA, californiaYCTC } from "./state-eitc-formulas.js";
 
 const base = (st) => `gov.states.${st}.tax.income.credits`;
 
@@ -68,9 +69,31 @@ function ageExpansion(st, p) {
   }
 }
 
-export const STATE_EITC_STATES = Object.keys(RATE);
+export const STATE_EITC_STATES = [...Object.keys(RATE), ...Object.keys(OWN_FORMULA)].sort();
 
-/** The state EITC result, or null if the state's credit isn't one this port estimates. `tax` is computeTaxCredits'. */
+/** Names for credits that aren't called an EITC in their state (program.stateEitc.name.<ST> in the strings). */
+const OWN_NAME = new Set(["CA", "MN", "WA"]);
+
+/** State credit results (EITC and, where ported, the child credit), or [] if the state's credits aren't estimated.
+ * `tax` is computeTaxCredits'; `P` is the whole parameter bundle (some states freeze federal rules at a past date). */
+export function computeStateCredits(h, p, tax, P) {
+  const out = [];
+  const own = OWN_FORMULA[h.state];
+  if (own) {
+    const r = own(h, p, tax, P);
+    const credit = Math.max(0, r.credit);
+    const steps = [step("stateEitc.step.federal", money(tax.eitc)), step("stateEitc.step.children", count(tax.eitcChildren)), ...r.steps, step("stateEitc.step.result", money(credit))];
+    out.push({ program: "stateEitc", eligibility: credit > 0 ? "likely" : "unlikely", annualValue: credit, people: [], steps, notes: ["note.stateEitc.assumptions"],
+      summaryKey: "program.stateEitc.summaryOwn", ...(OWN_NAME.has(h.state) ? { nameKey: `program.stateEitc.name.${h.state}` } : {}) });
+    if (h.state === "CA") { const y = californiaYCTC(h, p, tax, { ...r, credit }); if (y) out.push(y); }
+    return out;
+  }
+  const simple = computeStateEITC(h, p, tax);
+  if (simple) out.push(simple);
+  return out;
+}
+
+/** A state EITC that is a refundable share of the federal credit, or null. */
 export function computeStateEITC(h, p, tax) {
   const rate = RATE[h.state];
   if (!rate) return null;

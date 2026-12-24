@@ -68,6 +68,7 @@ const files = [
   "BenefitsKit/Tests/BenefitsKitTests/Fixtures/golden.json",
   "BenefitsKit/Tests/BenefitsKitTests/Fixtures/golden-random.json",
   "test/fixtures/golden-states.json",
+  "test/fixtures/golden-state-eitc.json",
 ];
 for (const file of files) {
   test(`matches PolicyEngine: ${path.basename(file)}`, { skip: !fs.existsSync(path.join(ROOT, file)) && "fixture not generated" }, () => {

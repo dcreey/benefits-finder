@@ -1,5 +1,13 @@
 // Known, documented differences from PolicyEngine (see REPORT.md). Key: case name; value: fields allowed to differ.
 export const knownDifferences = {};
+// TEMPORARY until Virginia's tax is ported: Virginia's credit can be the larger non-refundable low-income credit.
+knownDifferences["VA sweep single 22 earning 12000"] = new Set(["stateEitc"]);
+// PolicyEngine itemizes federal deductions for these Maryland families even though the standard deduction is larger:
+// the federal tax it then owes raises the federal child care credit, and Maryland's refundable child care credit is a
+// share of that. The port always takes the standard deduction (DECISIONS D31).
+for (const e of [2000, 7000, 12000, 17000, 22000]) {
+  knownDifferences[`MD sweep parent, kid 2, earning ${e}`] = new Set(["incomeTax", "cdcc", "ctc", "refundableCTC"]);
+}
 
 // Medicaid pathways the port leaves out on purpose (non-MAGI groups). A Medicaid difference is allowed only for a
 // person PolicyEngine puts in one of these.
@@ -8,20 +16,25 @@ export const unportedMedicaidCategories = new Set(["SENIOR_OR_DISABLED", "MEDICA
 // Checks added by later programs: (case, report, details, {check, checkPeople}) => void.
 export const extraChecks = [];
 
-// Phase 2: state EITCs that are a share of the federal credit (rules/state-credits.js), against PolicyEngine's
-// refundable state EITC variable. A "check with the agency" result (a worker outside the federal ages) isn't compared.
-const STATE_EITC_VARIABLE = {
+// State EITCs and child credits (rules/state-credits.js and the files it uses), against PolicyEngine's variable for
+// the whole credit (refundable and non-refundable parts together). A "check with the agency" result isn't compared.
+export const STATE_EITC_VARIABLE = {
   CO: "co_eitc", HI: "hi_eitc", IA: "ia_eitc", IL: "il_eitc", IN: "in_eitc", LA: "la_eitc", MA: "ma_eitc", ME: "me_eitc", MI: "mi_eitc",
-  MT: "mt_eitc", NE: "ne_eitc", NJ: "nj_eitc", NM: "nm_eitc", OR: "or_eitc", PA: "pa_eitc", RI: "ri_refundable_eitc", VA: "va_refundable_eitc",
+  MT: "mt_eitc", NE: "ne_eitc", NJ: "nj_eitc", NM: "nm_eitc", OR: "or_eitc", PA: "pa_eitc", RI: "ri_eitc", VA: "va_eitc",
   VT: "vt_eitc", WI: "wi_earned_income_credit",
+  CA: "ca_eitc", CT: "ct_eitc", DC: "dc_eitc", KS: "ks_total_eitc", MN: "mn_child_and_working_families_credits", OK: "ok_eitc",
+  WA: "wa_working_families_tax_credit",
 };
+export const STATE_CTC_VARIABLE = { CA: "ca_yctc" };
 extraChecks.push((c, report, d, { check }) => {
-  const v = STATE_EITC_VARIABLE[c.household.state];
-  const want = c.expected.stateCredits?.[v];
-  if (!v || want === undefined) return;
-  const r = report.results.find((x) => x.program === "stateEitc");
-  if (!r || r.eligibility === "notEstimated") return;
-  check("stateEitc", r.annualValue, want);
+  for (const [program, table] of [["stateEitc", STATE_EITC_VARIABLE], ["stateCtc", STATE_CTC_VARIABLE]]) {
+    const v = table[c.household.state];
+    const want = c.expected.stateCredits?.[v];
+    if (!v || want === undefined) continue;
+    const r = report.results.find((x) => x.program === program);
+    if (r?.eligibility === "notEstimated") continue;
+    check(program, r?.annualValue ?? 0, want);
+  }
 });
 
 // PolicyEngine itemizes this household's federal deductions because that raises Maryland's credit, which is a

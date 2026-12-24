@@ -132,6 +132,17 @@ TAX_SUBTREES = [
     "gov.states.mn.tax.income.credits.cwfc",
     "gov.states.ok.tax.income.credits.earned_income",
     "gov.states.wa.tax.income.credits.working_families_tax_credit",
+    # State child tax credits (rules/state-ctc.js)
+    "gov.states.co.tax.income.credits.ctc",
+    "gov.states.il.tax.income.credits.ctc",
+    "gov.states.ma.tax.income.credits.child_and_family",
+    "gov.states.md.tax.income.credits.ctc",
+    "gov.states.me.tax.income.credits.dependent_exemption",
+    "gov.states.ne.tax.income.credits.ctc",
+    "gov.states.nm.tax.income.credits.ctc",
+    "gov.states.ny.tax.income.credits.ctc",
+    "gov.states.or.tax.income.credits.ctc",
+    "gov.states.vt.tax.income.credits.ctc",
     # State income tax, for the credits it limits (rules/state-income-tax.js)
     "gov.states.oh.tax.income.rates",
     "gov.states.oh.tax.income.base_adjustment",

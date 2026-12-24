@@ -167,5 +167,12 @@
   "stateEitc.step.againstTax": "Part that lowers state tax",
   "stateEitc.step.refundablePart": "Part paid beyond state tax",
   "stateEitc.step.deRefundable": "Refundable choice (paid even with no tax); the larger choice is used",
-  "results.noStateEitc": "{state} doesn't have a state earned income tax credit (IRS list of state EITCs). The federal EITC above applies in every state."
+  "results.noStateEitc": "{state} doesn't have a state earned income tax credit (IRS list of state EITCs). The federal EITC above applies in every state.",
+  "stateCtc.step.children": "Children who count for this credit",
+  "stateCtc.step.perChild": "Amount for each child at this income",
+  "stateCtc.step.shareOfStateEitc": "State EITC this credit is a share of",
+  "program.stateCtc.name.MA": "Massachusetts Child and Family Tax Credit",
+  "program.stateCtc.name.ME": "Maine Dependent Exemption Tax Credit",
+  "program.stateCtc.name.OR": "Oregon Kids Credit",
+  "program.stateCtc.name.NY": "New York Empire State Child Credit"
 }

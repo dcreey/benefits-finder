@@ -31,6 +31,7 @@
 import { step, money, percent, count } from "./common.js";
 import { OWN_FORMULA, californiaYCTC } from "./state-eitc-formulas.js";
 import { STATE_TAX } from "./state-income-tax.js";
+import { computeStateCTC } from "./state-ctc.js";
 
 /** Credits limited by state income tax: the credit before the limit, and the credits the state applies before it.
  * Sources: oh_eitc.py, oh_eitc_potential.py; ut_eitc.py, ut_eitc_potential.py; sc_eitc.py, sc_eitc_potential.py,
@@ -99,6 +100,13 @@ const OWN_NAME = new Set(["CA", "MN", "WA"]);
 /** State credit results (EITC and, where ported, the child credit), or [] if the state's credits aren't estimated.
  * `tax` is computeTaxCredits'; `P` is the whole parameter bundle (some states freeze federal rules at a past date). */
 export function computeStateCredits(h, p, tax, P) {
+  const out = computeStateEITCs(h, p, tax, P);
+  const ctc = computeStateCTC(h, p, tax, out.find((r) => r.program === "stateEitc"));
+  if (ctc) out.push(ctc);
+  return out;
+}
+
+function computeStateEITCs(h, p, tax, P) {
   const out = [];
   const own = OWN_FORMULA[h.state];
   if (own) {

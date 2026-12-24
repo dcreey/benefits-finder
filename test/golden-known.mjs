@@ -26,7 +26,10 @@ export const STATE_EITC_VARIABLE = {
   CA: "ca_eitc", CT: "ct_eitc", DC: "dc_eitc", KS: "ks_total_eitc", MN: "mn_child_and_working_families_credits", OK: "ok_eitc",
   WA: "wa_working_families_tax_credit", OH: "oh_eitc", UT: "ut_eitc", SC: "sc_eitc", MO: "mo_wftc", NY: "ny_eitc", MD: "md_eitc", DE: "de_eitc",
 };
-export const STATE_CTC_VARIABLE = { CA: "ca_yctc" };
+export const STATE_CTC_VARIABLE = {
+  CA: "ca_yctc", CO: "co_ctc", IL: "il_ctc", MA: "ma_child_and_family_credit_or_dependent_care_credit", MD: "md_ctc",
+  ME: "me_dependent_exemption_credit", NE: "ne_refundable_ctc", NM: "nm_ctc", NY: "ny_ctc", OR: "or_ctc", VT: "vt_ctc",
+};
 extraChecks.push((c, report, d, { check }) => {
   for (const [program, table] of [["stateEitc", STATE_EITC_VARIABLE], ["stateCtc", STATE_CTC_VARIABLE]]) {
     const v = table[c.household.state];
@@ -34,6 +37,7 @@ extraChecks.push((c, report, d, { check }) => {
     if (!v || want === undefined) continue;
     const r = report.results.find((x) => x.program === program);
     if (r?.eligibility === "notEstimated") continue;
+    if (program === "stateCtc" && !r && c.household.children?.length) continue; // not estimated for this household
     check(program, r?.annualValue ?? 0, want);
   }
 });

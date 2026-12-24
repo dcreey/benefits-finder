@@ -167,5 +167,12 @@
   "stateEitc.step.againstTax": "Parte que reduce el impuesto estatal",
   "stateEitc.step.refundablePart": "Parte que se paga más allá del impuesto estatal",
   "stateEitc.step.deRefundable": "Opción reembolsable (se paga aunque no deba impuestos); se usa la opción mayor",
-  "results.noStateEitc": "{state} no tiene un crédito tributario estatal por ingreso del trabajo (lista del IRS de créditos estatales). El EITC federal de arriba se aplica en todos los estados."
+  "results.noStateEitc": "{state} no tiene un crédito tributario estatal por ingreso del trabajo (lista del IRS de créditos estatales). El EITC federal de arriba se aplica en todos los estados.",
+  "stateCtc.step.children": "Hijos que cuentan para este crédito",
+  "stateCtc.step.perChild": "Cantidad por cada hijo con este ingreso",
+  "stateCtc.step.shareOfStateEitc": "EITC estatal del que este crédito es una parte",
+  "program.stateCtc.name.MA": "Crédito Tributario por Hijos y Familia de Massachusetts",
+  "program.stateCtc.name.ME": "Crédito Tributario por Dependientes de Maine",
+  "program.stateCtc.name.OR": "Crédito para Niños de Oregón",
+  "program.stateCtc.name.NY": "Crédito por Hijos Empire State de Nueva York"
 }

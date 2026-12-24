@@ -7581,6 +7581,168 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "age_threshold": 6,
+          "amount": {
+           "head_of_household": {
+            "_scale": true,
+            "amounts": [
+             1200,
+             600,
+             200,
+             0
+            ],
+            "thresholds": [
+             "-inf",
+             27000,
+             52000,
+             79000
+            ]
+           },
+           "joint": {
+            "_scale": true,
+            "amounts": [
+             1200,
+             600,
+             200,
+             0
+            ],
+            "thresholds": [
+             "-inf",
+             37000,
+             62000,
+             89000
+            ]
+           },
+           "separate": {
+            "_scale": true,
+            "amounts": [
+             1200,
+             600,
+             200,
+             0
+            ],
+            "thresholds": [
+             "-inf",
+             27000,
+             52000,
+             79000
+            ]
+           },
+           "single": {
+            "_scale": true,
+            "amounts": [
+             1200,
+             600,
+             200,
+             0
+            ],
+            "thresholds": [
+             "-inf",
+             27000,
+             52000,
+             79000
+            ]
+           },
+           "surviving_spouse": {
+            "_scale": true,
+            "amounts": [
+             1200,
+             600,
+             200,
+             0
+            ],
+            "thresholds": [
+             "-inf",
+             27000,
+             52000,
+             79000
+            ]
+           }
+          },
+          "ctc_matched_federal_credit": false,
+          "eligible_child": [
+           "is_child_dependent"
+          ],
+          "federal_credit_limitation_after_worksheet_b": true,
+          "rate": {
+           "head_of_household": {
+            "_scale": true,
+            "amounts": [
+             0.6,
+             0.3,
+             0.1,
+             0
+            ],
+            "thresholds": [
+             0,
+             25000,
+             50000,
+             75000
+            ]
+           },
+           "joint": {
+            "_scale": true,
+            "amounts": [
+             0.6,
+             0.3,
+             0.1,
+             0
+            ],
+            "thresholds": [
+             0,
+             35000,
+             60000,
+             85000
+            ]
+           },
+           "separate": {
+            "_scale": true,
+            "amounts": [
+             0.6,
+             0.3,
+             0.1,
+             0
+            ],
+            "thresholds": [
+             0,
+             25000,
+             50000,
+             75000
+            ]
+           },
+           "single": {
+            "_scale": true,
+            "amounts": [
+             0.6,
+             0.3,
+             0.1,
+             0
+            ],
+            "thresholds": [
+             0,
+             25000,
+             50000,
+             75000
+            ]
+           },
+           "surviving_spouse": {
+            "_scale": true,
+            "amounts": [
+             0.6,
+             0.3,
+             0.1,
+             0
+            ],
+            "thresholds": [
+             0,
+             25000,
+             50000,
+             75000
+            ]
+           }
+          }
+         },
          "eitc": {
           "match": 0.25,
           "under_25_expansion": {
@@ -7734,6 +7896,10 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "age_limit": 12,
+          "rate": 0.4
+         },
          "eitc": {
           "childless_min_age": 18,
           "expansion_in_effect": true,
@@ -7791,6 +7957,13 @@
       "tax": {
        "income": {
         "credits": {
+         "child_and_family": {
+          "amount": 440,
+          "child_age_limit": 13,
+          "dependent_cap": "inf",
+          "disabled_spouse_eligible": true,
+          "elderly_age_limit": 65
+         },
          "eitc": {
           "match": 0.4
          }
@@ -7842,6 +8015,22 @@
             "SURVIVING_SPOUSE": 30000
            }
           }
+         },
+         "ctc": {
+          "age_threshold": {
+           "disabled": 17,
+           "main": 6
+          },
+          "agi_cap": 15000,
+          "amount": 500,
+          "phase_out": {
+           "applies": true,
+           "increment": 1000,
+           "max_agi": 24001,
+           "rate": 50,
+           "threshold": 15000
+          },
+          "reduced_by_federal_credit": false
          },
          "eitc": {
           "local": {
@@ -8131,6 +8320,31 @@
       "tax": {
        "income": {
         "credits": {
+         "dependent_exemption": {
+          "amount": 310.0,
+          "multiplier": {
+           "_scale": true,
+           "amounts": [
+            2,
+            1
+           ],
+           "thresholds": [
+            0,
+            6
+           ]
+          },
+          "phase_out": {
+           "increment": 500,
+           "start": {
+            "HEAD_OF_HOUSEHOLD": 127903.29740058474,
+            "JOINT": 153483.95688070168,
+            "SEPARATE": 76741.97844035084,
+            "SINGLE": 102322.63792046778,
+            "SURVIVING_SPOUSE": 153483.95688070168
+           },
+           "step": 20
+          }
+         },
          "eitc": {
           "eligibility": {
            "age": {
@@ -8392,6 +8606,25 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "refundable": {
+           "age_threshold": 5,
+           "amount": {
+            "_scale": true,
+            "amounts": [
+             2000,
+             1000,
+             0
+            ],
+            "thresholds": [
+             "-inf",
+             75000,
+             150000
+            ]
+           },
+           "fpg_fraction": 1
+          }
+         },
          "eitc": {
           "fraction": 0.1
          }
@@ -8435,6 +8668,29 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "amount": {
+           "_scale": true,
+           "amounts": [
+            656,
+            437,
+            218,
+            109,
+            82,
+            54,
+            27
+           ],
+           "thresholds": [
+            "-inf",
+            25000,
+            50000,
+            75001,
+            100000,
+            200000,
+            350000
+           ]
+          }
+         },
          "eitc": {
           "eligibility": {
            "age": {
@@ -8451,6 +8707,59 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "additional": {
+           "amount": {
+            "_scale": true,
+            "amounts": [
+             1,
+             0.75,
+             0.5,
+             0.25
+            ],
+            "thresholds": [
+             0,
+             10000,
+             25000,
+             50000
+            ]
+           },
+           "min_credit_value": 25
+          },
+          "amount": {
+           "minimum": 100,
+           "percent": 0.33
+          },
+          "minimum_age": 0,
+          "post_2024": {
+           "amount": {
+            "_scale": true,
+            "amounts": [
+             1000,
+             500,
+             0
+            ],
+            "thresholds": [
+             0,
+             4,
+             17
+            ]
+           },
+           "in_effect": true,
+           "phase_out": {
+            "increment": 1000,
+            "rate": 16.5,
+            "threshold": {
+             "HEAD_OF_HOUSEHOLD": 75000,
+             "JOINT": 110000,
+             "SEPARATE": 55000,
+             "SINGLE": 75000,
+             "SURVIVING_SPOUSE": 75000
+            }
+           }
+          },
+          "pre_tcja": true
+         },
          "eitc": {
           "decoupled": false,
           "match": 0.3,
@@ -8771,6 +9080,23 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "amount": 1050.0,
+          "child_limit": 5,
+          "cpi": 319.205,
+          "in_effect": true,
+          "ineligible_age": 6,
+          "qualifying_income": {
+           "additions": [
+            "section_911_excluded_income"
+           ],
+           "loss_threshold": 20000
+          },
+          "reduction": {
+           "start": 27250.0,
+           "width": 5000
+          }
+         },
          "eitc": {
           "match": {
            "has_young_child": 0.17,
@@ -8968,6 +9294,15 @@
       "tax": {
        "income": {
         "credits": {
+         "ctc": {
+          "age_limit": 6,
+          "amount": 1000,
+          "reduction": {
+           "amount": 20,
+           "increment": 1000,
+           "start": 125000
+          }
+         },
          "eitc": {
           "enhanced_structure": {
            "in_effect": true,

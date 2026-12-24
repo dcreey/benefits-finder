@@ -99,7 +99,7 @@
   "ai.intro": "Benefits Finder estimates (made with PolicyEngine's rules, run in my browser) for my household.",
   "ai.withheld": "My state, results and household numbers are left out; I can add them if I choose.",
   "alt.title": "Other free tools",
-  "alt.mfb": "MyFriendBen is another free benefits screener, open source (MPL-2.0) and also built on PolicyEngine, with a question flow refined with benefits counselors. It covers fewer states, and unlike this site it uses Google Analytics and sends your answers to its server to work them out.",
+  "alt.mfb": "MyFriendBen is another free benefits screener, open source (MPL-2.0) and also built on PolicyEngine, with a question flow refined with benefits counselors. It covers fewer states, and unlike this site it loads Google Tag Manager (Google's analytics tags) and sends your answers to its server to work them out.",
   "alt.usagov": "USA.gov's benefit finder points you to federal programs by life event; it doesn't estimate amounts.",
   "credit.policyengine": "The rules come from PolicyEngine's open-source tax and benefit model (policyengine-us), translated into JavaScript so they run in your browser. All the hard work of reading the law is theirs; any mistakes in the translation are ours. PolicyEngine doesn't run or endorse this site.",
   "footer.license": "Free software under the GNU AGPL v3.0:",

@@ -75,3 +75,50 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 - A native-speaking benefits counselor should review it (REPORT.md).
 
 **D17. Bundle identifier `org.usefulailab.benefitsfinder`, iOS 17+.** It matches the lab's domain. iOS 17 covers most phones in use.
+
+## Website and program database (December 2026)
+
+**D18. The website runs a JavaScript port of the Swift port, in the browser.**
+- The lab allows no server and no running cost, and household answers must not leave the device. So the rules have to run in the page.
+- `rules/*.js` follows the Swift code line for line, including its rounding: Swift's `.rounded()` rounds halves away from zero. Both read the same exported parameter JSON. That keeps the two ports in step, and the 366 Swift golden households check the JavaScript too.
+- More states need more rules. Running every state and DC through PolicyEngine (714 more households) found what the six-state port lacked. Each was ported from PolicyEngine and is now in the JavaScript:
+  - Alaska's Permanent Fund Dividend, counted in tax, ACA and Medicaid income but not SNAP
+  - the state SNAP minimums in Maryland (60+), DC and New Jersey, and DC's local SNAP supplement
+  - Georgia's parent-group deprivation rule
+  - Oregon's expansion CHIP group
+  - Vermont's family-tier Marketplace pricing
+- One household differs on purpose: in Maryland, PolicyEngine itemizes federal deductions to raise a state credit. It is listed in `test/golden-known.mjs`.
+- The Swift app is unchanged and still covers six states.
+
+**D19. One copy of the numbers.** The site copies `BenefitsKit/Sources/BenefitsKit/Resources/*.json` into `dist/data/` at build time. The step and note text comes from the app's `Localizable.strings`. Web-only text lives in `site/i18n/`.
+
+**D20. State pages are static; the calculator reads only `?st=` from them.**
+- `/tx/` and the others are plain HTML, built from the database, so they work without JavaScript and can be indexed.
+- Their link into the calculator carries `?st=TX`, which only preselects the state, and the page removes it from the address at once.
+- No answer is ever written to the address.
+- The directory's filters (state, category, words, "checked only") are in the address on purpose. They describe programs, not the person.
+
+**D21. Answers saved only on request.** "Remember my answers on this device" is off by default. When it is on, the answers go to `localStorage` only. Turning it off, or "Start over", deletes them.
+
+**D22. Copy for AI without leaking the household.**
+- The kit's Ask links can carry the copied text in the address. The general part is the same for every household: the eight calculator programs in a fixed order, with generic names and summaries.
+- The state, the state's own program names, results and amounts are `mine`. They are copied only when the person ticks "Include my own numbers", and then the kit copies first and the links carry nothing.
+- Tested in the browser: a Texas and a New York household produce the same text and the same links.
+
+**D23. Program database: one JSON file per jurisdiction, with a schema and three confidence levels.**
+- Files are per jurisdiction (US, 50 states, DC), so research batches and reviews touch one file at a time.
+- `confidence`:
+  - `confirmed`: everything checked on official pages
+  - `partial`: the program and its official page were checked, but some details are ours or PolicyEngine's
+  - `unconfirmed`: from PolicyEngine's model and its citations only; shown with a warning and never as fact
+- Sources PolicyEngine cites, not yet opened by us, are marked `via: "policyengine"`.
+- The seed covers every program PolicyEngine US models (its `programs.yaml` registry, state implementations and state tax credits) and the main federal programs. Each state's SNAP, Medicaid, CHIP and Marketplace records start from the state's official portal.
+- Records whose site blocks automated checks can't be `confirmed`. The validator enforces this.
+
+**D24. Data license: CC BY 4.0.** The code stays AGPL-3.0. For the facts and links, attribution is the only condition, so anyone (agencies, nonprofits, other screeners) can reuse them. CC0 was considered, but attribution helps people find the source to report errors. The calculator's parameters are PolicyEngine's, AGPL-3.0, and are labelled so on `/data/`.
+
+**D25. `form-action 'self'` instead of `'none'`.** The directory's filter form submits to `/programs/` when JavaScript is off, so the list can still be filtered in the address. Everything else in the lab's policy is unchanged.
+
+**D26. The website is English and Spanish; the database pages are English.**
+- The calculator, its results and the privacy text are in both languages (`?lang=es` and a switch).
+- State, directory and program pages are generated in English, with Spanish program names where the record has them. Translating 700 generated pages is left for later.

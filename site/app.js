@@ -308,6 +308,16 @@ function relevant(o, h) {
   return true;
 }
 
+/** The results in a fixed list of programs, the same for every household, so the general part of the copied text
+ *  (which may go in a link) doesn't reveal where the household lives or who is in it. Programs a household didn't get a
+ *  row for are marked absent; state programs (not in the list) are returned separately, for a personal block. */
+export const AI_PROGRAMS = ["snap", "medicaid", "chip", "basicHealthProgram", "acaPTC", "eitc", "ctc", "cdcc"];
+export function aiRows(report) {
+  const rows = AI_PROGRAMS.map((program) => report.results.find((r) => r.program === program) || { program, absent: true });
+  const extra = report.results.filter((r) => !AI_PROGRAMS.includes(r.program));
+  return { rows, extra };
+}
+
 function aiBox(h, report) {
   const LabAiCopy = globalThis.LabAiCopy;
   if (!LabAiCopy) return el("div");
@@ -323,9 +333,14 @@ function aiBox(h, report) {
     blocks: [{
       heading: t("results.title"),
       table: {
-        head: [es ? "Programa" : "Program", es ? "Qué es" : "What it is", { h: es ? "Resultado" : "Result", mine: true }, { h: es ? "Estimación" : "Estimate", mine: true }],
-        rows: report.results.map((r) => [programName(r, h.state), t(`program.${r.program}.summary`), t(`status.${r.eligibility}`), shown(r)]),
+        head: [es ? "Programa" : "Program", es ? "Qué es" : "What it is", { h: es ? "Nombre en mi estado" : "Name in my state", mine: true }, { h: es ? "Resultado" : "Result", mine: true }, { h: es ? "Estimación" : "Estimate", mine: true }],
+        rows: aiRows(report).rows.map((r) => r.absent
+          ? [t(`program.${r.program}.name`), t(`program.${r.program}.summary`), "—", es ? "No aplica a mi hogar o estado" : "Doesn't apply to my household or state", "—"]
+          : [t(`program.${r.program}.name`), t(`program.${r.program}.summary`), programName(r, h.state), t(`status.${r.eligibility}`), shown(r)]),
       },
+    }, {
+      heading: es ? "Programas de mi estado" : "My state's programs", mine: true,
+      lines: aiRows(report).extra.map((r) => ({ text: `${programName(r, h.state)}: ${t(`status.${r.eligibility}`)}${typeof r.annualValue === "number" ? `, ${shown(r)}` : ""}`, mine: true })),
     }, {
       heading: es ? "Mi hogar" : "My household", mine: true,
       lines: [`${h.adults.length} ${es ? "adulto(s), edades" : "adult(s), ages"} ${h.adults.map((a) => a.age).join(", ")}; ${h.children.length} ${es ? "niño(s)" : "child(ren)"}${h.children.length ? ` (${h.children.map((c) => c.age).join(", ")})` : ""}`,

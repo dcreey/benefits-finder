@@ -99,7 +99,7 @@
   "ai.intro": "Estimaciones de Benefits Finder (hechas con las reglas de PolicyEngine, calculadas en mi navegador) para mi hogar.",
   "ai.withheld": "Mi estado, mis resultados y las cantidades de mi hogar quedan fuera; puedo agregarlos si quiero.",
   "alt.title": "Otras herramientas gratuitas",
-  "alt.mfb": "MyFriendBen es otro evaluador de beneficios gratuito, de código abierto (MPL-2.0) y también basado en PolicyEngine, con preguntas mejoradas junto a consejeros de beneficios. Cubre menos estados y, a diferencia de este sitio, usa Google Analytics y envía sus respuestas a su servidor para calcularlas.",
+  "alt.mfb": "MyFriendBen es otro evaluador de beneficios gratuito, de código abierto (MPL-2.0) y también basado en PolicyEngine, con preguntas mejoradas junto a consejeros de beneficios. Cubre menos estados y, a diferencia de este sitio, carga Google Tag Manager (las etiquetas de análisis de Google) y envía sus respuestas a su servidor para calcularlas.",
   "alt.usagov": "El buscador de beneficios de USA.gov le indica programas federales según su situación; no estima cantidades.",
   "credit.policyengine": "Las reglas vienen del modelo de impuestos y beneficios de código abierto de PolicyEngine (policyengine-us), traducido a JavaScript para que funcione en su navegador. Todo el trabajo difícil de leer la ley es de ellos; cualquier error en la traducción es nuestro. PolicyEngine no administra ni respalda este sitio.",
   "footer.license": "Software libre bajo la licencia GNU AGPL v3.0:",

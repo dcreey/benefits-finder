@@ -2,6 +2,44 @@
 
 December 2026. This is a proof of concept: estimates only, not reviewed by benefits counselors, not released.
 
+## The website and program database (phase 1)
+
+- **The calculator now runs in the browser for all 50 states and DC.** The rules are ported to JavaScript (`rules/`). Results:
+
+  | Fixture | Households | Checks | Unexplained differences | Documented |
+  | --- | --- | --- | --- | --- |
+  | golden.json | 126 | 1,260 | 0 | 4 |
+  | golden-random.json | 240 | 2,400 | 0 | 16 |
+  | golden-states.json (every state and DC) | 714 | 7,140 | 0 | 45 |
+
+  - Tolerances are the same as in Swift.
+  - The documented cases are people PolicyEngine puts in senior or disability Medicaid, medically needy, or SSI-linked Medicaid, none of which is ported, plus one Maryland household where PolicyEngine itemizes to raise a state credit.
+  - Getting to zero in the new states needed six ported rules (DECISIONS D18).
+- **The website:**
+  - the five-step questionnaire
+  - results with the total, each program's status and estimate, the step-by-step working, the assumptions, official apply links, and IRS Free File and VITA for the tax credits
+  - English and Spanish
+  - the privacy statement and the "estimates, not decisions" wording
+  - PolicyEngine credit, and the AGPL source link on every page
+  - the MyFriendBen note
+  - "Other programs to check in <state>": programs from the database that the calculator doesn't estimate, picked by the household's own answers (in memory)
+  - state pages for every state and DC
+  - the directory, a page per program, `/data/`, sitemap and llms.txt
+- **The program database:** 658 records:
+  - US 35; per state 8 to 33 (CA 33, IL 19, CO 17)
+  - 49 `confirmed`, 194 `partial`, 415 `unconfirmed`
+  - 215 estimated by the calculator; 243 have a source we checked
+  - Most unconfirmed records are PolicyEngine's state programs (TANF, child care, LIHEAP, SSI supplements, state credits, local programs). They are listed from its model and citations, and need a person to check the agency's page.
+- **Checks:**
+  - `npm test`: 14 tests, all pass (golden, dataset, built site)
+  - the phone check passes on the calculator, the example results (English and Spanish), /tx/, /ny/, /programs/, a program page, /data/ and /about/; the full run over every sitemap page is noted below
+  - actionlint and zizmor are clean
+  - `swift test`: 12 tests, 0 failures, so the app is unchanged and working
+- **Sizes** (served compressed by Cloudflare):
+  - parameters 582 KB, Marketplace geography 175 KB, calculator index about 200 KB
+  - database about 1.1 MB in the repo; `dist/` is about 11 MB, nearly all program pages
+  - the calculator page loads about 1 MB of JSON once
+
 ## What I found
 
 - **PolicyEngine's rules can run on a phone.** The core of SNAP, income-based Medicaid and CHIP, New York's Essential Plan, the Marketplace premium tax credit, the EITC, the Child Tax Credit and the Child and Dependent Care Credit came to about 840 lines of Swift. Nothing leaves the device.

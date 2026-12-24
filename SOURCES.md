@@ -53,3 +53,37 @@ All are public government (or state-run marketplace) sites. Each was checked on 
 ## Test data
 
 All households in the fixtures, tests and screenshots are made up. None are real people.
+
+## Program database (`data/programs/`)
+
+- Every record lists its own sources, all official: federal agencies, state agencies, statutes, regulations and state plans.
+- Records seeded from PolicyEngine cite the documents in PolicyEngine's parameter and variable `reference` metadata. Only links on .gov, .us, .mil or legislature hosts are kept, and they are marked `via: "policyengine"` until someone opens them.
+- `data/policyengine-coverage.json` lists them all.
+
+**Link check, 2026-12-24** (`node tools/check-links.mjs --apply-only`, one request per link): 92 apply links: 79 answer, 13 refuse automated checks, 0 broken. Check these by hand:
+
+| Site | Answer |
+| --- | --- |
+| dchealthlink.com, floridakidcare.org, marylandhealthconnection.gov, cafe-cp.dcfs.la.gov, nheasy.nh.gov | 403 |
+| ssa.gov (Extra Help, SSI, SSDI, retirement) | 403 |
+| mymaineconnection.gov, apply.mt.gov, njhelps.gov | Certificate chain not verifiable by Node (they open in browsers) |
+| studentaid.gov | Timed out |
+
+Moved or replaced while seeding (checked 2026-12-23):
+
+- fns.usda.gov now redirects to fna.usda.gov ("Food and Nutrition Administration"), and acf.hhs.gov redirects to acf.gov. The new addresses are used.
+- Arkansas: access.arkansas.gov was replaced by humanservices.arkansas.gov.
+- South Dakota: dss.sd.gov/economicassistance/.
+- Utah: jobs.utah.gov.
+- New Jersey: njhelps.gov.
+- Vermont: dcf.vermont.gov/benefits and info.healthconnect.vermont.gov.
+- Lifeline: usac.org/lifeline, because lifelinesupport.org timed out.
+- The IRS education credits and premium tax credit pages moved to new addresses.
+
+## Website
+
+| Source | Used for | Terms |
+| --- | --- | --- |
+| [Useful AI Lab kit](https://github.com/dcreey/useful-ai-lab/tree/7d1fd44073e969cd131110309c99fb083c4270c6/kit) `ai-copy.js` at 7d1fd44 | Copy for AI and the Ask links, vendored to `site/vendor/` | The lab's license (MIT) |
+| [MyFriendBen](https://www.myfriendben.org/) | Linked as another free screener. Its benefits-calculator source (package.json, checked 2026-12-24) includes react-gtm-module, Google Tag Manager; answers are sent to its server (benefits-api) to be worked out. | Linked only |
+| [IRS Free File](https://www.irs.gov/e-file-do-your-taxes-for-free), [VITA](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers) | Links for the tax credits | Public US government sites |

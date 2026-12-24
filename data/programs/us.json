@@ -214,7 +214,13 @@
     "summary": "Free or reduced-price breakfast and lunch at school."
    },
    "apply": {
-    "notes": "Apply through your child's school or school district."
+    "url": "https://www.fna.usda.gov/nslp",
+    "site": "National School Lunch Program",
+    "notes": "Apply through your child’s school or school district.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false,
@@ -287,7 +293,13 @@
     "summary": "A grocery benefit per child for the summer months, on an EBT card."
    },
    "apply": {
-    "notes": "Many children get it automatically; check with your state."
+    "url": "https://www.fna.usda.gov/sebt",
+    "site": "Summer EBT",
+    "notes": "Not every state takes part; the page lists those that do.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false,
@@ -368,7 +380,15 @@
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown.",
+   "apply": {
+    "url": "https://www.fna.usda.gov/csfp/commodity-supplemental-food-program",
+    "site": "CSFP",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "us-fdpir",
@@ -406,7 +426,15 @@
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown.",
+   "apply": {
+    "url": "https://www.fna.usda.gov/fdpir/food-distribution-program-indian-reservations",
+    "site": "FDPIR",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "us-tefap",
@@ -439,7 +467,16 @@
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown.",
+   "apply": {
+    "url": "https://www.fna.usda.gov/tefap/emergency-food-assistance-program",
+    "site": "TEFAP",
+    "notes": "Food banks and pantries in your area hand out TEFAP food.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "us-medicaid",
@@ -778,7 +815,13 @@
     "summary": "Pays the Part B premium and, depending on the program, Part A premiums, deductibles, coinsurance and copays."
    },
    "apply": {
-    "notes": "Apply with your state's Medicaid agency."
+    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "site": "Medicare.gov",
+    "notes": "Apply through your state Medicaid office.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false
@@ -821,7 +864,9 @@
     "check": {
      "date": "2026-12-24",
      "result": "blocked"
-    }
+    },
+    "notes": "ssa.gov refuses automated link checks; if the link doesn’t open, call Social Security.",
+    "phone": "1-800-772-1213"
    },
    "calculator": {
     "estimates": false,
@@ -893,7 +938,9 @@
     "check": {
      "date": "2026-12-24",
      "result": "blocked"
-    }
+    },
+    "notes": "ssa.gov refuses automated link checks; if the link doesn’t open, call Social Security.",
+    "phone": "1-800-772-1213"
    },
    "calculator": {
     "estimates": false,
@@ -964,7 +1011,9 @@
     "check": {
      "date": "2026-12-24",
      "result": "blocked"
-    }
+    },
+    "notes": "ssa.gov refuses automated link checks; if the link doesn’t open, call Social Security.",
+    "phone": "1-800-772-1213"
    },
    "calculator": {
     "estimates": false
@@ -1006,7 +1055,9 @@
     "check": {
      "date": "2026-12-24",
      "result": "blocked"
-    }
+    },
+    "notes": "ssa.gov refuses automated link checks; if the link doesn’t open, call Social Security.",
+    "phone": "1-800-772-1213"
    },
    "calculator": {
     "estimates": false,
@@ -1047,7 +1098,13 @@
     "summary": "Monthly cash and services such as job training. Amounts are set by each state."
    },
    "apply": {
-    "notes": "Apply with your state's human services agency."
+    "url": "https://acf.gov/ofa/programs-services/TANF/state",
+    "site": "State TANF programs (ACF)",
+    "notes": "Each state runs its own TANF program; this federal page lists the states.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false,
@@ -1120,7 +1177,13 @@
     "summary": "Usually a payment to the utility; also crisis help and, in some states, cooling and repairs."
    },
    "apply": {
-    "notes": "Apply with your state or local LIHEAP office."
+    "url": "https://acf.gov/ocs/programs/liheap",
+    "site": "LIHEAP (ACF)",
+    "notes": "Apply with your state or local LIHEAP office; the federal program page points to them.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false,
@@ -1181,11 +1244,24 @@
      "title": "Weatherization Assistance Program",
      "url": "https://www.energy.gov/cmei/scep/wap/weatherization-assistance-program",
      "type": "agency"
+    },
+    {
+     "title": "Department of Energy: how to apply",
+     "url": "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown."
+   "notes": "The program and its official pages were checked; the plain-language summary is ours, and numbers come from PolicyEngine's parameters for the period shown.",
+   "apply": {
+    "url": "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance",
+    "site": "Department of Energy: how to apply",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "us-lifeline",
@@ -1468,7 +1544,13 @@
     "summary": "The voucher pays part of the rent; the family usually pays about 30% of its income."
    },
    "apply": {
-    "notes": "Apply with your local public housing agency."
+    "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+    "site": "HUD",
+    "notes": "Apply through your local public housing agency; waiting lists are common.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false,
@@ -1507,6 +1589,11 @@
      "url": "https://uscode.house.gov/us/usc/t42/s1437a/",
      "type": "statute",
      "via": "policyengine"
+    },
+    {
+     "title": "HUD",
+     "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",
@@ -1533,7 +1620,12 @@
     "summary": "Rent is usually about 30% of income."
    },
    "apply": {
-    "notes": "Apply with your local public housing agency."
+    "url": "https://www.hud.gov/contactus/public-housing-contacts",
+    "site": "HUD: public housing agency contacts",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false
@@ -1542,6 +1634,11 @@
     {
      "title": "Public Housing Program",
      "url": "https://www.hud.gov/helping-americans/public-housing",
+     "type": "agency"
+    },
+    {
+     "title": "HUD: public housing agency contacts",
+     "url": "https://www.hud.gov/contactus/public-housing-contacts",
      "type": "agency"
     }
    ],
@@ -1871,7 +1968,13 @@
     "summary": "A share of retirement contributions that lowers the tax you owe."
    },
    "apply": {
-    "notes": "Claim it on your federal tax return."
+    "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-credit-savers-credit",
+    "site": "IRS",
+    "notes": "Claimed on your federal tax return (Form 8880).",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false
@@ -1880,6 +1983,11 @@
     {
      "title": "Retirement Savings Contributions Credit (Saver's Credit)",
      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-savers-credit",
+     "type": "agency"
+    },
+    {
+     "title": "IRS",
+     "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-credit-savers-credit",
      "type": "agency"
     }
    ],
@@ -1908,7 +2016,13 @@
     "summary": "Lowers the tax you owe for tuition and related costs; part of the American Opportunity credit is refundable."
    },
    "apply": {
-    "notes": "Claim it on your federal tax return."
+    "url": "https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc",
+    "site": "IRS",
+    "notes": "Claimed on your federal tax return (Form 8863).",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false,
@@ -2103,7 +2217,13 @@
     "summary": "Weekly payments for a limited time, based on past earnings."
    },
    "apply": {
-    "notes": "Apply with your state's unemployment agency."
+    "url": "https://www.dol.gov/general/topic/unemployment-insurance",
+    "site": "U.S. Department of Labor",
+    "notes": "File with your state’s unemployment office; the page links to each state.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
    },
    "calculator": {
     "estimates": false

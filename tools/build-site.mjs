@@ -92,6 +92,9 @@ ${body}
 }
 
 // ---------------------------------------------------------------- program helpers
+/** For a state record with no confirmed application page: the federal program's official page for finding the
+ *  state's office (never a guessed state link). */
+function finder(p) { const f = p.federal_program && byId[p.federal_program]; return !p.apply?.url && f?.apply?.url ? f.apply : null; }
 const isLocal = (p) => !!p.locality;
 function programLink(p) { return `/programs/${p.id}/`; }
 function confidenceBadge(p) { return `<span class="badge conf-${p.confidence}" title="${esc(CONFIDENCE[p.confidence])}">${p.confidence === "confirmed" ? "Checked" : p.confidence === "partial" ? "Partly checked" : "Unconfirmed"}</span>`; }
@@ -207,7 +210,8 @@ ${p.benefit ? `<dt>Benefit</dt><dd>${esc(p.benefit.summary || "")}${p.benefit.am
 ${fed ? `<dt>Federal program</dt><dd><a href="${programLink(fed)}">${esc(fed.name.official)}</a></dd>` : ""}
 </dl>
 <h2>How to apply</h2>
-${p.apply ? `<p>${p.apply.url ? `<a class="button" href="${esc(p.apply.url)}" rel="noopener">${esc(p.apply.site || "Official site")}</a>` : ""}${p.apply.phone ? ` Phone: <a href="tel:${esc(p.apply.phone.replace(/[^0-9+]/g, ""))}">${esc(p.apply.phone)}</a>` : ""}</p>${p.apply.notes ? `<p>${esc(p.apply.notes)}</p>` : ""}${p.apply.check && p.apply.check.result !== "ok" ? '<p class="help">This site refuses automated link checks; if the link doesn\'t open, search for the agency\'s name.</p>' : ""}` : `<p>Ask the agency${p.agency ? ` (${esc(p.agency.name)})` : ""}. We haven't confirmed an application page yet.</p>`}
+${!p.apply && finder(p) ? `<p>We haven't confirmed ${esc(where)}'s own application page yet. <a class="button" href="${esc(finder(p).url)}" rel="noopener">Find your state's office: ${esc(finder(p).site || "official site")}</a></p>${finder(p).notes ? `<p class="help">${esc(finder(p).notes)}</p>` : ""}` : ""}
+${p.apply ? `<p>${p.apply.url ? `<a class="button" href="${esc(p.apply.url)}" rel="noopener">${esc(p.apply.site || "Official site")}</a>` : ""}${p.apply.phone ? ` Phone: <a href="tel:${esc(p.apply.phone.replace(/[^0-9+]/g, ""))}">${esc(p.apply.phone)}</a>` : ""}</p>${p.apply.notes ? `<p>${esc(p.apply.notes)}</p>` : ""}${p.apply.check && p.apply.check.result !== "ok" ? '<p class="help">This site refuses automated link checks; if the link doesn\'t open, search for the agency\'s name.</p>' : ""}` : finder(p) ? "" : `<p>Ask the agency${p.agency ? ` (${esc(p.agency.name)})` : ""}. We haven't confirmed an application page yet.</p>`}
 <p class="help">Applying for public benefits is free. Official government sites end in .gov or a state's own domain.</p>
 <h2>Does the calculator estimate it?</h2>
 <p>${calc.estimates ? `Yes. <a href="/${p.jurisdiction === "US" ? "" : `?st=${p.jurisdiction}`}">Check your household</a>; the estimate shows each step.` : "No. Ask the agency or use its own screener."}${calc.policyengine ? ` PolicyEngine models it as <code>${esc(calc.policyengine.variable)}</code>${calc.policyengine.status ? ` (${esc(calc.policyengine.status)})` : ""}.` : ""}</p>
@@ -299,7 +303,8 @@ function calculatorIndex() {
     if ((p.categories.includes("senior") || p.categories.includes("disability")) && !p.categories.includes("food") && !p.categories.includes("energy")) return "seniors";
     return undefined;
   };
-  const other = (p) => ({ id: p.id, name: p.name.official, plain: p.name.plain, es: p.name.es, url: p.apply?.url, categories: p.categories, confidence: p.confidence, for: forWhom(p), status: p.status });
+  const other = (p) => ({ id: p.id, name: p.name.official, plain: p.name.plain, es: p.name.es, url: p.apply?.url || finder(p)?.url, finder: !p.apply?.url && !!finder(p),
+    categories: p.categories, confidence: p.confidence, for: forWhom(p), status: p.status });
   const federal = {};
   for (const p of docs.US.programs) if (p.calculator.result) federal[p.calculator.result] = link(p);
   const fedOthers = docs.US.programs.filter((p) => !p.calculator.estimates && p.status !== "ended" && !p.categories.includes("veterans") && !p.categories.includes("education"));

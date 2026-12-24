@@ -163,3 +163,41 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
   - TANF: 51 separate state programs, each with its own code
   - LIHEAP: state benefit tables
 - Each is listed in the results ("Other programs to check in <state>") when the household's answers make it relevant, with an official link.
+
+## Every state EITC, the Basic Health Program and state child credits (phase 4)
+
+**D31. State EITCs in all 31 states and DC that have one.** This replaces D27's list of deferred states.
+- **A refundable share of the federal credit** (`rules/state-credits.js`, unchanged from D27): CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VT and WI.
+- **Their own formulas, paid even with no state tax** (`rules/state-eitc-formulas.js`):
+  - CA: CalEITC, plus the Young Child Tax Credit
+  - CT: 40% plus $250 with a child
+  - DC: 85%, or DC's own credit for workers without children
+  - KS: 17%; its parts against tax and refundable always add up to this
+  - MN: the Child and Working Families Credits
+  - OK: 5% of the federal credit under 2020 law, from a frozen 2020 snapshot of the federal parameters
+  - WA: the Working Families Tax Credit, with its ages from federal law as of June 9, 2022
+  - NY: 30%, less the household credit that New York tax allows
+  - VA: 20% refundable, or the larger non-refundable choice (20% or the low-income credit) up to Virginia tax, as PolicyEngine picks
+  - MD: 50% against tax plus 45% refundable beyond it; 100% of a federal-style credit with no minimum age for unmarried filers without children
+  - DE: 4.5% refundable or 20% against tax, whichever is larger
+- **Limited by state income tax** (`CAPPED` in `rules/state-credits.js`): OH, UT, SC (after its child care credit) and MO.
+- **State income tax before credits** is ported only as far as these credits need it (`rules/state-income-tax.js`): OH, UT, SC, MO, NY, VA, MD and DE. It covers wages and unemployment benefits, the standard deduction and exemptions, and the credits each state applies before its EITC. Each tax figure is checked against PolicyEngine's own (`stateTax` in the fixtures), and every household matches.
+- **Golden checks.** Each credit is compared with PolicyEngine's variable for the whole credit, refundable and non-refundable parts together (`ri_eitc`, `va_eitc`, `ks_total_eitc`, `md_eitc`, `de_eitc`, ...). The checks use `golden-states.json` (14 households per state) and a new earnings sweep, `golden-state-eitc.json`: 16 states, earnings from $2,000 to $67,000, five family shapes, 1,120 households.
+- **Simplifications, each listed in the result's notes:**
+  - no itemized deductions
+  - no Delaware separate filing (D32)
+  - Missouri households with someone 65 or over get "check with the agency", because Missouri's property tax credit for seniors comes before its credit and isn't ported
+  - Virginia's tax is figured for its low-income credit only when no one is 65 or over (the credit isn't available to them)
+  - New York's supplemental tax (on income over $107,650) is left out, because the household credit is zero long before that
+
+**D32. Documented differences in the sweep.**
+- **Five Maryland families with child care.** PolicyEngine itemizes federal deductions for them even though the standard deduction is larger. The federal tax they then owe raises the federal child care credit, which in turn raises Maryland's refundable child care credit. The port always takes the standard deduction, so their federal tax, CDCC and CTC differ.
+- **One Delaware couple.** PolicyEngine has them file separately on one return, which lowers their tax but also lowers the non-refundable EITC. The port figures the joint return.
+- Both are listed in `test/golden-known.mjs`.
+
+**D33. "No state EITC" is data, not a missing record.**
+- The 18 states without a state EITC (AL, AK, AZ, AR, FL, GA, ID, KY, MS, NV, NH, NC, ND, SD, TN, TX, WV, WY) get a `not_offered` entry: a new optional field in the schema, with a note and an official source.
+- The source is the IRS's list of state and local EITCs, reviewed November 16, 2026. It lists 32 states and DC, consistent with the calculator. Missouri's Working Families Tax Credit and Washington's Working Families Tax Credit count as EITCs.
+- State pages and the calculator's results say so.
+- A test requires every state to have exactly one: an estimated state EITC record, or a `not_offered` entry.
+- Agency pages for the newly estimated credits are the links on that IRS list. They're marked `partial`: the page is official, and the amounts are PolicyEngine's.

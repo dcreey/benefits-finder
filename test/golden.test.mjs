@@ -47,6 +47,10 @@ export function compare(file) {
     const chip = result("chip")?.people ?? [];
     checkPeople("medicaid", refs.map((r) => med.includes(r)), c.expected.medicaid);
     checkPeople("chip", refs.map((r) => chip.includes(r)), c.expected.chip);
+    if (c.expected.acaBhp) {
+      const bhp = result("basicHealthProgram")?.people ?? [];
+      checkPeople("bhp", refs.map((r) => bhp.includes(r)), c.expected.acaBhp);
+    }
     check("aca", result("acaPTC")?.annualValue ?? 0, c.expected.acaPTC, Math.max(5, c.expected.acaPTC * 0.005));
     check("eitc", result("eitc")?.annualValue ?? 0, c.expected.eitc);
     check("ctc", result("ctc")?.annualValue ?? 0, c.expected.ctcValue);

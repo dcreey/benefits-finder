@@ -181,7 +181,7 @@
    "id": "dc-basic-health-program",
    "jurisdiction": "DC",
    "name": {
-    "official": "Basic Health Program",
+    "official": "Healthy DC Plan",
     "plain": "Low-cost health coverage for adults who earn a little too much for Medicaid",
     "es": "Seguro médico de bajo costo para adultos que ganan un poco más del límite de Medicaid"
    },
@@ -211,11 +211,34 @@
      "title": "DC Health Link",
      "url": "https://www.dchealthlink.com/",
      "type": "application"
+    },
+    {
+     "title": "Medicaid.gov: Basic Health Program (which states run one)",
+     "url": "https://www.medicaid.gov/basic-health-program",
+     "type": "agency"
+    },
+    {
+     "title": "DC Health Benefit Exchange Authority: Basic Health Plan",
+     "url": "https://hbx.dc.gov/page/basic-health-plan",
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "PolicyEngine lists DC among the Basic Health Program states (gov.hhs.basic_health_program.eligibility.active_states). DC’s adult Medicaid limit is above the program’s income band, so the calculator normally shows Medicaid instead. DC’s own name and page for the program weren’t confirmed."
+   "notes": "CMS lists DC's BHP as starting January 1, 2026; DC calls it the Healthy DC Plan. DC's adult Medicaid limit is above the program's band, so the calculator normally shows Medicaid instead.",
+   "eligibility": {
+    "summary": "Adults 19 to 64 with income above the Medicaid limit and up to 200% of the federal poverty line who can't get affordable job-based coverage or Medicare, and lawfully present immigrants below that line who can't get Medicaid.",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 200,
+     "basis": "magi",
+     "note": "The calculator uses PolicyEngine's band: 133% to 200% of the poverty line, ages 19 to 64."
+    },
+    "age": {
+     "min": 19,
+     "max": 64
+    }
+   }
   },
   {
    "id": "dc-district-of-columbia-healthy-schools-act-meals",

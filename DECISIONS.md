@@ -201,3 +201,25 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 - State pages and the calculator's results say so.
 - A test requires every state to have exactly one: an estimated state EITC record, or a `not_offered` entry.
 - Agency pages for the newly estimated credits are the links on that IRS list. They're marked `partial`: the page is official, and the amounts are PolicyEngine's.
+
+**D34. Basic Health Program: four states, checked against CMS; estimated with the rules in force now.**
+- Medicaid.gov's Basic Health Program page lists:
+  - Minnesota, running since January 1, 2015
+  - Oregon, since July 1, 2024
+  - DC, since January 1, 2026
+  - New York: suspended April 1, 2024, and reinstated effective July 1, 2026
+- CMS's New York Blueprint revision confirms the July 1, 2026 date and the band of 133% to 200% of the poverty line.
+- So the 4-state list (MN, NY, OR, DC) is right for now. No other state runs one.
+- The calculator used to read the Basic Health Program at January 1, 2026, which still had New York's 250% limit under its section 1332 waiver. It now uses the coverage-year rules (January 1, 2027), the same as today's.
+  - The program enrolls all year.
+  - PolicyEngine's 2027 values drop New York's 250% exception.
+- The golden fixtures now record PolicyEngine's `is_basic_health_program_eligible` for 2027, and every person matches.
+- DC's program is the Healthy DC Plan (hbx.dc.gov). New York's and Oregon's own pages refuse automated checks; their records cite CMS.
+
+**D35. State child tax credits: the refundable ones first.**
+- Estimated, and checked against PolicyEngine:
+  - CA Young Child Tax Credit
+  - CO, IL (a share of Illinois's EITC), MD, ME (dependent exemption credit), NE, NM, NY (Empire State Child Credit), OR (Oregon Kids Credit) and VT
+  - MA, unless the family pays for child care. Massachusetts then pays the larger of this credit and its dependent care credit, which isn't ported, so the result is "check with the agency".
+- Not estimated (they're limited by state tax, which isn't ported for these states): GA, ID, NC, UT, AZ's dependent credit and OK. NJ's credit depends on New Jersey taxable income, which needs its rent deduction. DC's child credit is $0 for 2026 in PolicyEngine's parameters. RI has no child credit in 2026.
+- Each of these stays in "Other programs to check" with its official or PolicyEngine-cited link.

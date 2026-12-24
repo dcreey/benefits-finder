@@ -213,11 +213,34 @@
      "title": "NY State of Health",
      "url": "https://nystateofhealth.ny.gov/",
      "type": "application"
+    },
+    {
+     "title": "Medicaid.gov: Basic Health Program (which states run one)",
+     "url": "https://www.medicaid.gov/basic-health-program",
+     "type": "agency"
+    },
+    {
+     "title": "CMS: New York Basic Health Program Blueprint revision (effective July 1, 2026)",
+     "url": "https://www.medicaid.gov/basic-health-program/downloads/ny-bhp-blueprint-revision-feb2026.pdf",
+     "type": "state-plan"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "Income band from PolicyEngine's parameters."
+   "notes": "CMS: New York's BHP was suspended on April 1, 2024 (the Essential Plan ran under a section 1332 waiver, up to 250% of the poverty line) and reinstated on July 1, 2026 for incomes from 133% to 200% of the poverty line (Blueprint revision). The calculator uses the rule now in effect.",
+   "eligibility": {
+    "summary": "Adults 19 to 64 with income above the Medicaid limit and up to 200% of the federal poverty line who can't get affordable job-based coverage or Medicare, and lawfully present immigrants below that line who can't get Medicaid.",
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 200,
+     "basis": "magi",
+     "note": "The calculator uses PolicyEngine's band: 133% to 200% of the poverty line, ages 19 to 64."
+    },
+    "age": {
+     "min": 19,
+     "max": 64
+    }
+   }
   },
   {
    "id": "ny-new-york-reduced-price-meal-copay-coverage",

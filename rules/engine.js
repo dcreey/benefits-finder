@@ -77,12 +77,14 @@ export class Engine {
     if (h.children.length) {
       results.push({ program: "chip", eligibility: chipPeople.length ? "likely" : "unlikely", people: chipPeople, steps: chipSteps, notes: ["note.chip.assumptions"] });
     }
-    const bhpPeople = health.people.filter((x) => x.basicHealthProgram);
+    // The Basic Health Program enrolls all year, so it uses the rules for the coverage year (the same as now): New York's
+    // Essential Plan went back to 200% of the poverty line on July 1, 2026 (DECISIONS D34).
+    const bhpPeople = acaHealth.people.filter((x) => x.basicHealthProgram);
     let bhpStates = [];
-    try { bhpStates = d.p.medicaid.strings("gov.hhs.basic_health_program.eligibility.active_states"); } catch { /* none */ }
+    try { bhpStates = d.p.aca.strings("gov.hhs.basic_health_program.eligibility.active_states"); } catch { /* none */ }
     if (bhpStates.includes(h.state)) {
       results.push({ program: "basicHealthProgram", eligibility: bhpPeople.length ? "likely" : "unlikely", people: bhpPeople.map((x) => x.ref),
-        steps: [step("health.step.income", money(health.magi)), ...bhpPeople.map((x) => step("bhp.step.eligible", percent(x.limit ?? 0), x.ref))],
+        steps: [step("health.step.income", money(acaHealth.magi)), ...bhpPeople.map((x) => step("bhp.step.eligible", percent(x.limit ?? 0), x.ref))],
         notes: ["note.bhp.assumptions"] });
     }
     const losesNextYear = acaHealth.people.filter((x) => x.workRule && medicaidPeople.includes(x.ref));

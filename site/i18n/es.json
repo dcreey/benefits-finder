@@ -162,5 +162,8 @@
   "stateTax.step.taxpayerCredit": "Crédito estatal para contribuyentes",
   "stateEitc.step.nyHouseholdCredit": "Crédito para hogares de Nueva York que se aplica primero",
   "stateEitc.step.vaLowIncome": "Crédito de Virginia para personas de bajos ingresos, si es mayor (por persona, con ingresos hasta el nivel de pobreza)",
-  "stateEitc.step.vaNonRefundable": "Aquí conviene más la opción no reembolsable mayor, limitada por el impuesto de Virginia"
+  "stateEitc.step.vaNonRefundable": "Aquí conviene más la opción no reembolsable mayor, limitada por el impuesto de Virginia",
+  "stateEitc.step.federalStyle": "Crédito de tipo federal del que parte el estado",
+  "stateEitc.step.againstTax": "Parte que reduce el impuesto estatal",
+  "stateEitc.step.refundablePart": "Parte que se paga más allá del impuesto estatal"
 }

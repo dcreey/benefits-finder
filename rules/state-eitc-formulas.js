@@ -9,6 +9,8 @@
 //   MN  variables/gov/states/mn/tax/income/credits/ (mn_child_and_working_families_credits.py, mn_cwfc_*.py,
 //       mn_wfc_eligible.py)
 //   OK  variables/gov/states/ok/tax/income/credits/eitc/ok_eitc.py and federal_credit/ (federal EITC frozen at 2020)
+//   MD  variables/gov/states/md/tax/income/credits/eitc/ (md_eitc.py, federal_eitc_without_age_minimum.py,
+//       md_qualifies_for_unmarried_childless_eitc.py, non_refundable/*.py, refundable/*.py) and cdcc/md_cdcc*.py
 //   NY  variables/gov/states/ny/tax/income/credits/ (ny_eitc.py, ny_household_credit.py, ny_household_credit_potential.py)
 //   VA  variables/gov/states/va/tax/income/credits/eitc/ (va_eitc.py, va_refundable_eitc_if_claimed.py,
 //       va_non_refundable_eitc_if_claimed.py, refundability_calculation/va_claims_refundable_eitc.py) and
@@ -130,6 +132,42 @@ export const OWN_FORMULA = {
     const reduction = Math.max(0, Math.max(tax.earned, tax.agi) - threshold) * rate;
     return { credit: Math.max(0, wfc + ctc - reduction), steps: [step("stateEitc.step.mnWorking", money(wfc)), step("stateEitc.step.mnChild", money(ctc)),
       step("stateEitc.step.phaseOutStart", money(threshold)), step("stateEitc.step.reduction", money(reduction))] };
+  },
+
+  MD(h, p, tax) {
+    // A part that reduces Maryland tax and a refundable part. Unmarried filers without children get 100% of a federal-style
+    // credit with no minimum age; others get 50% against tax, or 45% refundable beyond tax.
+    const b = credits("md");
+    const e = "gov.irs.credits.eitc";
+    const childless = tax.eitcChildren === 0;
+    let federal = tax.eitc;
+    if (childless) {
+      const ageOK = h.adults.some((a) => Math.floor(a.age) <= p.number(`${e}.eligibility.age.max`));
+      const maximum = p.scale(`${e}.max`).amount(0);
+      const phasedIn = Math.min(maximum, tax.earned * p.scale(`${e}.phase_in_rate`).amount(0));
+      const start = p.scale(`${e}.phase_out.start`).amount(0) + (tax.filingStatus === "JOINT" ? p.scale(`${e}.phase_out.joint_bonus`).amount(0) : 0);
+      const reduction = p.scale(`${e}.phase_out.rate`).amount(0) * Math.max(0, Math.max(tax.earned, tax.agi) - start);
+      federal = ageOK ? Math.min(phasedIn, Math.max(0, maximum - reduction)) : 0;
+    }
+    const st = STATE_TAX.MD(h, p, tax);
+    // Maryland's child care credit comes first.
+    const c = `${b}.cdcc`;
+    const fs = tax.filingStatus;
+    const cdccCut = Math.ceil(Math.max(0, tax.agi - p.number(`${c}.phase_out.start.${fs}`)) / p.number(`${c}.phase_out.increment.${fs}`)) * p.number(`${c}.phase_out.percent`);
+    const cdcc = tax.agi <= p.number(`${c}.eligibility.agi_cap.${fs}`) ? Math.max(0, p.number(`${c}.percent`) * tax.cdcc * (1 - cdccCut)) : 0;
+    const room = Math.max(0, st.tax - Math.min(cdcc, st.tax));
+    let nonRefundable, refundable;
+    if (childless && tax.filingStatus !== "JOINT") {
+      const potential = Math.min(federal * p.number(`${b}.eitc.non_refundable.unmarried_childless.match`), p.number(`${b}.eitc.non_refundable.unmarried_childless.max_amount`));
+      nonRefundable = Math.min(potential, room);
+      refundable = Math.max(potential - st.tax, 0);
+    } else {
+      nonRefundable = Math.min(Math.min(federal * p.number(`${b}.eitc.non_refundable.married_or_has_child.match`), st.tax), room);
+      refundable = Math.max(federal * p.number(`${b}.eitc.refundable.married_or_has_child.match`) - st.tax, 0);
+    }
+    return { credit: nonRefundable + refundable, steps: [step("stateEitc.step.federalStyle", money(federal)), ...st.steps,
+      ...(cdcc > 0 ? [step("stateEitc.step.creditsBefore", money(Math.min(cdcc, st.tax)))] : []),
+      step("stateEitc.step.againstTax", money(nonRefundable)), step("stateEitc.step.refundablePart", money(refundable))] };
   },
 
   NY(h, p, tax) {

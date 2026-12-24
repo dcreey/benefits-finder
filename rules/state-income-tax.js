@@ -126,5 +126,32 @@ export const STATE_TAX = {
   },
 };
 
+/** Maryland: variables/gov/states/md/tax/income/ (md_agi.py with md_dependent_care_subtraction.py and
+ * md_two_income_subtraction.py; md_standard_deduction.py, md_personal_exemption.py, md_aged_exemption.py,
+ * md_must_file.py, md_income_tax_before_credits.py). Returns the tax and Maryland AGI. */
+STATE_TAX.MD = function MD(h, p, tax) {
+  const b = income("md");
+  const fs = tax.filingStatus;
+  if (!(tax.agi > federalStandardDeduction(h, p, tax))) return { tax: 0, steps: [step("stateTax.step.belowFilingThreshold")] };
+  const cd = "gov.irs.credits.cdcc";
+  const kids = Math.min(h.children.filter((k) => k.age < p.numberOr(`${cd}.eligibility.child_age`, 13)).length, p.number(`${cd}.eligibility.max`));
+  const earningsLimit = h.adults.length === 2 ? Math.min(h.adults[0].annualEarnings, h.adults[1].annualEarnings) : tax.earned;
+  const care = Math.min(h.monthlyChildCare * 12, p.number(`${cd}.max`) * kids, earningsLimit);
+  // Two-income subtraction for a couple: the smaller spouse's income, up to a cap.
+  const twoIncome = h.adults.length === 2
+    ? Math.min(p.number(`${b}.agi.subtractions.max_two_income_subtraction`), Math.max(0, Math.min(h.adults[0].annualEarnings + h.annualUnemployment, h.adults[1].annualEarnings))) : 0;
+  const mdAgi = Math.max(0, tax.agi - care - twoIncome);
+  const sd = `${b}.deductions.standard`;
+  const deduction = p.bool(`${sd}.flat_deduction.applies`) ? p.number(`${sd}.flat_deduction.amount.${fs}`)
+    : Math.min(Math.max(p.number(`${sd}.rate`) * mdAgi, p.number(`${sd}.min.${fs}`)), p.number(`${sd}.max.${fs}`));
+  const schedule = { SINGLE: "single", JOINT: "joint", HEAD_OF_HOUSEHOLD: "head" }[fs];
+  const personal = p.scale(`${b}.exemptions.personal.${schedule}`).amount(tax.agi, true) * (h.adults.length + h.children.length);
+  const aged = h.adults.filter((a) => a.age >= p.number(`${b}.exemptions.aged.age`)).length * p.number(`${b}.exemptions.aged.amount`);
+  const taxable = Math.max(0, mdAgi - deduction - personal - aged);
+  const rates = { SINGLE: "single", JOINT: "joint", HEAD_OF_HOUSEHOLD: "head_of_household" }[fs];
+  const due = p.scale(`${b}.rates.${rates}`).marginal(taxable);
+  return { tax: due, steps: [step("stateTax.step.deductions", money(deduction + personal + aged + care + twoIncome)), step("stateTax.step.taxable", money(taxable)), step("stateTax.step.tax", money(due))] };
+};
+
 /** Virginia AGI: federal AGI less unemployment benefits, which Virginia doesn't tax (va_subtractions). */
 export function virginiaAGI(h, tax) { return tax.agi - h.annualUnemployment; }

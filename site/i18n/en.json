@@ -162,5 +162,8 @@
   "stateTax.step.taxpayerCredit": "State taxpayer credit",
   "stateEitc.step.nyHouseholdCredit": "New York household credit used first",
   "stateEitc.step.vaLowIncome": "Virginia low-income credit, if it's larger (a set amount per person, for income at or under the poverty line)",
-  "stateEitc.step.vaNonRefundable": "The larger non-refundable choice, limited by Virginia tax, is better here"
+  "stateEitc.step.vaNonRefundable": "The larger non-refundable choice, limited by Virginia tax, is better here",
+  "stateEitc.step.federalStyle": "Federal-style credit the state starts from",
+  "stateEitc.step.againstTax": "Part that lowers state tax",
+  "stateEitc.step.refundablePart": "Part paid beyond state tax"
 }

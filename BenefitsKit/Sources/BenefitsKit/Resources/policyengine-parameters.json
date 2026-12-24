@@ -7734,6 +7734,323 @@
       }
      },
      "md": {
+      "tax": {
+       "income": {
+        "agi": {
+         "subtractions": {
+          "max_two_income_subtraction": 1200
+         }
+        },
+        "credits": {
+         "cdcc": {
+          "eligibility": {
+           "agi_cap": {
+            "HEAD_OF_HOUSEHOLD": 114700.0,
+            "JOINT": 178300.0,
+            "SEPARATE": 114700.0,
+            "SINGLE": 114700.0,
+            "SURVIVING_SPOUSE": 114700.0
+           },
+           "refundable_agi_cap": {
+            "HEAD_OF_HOUSEHOLD": 62300.0,
+            "JOINT": 93500.0,
+            "SEPARATE": 62300.0,
+            "SINGLE": 62300.0,
+            "SURVIVING_SPOUSE": 62300.0
+           }
+          },
+          "percent": 0.32,
+          "phase_out": {
+           "increment": {
+            "HEAD_OF_HOUSEHOLD": 2000,
+            "JOINT": 3000,
+            "SEPARATE": 2000,
+            "SINGLE": 2000,
+            "SURVIVING_SPOUSE": 2000
+           },
+           "percent": 0.01,
+           "start": {
+            "HEAD_OF_HOUSEHOLD": 30000,
+            "JOINT": 50000,
+            "SEPARATE": 30000,
+            "SINGLE": 30000,
+            "SURVIVING_SPOUSE": 30000
+           }
+          }
+         },
+         "eitc": {
+          "local": {
+           "rate_multiplier": 10
+          },
+          "non_refundable": {
+           "married_or_has_child": {
+            "match": 0.5
+           },
+           "unmarried_childless": {
+            "match": 1,
+            "max_amount": "inf"
+           }
+          },
+          "refundable": {
+           "married_or_has_child": {
+            "match": 0.45
+           }
+          }
+         }
+        },
+        "deductions": {
+         "standard": {
+          "flat_deduction": {
+           "amount": {
+            "HEAD_OF_HOUSEHOLD": 6850.0,
+            "JOINT": 6850.0,
+            "SEPARATE": 3400.0,
+            "SINGLE": 3400.0,
+            "SURVIVING_SPOUSE": 6850.0
+           },
+           "applies": true
+          },
+          "max": {
+           "HEAD_OF_HOUSEHOLD": 5700.0,
+           "JOINT": 5700.0,
+           "SEPARATE": 2800.0,
+           "SINGLE": 2800.0,
+           "SURVIVING_SPOUSE": 5700.0
+          },
+          "min": {
+           "HEAD_OF_HOUSEHOLD": 3800.0,
+           "JOINT": 3800.0,
+           "SEPARATE": 1850.0,
+           "SINGLE": 1850.0,
+           "SURVIVING_SPOUSE": 3800.0
+          },
+          "rate": 0.15
+         }
+        },
+        "exemptions": {
+         "aged": {
+          "age": 65,
+          "aged_dependent": 3200,
+          "amount": 1000
+         },
+         "blind": 1000,
+         "personal": {
+          "head": {
+           "_scale": true,
+           "amounts": [
+            3200,
+            1600,
+            800,
+            0
+           ],
+           "thresholds": [
+            "-inf",
+            150000,
+            175000,
+            200000
+           ]
+          },
+          "joint": {
+           "_scale": true,
+           "amounts": [
+            3200,
+            1600,
+            800,
+            0
+           ],
+           "thresholds": [
+            "-inf",
+            150000,
+            175000,
+            200000
+           ]
+          },
+          "separate": {
+           "_scale": true,
+           "amounts": [
+            3200,
+            1600,
+            800,
+            0
+           ],
+           "thresholds": [
+            "-inf",
+            100000,
+            125000,
+            150000
+           ]
+          },
+          "single": {
+           "_scale": true,
+           "amounts": [
+            3200,
+            1600,
+            800,
+            0
+           ],
+           "thresholds": [
+            "-inf",
+            100000,
+            125000,
+            150000
+           ]
+          },
+          "surviving_spouse": {
+           "_scale": true,
+           "amounts": [
+            3200,
+            1600,
+            800,
+            0
+           ],
+           "thresholds": [
+            "-inf",
+            150000,
+            175000,
+            200000
+           ]
+          }
+         }
+        },
+        "rates": {
+         "head_of_household": {
+          "_scale": true,
+          "rates": [
+           0.02,
+           0.03,
+           0.04,
+           0.0475,
+           0.05,
+           0.0525,
+           0.055,
+           0.0575,
+           0.0625,
+           0.065
+          ],
+          "thresholds": [
+           0,
+           1000,
+           2000,
+           3000,
+           150000,
+           175000,
+           225000,
+           300000,
+           600000,
+           1200000
+          ]
+         },
+         "joint": {
+          "_scale": true,
+          "rates": [
+           0.02,
+           0.03,
+           0.04,
+           0.0475,
+           0.05,
+           0.0525,
+           0.055,
+           0.0575,
+           0.0625,
+           0.065
+          ],
+          "thresholds": [
+           0,
+           1000,
+           2000,
+           3000,
+           150000,
+           175000,
+           225000,
+           300000,
+           600000,
+           1200000
+          ]
+         },
+         "separate": {
+          "_scale": true,
+          "rates": [
+           0.02,
+           0.03,
+           0.04,
+           0.0475,
+           0.05,
+           0.0525,
+           0.055,
+           0.0575,
+           0.0625,
+           0.065
+          ],
+          "thresholds": [
+           0,
+           1000,
+           2000,
+           3000,
+           100000,
+           125000,
+           150000,
+           250000,
+           500000,
+           1000000
+          ]
+         },
+         "single": {
+          "_scale": true,
+          "rates": [
+           0.02,
+           0.03,
+           0.04,
+           0.0475,
+           0.05,
+           0.0525,
+           0.055,
+           0.0575,
+           0.0625,
+           0.065
+          ],
+          "thresholds": [
+           0,
+           1000,
+           2000,
+           3000,
+           100000,
+           125000,
+           150000,
+           250000,
+           500000,
+           1000000
+          ]
+         },
+         "surviving_spouse": {
+          "_scale": true,
+          "rates": [
+           0.02,
+           0.03,
+           0.04,
+           0.0475,
+           0.05,
+           0.0525,
+           0.055,
+           0.0575,
+           0.0625,
+           0.065
+          ],
+          "thresholds": [
+           0,
+           1000,
+           2000,
+           3000,
+           150000,
+           175000,
+           225000,
+           300000,
+           600000,
+           1200000
+          ]
+         }
+        }
+       }
+      },
       "usda": {
        "snap": {
         "min_allotment": {

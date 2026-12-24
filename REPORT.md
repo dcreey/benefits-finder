@@ -23,9 +23,12 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
   | Program | Estimated in |
   | --- | --- |
   | SNAP, Medicaid, CHIP, Marketplace premium tax credit (except where pricing differs: the result then says "check"), federal EITC, CTC, CDCC | 51 |
-  | Basic Health Program | 4 (MN, NY, OR, DC) |
-  | State EITC (a refundable share of the federal credit) | 19 (CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VA, VT, WI); 266 golden households, 0 differences |
-  | Other state EITCs, all state CTCs, senior/disability Medicaid, TANF, WIC, LIHEAP, Lifeline, school meals, child care, housing and others | Not estimated. Listed as "check with the agency" with official links (D27–D30) |
+  | Basic Health Program | 4 (MN, NY, OR, DC: every program CMS lists; NY's 200% limit from July 1, 2026), golden-checked (D34) |
+  | State EITC or working-family credit | All 32 that have one (31 states and DC), including the ones limited by state tax (OH, UT, SC, MO, NY, VA, MD, DE: their tax is ported as far as needed) and the ones with their own formulas (CA, CT, DC, KS, MN, OK, WA). The other 18 states show "this state has no EITC", citing the IRS list (D31–D33) |
+  | State child tax credit | 11 refundable ones (CA YCTC, CO, IL, MA, MD, ME, NE, NM, NY, OR, VT) (D35) |
+  | Non-refundable state CTCs (GA, ID, NC, UT, AZ, OK), NJ's CTC, state CDCCs, senior/disability Medicaid, TANF, WIC, LIHEAP, Lifeline, school meals, child care, housing and others | Not estimated. Listed as "check with the agency" with official links (D27–D30) |
+
+  Golden checks against PolicyEngine: 3,110 households, 36,884 checks, 0 unexplained differences, 79 documented (D32, and earlier entries).
 
 - **The website:**
   - the five-step questionnaire
@@ -64,13 +67,13 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
 ### What a counselor must check (website)
 
 1. Everything in the iPhone list below, now for every state, especially the state-specific rules added in D18: Alaska's dividend, the SNAP minimums, Georgia's parent rule, Oregon's CHIP group and Vermont's tiers.
-2. The 19 state EITC rates against this year's state forms. PolicyEngine's rates for tax year 2026 are used; Colorado's, for example, drops to 25% in 2026.
+2. The state EITC and child credit amounts against this year's state forms. PolicyEngine's values for tax year 2026 are used; Colorado's EITC, for example, drops to 25% in 2026. The state income tax ported for the eight tax-limited EITCs covers wages, unemployment and Social Security only.
 3. The "Other programs to check" lists. Most state records there are `unconfirmed`. A person should open each agency's page, add the state's own application link and mark the record `confirmed` (CONTRIBUTING.md).
 4. The Spanish of the new web text.
 
 ### Left out or uncertain
 
-- Not estimated: the state EITCs and credits that depend on state income tax or have their own schedules, all state CTCs, senior and disability Medicaid, TANF, WIC, LIHEAP, Lifeline and school meals (D27–D30). Porting state income tax was judged too big for this pass.
+- Not estimated: non-refundable state CTCs, state CDCCs, senior and disability Medicaid, TANF, WIC, LIHEAP, Lifeline and school meals (D27–D30, D35). State income tax is ported only for the eight states whose EITC it limits.
 - State, directory and program pages are English only; the calculator is bilingual (D26).
 - 396 records are unconfirmed leads from PolicyEngine, shown as such.
 - The Swift app still covers six states and no state credits.

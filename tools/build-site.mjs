@@ -343,7 +343,7 @@ function llms(counts) {
 
 > A free, private calculator of US public benefits and tax credits that runs in the browser, and an open database of ${all.length} federal, state and local benefit programs with official links. A Useful AI Lab project: https://usefulailab.org/projects/benefits-finder
 
-The calculator ports PolicyEngine US (policyengine-us at commit 616b95b, AGPL-3.0) to JavaScript. It estimates SNAP, Medicaid, CHIP, the Basic Health Program (MN, NY, OR, DC), the ACA premium tax credit, the federal EITC, Child Tax Credit and Child and Dependent Care Credit for every state and DC, and the state EITCs that are a refundable share of the federal credit (CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VA, VT, WI). Results are estimates, not decisions. Household answers never leave the browser and never go in the address.
+The calculator ports PolicyEngine US (policyengine-us at commit 616b95b, AGPL-3.0) to JavaScript. It estimates SNAP, Medicaid, CHIP, the Basic Health Program (MN, NY, OR, DC), the ACA premium tax credit, the federal EITC, Child Tax Credit and Child and Dependent Care Credit for every state and DC, every state EITC (the 31 states and DC that have one: some limited by state income tax, which is ported as far as they need), the refundable state child tax credits in CA, CO, IL, MA, MD, ME, NE, NM, NY, OR and VT, and says plainly which 18 states have no state EITC. Results are estimates, not decisions. Household answers never leave the browser and never go in the address.
 
 ## Pages
 

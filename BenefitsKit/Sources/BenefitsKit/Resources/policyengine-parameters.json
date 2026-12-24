@@ -8531,11 +8531,53 @@
        "income": {
         "credits": {
          "eitc": {
+          "low_income_tax": {
+           "base": 300
+          },
           "match": {
            "non_refundable": 0.2,
            "refundable": 0.2
           }
          }
+        },
+        "deductions": {
+         "standard": {
+          "HEAD_OF_HOUSEHOLD": 8750,
+          "JOINT": 17500,
+          "SEPARATE": 8750,
+          "SINGLE": 8750,
+          "SURVIVING_SPOUSE": 8750
+         }
+        },
+        "exemptions": {
+         "aged_blind": 800,
+         "personal": 930,
+         "spouse_tax_adjustment": {
+          "cap": 259,
+          "divisor": 2
+         }
+        },
+        "filing_requirement": {
+         "HEAD_OF_HOUSEHOLD": 11950,
+         "JOINT": 23900,
+         "SEPARATE": 11950,
+         "SINGLE": 11950,
+         "SURVIVING_SPOUSE": 11950
+        },
+        "rates": {
+         "_scale": true,
+         "rates": [
+          0.02,
+          0.03,
+          0.05,
+          0.0575
+         ],
+         "thresholds": [
+          0,
+          3000,
+          5000,
+          17000
+         ]
         }
        }
       }
@@ -17232,6 +17274,9 @@
        "income": {
         "credits": {
          "eitc": {
+          "low_income_tax": {
+           "base": 300
+          },
           "match": {
            "non_refundable": 0.2,
            "refundable": 0.2
@@ -25675,6 +25720,9 @@
        "income": {
         "credits": {
          "eitc": {
+          "low_income_tax": {
+           "base": 300
+          },
           "match": {
            "non_refundable": 0.2,
            "refundable": 0.2
@@ -34100,6 +34148,9 @@
        "income": {
         "credits": {
          "eitc": {
+          "low_income_tax": {
+           "base": 300
+          },
           "match": {
            "non_refundable": 0.2,
            "refundable": 0.2

@@ -1,7 +1,5 @@
 // Known, documented differences from PolicyEngine (see REPORT.md). Key: case name; value: fields allowed to differ.
 export const knownDifferences = {};
-// TEMPORARY until Virginia's tax is ported: Virginia's credit can be the larger non-refundable low-income credit.
-knownDifferences["VA sweep single 22 earning 12000"] = new Set(["stateEitc"]);
 // PolicyEngine itemizes federal deductions for these Maryland families even though the standard deduction is larger:
 // the federal tax it then owes raises the federal child care credit, and Maryland's refundable child care credit is a
 // share of that. The port always takes the standard deduction (DECISIONS D31).

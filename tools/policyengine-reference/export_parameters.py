@@ -56,6 +56,7 @@ SUBTREES = [
     "gov.states.pa.tax.income.credits.eitc",
     "gov.states.ri.tax.income.credits.eitc",
     "gov.states.va.tax.income.credits.eitc.match",
+    "gov.states.va.tax.income.credits.eitc.low_income_tax.base",
     "gov.states.vt.tax.income.credits.eitc",
     "gov.states.wi.tax.income.credits.earned_income",
     "gov.hhs.fpg",
@@ -157,6 +158,10 @@ TAX_SUBTREES = [
     "gov.states.ny.tax.income.exemptions",
     "gov.states.ny.tax.income.credits.eitc",
     "gov.states.ny.tax.income.credits.household_credit",
+    "gov.states.va.tax.income.rates",
+    "gov.states.va.tax.income.deductions.standard",
+    "gov.states.va.tax.income.exemptions",
+    "gov.states.va.tax.income.filing_requirement",
 ]
 
 # Federal rules some states freeze at a past date: Oklahoma's EITC uses 2020 law, Washington's age test the law of

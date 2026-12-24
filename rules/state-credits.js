@@ -74,7 +74,6 @@ const RATE = {
   OR: (p, k) => p.number(`${base("or")}.eitc.match.${k.youngestAge < p.number(`${base("or")}.eitc.old_child_age`) ? "has_young_child" : "no_young_child"}`),
   PA: (p) => p.number(`${base("pa")}.eitc.match`),
   RI: (p) => p.number(`${base("ri")}.eitc.match`) * p.number(`${base("ri")}.eitc.refundable_percent`),
-  VA: (p) => p.number(`${base("va")}.eitc.match.refundable`),
   VT: (p, k) => (p.bool(`${base("vt")}.eitc.enhanced_structure.in_effect`) ? p.scale(`${base("vt")}.eitc.enhanced_structure.rate`).amount(k.children) : p.number(`${base("vt")}.eitc.match`)),
   WI: (p, k) => p.scale(`${base("wi")}.earned_income.fraction`).amount(k.children),
 };

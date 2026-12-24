@@ -160,5 +160,7 @@
   "stateTax.step.tax": "State income tax before credits",
   "stateTax.step.belowFilingThreshold": "Income is below the level where the state charges income tax",
   "stateTax.step.taxpayerCredit": "State taxpayer credit",
-  "stateEitc.step.nyHouseholdCredit": "New York household credit used first"
+  "stateEitc.step.nyHouseholdCredit": "New York household credit used first",
+  "stateEitc.step.vaLowIncome": "Virginia low-income credit, if it's larger (a set amount per person, for income at or under the poverty line)",
+  "stateEitc.step.vaNonRefundable": "The larger non-refundable choice, limited by Virginia tax, is better here"
 }

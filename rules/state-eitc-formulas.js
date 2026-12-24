@@ -10,6 +10,9 @@
 //       mn_wfc_eligible.py)
 //   OK  variables/gov/states/ok/tax/income/credits/eitc/ok_eitc.py and federal_credit/ (federal EITC frozen at 2020)
 //   NY  variables/gov/states/ny/tax/income/credits/ (ny_eitc.py, ny_household_credit.py, ny_household_credit_potential.py)
+//   VA  variables/gov/states/va/tax/income/credits/eitc/ (va_eitc.py, va_refundable_eitc_if_claimed.py,
+//       va_non_refundable_eitc_if_claimed.py, refundability_calculation/va_claims_refundable_eitc.py) and
+//       va_low_income_tax_credit*.py
 //   WA  variables/gov/states/wa/tax/income/credits/wa_working_families_tax_credit*.py
 //   policyengine_us/tools/state_eitc_helpers.py (calculate_eitc_max_agi_limit, demographic eligibility)
 // and their parameters under gov/states/<st>/tax/income/credits/. Values come from policyengine-parameters.json.
@@ -19,8 +22,8 @@
 //
 // Copyright (C) 2024 PolicyEngine. Licensed under the GNU Affero General Public License v3.0.
 // JavaScript port: Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0.
-import { step, money, percent, count } from "./common.js";
-import { STATE_TAX } from "./state-income-tax.js";
+import { step, money, percent, count, fpg } from "./common.js";
+import { STATE_TAX, virginiaAGI } from "./state-income-tax.js";
 
 const credits = (st) => `gov.states.${st}.tax.income.credits`;
 const adultsAged = (h, min, max) => h.adults.some((a) => a.age >= min && Math.floor(a.age) <= max);
@@ -140,6 +143,24 @@ export const OWN_FORMULA = {
     const st = STATE_TAX.NY(h, p, tax);
     const used = Math.min(st.tax, household);
     return { credit: Math.max(0, tax.eitc * match - used), steps: [step("stateEitc.step.rate", percent(match)), ...st.steps, step("stateEitc.step.nyHouseholdCredit", money(used))] };
+  },
+
+  VA(h, p, tax) {
+    // Either 20% of the federal credit, refundable, or the larger of 20% and the low-income credit ($300 a person, for
+    // income at or under the poverty line, not with the age deduction or the exemption for 65 and over), limited by
+    // Virginia tax. PolicyEngine picks whichever leaves less tax; so does this.
+    const b = credits("va");
+    const refundable = tax.eitc * p.number(`${b}.eitc.match.refundable`);
+    const people = h.adults.length + h.children.length;
+    const lowIncomeOK = !h.adults.some((a) => a.age >= 65) && virginiaAGI(h, tax) <= fpg(people, h.state, p);
+    const lowIncome = lowIncomeOK ? p.number(`${b}.eitc.low_income_tax.base`) * people : 0;
+    const steps = [step("stateEitc.step.rate", percent(p.number(`${b}.eitc.match.refundable`)))];
+    if (lowIncome <= tax.eitc * p.number(`${b}.eitc.match.non_refundable`) && refundable > 0) return { credit: refundable, steps };
+    const st = STATE_TAX.VA(h, p, tax);
+    const nonRefundable = Math.min(Math.max(tax.eitc * p.number(`${b}.eitc.match.non_refundable`), lowIncome), st.tax);
+    const claimsRefundable = refundable > 0 && refundable >= nonRefundable - 0.01;
+    return { credit: claimsRefundable ? refundable : nonRefundable,
+      steps: [...steps, step("stateEitc.step.vaLowIncome", money(lowIncome)), ...st.steps, ...(claimsRefundable ? [] : [step("stateEitc.step.vaNonRefundable")])] };
   },
 
   WA(h, p, tax, P) {

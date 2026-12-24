@@ -106,4 +106,25 @@ export const STATE_TAX = {
     const due = p.scale(`${b}.main.${schedule}`).marginal(taxable);
     return { tax: due, steps: [step("stateTax.step.deductions", money(deductions)), step("stateTax.step.taxable", money(taxable)), step("stateTax.step.tax", money(due))] };
   },
+
+  // Virginia, for filers with no one 65 or over (only they can take the low-income credit this is needed for):
+  // variables/gov/states/va/tax/income/ (va_agi.py, va_must_file.py, va_standard_deduction.py, va_total_exemptions.py,
+  // va_child_dependent_care_expense_deduction.py, va_taxable_income.py, va_income_tax_before_non_refundable_credits.py).
+  VA(h, p, tax) {
+    const b = income("va");
+    const fs = tax.filingStatus;
+    const agi = virginiaAGI(h, tax);
+    if (agi < p.number(`${b}.filing_requirement.${fs}`)) return { tax: 0, steps: [step("stateTax.step.belowFilingThreshold")] };
+    const cd = "gov.irs.credits.cdcc";
+    const kids = Math.min(h.children.filter((k) => k.age < p.numberOr(`${cd}.eligibility.child_age`, 13)).length, p.number(`${cd}.eligibility.max`));
+    const earningsLimit = h.adults.length === 2 ? Math.min(h.adults[0].annualEarnings, h.adults[1].annualEarnings) : tax.earned;
+    const care = Math.min(h.monthlyChildCare * 12, p.number(`${cd}.max`) * kids, earningsLimit);
+    const deductions = p.number(`${b}.deductions.standard.${fs}`) + (h.adults.length + h.children.length) * p.number(`${b}.exemptions.personal`) + care;
+    const taxable = Math.max(0, agi - deductions);
+    const due = p.scale(`${b}.rates`).marginal(taxable);
+    return { tax: due, steps: [step("stateTax.step.deductions", money(deductions)), step("stateTax.step.taxable", money(taxable)), step("stateTax.step.tax", money(due))] };
+  },
 };
+
+/** Virginia AGI: federal AGI less unemployment benefits, which Virginia doesn't tax (va_subtractions). */
+export function virginiaAGI(h, tax) { return tax.agi - h.annualUnemployment; }

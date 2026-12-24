@@ -160,5 +160,7 @@
   "stateTax.step.tax": "Impuesto estatal sobre el ingreso antes de créditos",
   "stateTax.step.belowFilingThreshold": "El ingreso está por debajo del nivel en que el estado cobra impuesto sobre el ingreso",
   "stateTax.step.taxpayerCredit": "Crédito estatal para contribuyentes",
-  "stateEitc.step.nyHouseholdCredit": "Crédito para hogares de Nueva York que se aplica primero"
+  "stateEitc.step.nyHouseholdCredit": "Crédito para hogares de Nueva York que se aplica primero",
+  "stateEitc.step.vaLowIncome": "Crédito de Virginia para personas de bajos ingresos, si es mayor (por persona, con ingresos hasta el nivel de pobreza)",
+  "stateEitc.step.vaNonRefundable": "Aquí conviene más la opción no reembolsable mayor, limitada por el impuesto de Virginia"
 }

@@ -24,7 +24,7 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
   | --- | --- |
   | SNAP, Medicaid, CHIP, Marketplace premium tax credit (except where pricing differs: the result then says "check"), federal EITC, CTC, CDCC | 51 |
   | Basic Health Program | 4 (MN, NY, OR, DC: every program CMS lists; NY's 200% limit from July 1, 2026), golden-checked (D34) |
-  | State EITC or working-family credit | All 32 that have one (31 states and DC), including the ones limited by state tax (OH, UT, SC, MO, NY, VA, MD, DE: their tax is ported as far as needed) and the ones with their own formulas (CA, CT, DC, KS, MN, OK, WA). The other 18 states show "this state has no EITC", citing the IRS list (D31–D33) |
+  | State EITC or working-family credit | All 33 that have one (32 states and DC), including the ones limited by state tax (OH, UT, SC, MO, NY, VA, MD, DE: their tax is ported as far as needed) and the ones with their own formulas (CA, CT, DC, KS, MN, OK, WA). The other 18 states show "this state has no EITC", citing the IRS list (D31–D33) |
   | State child tax credit | 11 refundable ones (CA YCTC, CO, IL, MA, MD, ME, NE, NM, NY, OR, VT) (D35) |
   | Non-refundable state CTCs (GA, ID, NC, UT, AZ, OK), NJ's CTC, state CDCCs, senior/disability Medicaid, TANF, WIC, LIHEAP, Lifeline, school meals, child care, housing and others | Not estimated. Listed as "check with the agency" with official links (D27–D30) |
 

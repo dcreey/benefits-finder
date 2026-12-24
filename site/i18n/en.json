@@ -15,7 +15,7 @@
   "estimate.notDecision": "These are estimates, not decisions. Only the agency that runs each program can say whether you qualify. Applying is always free.",
   "start.button": "Start",
   "start.example": "Try a made-up example",
-  "start.covers": "It estimates SNAP, Medicaid, CHIP, the Marketplace health insurance credit, the EITC, the Child Tax Credit, the child care credit, every state's earned income credit (31 states and DC have one), 11 states' child credits and the Basic Health Program where it runs, and lists other programs to check.",
+  "start.covers": "It estimates SNAP, Medicaid, CHIP, the Marketplace health insurance credit, the EITC, the Child Tax Credit, the child care credit, every state's earned income credit (32 states and DC have one), 11 states' child credits and the Basic Health Program where it runs, and lists other programs to check.",
   "example.banner": "This is a made-up example household, not your answers.",
   "step.of": "Step {n} of {total}",
   "q.where": "Where you live",
@@ -174,5 +174,6 @@
   "program.stateCtc.name.MA": "Massachusetts Child and Family Tax Credit",
   "program.stateCtc.name.ME": "Maine Dependent Exemption Tax Credit",
   "program.stateCtc.name.OR": "Oregon Kids Credit",
-  "program.stateCtc.name.NY": "New York Empire State Child Credit"
+  "program.stateCtc.name.NY": "New York Empire State Child Credit",
+  "stateCtc.step.maCareChoice": "Massachusetts pays this credit or its dependent care credit, whichever is larger. The calculator doesn't work out the dependent care credit, so check with the Department of Revenue."
 }

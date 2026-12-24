@@ -15,7 +15,7 @@
   "estimate.notDecision": "Son estimaciones, no decisiones. Solo la agencia que administra cada programa puede decir si usted califica. Solicitar es siempre gratis.",
   "start.button": "Empezar",
   "start.example": "Probar un ejemplo inventado",
-  "start.covers": "Estima SNAP, Medicaid, CHIP, el crédito para el seguro médico del Mercado, el EITC, el Crédito Tributario por Hijos, el crédito por cuidado de niños, el crédito estatal por ingreso del trabajo de cada estado (31 estados y DC lo tienen), los créditos por hijos de 11 estados y el Programa Básico de Salud donde existe, y enumera otros programas que conviene revisar.",
+  "start.covers": "Estima SNAP, Medicaid, CHIP, el crédito para el seguro médico del Mercado, el EITC, el Crédito Tributario por Hijos, el crédito por cuidado de niños, el crédito estatal por ingreso del trabajo de cada estado (32 estados y DC lo tienen), los créditos por hijos de 11 estados y el Programa Básico de Salud donde existe, y enumera otros programas que conviene revisar.",
   "example.banner": "Este es un hogar de ejemplo inventado, no sus respuestas.",
   "step.of": "Paso {n} de {total}",
   "q.where": "Dónde vive",
@@ -174,5 +174,6 @@
   "program.stateCtc.name.MA": "Crédito Tributario por Hijos y Familia de Massachusetts",
   "program.stateCtc.name.ME": "Crédito Tributario por Dependientes de Maine",
   "program.stateCtc.name.OR": "Crédito para Niños de Oregón",
-  "program.stateCtc.name.NY": "Crédito por Hijos Empire State de Nueva York"
+  "program.stateCtc.name.NY": "Crédito por Hijos Empire State de Nueva York",
+  "stateCtc.step.maCareChoice": "Massachusetts paga este crédito o su crédito por cuidado de dependientes, el que sea mayor. La calculadora no calcula el crédito por cuidado de dependientes, así que consulte con el Departamento de Ingresos."
 }

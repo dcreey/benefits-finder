@@ -39,8 +39,8 @@ export const STATE_CTC = {
   },
   MA(h, p) {
     // Massachusetts pays the larger of this and its dependent care credit; with child care costs, not estimated.
-    if (h.monthlyChildCare > 0) return null;
     const b = `${c("ma")}.child_and_family`;
+    if (h.monthlyChildCare > 0) return { notEstimated: true, children: kidsUnder(h, p.number(`${b}.child_age_limit`)), steps: [step("stateCtc.step.maCareChoice")] };
     const n = Math.min(kidsUnder(h, p.number(`${b}.child_age_limit`)), p.number(`${b}.dependent_cap`));
     return { credit: n * p.number(`${b}.amount`), children: n, steps: [step("stateCtc.step.perChild", money(p.number(`${b}.amount`)))] };
   },
@@ -111,9 +111,12 @@ export function computeStateCTC(h, p, tax, stateEitc) {
   if (!f || !h.children.length) return null;
   const r = f(h, p, tax, stateEitc);
   if (!r) return null;
+  const nameKey = NAME.has(h.state) ? { nameKey: `program.stateCtc.name.${h.state}` } : {};
+  if (r.notEstimated) return { program: "stateCtc", eligibility: "notEstimated", annualValue: null, people: [],
+    steps: [step("stateCtc.step.children", count(r.children)), ...r.steps], notes: ["note.stateEitc.assumptions"], ...nameKey };
   const credit = Math.max(0, r.credit);
   return { program: "stateCtc", eligibility: credit > 0 ? "likely" : "unlikely", annualValue: credit, people: [],
     steps: [step("stateCtc.step.children", count(r.children)), ...r.steps, step("stateCtc.step.result", money(credit))],
-    notes: ["note.stateEitc.assumptions"], ...(NAME.has(h.state) ? { nameKey: `program.stateCtc.name.${h.state}` } : {}) };
+    notes: ["note.stateEitc.assumptions"], ...nameKey };
 }
 const NAME = new Set(["MA", "ME", "OR", "NY"]);

@@ -166,7 +166,7 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 
 ## Every state EITC, the Basic Health Program and state child credits (phase 4)
 
-**D31. State EITCs in all 31 states and DC that have one.** This replaces D27's list of deferred states.
+**D31. State EITCs in all 32 states and DC that have one.** This replaces D27's list of deferred states.
 - **A refundable share of the federal credit** (`rules/state-credits.js`, unchanged from D27): CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VT and WI.
 - **Their own formulas, paid even with no state tax** (`rules/state-eitc-formulas.js`):
   - CA: CalEITC, plus the Young Child Tax Credit
@@ -220,6 +220,6 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 - Estimated, and checked against PolicyEngine:
   - CA Young Child Tax Credit
   - CO, IL (a share of Illinois's EITC), MD, ME (dependent exemption credit), NE, NM, NY (Empire State Child Credit), OR (Oregon Kids Credit) and VT
-  - MA, unless the family pays for child care. Massachusetts then pays the larger of this credit and its dependent care credit, which isn't ported, so the result is "check with the agency".
+  - MA, unless the family pays for child care. Massachusetts then pays the larger of this credit and its dependent care credit, which isn't ported, so the result says to check with the Department of Revenue (not estimated).
 - Not estimated (they're limited by state tax, which isn't ported for these states): GA, ID, NC, UT, AZ's dependent credit and OK. NJ's credit depends on New Jersey taxable income, which needs its rent deduction. DC's child credit is $0 for 2026 in PolicyEngine's parameters. RI has no child credit in 2026.
 - Each of these stays in "Other programs to check" with its official or PolicyEngine-cited link.

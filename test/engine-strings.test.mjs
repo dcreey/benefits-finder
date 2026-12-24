@@ -8,7 +8,7 @@ test("engine text keys exist in English and Spanish", () => {
   const S = allStrings();
   const E = engine();
   const keys = new Set();
-  for (const file of ["test/fixtures/golden-states.json", "test/fixtures/golden-state-eitc.json"]) {
+  for (const file of ["test/fixtures/golden-states.json", "test/fixtures/golden-state-eitc.json", "test/fixtures/golden-state-ctc.json"]) {
     for (const c of readJSON(file).cases) {
       for (const r of E.estimate(c.household).results) {
         for (const s of r.steps) keys.add(s.key);

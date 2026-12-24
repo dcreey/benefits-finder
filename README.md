@@ -4,7 +4,7 @@ Find the public benefits and tax credits you qualify for, privately, on your pho
 
 Benefits Finder is three things:
 
-- **A website** (planned for https://benefits.usefulailab.org): the same calculator for every state and DC, worked out in your browser. Nothing you type is sent anywhere. See [The website](#the-website).
+- **A website** (planned for https://benefits.usefulailab.org): the same calculator for every state and DC, plus 19 states' earned income credits, worked out in your browser. Nothing you type is sent anywhere. See [The website](#the-website).
 - **An open database of US benefit programs** (`data/programs/`): federal, state and local programs with who they're for, official links and sources, under CC BY 4.0. See [The program database](#the-program-database).
 - **An iPhone app**, described next (six states).
 

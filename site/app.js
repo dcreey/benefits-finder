@@ -284,7 +284,7 @@ function periodVars(p) {
 }
 function otherPrograms(h) {
   const s = index.states[h.state];
-  const items = (s?.others || []).filter((o) => relevant(o, h));
+  const items = [...(s?.others || []), ...index.federalOthers.filter((o) => !(s?.covered || []).includes(o.id))].filter((o) => relevant(o, h));
   const wrap = el("section", { class: "others" }, el("h3", { text: t("results.check.title", { state: index.stateNames[h.state] }) }), el("p", { class: "help", text: t("results.check.help") }));
   const ul = el("ul", {});
   for (const o of items) {

@@ -15,7 +15,7 @@
   "estimate.notDecision": "These are estimates, not decisions. Only the agency that runs each program can say whether you qualify. Applying is always free.",
   "start.button": "Start",
   "start.example": "Try a made-up example",
-  "start.covers": "It estimates SNAP, Medicaid, CHIP, the Marketplace health insurance credit, the EITC, the Child Tax Credit and the child care credit in every state and DC, and lists other programs to check.",
+  "start.covers": "It estimates SNAP, Medicaid, CHIP, the Marketplace health insurance credit, the EITC, the Child Tax Credit, the child care credit and 19 states' earned income credits, in every state and DC, and lists other programs to check.",
   "example.banner": "This is a made-up example household, not your answers.",
   "step.of": "Step {n} of {total}",
   "q.where": "Where you live",

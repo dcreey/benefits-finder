@@ -128,7 +128,7 @@ function calculatorPage() {
   const body = fs.readFileSync(path.join(ROOT, "site/calculator.html"), "utf8");
   page("/", layout({
     title: "Benefits Finder", url: "/", calculator: true,
-    description: "Free, private estimate of SNAP, Medicaid, CHIP, Marketplace health insurance credits, the EITC and the Child Tax Credit in every state. Runs in your browser; nothing is sent.",
+    description: "Free, private estimate of SNAP, Medicaid, CHIP, Marketplace health insurance credits, the EITC, the Child Tax Credit and state earned income credits in every state. Runs in your browser; nothing is sent.",
     body: `<h1 class="visually-hidden" data-t="site.title">Benefits Finder</h1>\n${body}`,
     scripts: [{ src: "/vendor/ai-copy.js" }, { src: "/app.js", module: true }],
   }), gitDate("site", "rules", "BenefitsKit/Sources/BenefitsKit/Resources"), "Benefits calculator");
@@ -319,10 +319,11 @@ function calculatorIndex() {
     }
     const stateOthers = list.filter((p) => !p.calculator.estimates && !isLocal(p) && p.status !== "ended");
     const covered = new Set(stateOthers.map((p) => p.federal_program).filter(Boolean));
-    s.others = [...stateOthers.map(other), ...fedOthers.filter((p) => !covered.has(p.id)).map(other)];
+    s.others = stateOthers.map(other);
+    s.covered = [...covered];
     states[st] = s;
   }
-  return { stateNames, federal, states };
+  return { stateNames, federal, federalOthers: fedOthers.map(other), states };
 }
 
 // ---------------------------------------------------------------- sitemap, llms.txt
@@ -338,7 +339,7 @@ function llms(counts) {
 
 > A free, private calculator of US public benefits and tax credits that runs in the browser, and an open database of ${all.length} federal, state and local benefit programs with official links. A Useful AI Lab project: https://usefulailab.org/projects/benefits-finder
 
-The calculator ports PolicyEngine US (policyengine-us at commit 616b95b, AGPL-3.0) to JavaScript. It estimates SNAP, Medicaid, CHIP, the Basic Health Program (MN, NY, OR, DC), the ACA premium tax credit, the federal EITC, Child Tax Credit and Child and Dependent Care Credit, for every state and DC. Results are estimates, not decisions. Household answers never leave the browser and never go in the address.
+The calculator ports PolicyEngine US (policyengine-us at commit 616b95b, AGPL-3.0) to JavaScript. It estimates SNAP, Medicaid, CHIP, the Basic Health Program (MN, NY, OR, DC), the ACA premium tax credit, the federal EITC, Child Tax Credit and Child and Dependent Care Credit for every state and DC, and the state EITCs that are a refundable share of the federal credit (CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VA, VT, WI). Results are estimates, not decisions. Household answers never leave the browser and never go in the address.
 
 ## Pages
 
@@ -360,7 +361,7 @@ The calculator ports PolicyEngine US (policyengine-us at commit 616b95b, AGPL-3.
 
 - \`confidence\`: confirmed (checked on the official site, ${counts.confidence.confirmed || 0} records), partial (program and official page checked, some details ours or PolicyEngine's, ${counts.confidence.partial || 0}), unconfirmed (from PolicyEngine's model and citations only, ${counts.confidence.unconfirmed || 0}). Treat unconfirmed records as leads, not facts.
 - Sources marked \`via: policyengine\` are documents PolicyEngine cites, not yet checked by this project.
-- The calculator assumes one adult or a married couple filing jointly plus children, wages and unemployment only, citizens with Social Security numbers. It doesn't estimate senior or disability Medicaid, TANF, WIC, LIHEAP, Lifeline or state tax credits; it lists them to check with the agency.
+- The calculator assumes one adult or a married couple filing jointly plus children, wages and unemployment only, citizens with Social Security numbers. It doesn't estimate senior or disability Medicaid, TANF, WIC, LIHEAP, Lifeline, school meals, state child tax credits or the other state EITCs; it lists them to check with the agency, with official links.
 - Source code: ${REPO} (AGPL-3.0).
 `;
 }

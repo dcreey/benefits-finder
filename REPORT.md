@@ -1,44 +1,87 @@
-# Report: Benefits Finder proof of concept
+# Report: Benefits Finder proof of concept (iPhone app and website)
 
 December 2026. This is a proof of concept: estimates only, not reviewed by benefits counselors, not released.
 
-## The website and program database (phase 1)
+## The website and program database (December 2026)
 
-- **The calculator now runs in the browser for all 50 states and DC.** The rules are ported to JavaScript (`rules/`). Results:
+### What works
+
+- **The calculator runs in the browser for all 50 states and DC.** The rules are ported to JavaScript (`rules/`), and every run is checked against PolicyEngine:
 
   | Fixture | Households | Checks | Unexplained differences | Documented |
   | --- | --- | --- | --- | --- |
   | golden.json | 126 | 1,260 | 0 | 4 |
   | golden-random.json | 240 | 2,400 | 0 | 16 |
-  | golden-states.json (every state and DC) | 714 | 7,140 | 0 | 45 |
+  | golden-states.json (14 per state and DC) | 714 | 7,401 | 0 | 45 |
 
   - Tolerances are the same as in Swift.
-  - The documented cases are people PolicyEngine puts in senior or disability Medicaid, medically needy, or SSI-linked Medicaid, none of which is ported, plus one Maryland household where PolicyEngine itemizes to raise a state credit.
-  - Getting to zero in the new states needed six ported rules (DECISIONS D18).
+  - The documented differences are people PolicyEngine puts in senior or disability, medically needy or SSI-linked Medicaid, none of which is ported, plus one Maryland household where PolicyEngine itemizes to raise a state credit.
+  - The new states needed six ported rules (D18).
+
+- **Programs, and how many jurisdictions each covers** (50 states plus DC = 51):
+
+  | Program | Estimated in |
+  | --- | --- |
+  | SNAP, Medicaid, CHIP, Marketplace premium tax credit (except where pricing differs: the result then says "check"), federal EITC, CTC, CDCC | 51 |
+  | Basic Health Program | 4 (MN, NY, OR, DC) |
+  | State EITC (a refundable share of the federal credit) | 19 (CO, HI, IA, IL, IN, LA, MA, ME, MI, MT, NE, NJ, NM, OR, PA, RI, VA, VT, WI); 266 golden households, 0 differences |
+  | Other state EITCs, all state CTCs, senior/disability Medicaid, TANF, WIC, LIHEAP, Lifeline, school meals, child care, housing and others | Not estimated. Listed as "check with the agency" with official links (D27–D30) |
+
 - **The website:**
   - the five-step questionnaire
-  - results with the total, each program's status and estimate, the step-by-step working, the assumptions, official apply links, and IRS Free File and VITA for the tax credits
+  - results with the annual total, each program's status and estimate, the step-by-step working, the assumptions, official apply links, and IRS Free File and VITA for tax credits
   - English and Spanish
-  - the privacy statement and the "estimates, not decisions" wording
-  - PolicyEngine credit, and the AGPL source link on every page
-  - the MyFriendBen note
-  - "Other programs to check in <state>": programs from the database that the calculator doesn't estimate, picked by the household's own answers (in memory)
-  - state pages for every state and DC
-  - the directory, a page per program, `/data/`, sitemap and llms.txt
-- **The program database:** 658 records:
-  - US 35; per state 8 to 33 (CA 33, IL 19, CO 17)
-  - 49 `confirmed`, 194 `partial`, 415 `unconfirmed`
-  - 215 estimated by the calculator; 243 have a source we checked
-  - Most unconfirmed records are PolicyEngine's state programs (TANF, child care, LIHEAP, SSI supplements, state credits, local programs). They are listed from its model and citations, and need a person to check the agency's page.
+  - the privacy statement and "estimates, not decisions" wording
+  - PolicyEngine credit and the AGPL source link on every page
+  - the MyFriendBen note: free and open source, but loads Google Tag Manager and sends answers to its server
+  - Copy for AI, whose shareable part doesn't vary by household (D22)
+  - "Other programs to check in <state>", picked by the household's answers in memory
+  - state pages (51), the directory, 658 program pages, `/data/` (JSON, CSV, schema fields, CC BY 4.0), sitemap.xml (713 pages, each with lastmod), llms.txt and robots.txt
+
+- **The program database:** 658 records in 52 files (US 35; states 8 to 33: CA 33, IL 19, CO 17, MD 16, NY 16, DC 15).
+
+  | Confidence | Records |
+  | --- | --- |
+  | confirmed: checked on the official site | 49 |
+  | partial: the program and its official page were checked; some details are ours or PolicyEngine's | 213 |
+  | unconfirmed: from PolicyEngine's model and citations only | 396 |
+  | Estimated by the calculator | 234 |
+  | With a source checked by us (not only PolicyEngine's citations) | 261 |
+  | With an official apply link of their own | 261 (the others link to the federal finder for their program, D29) |
+
 - **Checks:**
-  - `npm test`: 14 tests, all pass (golden, dataset, built site)
-  - the phone check passes on the calculator, the example results (English and Spanish), /tx/, /ny/, /programs/, a program page, /data/ and /about/; the full run over every sitemap page is noted below
-  - actionlint and zizmor are clean
-  - `swift test`: 12 tests, 0 failures, so the app is unchanged and working
-- **Sizes** (served compressed by Cloudflare):
-  - parameters 582 KB, Marketplace geography 175 KB, calculator index about 200 KB
-  - database about 1.1 MB in the repo; `dist/` is about 11 MB, nearly all program pages
-  - the calculator page loads about 1 MB of JSON once
+  - `npm test`: 14 tests pass: the golden households, the dataset against its schema, and the built site (CSP, source link and credit on every page, sitemap, no answers in the address, both languages).
+  - `swift test`: 12 tests, 0 failures. The app works; the parameter export only added values.
+  - The phone check passes on the calculator, the example results in English and Spanish, /tx/, /ny/, /programs/, a program page, /data/ and /about/. The full sitemap result is reported in the hand-off.
+  - actionlint and zizmor are clean.
+  - Apply links: 92 checked, 0 broken, 13 refuse automated checks (SOURCES.md).
+
+- **Sizes:**
+  - parameters 617 KB, Marketplace geography 179 KB, calculator index 154 KB (all served compressed)
+  - the database is 1.1 MB in the repo, and PolicyEngine coverage 668 KB
+  - `dist/` is 11 MB, nearly all program pages
+
+### What a counselor must check (website)
+
+1. Everything in the iPhone list below, now for every state, especially the state-specific rules added in D18: Alaska's dividend, the SNAP minimums, Georgia's parent rule, Oregon's CHIP group and Vermont's tiers.
+2. The 19 state EITC rates against this year's state forms. PolicyEngine's rates for tax year 2026 are used; Colorado's, for example, drops to 25% in 2026.
+3. The "Other programs to check" lists. Most state records there are `unconfirmed`. A person should open each agency's page, add the state's own application link and mark the record `confirmed` (CONTRIBUTING.md).
+4. The Spanish of the new web text.
+
+### Left out or uncertain
+
+- Not estimated: the state EITCs and credits that depend on state income tax or have their own schedules, all state CTCs, senior and disability Medicaid, TANF, WIC, LIHEAP, Lifeline and school meals (D27–D30). Porting state income tax was judged too big for this pass.
+- State, directory and program pages are English only; the calculator is bilingual (D26).
+- 396 records are unconfirmed leads from PolicyEngine, shown as such.
+- The Swift app still covers six states and no state credits.
+
+### What's needed to go live (owner)
+
+1. Push to GitHub when ready. Nothing has been pushed.
+2. In Cloudflare, create a Workers project `benefits-finder` from this repo. Build command `sh build.sh`, output `dist` (`wrangler.jsonc` has the rest). Free plan.
+3. Add the custom domain `benefits.usefulailab.org` to the Worker. The zone's HSTS includeSubDomains is fine, because Workers serve HTTPS.
+4. Add the project to usefulailab.org's `projects.js` (`live` link) and its sitemap.
+5. Optionally, have a person open the 13 apply links that refuse automated checks.
 
 ## What I found
 
@@ -92,7 +135,7 @@ December 2026. This is a proof of concept: estimates only, not reviewed by benef
 
 ## What doesn't work yet, or isn't covered
 
-- **Coverage:** six states for SNAP and health; tax credits are federal only, with no state EITCs or CTCs. Not covered yet:
+- **Coverage (iPhone app; the website covers every state, above):** six states for SNAP and health; tax credits are federal only, with no state EITCs or CTCs. Not covered yet:
   - LIHEAP
   - WIC
   - school meals

@@ -1,0 +1,15 @@
+{
+  "name": "benefits-finder-web",
+  "private": true,
+  "description": "Benefits Finder website: PolicyEngine US's rules ported to JavaScript, run in the browser, and an open dataset of benefit programs.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "for f in rules/*.js site/*.js tools/*.mjs test/*.mjs; do node --check \"$f\" || exit 1; done",
+    "build": "sh build.sh"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

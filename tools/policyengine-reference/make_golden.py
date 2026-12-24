@@ -72,6 +72,29 @@ def cases():
 STATE_AGED_CASH = ["ca_capi_countable_for_snap", "il_aabd_countable_for_snap", "ny_ssp", "fl_oss", "pa_ssp",
                    "ca_state_supplement_person"]
 
+
+def _unasked_snap_sources():
+    """Cash programs PolicyEngine would impute for a made-up household and count as SNAP income: SSI, every
+    state's SSI supplement, general assistance and the state cash programs in PolicyEngine's own lists
+    (gov.usda.snap.income.sources.unearned and unearned_spm_unit). The app doesn't model them, so the golden
+    runs set them to 0. Income the questionnaire asks about (unemployment) and plain inputs that default to 0
+    (pensions, Social Security, child support...) are left alone."""
+    from policyengine_us import CountryTaxBenefitSystem
+    system = CountryTaxBenefitSystem()
+    src = system.parameters.gov.usda.snap.income.sources
+    person, spm = [], []
+    for name in list(src.unearned("2026-01-01")) + list(src.unearned_spm_unit("2026-01-01")):
+        var = system.variables.get(name)
+        if var is None or not (var.formulas or name in ("ssi", "tanf")):
+            continue
+        if "unemployment" in name:
+            continue
+        (person if var.entity.key == "person" else spm).append(name)
+    return sorted(set(person) | set(STATE_AGED_CASH)), sorted(set(spm) | {"tanf"})
+
+
+PERSON_ZEROED, SPM_ZEROED = _unasked_snap_sources()
+
 RANDOM_COUNTIES = {
     "CA": ["SAN_DIEGO_COUNTY_CA", "FRESNO_COUNTY_CA", "TULARE_COUNTY_CA", "SACRAMENTO_COUNTY_CA"],
     "FL": ["MIAMI_DADE_COUNTY_FL", "ORANGE_COUNTY_FL", "DUVAL_COUNTY_FL", "ALACHUA_COUNTY_FL"],
@@ -110,6 +133,89 @@ def random_cases(n, seed):
     return out
 
 
+ALL_STATES = ["AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS",
+              "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV",
+              "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY"]
+STATES_OUT = HERE.parent.parent / "test" / "fixtures" / "golden-states.json"
+
+
+def state_counties(state):
+    """Two counties per state from the exported geography: the first two with a county benchmark premium, or the
+    first two in the list."""
+    geo = json.loads((HERE.parent.parent / "BenefitsKit" / "Sources" / "BenefitsKit" / "Resources" /
+                      "aca-geography.json").read_text())
+    counties = geo["counties"][state]
+    quoted = [c["id"] for c in counties if "age40Cents" in c]
+    ids = quoted if len(quoted) >= 2 else [c["id"] for c in counties]
+    return ids[0], ids[len(ids) // 2]
+
+
+def all_state_cases():
+    """A smaller hand-picked set in every state and DC (the website covers all of them)."""
+    out = []
+    for state in ALL_STATES:
+        c1, c2 = state_counties(state)
+        for e in [0, 16000, 36000]:
+            out.append((f"{state} single adult 30 earning {e}", household(state, c1, [(30, e)], rent=900, heating=e < 30000)))
+        for e in [0, 14000, 32000]:
+            out.append((f"{state} single parent, kids 3 and 8, earning {e}",
+                        household(state, c2, [(28, e)], [3, 8], rent=1200, heating=True, childcare=300 if e else 0)))
+        for e in [35000, 90000]:
+            out.append((f"{state} married couple, 3 kids, earning {e}",
+                        household(state, c1, [(36, e * 0.6), (34, e * 0.4)], [1, 6, 12], rent=1500, heating=True)))
+        out.append((f"{state} pregnant woman 24 earning 21000", household(state, c2, [(24, 21000, True)], rent=800)))
+        out.append((f"{state} grandparent 67 earning 12000 with teen 17",
+                    household(state, c1, [(67, 12000)], [17], rent=700, heating=True, medical=185)))
+        out.append((f"{state} adult 58 on unemployment 14000", household(state, c2, [(58, 0)], unemployment=14000, rent=650)))
+    return out
+
+
+def all_state_random_cases(per_state, seed):
+    import random
+    out = []
+    for state in ALL_STATES:
+        rng = random.Random(f"{seed}-{state}")
+        counties = [c for c in state_counties(state)]
+        for i in range(per_state):
+            couple = rng.random() < 0.4
+            kids = [rng.randint(0, 18) for _ in range(rng.choice([0, 0, 1, 1, 2, 2, 3, 4]))]
+            adults = []
+            for _ in range(2 if couple else 1):
+                age = rng.randint(19, 72)
+                earnings = rng.choice([0, 0, rng.randint(1, 20) * 1000, rng.randint(10, 60) * 1000, rng.randint(40, 120) * 1000])
+                adults.append((age, earnings, age < 44 and rng.random() < 0.08))
+            h = household(state, rng.choice(counties), adults, kids,
+                          unemployment=rng.choice([0, 0, 0, 0, rng.randint(2, 20) * 1000]),
+                          rent=rng.choice([0, rng.randint(4, 30) * 100]),
+                          heating=rng.random() < 0.6,
+                          childcare=rng.choice([0, 0, rng.randint(1, 12) * 100]) if kids else 0,
+                          savings=rng.choice([0, 0, rng.randint(1, 20) * 1000]),
+                          esi=rng.random() < 0.15,
+                          medical=rng.choice([0, rng.randint(1, 40) * 10]) if any(a[0] >= 60 for a in adults) else 0)
+            out.append((f"random {seed}-{state}-{i}", h))
+    return out
+
+
+def state_credit_variables(system, state):
+    """The state's EITC and child tax credit variables in PolicyEngine (from the state's refundable and
+    non-refundable credit lists), for phase 2's golden checks."""
+    import re
+    st = state.lower()
+    names = set()
+    node = getattr(system.parameters.gov.states, st, None)
+    credits = getattr(getattr(getattr(node, "tax", None), "income", None), "credits", None) if node else None
+    for kind in ("refundable", "non_refundable"):
+        param = getattr(credits, kind, None) if credits is not None else None
+        if param is not None:
+            for name in param(f"{PERIODS['tax_year']}-01-01"):
+                if re.search(r"eitc|ctc|earned_income|working_famil|child_and_family", name):
+                    names.add(name)
+    for name in (f"{st}_eitc", f"{st}_ctc", f"{st}_refundable_eitc", f"{st}_non_refundable_eitc"):
+        if name in system.variables:
+            names.add(name)
+    return sorted(names)
+
+
 def situation(h, years):
     def per_year(value):
         return {str(y): value for y in years}
@@ -123,7 +229,7 @@ def situation(h, years):
              # run too (both would count as income for SNAP). See DECISIONS.md.
              "ssi": per_year(0),
              # State cash programs for older people that PolicyEngine would substitute for SSI. Not modeled.
-             **{v: per_year(0) for v in STATE_AGED_CASH},
+             **{v: per_year(0) for v in PERSON_ZEROED},
              # Medical costs come from the questionnaire, so PolicyEngine's own Medicare Part B estimate is off.
              "medicare_part_b_enrolled": per_year(False)}
         if a["age"] >= 60 and not any(b["age"] >= 60 for b in h["adults"][:i]):
@@ -138,7 +244,8 @@ def situation(h, years):
         adults.append(name)
     for i, c in enumerate(h["children"]):
         name = f"child{i + 1}"
-        p = {"age": per_year(c["age"]), "ssi": per_year(0), "medicare_part_b_enrolled": per_year(False)}
+        p = {"age": per_year(c["age"]), **{v: per_year(0) for v in PERSON_ZEROED},
+             "medicare_part_b_enrolled": per_year(False)}
         if h["offeredAffordableJobInsurance"]:
             p["offered_aca_disqualifying_esi"] = per_year(True)
         people[name] = p
@@ -157,13 +264,13 @@ def situation(h, years):
         "spm_units": {"spm_unit": {"members": members,
                                    "childcare_expenses": per_year(h["monthlyChildCare"] * 12),
                                    "has_heating_cooling_expense": per_year(h["paysHeatingOrCooling"]),
-                                   "tanf": per_year(0)}},
+                                   **{v: per_year(0) for v in SPM_ZEROED}}},
         "marital_units": marital,
         "households": {"household": hh},
     }
 
 
-def run(h):
+def run(h, state_credits=False):
     med_year, aca_year, tax_year = PERIODS["medicaid_year"], PERIODS["aca_year"], PERIODS["tax_year"]
     sim = Simulation(situation=situation(h, sorted({med_year, aca_year, tax_year})))
     month = PERIODS["snap_month"][:7]
@@ -171,7 +278,7 @@ def run(h):
     def calc(var, period):
         return [float(x) for x in sim.calculate(var, period)]
 
-    return {
+    out = {
         "snapMonthly": calc("snap", month)[0],
         "medicaid": [bool(x) for x in calc("is_medicaid_eligible", med_year)],
         "chip": [bool(x) for x in calc("is_chip_eligible", med_year)],
@@ -184,12 +291,22 @@ def run(h):
         "incomeTaxBeforeCredits": calc("income_tax_before_credits", tax_year)[0],
         "cdcc": calc("capped_cdcc", tax_year)[0],
     }
+    if state_credits:
+        out["stateCredits"] = {v: calc(v, tax_year)[0] for v in state_credit_variables(sim.tax_benefit_system, h["state"])}
+    return out
 
 
 def main():
     args = sys.argv[1:]
     out = OUT
-    if args and args[0] == "--random":
+    extended = False
+    if args and args[0] == "--states":
+        # Every state and DC: python make_golden.py --states [per-state random count] [seed]
+        per_state = int(args[1]) if len(args) > 1 else 3
+        seed = int(args[2]) if len(args) > 2 else 2027
+        selected, only, extended = all_state_cases() + all_state_random_cases(per_state, seed), None, True
+        out = STATES_OUT
+    elif args and args[0] == "--random":
         count, seed = int(args[1]), int(args[2])
         selected, only = random_cases(count, seed), None
         out = OUT.with_name("golden-random.json")
@@ -200,7 +317,7 @@ def main():
     for name, h in selected:
         if only and only not in name:
             continue
-        expected = run(h)
+        expected = run(h, state_credits=extended)
         results.append({"name": name, "household": h, "expected": expected})
         print(name, json.dumps({k: v for k, v in expected.items() if k != "medicaidCategory"}), flush=True)
     if only:

@@ -90,6 +90,15 @@ SUBTREES = [
     "gov.aca.family_tier_ratings",
     "gov.aca.benchmark_premium_uprating",
     "gov.aca.state_rating_area_cost",
+    # Read only by the website (rules/*.js), for every state and DC:
+    "gov.usda.snap.emergency_allotment",
+    "gov.states.md.usda.snap.min_allotment",
+    "gov.states.dc.dhs.snap.min_allotment",
+    "gov.states.nj.snap",
+    "gov.states.dc.tax.income.snap.temporary_local_benefit",
+    "gov.states.ak.dor.permanent_fund_dividend",
+    "gov.states.or.oha.medicaid.expansion_chip",
+    "gov.aca.family_tier_dependent_child_age_threshold",
 ]
 
 

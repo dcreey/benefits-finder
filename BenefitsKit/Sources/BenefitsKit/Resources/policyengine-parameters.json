@@ -2,7 +2,7 @@
  "meta": {
   "commit": "616b95b01cfa824509b70574f165a1e113f53b91",
   "copyright": "Copyright (C) PolicyEngine. Licensed under the GNU Affero General Public License v3.0.",
-  "exported": "2026-12-22",
+  "exported": "2026-12-23",
   "note": "Values evaluated by PolicyEngine's own parameter loader (including its uprating) on each snapshot date.",
   "source": "policyengine-us (https://github.com/PolicyEngine/policyengine-us)",
   "version": "2.243.2"
@@ -727,6 +727,7 @@
       "vt": 1.0
      },
      "benchmark_premium_uprating": 625,
+     "family_tier_dependent_child_age_threshold": 26,
      "family_tier_ratings": {
       "ny": {
        "CHILD_ONLY": 0.412,
@@ -7352,6 +7353,72 @@
       }
      }
     },
+    "states": {
+     "ak": {
+      "dor": {
+       "permanent_fund_dividend": 1000
+      }
+     },
+     "dc": {
+      "dhs": {
+       "snap": {
+        "min_allotment": {
+         "amount": 30,
+         "in_effect": true
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "snap": {
+         "temporary_local_benefit": {
+          "rate": 0
+         }
+        }
+       }
+      }
+     },
+     "md": {
+      "usda": {
+       "snap": {
+        "min_allotment": {
+         "age_threshold": 60,
+         "amount": 50,
+         "in_effect": true,
+         "suspended_with_emergency_allotments": true
+        }
+       }
+      }
+     },
+     "nj": {
+      "snap": {
+       "amount": 95,
+       "in_effect": true
+      }
+     },
+     "or": {
+      "oha": {
+       "medicaid": {
+        "expansion_chip": {
+         "disqualifying_health_coverage": [
+          "has_health_coverage_other_than_chip",
+          "has_esi",
+          "medicare_enrolled",
+          "has_marketplace_health_coverage_at_interview",
+          "has_non_marketplace_direct_purchase_health_coverage_at_interview",
+          "has_other_means_tested_health_coverage_at_interview",
+          "has_tricare_health_coverage_at_interview",
+          "has_champva_health_coverage_at_interview",
+          "has_va_health_coverage_at_interview"
+         ],
+         "income_limit": 3.05,
+         "max_age": 19,
+         "max_household_size": 20
+        }
+       }
+      }
+     }
+    },
     "usda": {
      "elderly_age_threshold": 60,
      "snap": {
@@ -7360,6 +7427,71 @@
         "elderly_disabled": 4500,
         "standard": 3000
        }
+      },
+      "emergency_allotment": {
+       "allowed": false,
+       "in_effect": {
+        "AA": 0,
+        "AE": 0,
+        "AK": false,
+        "AL": true,
+        "AP": 0,
+        "AR": false,
+        "AZ": false,
+        "CA": true,
+        "CO": true,
+        "CT": true,
+        "DC": true,
+        "DE": true,
+        "FL": false,
+        "GA": false,
+        "GU": true,
+        "HI": true,
+        "IA": false,
+        "ID": false,
+        "IL": true,
+        "IN": false,
+        "KS": true,
+        "KY": false,
+        "LA": true,
+        "MA": true,
+        "MD": true,
+        "ME": true,
+        "MI": true,
+        "MN": true,
+        "MO": false,
+        "MP": 0,
+        "MS": false,
+        "MT": false,
+        "NC": true,
+        "ND": false,
+        "NE": false,
+        "NH": true,
+        "NJ": true,
+        "NM": true,
+        "NV": false,
+        "NY": true,
+        "OH": true,
+        "OK": true,
+        "OR": true,
+        "PA": true,
+        "PR": 0,
+        "PW": 0,
+        "RI": true,
+        "SC": true,
+        "SD": false,
+        "TN": false,
+        "TX": true,
+        "UT": true,
+        "VA": true,
+        "VI": true,
+        "VT": true,
+        "WA": true,
+        "WI": true,
+        "WV": true,
+        "WY": false
+       },
+       "minimum": 95
       },
       "expected_contribution": 0.3,
       "income": {
@@ -8946,6 +9078,7 @@
       "vt": 1.0
      },
      "benchmark_premium_uprating": 625,
+     "family_tier_dependent_child_age_threshold": 26,
      "family_tier_ratings": {
       "ny": {
        "CHILD_ONLY": 0.412,
@@ -15571,6 +15704,72 @@
       }
      }
     },
+    "states": {
+     "ak": {
+      "dor": {
+       "permanent_fund_dividend": 1000
+      }
+     },
+     "dc": {
+      "dhs": {
+       "snap": {
+        "min_allotment": {
+         "amount": 30,
+         "in_effect": true
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "snap": {
+         "temporary_local_benefit": {
+          "rate": 0
+         }
+        }
+       }
+      }
+     },
+     "md": {
+      "usda": {
+       "snap": {
+        "min_allotment": {
+         "age_threshold": 60,
+         "amount": 50,
+         "in_effect": true,
+         "suspended_with_emergency_allotments": true
+        }
+       }
+      }
+     },
+     "nj": {
+      "snap": {
+       "amount": 95,
+       "in_effect": true
+      }
+     },
+     "or": {
+      "oha": {
+       "medicaid": {
+        "expansion_chip": {
+         "disqualifying_health_coverage": [
+          "has_health_coverage_other_than_chip",
+          "has_esi",
+          "medicare_enrolled",
+          "has_marketplace_health_coverage_at_interview",
+          "has_non_marketplace_direct_purchase_health_coverage_at_interview",
+          "has_other_means_tested_health_coverage_at_interview",
+          "has_tricare_health_coverage_at_interview",
+          "has_champva_health_coverage_at_interview",
+          "has_va_health_coverage_at_interview"
+         ],
+         "income_limit": 3.05,
+         "max_age": 19,
+         "max_household_size": 20
+        }
+       }
+      }
+     }
+    },
     "usda": {
      "elderly_age_threshold": 60,
      "snap": {
@@ -15579,6 +15778,71 @@
         "elderly_disabled": 4750,
         "standard": 3000
        }
+      },
+      "emergency_allotment": {
+       "allowed": false,
+       "in_effect": {
+        "AA": 0,
+        "AE": 0,
+        "AK": false,
+        "AL": true,
+        "AP": 0,
+        "AR": false,
+        "AZ": false,
+        "CA": true,
+        "CO": true,
+        "CT": true,
+        "DC": true,
+        "DE": true,
+        "FL": false,
+        "GA": false,
+        "GU": true,
+        "HI": true,
+        "IA": false,
+        "ID": false,
+        "IL": true,
+        "IN": false,
+        "KS": true,
+        "KY": false,
+        "LA": true,
+        "MA": true,
+        "MD": true,
+        "ME": true,
+        "MI": true,
+        "MN": true,
+        "MO": false,
+        "MP": 0,
+        "MS": false,
+        "MT": false,
+        "NC": true,
+        "ND": false,
+        "NE": false,
+        "NH": true,
+        "NJ": true,
+        "NM": true,
+        "NV": false,
+        "NY": true,
+        "OH": true,
+        "OK": true,
+        "OR": true,
+        "PA": true,
+        "PR": 0,
+        "PW": 0,
+        "RI": true,
+        "SC": true,
+        "SD": false,
+        "TN": false,
+        "TX": true,
+        "UT": true,
+        "VA": true,
+        "VI": true,
+        "VT": true,
+        "WA": true,
+        "WI": true,
+        "WV": true,
+        "WY": false
+       },
+       "minimum": 95
       },
       "expected_contribution": 0.3,
       "income": {
@@ -16962,6 +17226,7 @@
       "vt": 1.0
      },
      "benchmark_premium_uprating": 625,
+     "family_tier_dependent_child_age_threshold": 26,
      "family_tier_ratings": {
       "ny": {
        "CHILD_ONLY": 0.412,
@@ -23587,6 +23852,72 @@
       }
      }
     },
+    "states": {
+     "ak": {
+      "dor": {
+       "permanent_fund_dividend": 1000
+      }
+     },
+     "dc": {
+      "dhs": {
+       "snap": {
+        "min_allotment": {
+         "amount": 30,
+         "in_effect": true
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "snap": {
+         "temporary_local_benefit": {
+          "rate": 0
+         }
+        }
+       }
+      }
+     },
+     "md": {
+      "usda": {
+       "snap": {
+        "min_allotment": {
+         "age_threshold": 60,
+         "amount": 50,
+         "in_effect": true,
+         "suspended_with_emergency_allotments": true
+        }
+       }
+      }
+     },
+     "nj": {
+      "snap": {
+       "amount": 95,
+       "in_effect": true
+      }
+     },
+     "or": {
+      "oha": {
+       "medicaid": {
+        "expansion_chip": {
+         "disqualifying_health_coverage": [
+          "has_health_coverage_other_than_chip",
+          "has_esi",
+          "medicare_enrolled",
+          "has_marketplace_health_coverage_at_interview",
+          "has_non_marketplace_direct_purchase_health_coverage_at_interview",
+          "has_other_means_tested_health_coverage_at_interview",
+          "has_tricare_health_coverage_at_interview",
+          "has_champva_health_coverage_at_interview",
+          "has_va_health_coverage_at_interview"
+         ],
+         "income_limit": 3.05,
+         "max_age": 19,
+         "max_household_size": 20
+        }
+       }
+      }
+     }
+    },
     "usda": {
      "elderly_age_threshold": 60,
      "snap": {
@@ -23595,6 +23926,71 @@
         "elderly_disabled": 4750,
         "standard": 3000
        }
+      },
+      "emergency_allotment": {
+       "allowed": false,
+       "in_effect": {
+        "AA": 0,
+        "AE": 0,
+        "AK": false,
+        "AL": true,
+        "AP": 0,
+        "AR": false,
+        "AZ": false,
+        "CA": true,
+        "CO": true,
+        "CT": true,
+        "DC": true,
+        "DE": true,
+        "FL": false,
+        "GA": false,
+        "GU": true,
+        "HI": true,
+        "IA": false,
+        "ID": false,
+        "IL": true,
+        "IN": false,
+        "KS": true,
+        "KY": false,
+        "LA": true,
+        "MA": true,
+        "MD": true,
+        "ME": true,
+        "MI": true,
+        "MN": true,
+        "MO": false,
+        "MP": 0,
+        "MS": false,
+        "MT": false,
+        "NC": true,
+        "ND": false,
+        "NE": false,
+        "NH": true,
+        "NJ": true,
+        "NM": true,
+        "NV": false,
+        "NY": true,
+        "OH": true,
+        "OK": true,
+        "OR": true,
+        "PA": true,
+        "PR": 0,
+        "PW": 0,
+        "RI": true,
+        "SC": true,
+        "SD": false,
+        "TN": false,
+        "TX": true,
+        "UT": true,
+        "VA": true,
+        "VI": true,
+        "VT": true,
+        "WA": true,
+        "WI": true,
+        "WV": true,
+        "WY": false
+       },
+       "minimum": 95
       },
       "expected_contribution": 0.3,
       "income": {
@@ -24962,6 +25358,7 @@
       "vt": 1.0
      },
      "benchmark_premium_uprating": 703,
+     "family_tier_dependent_child_age_threshold": 26,
      "family_tier_ratings": {
       "ny": {
        "CHILD_ONLY": 0.412,
@@ -31585,6 +31982,72 @@
       }
      }
     },
+    "states": {
+     "ak": {
+      "dor": {
+       "permanent_fund_dividend": 1000
+      }
+     },
+     "dc": {
+      "dhs": {
+       "snap": {
+        "min_allotment": {
+         "amount": 30,
+         "in_effect": true
+        }
+       }
+      },
+      "tax": {
+       "income": {
+        "snap": {
+         "temporary_local_benefit": {
+          "rate": 0
+         }
+        }
+       }
+      }
+     },
+     "md": {
+      "usda": {
+       "snap": {
+        "min_allotment": {
+         "age_threshold": 60,
+         "amount": 50,
+         "in_effect": true,
+         "suspended_with_emergency_allotments": true
+        }
+       }
+      }
+     },
+     "nj": {
+      "snap": {
+       "amount": 95,
+       "in_effect": true
+      }
+     },
+     "or": {
+      "oha": {
+       "medicaid": {
+        "expansion_chip": {
+         "disqualifying_health_coverage": [
+          "has_health_coverage_other_than_chip",
+          "has_esi",
+          "medicare_enrolled",
+          "has_marketplace_health_coverage_at_interview",
+          "has_non_marketplace_direct_purchase_health_coverage_at_interview",
+          "has_other_means_tested_health_coverage_at_interview",
+          "has_tricare_health_coverage_at_interview",
+          "has_champva_health_coverage_at_interview",
+          "has_va_health_coverage_at_interview"
+         ],
+         "income_limit": 3.05,
+         "max_age": 19,
+         "max_household_size": 20
+        }
+       }
+      }
+     }
+    },
     "usda": {
      "elderly_age_threshold": 60,
      "snap": {
@@ -31593,6 +32056,71 @@
         "elderly_disabled": 4750,
         "standard": 3000
        }
+      },
+      "emergency_allotment": {
+       "allowed": false,
+       "in_effect": {
+        "AA": 0,
+        "AE": 0,
+        "AK": false,
+        "AL": true,
+        "AP": 0,
+        "AR": false,
+        "AZ": false,
+        "CA": true,
+        "CO": true,
+        "CT": true,
+        "DC": true,
+        "DE": true,
+        "FL": false,
+        "GA": false,
+        "GU": true,
+        "HI": true,
+        "IA": false,
+        "ID": false,
+        "IL": true,
+        "IN": false,
+        "KS": true,
+        "KY": false,
+        "LA": true,
+        "MA": true,
+        "MD": true,
+        "ME": true,
+        "MI": true,
+        "MN": true,
+        "MO": false,
+        "MP": 0,
+        "MS": false,
+        "MT": false,
+        "NC": true,
+        "ND": false,
+        "NE": false,
+        "NH": true,
+        "NJ": true,
+        "NM": true,
+        "NV": false,
+        "NY": true,
+        "OH": true,
+        "OK": true,
+        "OR": true,
+        "PA": true,
+        "PR": 0,
+        "PW": 0,
+        "RI": true,
+        "SC": true,
+        "SD": false,
+        "TN": false,
+        "TX": true,
+        "UT": true,
+        "VA": true,
+        "VI": true,
+        "VT": true,
+        "WA": true,
+        "WI": true,
+        "WV": true,
+        "WY": false
+       },
+       "minimum": 95
       },
       "expected_contribution": 0.3,
       "income": {

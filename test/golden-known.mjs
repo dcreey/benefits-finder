@@ -1,5 +1,8 @@
 // Known, documented differences from PolicyEngine (see REPORT.md). Key: case name; value: fields allowed to differ.
 export const knownDifferences = {};
+// A Delaware couple may file separately on one return; PolicyEngine does when it lowers their tax, which also lowers
+// the non-refundable EITC. The port figures the joint return only (DECISIONS D32).
+knownDifferences["DE sweep couple, kids 1, 6 and 12, earning 32000"] = new Set(["stateEitc"]);
 // PolicyEngine itemizes federal deductions for these Maryland families even though the standard deduction is larger:
 // the federal tax it then owes raises the federal child care credit, and Maryland's refundable child care credit is a
 // share of that. The port always takes the standard deduction (DECISIONS D31).
@@ -21,7 +24,7 @@ export const STATE_EITC_VARIABLE = {
   MT: "mt_eitc", NE: "ne_eitc", NJ: "nj_eitc", NM: "nm_eitc", OR: "or_eitc", PA: "pa_eitc", RI: "ri_eitc", VA: "va_eitc",
   VT: "vt_eitc", WI: "wi_earned_income_credit",
   CA: "ca_eitc", CT: "ct_eitc", DC: "dc_eitc", KS: "ks_total_eitc", MN: "mn_child_and_working_families_credits", OK: "ok_eitc",
-  WA: "wa_working_families_tax_credit", OH: "oh_eitc", UT: "ut_eitc", SC: "sc_eitc", MO: "mo_wftc", NY: "ny_eitc", MD: "md_eitc",
+  WA: "wa_working_families_tax_credit", OH: "oh_eitc", UT: "ut_eitc", SC: "sc_eitc", MO: "mo_wftc", NY: "ny_eitc", MD: "md_eitc", DE: "de_eitc",
 };
 export const STATE_CTC_VARIABLE = { CA: "ca_yctc" };
 extraChecks.push((c, report, d, { check }) => {

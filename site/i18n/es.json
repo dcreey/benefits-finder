@@ -165,5 +165,6 @@
   "stateEitc.step.vaNonRefundable": "Aquí conviene más la opción no reembolsable mayor, limitada por el impuesto de Virginia",
   "stateEitc.step.federalStyle": "Crédito de tipo federal del que parte el estado",
   "stateEitc.step.againstTax": "Parte que reduce el impuesto estatal",
-  "stateEitc.step.refundablePart": "Parte que se paga más allá del impuesto estatal"
+  "stateEitc.step.refundablePart": "Parte que se paga más allá del impuesto estatal",
+  "stateEitc.step.deRefundable": "Opción reembolsable (se paga aunque no deba impuestos); se usa la opción mayor"
 }

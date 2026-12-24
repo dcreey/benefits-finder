@@ -7643,6 +7643,71 @@
        }
       }
      },
+     "de": {
+      "tax": {
+       "income": {
+        "credits": {
+         "cdcc": {
+          "match": 0.5
+         },
+         "eitc": {
+          "non_refundable": 0.2,
+          "refundable": 0.045
+         },
+         "personal_credits": {
+          "aged": {
+           "_scale": true,
+           "amounts": [
+            0,
+            110
+           ],
+           "thresholds": [
+            0,
+            60
+           ]
+          },
+          "personal": 110
+         }
+        },
+        "deductions": {
+         "standard": {
+          "additional": {
+           "age_threshold": 65,
+           "amount": 2500
+          },
+          "amount": {
+           "HEAD_OF_HOUSEHOLD": 3250,
+           "JOINT": 6500,
+           "SEPARATE": 3250,
+           "SINGLE": 3250,
+           "SURVIVING_SPOUSE": 3250
+          }
+         }
+        },
+        "rate": {
+         "_scale": true,
+         "rates": [
+          0.0,
+          0.022,
+          0.039,
+          0.048,
+          0.052,
+          0.0555,
+          0.066
+         ],
+         "thresholds": [
+          0,
+          2000,
+          5000,
+          10000,
+          20000,
+          25000,
+          60000
+         ]
+        }
+       }
+      }
+     },
      "hi": {
       "tax": {
        "income": {

@@ -9,6 +9,8 @@
 //   MN  variables/gov/states/mn/tax/income/credits/ (mn_child_and_working_families_credits.py, mn_cwfc_*.py,
 //       mn_wfc_eligible.py)
 //   OK  variables/gov/states/ok/tax/income/credits/eitc/ok_eitc.py and federal_credit/ (federal EITC frozen at 2020)
+//   DE  variables/gov/states/de/tax/income/credits/ (eitc/*.py, refundability_calculation/de_claims_refundable_eitc.py,
+//       de_personal_credit*.py, de_aged_personal_credit*.py, de_cdcc*.py)
 //   MD  variables/gov/states/md/tax/income/credits/eitc/ (md_eitc.py, federal_eitc_without_age_minimum.py,
 //       md_qualifies_for_unmarried_childless_eitc.py, non_refundable/*.py, refundable/*.py) and cdcc/md_cdcc*.py
 //   NY  variables/gov/states/ny/tax/income/credits/ (ny_eitc.py, ny_household_credit.py, ny_household_credit_potential.py)
@@ -132,6 +134,22 @@ export const OWN_FORMULA = {
     const reduction = Math.max(0, Math.max(tax.earned, tax.agi) - threshold) * rate;
     return { credit: Math.max(0, wfc + ctc - reduction), steps: [step("stateEitc.step.mnWorking", money(wfc)), step("stateEitc.step.mnChild", money(ctc)),
       step("stateEitc.step.phaseOutStart", money(threshold)), step("stateEitc.step.reduction", money(reduction))] };
+  },
+
+  DE(h, p, tax) {
+    // 4.5% of the federal credit refundable, or 20% against Delaware tax after the personal credits and the child care
+    // credit, whichever is worth more (PolicyEngine compares the tax either way).
+    const b = credits("de");
+    const st = STATE_TAX.DE(h, p, tax);
+    const personal = (h.adults.length + h.children.length) * p.number(`${b}.personal_credits.personal`);
+    const aged = h.adults.reduce((sum, a) => sum + p.scale(`${b}.personal_credits.aged`).amount(a.age), 0);
+    const cdcc = tax.cdcc * p.number(`${b}.cdcc.match`);
+    const room = Math.max(0, st.tax - personal - aged - cdcc);
+    const nonRefundable = Math.min(tax.eitc * p.number(`${b}.eitc.non_refundable`), room);
+    const refundable = tax.eitc * p.number(`${b}.eitc.refundable`);
+    const credit = refundable > nonRefundable ? refundable : nonRefundable;
+    return { credit, steps: [...st.steps, step("stateEitc.step.creditsBefore", money(Math.min(st.tax, personal + aged + cdcc))),
+      step("stateEitc.step.againstTax", money(nonRefundable)), step("stateEitc.step.deRefundable", money(refundable))] };
   },
 
   MD(h, p, tax) {

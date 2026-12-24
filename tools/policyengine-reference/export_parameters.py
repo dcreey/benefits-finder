@@ -168,6 +168,11 @@ TAX_SUBTREES = [
     "gov.states.md.tax.income.agi.subtractions.max_two_income_subtraction",
     "gov.states.md.tax.income.credits.cdcc",
     "gov.states.md.tax.income.credits.eitc",
+    "gov.states.de.tax.income.rate",
+    "gov.states.de.tax.income.deductions.standard",
+    "gov.states.de.tax.income.credits.eitc",
+    "gov.states.de.tax.income.credits.personal_credits",
+    "gov.states.de.tax.income.credits.cdcc",
 ]
 
 # Federal rules some states freeze at a past date: Oklahoma's EITC uses 2020 law, Washington's age test the law of

@@ -153,5 +153,18 @@ STATE_TAX.MD = function MD(h, p, tax) {
   return { tax: due, steps: [step("stateTax.step.deductions", money(deduction + personal + aged + care + twoIncome)), step("stateTax.step.taxable", money(taxable)), step("stateTax.step.tax", money(due))] };
 };
 
+/** Delaware, filing jointly (a couple may also file separately on one return; not ported):
+ * variables/gov/states/de/tax/income/ (de_agi_joint.py, de_standard_deduction_joint.py, de_taxable_income_joint.py,
+ * de_income_tax_before_non_refundable_credits_joint.py). The exclusion for people 60 and over with very low income
+ * isn't ported. */
+STATE_TAX.DE = function DE(h, p, tax) {
+  const b = income("de");
+  const sd = `${b}.deductions.standard`;
+  const deduction = p.number(`${sd}.amount.${tax.filingStatus}`) + h.adults.filter((a) => a.age >= p.number(`${sd}.additional.age_threshold`)).length * p.number(`${sd}.additional.amount`);
+  const taxable = Math.max(0, tax.agi - deduction);
+  const due = p.scale(`${b}.rate`).marginal(taxable);
+  return { tax: due, steps: [step("stateTax.step.deductions", money(deduction)), step("stateTax.step.taxable", money(taxable)), step("stateTax.step.tax", money(due))] };
+};
+
 /** Virginia AGI: federal AGI less unemployment benefits, which Virginia doesn't tax (va_subtractions). */
 export function virginiaAGI(h, tax) { return tax.agi - h.annualUnemployment; }

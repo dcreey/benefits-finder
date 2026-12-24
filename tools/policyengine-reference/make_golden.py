@@ -201,11 +201,15 @@ EITC_SWEEP_STATES = ["CA", "CT", "DC", "DE", "KS", "MD", "MN", "MO", "NY", "OH",
 EITC_SWEEP_OUT = HERE.parent.parent / "test" / "fixtures" / "golden-state-eitc.json"
 
 
-def eitc_sweep_cases():
+CTC_SWEEP_STATES = ["AZ", "CO", "GA", "ID", "IL", "MA", "ME", "NC", "NE", "NJ", "NM", "OR", "VT"]
+CTC_SWEEP_OUT = HERE.parent.parent / "test" / "fixtures" / "golden-state-ctc.json"
+
+
+def eitc_sweep_cases(states=None):
     """An earnings grid in the states whose EITC has its own schedule or is limited by state tax: phase-ins,
     plateaus and phase-outs, for five family shapes."""
     out = []
-    for state in EITC_SWEEP_STATES:
+    for state in states or EITC_SWEEP_STATES:
         c1, c2 = state_counties(state)
         for e in range(2000, 70001, 5000):
             out.append((f"{state} sweep single 30 earning {e}", household(state, c1, [(30, e)], rent=900)))
@@ -233,7 +237,7 @@ def state_credit_variables(system, state):
             for name in param(f"{PERIODS['tax_year']}-01-01"):
                 if re.search(r"eitc|ctc|earned_income|working_famil|child_and_family|wftc", name):
                     names.add(name)
-    for name in (f"{st}_eitc", f"{st}_ctc", f"{st}_refundable_eitc", f"{st}_non_refundable_eitc") + STATE_CREDIT_EXTRA.get(st, ()):
+    for name in (f"{st}_eitc", f"{st}_ctc", f"{st}_refundable_eitc", f"{st}_non_refundable_eitc", f"{st}_cdcc", f"{st}_refundable_cdcc") + STATE_CREDIT_EXTRA.get(st, ()):
         if name in system.variables:
             names.add(name)
     return sorted(names)
@@ -246,7 +250,8 @@ STATE_CREDIT_EXTRA = {
     "mo": ("mo_wftc", "mo_wftc_potential", "mo_wftc_liability_cap", "mo_property_tax_credit"),
     "de": ("de_personal_credit", "de_aged_personal_credit", "de_cdcc", "de_non_refundable_eitc_potential"),
     "md": ("md_non_refundable_eitc_potential", "md_cdcc", "md_poverty_line_credit"),
-    "ny": ("ny_household_credit",), "va": ("va_non_refundable_eitc_potential",), "ok": ("ok_federal_eitc",),
+    "ny": ("ny_household_credit",), "va": ("va_non_refundable_eitc_potential",), "ok": ("ok_federal_eitc", "ok_child_care_child_tax_credit"),
+    "me": ("me_dependent_exemption_credit",), "az": ("az_dependent_tax_credit", "az_family_tax_credit"),
 }
 
 
@@ -333,6 +338,9 @@ def run(h, state_credits=False):
         "refundableCTC": calc("refundable_ctc", tax_year)[0],
         "incomeTaxBeforeCredits": calc("income_tax_before_credits", tax_year)[0],
         "cdcc": calc("capped_cdcc", tax_year)[0],
+        "bhp": [bool(x) for x in calc("is_basic_health_program_eligible", med_year)],
+        "acaBhp": [bool(x) for x in calc("is_basic_health_program_eligible", aca_year)],
+        "itemizes": bool(calc("tax_unit_itemizes", tax_year)[0]),
     }
     if state_credits:
         # Tax-unit credits have one value (the household is one tax unit); a person-level credit (Montana's EITC,
@@ -349,7 +357,10 @@ def main():
     args = sys.argv[1:]
     out = OUT
     extended = False
-    if args and args[0] == "--state-eitc":
+    if args and args[0] == "--state-ctc":
+        selected, only, extended = eitc_sweep_cases(CTC_SWEEP_STATES), None, True
+        out = CTC_SWEEP_OUT
+    elif args and args[0] == "--state-eitc":
         selected, only, extended = eitc_sweep_cases(), None, True
         out = EITC_SWEEP_OUT
     elif args and args[0] == "--states":

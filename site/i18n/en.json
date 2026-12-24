@@ -166,5 +166,6 @@
   "stateEitc.step.federalStyle": "Federal-style credit the state starts from",
   "stateEitc.step.againstTax": "Part that lowers state tax",
   "stateEitc.step.refundablePart": "Part paid beyond state tax",
-  "stateEitc.step.deRefundable": "Refundable choice (paid even with no tax); the larger choice is used"
+  "stateEitc.step.deRefundable": "Refundable choice (paid even with no tax); the larger choice is used",
+  "results.noStateEitc": "{state} doesn't have a state earned income tax credit (IRS list of state EITCs). The federal EITC above applies in every state."
 }

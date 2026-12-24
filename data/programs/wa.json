@@ -634,14 +634,25 @@
    ],
    "who": "Families in Washington with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:WA:wa_working_families_tax_credit",
      "variable": "wa_working_families_tax_credit",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Washington State Department of Revenue",
+     "url": "https://workingfamiliescredit.wa.gov/eligibility",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "Washington Working Families Tax Credit",
      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.0206",
@@ -679,9 +690,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://workingfamiliescredit.wa.gov/eligibility",
+    "site": "Washington State Department of Revenue",
+    "notes": "Apply on Washington's Working Families Tax Credit site after you file your federal return. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "A payment of $50 up to a maximum that depends on the number of children, for people who get or could get the federal EITC; Washington has no income tax, so you apply on its own site (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

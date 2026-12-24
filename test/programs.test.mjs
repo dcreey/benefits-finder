@@ -50,3 +50,14 @@ test("unconfirmed records are never the calculator's source of an apply link", (
     if (p.calculator.estimates) assert.notEqual(p.confidence, "unconfirmed", p.id);
   }
 });
+
+test("every state and DC either has its state EITC in the calculator or a sourced 'no state EITC' line", async () => {
+  const { STATE_EITC_STATES } = await import("../rules/state-credits.js");
+  for (const { doc } of loadAll()) {
+    if (doc.jurisdiction === "US") continue;
+    const estimated = doc.programs.filter((p) => p.calculator.result === "stateEitc");
+    const none = (doc.not_offered || []).filter((n) => n.program === "state-eitc");
+    assert.equal(estimated.length + none.length, 1, `${doc.jurisdiction}: ${estimated.length} estimated, ${none.length} 'none'`);
+    assert.equal(STATE_EITC_STATES.includes(doc.jurisdiction), estimated.length === 1, doc.jurisdiction);
+  }
+});

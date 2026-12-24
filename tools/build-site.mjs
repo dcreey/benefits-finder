@@ -151,6 +151,7 @@ function statePage(st) {
 <p class="lead">Public benefits and tax credits for people in ${esc(name)}, with official links. The calculator estimates ${esc(estimated.join(", "))} and the federal tax credits for a household in ${esc(name)}, privately in your browser.</p>
 <p><a class="button" href="/?st=${st}">Check my benefits in ${esc(name)}</a></p>
 <p class="notice">Estimates, not decisions: only the agency can say whether you qualify. Applying is free. Programs marked "Unconfirmed" are listed from PolicyEngine's model and haven't been checked on the agency's own page yet.</p>
+${(doc.not_offered || []).map((n) => `<p class="notice">${esc(n.note)} Source: ${n.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>`).join(", ")}.</p>`).join("\n")}
 ${groupByCategory(statewide).map(([c, l]) => `<h2>${esc(CATEGORY[c])}</h2>\n<ul class="programs">\n${l.map((p) => programItem(p)).join("\n")}\n</ul>`).join("\n")}
 ${local.length ? `<h2>City and county programs</h2>\n<ul class="programs">\n${local.map((p) => programItem(p)).join("\n")}\n</ul>` : ""}
 <h2>Federal programs</h2>
@@ -322,6 +323,7 @@ function calculatorIndex() {
     const stateOthers = list.filter((p) => !p.calculator.estimates && !isLocal(p) && p.status !== "ended");
     const covered = new Set(stateOthers.map((p) => p.federal_program).filter(Boolean));
     s.others = stateOthers.map(other);
+    if ((docs[st].not_offered || []).some((n) => n.program === "state-eitc")) s.noStateEitc = true;
     s.covered = [...covered];
     states[st] = s;
   }

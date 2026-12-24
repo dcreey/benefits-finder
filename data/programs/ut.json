@@ -517,14 +517,25 @@
    ],
    "who": "People in Utah who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:UT:ut_eitc",
      "variable": "ut_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Utah State Tax Commission",
+     "url": "https://tax.utah.gov/commission/econstats/income/credits-checkoffs/",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "Utah Earned Income Tax Credit",
      "url": "https://le.utah.gov/xcode/Title59/Chapter10/59-10-S1044.html?v=C59-10-S1044_2022050420220504",
@@ -562,9 +573,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://tax.utah.gov/commission/econstats/income/credits-checkoffs/",
+    "site": "Utah State Tax Commission",
+    "notes": "Claim it on your state income tax return. It can only lower the state income tax you owe. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "blocked"
+    }
+   },
+   "benefit": {
+    "summary": "20% of your federal Earned Income Tax Credit, up to the Utah tax you owe (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

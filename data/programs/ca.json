@@ -1243,7 +1243,7 @@
    "id": "ca-eitc",
    "jurisdiction": "CA",
    "name": {
-    "official": "CalEITC",
+    "official": "California Earned Income Tax Credit (CalEITC)",
     "plain": "State tax credit for people who work",
     "es": "Crédito tributario estatal para personas que trabajan"
    },
@@ -1254,14 +1254,25 @@
    ],
    "who": "People in California who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:CA:ca_eitc",
      "variable": "ca_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Franchise Tax Board",
+     "url": "https://www.ftb.ca.gov/file/personal/credits/california-earned-income-tax-credit.html",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "CalEITC",
      "url": "https://www.ftb.ca.gov/forms/2023/2023-3514-instructions.html",
@@ -1299,9 +1310,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.ftb.ca.gov/file/personal/credits/california-earned-income-tax-credit.html",
+    "site": "Franchise Tax Board",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "California's own credit for people who work, with its own phase-in and phase-out; for workers 18 and over, with or without children (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "ca-yctc",
@@ -1318,14 +1341,20 @@
    ],
    "who": "Families in California with children who meet the credit's age and income rules.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:CA:ca_yctc",
      "variable": "ca_yctc",
      "status": "complete"
-    }
+    },
+    "result": "stateCtc"
    },
    "sources": [
+    {
+     "title": "Franchise Tax Board",
+     "url": "https://www.ftb.ca.gov/file/personal/credits/california-earned-income-tax-credit.html",
+     "type": "agency"
+    },
     {
      "title": "California Young Child Tax Credit",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=17052.1",
@@ -1363,9 +1392,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page is the Franchise Tax Board's CalEITC page, which covers this credit; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.ftb.ca.gov/file/personal/credits/california-earned-income-tax-credit.html",
+    "site": "Franchise Tax Board",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "One credit per return for CalEITC filers with a child under 6, reduced as earnings rise past the phase-out start (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

@@ -474,7 +474,7 @@
    "id": "sc-eitc",
    "jurisdiction": "SC",
    "name": {
-    "official": "South Carolina EITC",
+    "official": "South Carolina Earned Income Tax Credit",
     "plain": "State tax credit for people who work",
     "es": "Crédito tributario estatal para personas que trabajan"
    },
@@ -485,14 +485,25 @@
    ],
    "who": "People in South Carolina who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:SC:sc_eitc",
      "variable": "sc_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "South Carolina Department of Revenue",
+     "url": "https://dor.sc.gov/tax-tips/take-advantage-these-family-tax-credits-and-deductions",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "South Carolina EITC",
      "url": "https://dor.sc.gov/sites/dor/files/forms/TC60_2021.pdf",
@@ -530,9 +541,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://dor.sc.gov/tax-tips/take-advantage-these-family-tax-credits-and-deductions",
+    "site": "South Carolina Department of Revenue",
+    "notes": "Claim it on your state income tax return. It can only lower the state income tax you owe. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "125% of your federal Earned Income Tax Credit, up to $200 from 2026 and up to the South Carolina tax you owe (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

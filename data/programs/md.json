@@ -623,7 +623,7 @@
    "id": "md-eitc",
    "jurisdiction": "MD",
    "name": {
-    "official": "MD total EITC",
+    "official": "Maryland Earned Income Tax Credit",
     "plain": "State tax credit for people who work",
     "es": "Crédito tributario estatal para personas que trabajan"
    },
@@ -634,14 +634,25 @@
    ],
    "who": "People in Maryland who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:MD:md_eitc",
      "variable": "md_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Comptroller of Maryland",
+     "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "MD total EITC",
      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
@@ -679,9 +690,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+    "site": "Comptroller of Maryland",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "Up to 50% of your federal Earned Income Tax Credit against Maryland tax, with 45% refundable beyond it; workers without children who aren't married get 100% of a federal-style credit with no minimum age (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "md-non-refundable-eitc",

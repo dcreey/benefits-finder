@@ -474,7 +474,7 @@
    "id": "de-eitc",
    "jurisdiction": "DE",
    "name": {
-    "official": "Delaware EITC",
+    "official": "Delaware Earned Income Tax Credit",
     "plain": "State tax credit for people who work",
     "es": "Crédito tributario estatal para personas que trabajan"
    },
@@ -485,14 +485,25 @@
    ],
    "who": "People in Delaware who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:DE:de_eitc",
      "variable": "de_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Delaware Division of Revenue",
+     "url": "https://revenue.delaware.gov/personal-income-tax-forms/",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "Delaware EITC",
      "url": "https://revenuefiles.delaware.gov/2022/PIT-RES_TY22_2022-02_Instructions.pdf",
@@ -530,9 +541,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://revenue.delaware.gov/personal-income-tax-forms/",
+    "site": "Delaware Division of Revenue",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "Either 4.5% of your federal Earned Income Tax Credit, refundable, or 20% that can only lower Delaware tax, whichever is worth more (PolicyEngine's parameters for tax year 2026)."
+   }
   },
   {
    "id": "de-non-refundable-eitc",

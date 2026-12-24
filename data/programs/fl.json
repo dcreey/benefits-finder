@@ -426,5 +426,19 @@
    "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
    "federal_program": "us-unemployment-insurance"
   }
+ ],
+ "not_offered": [
+  {
+   "program": "state-eitc",
+   "note": "Florida doesn't have a state earned income tax credit. It isn't on the IRS list of states that have one. The federal EITC is available in every state.",
+   "sources": [
+    {
+     "title": "IRS: States and local governments with earned income tax credit (reviewed November 16, 2026)",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-24"
+  }
  ]
 }

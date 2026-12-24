@@ -519,7 +519,7 @@
    "id": "ok-eitc",
    "jurisdiction": "OK",
    "name": {
-    "official": "Oklahoma EITC",
+    "official": "Oklahoma Earned Income Tax Credit",
     "plain": "State tax credit for people who work",
     "es": "Crédito tributario estatal para personas que trabajan"
    },
@@ -530,14 +530,25 @@
    ],
    "who": "People in Oklahoma who work and earn low to moderate incomes; usually tied to the federal EITC.",
    "calculator": {
-    "estimates": false,
+    "estimates": true,
     "policyengine": {
      "id": "state_income_tax:OK:ok_eitc",
      "variable": "ok_eitc",
      "status": "complete"
-    }
+    },
+    "result": "stateEitc"
    },
    "sources": [
+    {
+     "title": "Oklahoma Tax Commission",
+     "url": "https://oklahoma.gov/tax.html",
+     "type": "agency"
+    },
+    {
+     "title": "IRS: States and local governments with earned income tax credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/states-and-local-governments-with-earned-income-tax-credit",
+     "type": "agency"
+    },
     {
      "title": "Oklahoma EITC",
      "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/past-year/2025/511-EIC-2025.pdf",
@@ -575,9 +586,21 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-24",
+   "confidence": "partial",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "apply": {
+    "url": "https://oklahoma.gov/tax.html",
+    "site": "Oklahoma Tax Commission",
+    "notes": "Claim it on your state income tax return, even if you owe no state tax. Free filing help: IRS VITA sites.",
+    "check": {
+     "date": "2026-12-24",
+     "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "5% of the federal Earned Income Tax Credit figured under 2020 federal rules, paid even if you owe no Oklahoma tax (PolicyEngine's parameters for tax year 2026)."
+   }
   }
  ]
 }

@@ -166,5 +166,6 @@
   "stateEitc.step.federalStyle": "Crédito de tipo federal del que parte el estado",
   "stateEitc.step.againstTax": "Parte que reduce el impuesto estatal",
   "stateEitc.step.refundablePart": "Parte que se paga más allá del impuesto estatal",
-  "stateEitc.step.deRefundable": "Opción reembolsable (se paga aunque no deba impuestos); se usa la opción mayor"
+  "stateEitc.step.deRefundable": "Opción reembolsable (se paga aunque no deba impuestos); se usa la opción mayor",
+  "results.noStateEitc": "{state} no tiene un crédito tributario estatal por ingreso del trabajo (lista del IRS de créditos estatales). El EITC federal de arriba se aplica en todos los estados."
 }

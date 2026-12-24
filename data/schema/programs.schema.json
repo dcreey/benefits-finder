@@ -10,7 +10,22 @@
     "schema_version": { "const": 1 },
     "jurisdiction": { "$ref": "#/$defs/jurisdiction" },
     "jurisdiction_name": { "type": "string", "minLength": 2 },
-    "programs": { "type": "array", "items": { "$ref": "#/$defs/program" } }
+    "programs": { "type": "array", "items": { "$ref": "#/$defs/program" } },
+    "not_offered": {
+      "type": "array",
+      "description": "Programs this jurisdiction doesn't have, with an official source that says so (for example, a state with no earned income tax credit).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["program", "note", "sources", "last_checked"],
+        "properties": {
+          "program": { "type": "string", "enum": ["state-eitc"], "description": "state-eitc: a state earned income tax credit." },
+          "note": { "type": "string", "minLength": 10 },
+          "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
+          "last_checked": { "$ref": "#/$defs/date" }
+        }
+      }
+    }
   },
   "$defs": {
     "jurisdiction": {

@@ -1,0 +1,95 @@
+# Manual refreshes for Benefits Finder (lab rule 35). Read weekly by tools/refreshes.mjs in useful-ai-lab.
+# Program amounts come from PolicyEngine's parameters at a pinned policyengine-us commit (CLAUDE.md). A yearly
+# figure reaches the app and site only when a person moves the pin and re-exports, so each yearly change is an item.
+# Moving the pin: update tools/policyengine-reference/pyproject.toml, re-run export_parameters.py and make_golden.py
+# (and --random 240 2026), fix what swift test reports. The export date is meta.exported in the parameter bundle.
+
+- id: hhs-poverty-guidelines
+  what: "New HHS poverty guidelines: move the PolicyEngine pin once it has them"
+  why_manual: "HHS publishes them in late January; they reach the app only through a new PolicyEngine pin and export"
+  schedule: { yearly: "02-15" }
+  lead_days: 14
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, check that policyengine-us's main branch has this year's HHS poverty guidelines (gov.hhs.fpg). Move the pin in tools/policyengine-reference/pyproject.toml to that commit, re-run export_parameters.py and make_golden.py (and --random 240 2026) as CLAUDE.md says, update the commit in ported file headers, run swift test --package-path BenefitsKit and npm test, fix differences, and commit. Don't push."
+  done_when: { path: BenefitsKit/Sources/BenefitsKit/Resources/policyengine-parameters.json, field: meta.exported }
+  est_time: 2h
+  est_cost: $0
+
+- id: medicaid-chip-bhp-limits
+  what: "Medicaid, CHIP and Basic Health Program limits for the new year; move medicaid_year forward"
+  why_manual: "States apply the new poverty lines in spring; PolicyEngine's values and the bundle's estimate periods (medicaid_year 2026) change only with a new export"
+  schedule: { yearly: "03-15" }
+  lead_days: 14
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, check PolicyEngine has the new year's Medicaid, CHIP and Basic Health Program limits (gov.hhs.medicaid, gov.hhs.chip, gov.hhs.basic_health_program). Move the pin and re-export as CLAUDE.md says, set the estimate period medicaid_year to the current year (DECISIONS D4), check Medicaid.gov's Basic Health Program page still lists the same states (D34), run swift test --package-path BenefitsKit and npm test, update D4, and commit. Don't push."
+  done_when: { path: BenefitsKit/Sources/BenefitsKit/Resources/policyengine-parameters.json, field: meta.exported }
+  est_time: 2h
+  est_cost: $0
+
+- id: state-eitc-ctc
+  what: State EITC and child tax credit changes from this year's legislative sessions
+  why_manual: "States change credit rates and add credits in their sessions; a person checks PolicyEngine has them and re-reads the IRS list of state EITCs (D31, D33, D35)"
+  schedule: { yearly: "07-15" }
+  lead_days: 14
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, re-read the IRS list of state and local EITCs and each state's child credit page, compare with data/programs (estimated, not_offered) and PolicyEngine's state credit parameters. Move the pin and re-export if PolicyEngine has new values, update rules/state-eitc-formulas.js and rules/state-ctc.js where ported formulas changed, update the records' last_checked, run npm test and swift test --package-path BenefitsKit, and commit. Don't push."
+  done_when: { path: BenefitsKit/Sources/BenefitsKit/Resources/policyengine-parameters.json, field: meta.exported }
+  est_time: 3h
+  est_cost: $0
+
+- id: snap-yearly-adjustment
+  what: "SNAP's yearly cost-of-living adjustment (October 1): move the pin and the SNAP period"
+  why_manual: "USDA sets new allotments, deductions and limits each October; they reach the app only through a new export, and snap_fpg_date and snap_month move forward by hand"
+  schedule: { yearly: "10-15" }
+  lead_days: 14
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, check PolicyEngine has USDA's new fiscal-year SNAP figures (gov.usda.snap). Move the pin and re-export as CLAUDE.md says, set snap_fpg_date to October 1 of this year and snap_month to the current month (DECISIONS D4), run swift test --package-path BenefitsKit and npm test, update D4, and commit. Don't push."
+  done_when: { path: BenefitsKit/Sources/BenefitsKit/Resources/policyengine-parameters.json, field: meta.exported }
+  est_time: 2h
+  est_cost: $0
+
+- id: irs-yearly-amounts
+  what: "IRS yearly amounts (EITC, child tax credit, child care credit) and the ACA coverage year"
+  why_manual: "The IRS publishes inflation adjustments in its fall revenue procedure; open enrollment starts November 1, when aca_year moves forward; both need a new export"
+  schedule: { yearly: "11-15" }
+  lead_days: 14
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, check PolicyEngine has the IRS's new inflation-adjusted amounts (gov.irs.credits) and next year's marketplace parameters. Move the pin and re-export as CLAUDE.md says, set aca_year to next year for open enrollment and tax_year as DECISIONS D4 says, run swift test --package-path BenefitsKit and npm test, update D4, and commit. Don't push."
+  done_when: { path: BenefitsKit/Sources/BenefitsKit/Resources/policyengine-parameters.json, field: meta.exported }
+  est_time: 2h
+  est_cost: $0
+  confirm: "When to move tax_year: D4 says tax year 2026 for returns filed in early 2027; whether it moves in November or January isn't written down"
+
+- id: app-bhp-coverage-year
+  what: "iPhone app: read the Basic Health Program at the coverage year (2027), as the website does"
+  why_manual: "A one-time fix: the app reads BHP states and limits at medicaid_year (January 1, 2026), which still has New York's 250% limit; the website reads the 2027 rules (D34)"
+  schedule: { once: "2027-01-31" }
+  lead_days: 21
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, make the app's Basic Health Program read the coverage-year parameters (periods.acaYear) as rules/engine.js does, in BenefitsKit/Sources/BenefitsKit/PolicyEngine/OnDeviceEngine.swift (bhpStates) and the BHP band in Medicaid.swift. Add a test with a New York adult between 200% and 250% of poverty, run swift test --package-path BenefitsKit, note it under D34, and commit. Don't push."
+  done_when: { issue: closed }
+  est_time: 1h
+  est_cost: $0
+
+- id: program-records-review
+  what: "Re-check every program record's official links and facts (data/programs, last_checked)"
+  why_manual: "The weekly link check finds dead links, not changed rules; several state sites refuse scripts and are checked by hand (SOURCES.md)"
+  schedule: { yearly: "09-01" }
+  lead_days: 30
+  who: agent
+  agent_prompt: "In ~/dev/benefits-finder, re-read each record in data/programs/*.json at its official source, correct what changed, update last_checked, run node tools/validate-programs.mjs and npm test, and commit. List the sites that refuse scripts (BenefitsCal, Florida KidCare, myBenefits) for the owner to check in a browser. Don't push."
+  done_when: { path: data/programs }
+  est_time: 6h
+  est_cost: $0
+
+- id: testflight-build
+  what: Upload a new TestFlight build before the current one expires (90 days)
+  why_manual: "TestFlight builds expire after 90 days; uploading needs the owner's App Store Connect key and approval"
+  schedule: { every_days: 80 }
+  lead_days: 10
+  who: owner
+  agent_prompt: "In ~/dev/benefits-finder, raise CURRENT_PROJECT_VERSION in project.yml, run swift test --package-path BenefitsKit, commit, and tell the owner to push main and run ASC_KEY_ID=... ASC_ISSUER_ID=... tools/release_testflight.sh (the script needs a clean tree and pushed main). Don't push or upload yourself."
+  done_when: { path: project.yml, match: 'CURRENT_PROJECT_VERSION: ' }
+  est_time: 30m
+  est_cost: "$0 (Apple Developer membership already paid)"
+  confirm: "That build 1 (project.yml, 2026-12-23) was actually uploaded; the version bump is the only record"

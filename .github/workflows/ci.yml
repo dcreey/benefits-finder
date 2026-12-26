@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   web:
-    name: 'Website: tests and build'
+    name: 'Unit tests (website)'
     runs-on: 'ubuntu-latest'
     timeout-minutes: 15
     steps:
@@ -65,7 +65,7 @@ jobs:
       - run: 'swiftlint lint --strict --quiet --reporter github-actions-logging'
 
   test:
-    name: 'Rules engine tests'
+    name: 'Unit tests (rules engine)'
     runs-on: 'macos-26'
     timeout-minutes: 20
     steps:

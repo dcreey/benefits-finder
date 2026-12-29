@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import "../site/vendor/ai-copy.js";
 import { loadAll } from "../tools/validate-programs.mjs";
-import { buildPromptView, selectPrograms } from "../site/prompt-builder.js";
+import { buildPromptView, programApplyLink, selectPrograms } from "../site/prompt-builder.js";
 
 const LabAiCopy = globalThis.LabAiCopy;
 
@@ -60,10 +60,25 @@ test("category and checkedOnly filters narrow the prompt cleanly", () => {
 });
 
 test("unconfirmed state programs with federal finders get the official state-finder link", () => {
-  const text = LabAiCopy.build(buildPromptView(docs.TX, usDoc));
-  assert.match(text, /Texas Temporary Assistance for Needy Families/);
-  // tx-tanf has no apply.url, and us-tanf has no apply.url either (notes only), so it links to its program page;
-  // tx-ccs links via us-ccdf's childcare.gov finder.
+  // Synthetic unconfirmed state child-care record without its own apply.url falls back to childcare.gov (state finder).
+  const synthState = {
+    jurisdiction: "XX",
+    jurisdiction_name: "Example State",
+    programs: [
+      {
+        id: "xx-ccs",
+        jurisdiction: "XX",
+        federal_program: "us-ccdf",
+        name: { official: "Example Child Care Assistance", plain: "Help paying for child care" },
+        categories: ["childcare"],
+        who: "Working families with low incomes.",
+        confidence: "unconfirmed",
+        last_checked: "2026-12-29",
+      },
+    ],
+  };
+  const text = LabAiCopy.build(buildPromptView(synthState, usDoc));
+  assert.match(text, /Example Child Care Assistance/);
   assert.match(text, /https:\/\/childcare\.gov\/ \(state finder\)/);
 });
 
@@ -76,4 +91,103 @@ test("Ask AI links stay safe and copy-first for full state prompts", () => {
     assert.equal(l.copyFirst, true, `${l.id} should copy first because full state prompt exceeds MAX_LINK`);
     assert.ok(l.href.length <= LabAiCopy.MAX_LINK, `${l.id} link too long`);
   }
+});
+
+test("programApplyLink follows apply -> federal finder -> agency -> program page fallback order", () => {
+  const federalById = new Map([
+    ["us-ccdf", { id: "us-ccdf", apply: { url: "https://childcare.gov/", site: "ChildCare.gov" } }],
+    ["us-eitc", { id: "us-eitc", apply: { url: "https://www.irs.gov/eitc", site: "IRS EITC" } }],
+  ]);
+
+  assert.deepEqual(
+    programApplyLink({ id: "tx-snap", apply: { url: "https://yourtexasbenefits.com/", site: "YTB" }, agency: { url: "https://hhs.texas.gov/" } }, federalById),
+    { url: "https://yourtexasbenefits.com/", site: "YTB", kind: "apply" }
+  );
+
+  // FINDERS includes us-ccdf, so an unconfirmed state child-care record falls back to the federal state finder.
+  assert.deepEqual(
+    programApplyLink({ id: "tx-ccs", federal_program: "us-ccdf", agency: { url: "https://twc.texas.gov/" } }, federalById),
+    { url: "https://childcare.gov/", site: "ChildCare.gov", kind: "finder" }
+  );
+
+  // Non-finder federal programs (e.g. us-eitc) fall through to the state's agency URL instead of the federal IRS link.
+  assert.deepEqual(
+    programApplyLink({ id: "ca-eitc", federal_program: "us-eitc", agency: { url: "https://www.ftb.ca.gov/", name: "FTB" } }, federalById),
+    { url: "https://www.ftb.ca.gov/", site: "FTB", kind: "agency" }
+  );
+
+  // With no apply URL, no finder, and no agency URL, falls back to the program's own details page.
+  assert.deepEqual(
+    programApplyLink({ id: "xx-local" }, federalById),
+    { url: "https://benefits.usefulailab.org/programs/xx-local/", site: "Program details", kind: "page" }
+  );
+});
+
+test("selectPrograms separates local programs, deduplicates covered federal programs, and handles empty matches", () => {
+  const synthUs = {
+    jurisdiction: "US",
+    programs: [
+      { id: "us-snap", categories: ["food"], confidence: "confirmed", last_checked: "2026-12-01", name: { official: "SNAP", plain: "Food" } },
+      { id: "us-wic", categories: ["food"], confidence: "confirmed", last_checked: "2026-12-02", name: { official: "WIC", plain: "WIC" } },
+      { id: "us-ended", status: "ended", categories: ["food"], confidence: "confirmed", last_checked: "2026-01-01", name: { official: "Old", plain: "Old" } },
+    ],
+  };
+  const synthState = {
+    jurisdiction: "NY",
+    jurisdiction_name: "New York",
+    programs: [
+      { id: "ny-snap", federal_program: "us-snap", categories: ["food"], confidence: "unconfirmed", last_checked: "2026-12-03", name: { official: "NY SNAP", plain: "NY Food" } },
+      { id: "nyc-fair-fares", locality: "New York City", categories: ["transportation"], confidence: "confirmed", last_checked: "2026-12-05", name: { official: "Fair Fares NYC", plain: "Half-price transit" } },
+    ],
+  };
+
+  const all = selectPrograms(synthState, synthUs);
+  assert.deepEqual(all.statePrograms.map((p) => p.id), ["ny-snap"]);
+  assert.deepEqual(all.localPrograms.map((p) => p.id), ["nyc-fair-fares"]);
+  assert.deepEqual(all.federalPrograms.map((p) => p.id), ["us-wic"]);
+  assert.equal(all.latestChecked, "2026-12-05");
+
+  // Even when ny-snap is filtered out by checkedOnly, covered us-snap is still deduplicated rather than reappearing.
+  const checked = selectPrograms(synthState, synthUs, { checkedOnly: true });
+  assert.deepEqual(checked.federalPrograms.map((p) => p.id), ["us-wic"]);
+
+  // Empty match falls back cleanly without throwing.
+  const none = selectPrograms(synthState, synthUs, { category: "veterans" });
+  assert.equal(none.total, 0);
+  assert.equal(none.latestChecked, "2000-01-01");
+  const emptyView = buildPromptView(synthState, synthUs, { category: "veterans", pageUrl: "https://benefits.usefulailab.org/?state=NY&category=veterans" });
+  assert.equal(emptyView.url, "https://benefits.usefulailab.org/?state=NY&category=veterans");
+  assert.equal(emptyView.blocks.length, 1, "empty state and federal tables should be omitted");
+  const emptyText = LabAiCopy.build(emptyView);
+  assert.match(emptyText, /0 state\/local programs and 0 additional federal programs/);
+});
+
+test("buildPromptView formats aliases, locality, income/benefit summaries, and sanitizes pipes for Markdown tables", () => {
+  const synthUs = { jurisdiction: "US", programs: [] };
+  const synthState = {
+    jurisdiction: "WA",
+    jurisdiction_name: "Washington",
+    programs: [
+      {
+        id: "wa-transit",
+        locality: "King County",
+        categories: ["transportation"],
+        confidence: "confirmed",
+        last_checked: "2026-12-10",
+        name: { official: "ORCA LIFT | Reduced Fare", plain: "Lower bus & rail fare", also_known_as: ["LIFT", "Metro Discount", "Third Alias"] },
+        eligibility: { income_limit: { measure: "federal-poverty-guideline", percent: 200 } },
+        benefit: { amount: { max: 1200, period: "year" } },
+        apply: { url: "https://reducedfare.kingcounty.gov/" },
+        who: "Low-income riders in King County",
+      },
+    ],
+  };
+
+  const view = buildPromptView(synthState, synthUs);
+  const text = LabAiCopy.build(view);
+  assert.match(text, /ORCA LIFT \/ Reduced Fare \(LIFT, Metro Discount\) \[King County\]/);
+  assert.doesNotMatch(text, /Third Alias/, "aliases are capped to 2");
+  assert.match(text, /<= 200% FPL/);
+  assert.match(text, /up to \$1,200\/year/);
+  assert.equal(view.mine, undefined, "prompt view never carries personal 'mine' lines");
 });

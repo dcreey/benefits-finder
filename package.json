@@ -6,6 +6,8 @@
   "type": "module",
   "scripts": {
     "test": "node --test test/*.test.mjs",
+    "test:smoke": "node test/e2e.mjs --smoke",
+    "test:e2e": "node test/e2e.mjs",
     "check": "for f in site/*.js tools/*.mjs test/*.mjs; do node --check \"$f\" || exit 1; done",
     "build": "sh build.sh"
   },

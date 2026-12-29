@@ -1,8 +1,9 @@
 name: 'CI'
 
 # On every push to main and every pull request: syntax check, unit tests (AI prompt builder across all states,
-# program dataset validation, built site security & sitemap checks), schema validation, JSON parsing, vendored lab
-# kit integrity, site build, and the lab's 375px phone check. No dependencies to install.
+# client URL-state/filter logic, program dataset validation, built site security & sitemap checks), schema validation,
+# JSON parsing, vendored lab kit integrity, site build, fast browser smoke tests, and the lab's 375px phone check.
+# No dependencies to install.
 on:
   push:
     branches: ['main']
@@ -31,7 +32,7 @@ jobs:
           package-manager-cache: false
       - name: 'Syntax'
         run: 'npm run check'
-      - name: 'Tests (AI prompt builder, dataset, site)'
+      - name: 'Tests (AI prompt builder, client logic, dataset, site)'
         run: 'npm test'
       - name: 'Dataset matches its schema'
         run: 'node tools/validate-programs.mjs'
@@ -41,6 +42,21 @@ jobs:
         run: 'node tools/vendor-kit.mjs --check site/vendor'
       - name: 'Build'
         run: 'sh build.sh && test -f dist/index.html && test -f dist/programs/us-snap/index.html && test -f dist/data/programs.csv'
+
+  smoke:
+    name: 'Smoke tests'
+    runs-on: 'ubuntu-latest'
+    timeout-minutes: 5
+    steps:
+      - uses: 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce' # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 'Build and run browser smoke tests'
+        run: 'google-chrome --version && sh build.sh && npm run test:smoke'
 
   phone:
     permissions:

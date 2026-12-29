@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Tennessee. Tennessee sets the income limits, amounts and work rules.",
+   "who": "Low-income Tennessee families with dependent children who meet income and resource guidelines and participate in work, education, or job-training activities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Tennessee DHS — Families First (TANF)",
+     "url": "https://www.tn.gov/humanservices/for-families/families-first-tanf.html",
+     "type": "agency"
+    },
+    {
+     "title": "One DHS Customer Portal",
+     "url": "https://onedhs.tn.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Families First is Tennessee's TANF cash assistance and workforce development program administered by TDHS.",
+   "apply": {
+    "url": "https://onedhs.tn.gov/",
+    "site": "One DHS",
+    "notes": "Apply online via the One DHS Customer Portal or at a local Tennessee DHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tn-ccap",
@@ -217,7 +237,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Tennessee, and families in school or training, with children under 13.",
+   "who": "Low-income Tennessee families with children who are working, in school, or in approved job training and need help paying for licensed child care (Smart Steps / Child Care Certificate Program).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +247,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Tennessee DHS — Child Care Services",
+     "url": "https://www.tn.gov/humanservices/for-families/child-care-services.html",
+     "type": "agency"
+    },
+    {
+     "title": "One DHS Customer Portal",
+     "url": "https://onedhs.tn.gov/",
+     "type": "application"
+    },
     {
      "title": "Tennessee CCDF State Plan FFY 2025-2027, Section 2.2.2",
      "url": "https://www.tn.gov/content/dam/tn/human-services/documents/CCDF%20State%20Plan%20FFY%202025-2027%20Tennessee.pdf#page=26",
@@ -264,9 +294,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Tennessee Department of Human Services to help eligible families pay for child care through direct payments to participating providers.",
+   "apply": {
+    "url": "https://onedhs.tn.gov/",
+    "site": "One DHS",
+    "notes": "Apply online via the One DHS Customer Portal for the Child Care Payment Assistance / Smart Steps program.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tn-liheap",
@@ -280,7 +319,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Tennessee that pay for home energy.",
+   "who": "Income-eligible Tennessee households (renters or homeowners) needing help paying home heating or cooling bills or resolving an energy crisis.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -290,6 +329,11 @@
     }
    },
    "sources": [
+    {
+     "title": "THDA — Low-Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://thda.org/help-for-homeowners/low-income-home-energy-assistance-program-liheap/",
+     "type": "agency"
+    },
     {
      "title": "Tennessee FY2026 LIHEAP State Plan, Section 2.1",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/TN_Plan_2026.pdf#page=8",
@@ -303,9 +347,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered statewide by the Tennessee Housing Development Agency (THDA) through local agencies covering all 95 counties.",
+   "apply": {
+    "url": "https://thda.org/help-for-homeowners/low-income-home-energy-assistance-program-liheap/",
+    "site": "Tennessee Housing Development Agency",
+    "notes": "Use THDA's directory to apply through the local Community Action Agency serving your Tennessee county.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tn-ui",
@@ -322,7 +375,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Tennessee who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Tennessee workers who lost their job through no fault of their own and meet base-period wage and work-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -333,14 +386,18 @@
    },
    "sources": [
     {
-     "title": "Tenn. Code Ann. § 50-7-301(d)(4)",
-     "url": "https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume2_2025.pdf#page=292",
-     "type": "agency",
-     "via": "policyengine"
+     "title": "TN Department of Labor & Workforce Development — Employment Security",
+     "url": "https://www.tn.gov/workforce/divisions/employmentsecurity.html",
+     "type": "agency"
     },
     {
-     "title": "Tennessee Department of Labor and Workforce Development, Employment Security",
-     "url": "https://www.tn.gov/workforce/divisions/employmentsecurity.html",
+     "title": "TN Department of Labor — Apply for Unemployment Benefits Online",
+     "url": "https://www.tn.gov/workforce/unemployment/apply-for-benefits-redirect-2/online-application.html",
+     "type": "application"
+    },
+    {
+     "title": "Tenn. Code Ann. § 50-7-301(d)(4)",
+     "url": "https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume2_2025.pdf#page=292",
      "type": "agency",
      "via": "policyengine"
     },
@@ -369,10 +426,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Tennessee Department of Labor and Workforce Development via Jobs4TN.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.tn.gov/workforce/unemployment/apply-for-benefits-redirect-2/online-application.html",
+    "site": "Jobs4TN (TN Dept. of Labor)",
+    "notes": "File initial claims and weekly certifications online through Jobs4TN.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

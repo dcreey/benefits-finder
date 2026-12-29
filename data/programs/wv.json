@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in West Virginia. West Virginia sets the income limits, amounts and work rules.",
+   "who": "Low-income West Virginia families with minor children (or pregnant individuals) who need temporary cash assistance and Personal Responsibility Contract employment support.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "West Virginia Bureau for Family Assistance — WV WORKS",
+     "url": "https://bfa.wv.gov/wv-works",
+     "type": "agency"
+    },
+    {
+     "title": "WV PATH Benefits Portal",
+     "url": "https://www.wvpath.wv.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "West Virginia's TANF cash assistance and workforce support program administered by the WV DoHS Bureau for Family Assistance.",
+   "apply": {
+    "url": "https://www.wvpath.wv.gov/",
+    "site": "WV PATH",
+    "notes": "Apply online via WV PATH or at a local West Virginia Department of Human Services (DoHS) county office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wv-ccap",
@@ -214,7 +234,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in West Virginia, and families in school or training, with children under 13.",
+   "who": "Income-eligible West Virginia families with children under 13 (or under 18 with special needs) whose parents are working, attending school or training, or participating in WV WORKS.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +244,16 @@
     }
    },
    "sources": [
+    {
+     "title": "West Virginia Bureau for Family Assistance — Child Care Assistance",
+     "url": "https://bfa.wv.gov/child-care-assistance-and-early-childhood-resources",
+     "type": "agency"
+    },
+    {
+     "title": "WV PATH Benefits Portal",
+     "url": "https://www.wvpath.wv.gov/",
+     "type": "application"
+    },
     {
      "title": "WV Child Care Subsidy Appendix B — Rate Structure (Oct 1, 2024)",
      "url": "https://bfa.wv.gov/media/6831/download?inline#page=1",
@@ -249,9 +279,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the WV DoHS Bureau for Family Assistance through regional Child Care Resource and Referral agencies.",
+   "apply": {
+    "url": "https://www.wvpath.wv.gov/",
+    "site": "WV PATH",
+    "notes": "Apply online via WV PATH or through your regional Child Care Resource and Referral (CCR&R) agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wv-lieap",
@@ -265,7 +304,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in West Virginia that pay for home energy.",
+   "who": "Income-eligible West Virginia households needing help paying winter home heating bills or addressing heating emergencies (Regular and Emergency LIEAP).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -275,6 +314,16 @@
     }
    },
    "sources": [
+    {
+     "title": "West Virginia Bureau for Family Assistance — Utility Assistance / LIEAP",
+     "url": "https://bfa.wv.gov/utility-assistancelieap",
+     "type": "agency"
+    },
+    {
+     "title": "WV PATH Benefits Portal",
+     "url": "https://www.wvpath.wv.gov/",
+     "type": "application"
+    },
     {
      "title": "West Virginia accepted FY2026 LIHEAP State Plan, heating eligibility #page 9,11",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/WV_Plan_2026.pdf#page=9",
@@ -288,9 +337,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "West Virginia's LIHEAP energy assistance program administered by the WV DoHS Bureau for Family Assistance.",
+   "apply": {
+    "url": "https://www.wvpath.wv.gov/",
+    "site": "WV PATH",
+    "notes": "Apply online via WV PATH, at a local WV DoHS office, or through a community action agency during open LIEAP periods.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wv-ui",
@@ -307,7 +365,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in West Virginia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "West Virginia workers who lost their job through no fault of their own and meet WorkForce West Virginia base-period wage and work-availability requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -317,6 +375,11 @@
     }
    },
    "sources": [
+    {
+     "title": "WorkForce West Virginia",
+     "url": "https://workforcewv.org/",
+     "type": "agency"
+    },
     {
      "title": "W. Va. Code §21A-6-1(5), Enrolled Committee Substitute for SB 841 (2024)",
      "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/sb841%20sub1%20enr.pdf#page=6",
@@ -354,10 +417,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by WorkForce West Virginia.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://workforcewv.org/",
+    "site": "WorkForce West Virginia",
+    "notes": "File initial unemployment claims and weekly certifications online through WorkForce West Virginia.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

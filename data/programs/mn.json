@@ -250,7 +250,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Minnesota's public schools.",
+   "who": "Minnesota students eligible for reduced-price school meals (now covered along with all students under Minnesota Free School Meals for Kids).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -258,10 +258,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Minnesota Department of Education: Free School Meals for Kids Program",
+     "url": "https://education.mn.gov/mde/dse/fns/snp/free",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on education.mn.gov. Superseded by Minnesota Free School Meals for Kids, under which all students at participating schools eat free.",
+   "agency": {
+    "name": "Minnesota Department of Education",
+    "url": "https://education.mn.gov/"
+   },
+   "apply": {
+    "url": "https://education.mn.gov/mde/dse/fns/snp/free",
+    "site": "Minnesota Department of Education — Free School Meals",
+    "notes": "Reduced-price meal copays are eliminated and superseded by Minnesota's universal Free School Meals for Kids program.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-minnesota-free-school-meals-for-kids",
@@ -276,7 +295,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Minnesota's public schools.",
+   "who": "All students attending participating Minnesota schools (public, charter, and participating nonpublic), regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -284,10 +303,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Minnesota Department of Education: Free School Meals for Kids Program",
+     "url": "https://education.mn.gov/mde/dse/fns/snp/free",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on education.mn.gov. Permanent statewide universal free breakfast and lunch for students at participating schools.",
+   "agency": {
+    "name": "Minnesota Department of Education",
+    "url": "https://education.mn.gov/"
+   },
+   "apply": {
+    "url": "https://education.mn.gov/mde/dse/fns/snp/free",
+    "site": "Minnesota Department of Education — Free School Meals",
+    "notes": "No meal application is needed for free breakfast and lunch; schools still encourage completing the Application for Educational Benefits for school funding and discounts.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-mfip",
@@ -301,7 +339,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Minnesota. Minnesota sets the income limits, amounts and work rules.",
+   "who": "Low-income Minnesota families with children (and pregnant individuals) who meet income, asset, and employment-services rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -310,10 +348,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Minnesota DCYF: Minnesota Family Investment Program (MFIP)",
+     "url": "https://dcyf.mn.gov/programs-directory/minnesota-family-investment-program-mfip",
+     "type": "agency"
+    },
+    {
+     "title": "MNbenefits",
+     "url": "https://mnbenefits.mn.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dcyf.mn.gov and mnbenefits.mn.gov. MFIP is Minnesota's TANF program, combining cash and food assistance with employment support.",
+   "agency": {
+    "name": "Minnesota Department of Children, Youth, and Families (DCYF)",
+    "url": "https://dcyf.mn.gov/"
+   },
+   "apply": {
+    "url": "https://mnbenefits.mn.gov/",
+    "site": "MNbenefits",
+    "notes": "Apply online via MNbenefits or through your county or tribal human services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-ccap",
@@ -327,7 +389,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Minnesota, and families in school or training, with children under 13.",
+   "who": "Low-income Minnesota families with children under 13 (or under 15 with special needs) who need child care while working, searching for work, or attending approved education or training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -337,6 +399,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Minnesota DHS/DCYF: Child Care Assistance Program (CCAP) Policy Manual",
+     "url": "https://www.dhs.state.mn.us/main/idcplg?IdcService=GET_DYNAMIC_CONVERSION&RevisionSelectionMethod=LatestReleased&dDocName=CCAP_04030303",
+     "type": "agency"
+    },
+    {
+     "title": "MNbenefits",
+     "url": "https://mnbenefits.mn.gov/",
+     "type": "application"
+    },
     {
      "title": "Minn. Stat. 142E.12, subd. 1(b) (employment and education requirements; formerly 119B.10)",
      "url": "https://www.revisor.mn.gov/statutes/cite/142E.12",
@@ -374,9 +446,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Minnesota DHS/DCYF documentation and mnbenefits.mn.gov.",
+   "agency": {
+    "name": "Minnesota Department of Children, Youth, and Families (DCYF)",
+    "url": "https://dcyf.mn.gov/"
+   },
+   "apply": {
+    "url": "https://mnbenefits.mn.gov/",
+    "site": "MNbenefits",
+    "notes": "Apply online via MNbenefits or through your county or tribal human services agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-eap",
@@ -390,7 +475,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Minnesota that pay for home energy.",
+   "who": "Income-eligible Minnesota homeowners and renters who need help paying home heating bills, past-due utility balances, or emergency furnace repairs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -400,6 +485,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Minnesota Department of Commerce: Apply for Energy Assistance",
+     "url": "https://mn.gov/commerce/consumer/energy-utilities/apply-energy-assistance/",
+     "type": "agency"
+    },
     {
      "title": "Minnesota EAP Policy Manual FFY26, Chapter 3, 2026 Maximum EAP Income Guidelines #page 88-89",
      "url": "https://mn.gov/commerce-stat/pdfs/ffy26-eap-policy-manual.pdf#page=88",
@@ -437,9 +527,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on mn.gov/commerce. Minnesota's LIHEAP program.",
+   "agency": {
+    "name": "Minnesota Department of Commerce",
+    "url": "https://mn.gov/commerce/"
+   },
+   "apply": {
+    "url": "https://mn.gov/commerce/consumer/energy-utilities/apply-energy-assistance/",
+    "site": "Minnesota Department of Commerce — Energy Assistance",
+    "notes": "Apply online, by mail, or through your local Energy Assistance Program service provider.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-msa",
@@ -455,7 +558,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Minnesota who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Minnesota adults who are 65 or older, blind, or disabled and receive federal SSI (or would qualify except for excess income).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -465,6 +568,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Minnesota DHS: Minnesota Supplemental Aid (MSA)",
+     "url": "https://mn.gov/dhs/housing-income/income-assistance/minnesota-supplemental-aid/",
+     "type": "agency"
+    },
+    {
+     "title": "MNbenefits",
+     "url": "https://mnbenefits.mn.gov/",
+     "type": "application"
+    },
     {
      "title": "Minn. Stat. § 256D.44 Subd. 1 (Use of standards; SSI COLA escalator)",
      "url": "https://www.revisor.mn.gov/statutes/cite/256D.44",
@@ -502,9 +615,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Minnesota DHS and mnbenefits.mn.gov. Provides a monthly cash supplement to SSI, plus optional special-need allowances such as housing assistance or special diets.",
+   "agency": {
+    "name": "Minnesota Department of Human Services (DHS)",
+    "url": "https://mn.gov/dhs/"
+   },
+   "apply": {
+    "url": "https://mnbenefits.mn.gov/",
+    "site": "MNbenefits",
+    "notes": "Apply online via MNbenefits or through your county or tribal human services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-ui",
@@ -515,13 +641,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Minnesota Department of Employment and Economic Development"
+    "name": "Minnesota Department of Employment and Economic Development (DEED)",
+    "url": "https://mn.gov/deed/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Minnesota who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Minnesota workers who lost their job or had hours cut through no fault of their own, meet base-period wage rules, and are actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -531,6 +658,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Insurance Minnesota (DEED)",
+     "url": "https://www.uimn.org/about-ui.jsp",
+     "type": "agency"
+    },
     {
      "title": "Minnesota Statutes § 268.035, subd. 6",
      "url": "https://www.revisor.mn.gov/statutes/2026/cite/268.035#stat.268.035.6",
@@ -568,10 +700,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on uimn.org.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.uimn.org/about-ui.jsp",
+    "site": "Unemployment Insurance Minnesota",
+    "notes": "Apply and request weekly benefit payments online at uimn.org.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mn-child-and-working-families-credits",

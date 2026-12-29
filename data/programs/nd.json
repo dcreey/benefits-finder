@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in North Dakota's public schools.",
+   "who": "North Dakota public school students from families with household incomes at or below 225% of the federal poverty guideline.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "NDDPI: SNP Free & Reduced Price Information",
+     "url": "https://www.nd.gov/dpi/districtsschools/child-nutrition-and-food-distribution/school-nutrition-program/snp-free-reduced",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nd.gov/dpi. State supplemental funding expands free school breakfast and lunch eligibility above the federal 130% cutoff up to 225% FPL.",
+   "agency": {
+    "name": "North Dakota Department of Public Instruction (NDDPI)",
+    "url": "https://www.nd.gov/dpi/"
+   },
+   "apply": {
+    "url": "https://www.nd.gov/dpi/districtsschools/child-nutrition-and-food-distribution/school-nutrition-program/snp-free-reduced",
+    "site": "NDDPI — School Nutrition Program",
+    "notes": "Submit a Free and Reduced-Price Meal application through your local school district.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nd-tanf",
@@ -214,7 +233,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in North Dakota. North Dakota sets the income limits, amounts and work rules.",
+   "who": "Low-income North Dakota families with children (or pregnant individuals) who meet income, asset, and JOBS work-program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +243,11 @@
     }
    },
    "sources": [
+    {
+     "title": "North Dakota HHS: Temporary Assistance for Needy Families (TANF)",
+     "url": "https://www.hhs.nd.gov/applyforhelp/tanf",
+     "type": "agency"
+    },
     {
      "title": "North Dakota TANF Manual, 400-19-55-20-15 - Countable Unearned Income Types",
      "url": "https://www.nd.gov/dhs/policymanuals/40019/400_19_55_20_15.htm",
@@ -243,9 +267,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on hhs.nd.gov.",
+   "agency": {
+    "name": "North Dakota Health and Human Services (ND HHS)",
+    "url": "https://www.hhs.nd.gov/"
+   },
+   "apply": {
+    "url": "https://www.hhs.nd.gov/applyforhelp/tanf",
+    "site": "North Dakota HHS — TANF",
+    "notes": "Apply online through the North Dakota HHS Self-Service Portal or at a Human Service Zone office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nd-ccap",
@@ -259,7 +296,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in North Dakota, and families in school or training, with children under 13.",
+   "who": "Income-eligible North Dakota families needing help paying for child care while parents work, attend school, or participate in approved training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -269,6 +306,11 @@
     }
    },
    "sources": [
+    {
+     "title": "North Dakota HHS: Child Care Assistance Program (CCAP)",
+     "url": "https://www.hhs.nd.gov/applyforhelp/ccap",
+     "type": "agency"
+    },
     {
      "title": "North Dakota CCAP Policy Manual, Basis for Allowable Child Care Rate of Payments 400-28-100-30",
      "url": "https://www.nd.gov/dhs/policymanuals/40028/40028.htm",
@@ -306,9 +348,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on hhs.nd.gov.",
+   "agency": {
+    "name": "North Dakota Health and Human Services (ND HHS)",
+    "url": "https://www.hhs.nd.gov/"
+   },
+   "apply": {
+    "url": "https://www.hhs.nd.gov/applyforhelp/ccap",
+    "site": "North Dakota HHS — Child Care Assistance",
+    "notes": "Apply online through the ND HHS Self-Service Portal or via a Human Service Zone office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nd-liheap",
@@ -322,7 +377,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in North Dakota that pay for home energy.",
+   "who": "Income-eligible North Dakota homeowners and renters who need help paying winter home heating bills, furnace repairs, or weatherization.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -332,6 +387,11 @@
     }
    },
    "sources": [
+    {
+     "title": "North Dakota HHS: Low Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://www.hhs.nd.gov/applyforhelp/liheap",
+     "type": "agency"
+    },
     {
      "title": "Energy Assistance Policy Manual 415-25-05-20-20, Unearned Income",
      "url": "https://www.nd.gov/dhs/policymanuals/415/415_25_05_20_20.htm",
@@ -369,9 +429,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on hhs.nd.gov.",
+   "agency": {
+    "name": "North Dakota Health and Human Services (ND HHS)",
+    "url": "https://www.hhs.nd.gov/"
+   },
+   "apply": {
+    "url": "https://www.hhs.nd.gov/applyforhelp/liheap",
+    "site": "North Dakota HHS — LIHEAP",
+    "notes": "Apply online through the ND HHS Self-Service Portal or at a Human Service Zone office during the heating season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nd-ui",
@@ -382,13 +455,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Job Service North Dakota"
+    "name": "Job Service North Dakota",
+    "url": "https://www.jobsnd.com/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in North Dakota who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "North Dakota workers who lost their job through no fault of their own, meet base-period wage rules, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -399,16 +473,30 @@
    },
    "sources": [
     {
+     "title": "Job Service North Dakota: File an Unemployment Claim",
+     "url": "https://www.jobsnd.com/unemployment-individuals/file-claim",
+     "type": "application"
+    },
+    {
      "title": "North Dakota Century Code § 52-06-05",
      "url": "https://ndlegis.gov/cencode/t52c06.pdf#page=9",
      "type": "statute",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on jobsnd.com.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.jobsnd.com/unemployment-individuals/file-claim",
+    "site": "Job Service North Dakota — File a Claim",
+    "notes": "File initial claims and weekly certifications online through UI ICE.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

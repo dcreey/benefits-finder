@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in New Mexico's public schools.",
+   "who": "New Mexico public school students eligible for reduced-price meals (now covered along with all K–12 public and charter students under New Mexico Healthy Universal School Meals).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "New Mexico Legislature: SB 4 (Healthy Universal School Meals Act)",
+     "url": "https://www.nmlegis.gov/Legislation/Legislation?Chamber=S&LegType=B&LegNo=4&year=23",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nmlegis.gov. Reduced-price meal copays are eliminated and superseded by New Mexico's permanent Healthy Universal School Meals program.",
+   "agency": {
+    "name": "New Mexico Public Education Department (NMPED)",
+    "url": "https://web.ped.nm.gov/"
+   },
+   "apply": {
+    "url": "https://www.nmlegis.gov/Legislation/Legislation?Chamber=S&LegType=B&LegNo=4&year=23",
+    "site": "New Mexico Healthy Universal School Meals Act (SB 4)",
+    "notes": "Superseded and covered automatically by New Mexico's statewide universal free school meals law; students pay $0.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nm-new-mexico-healthy-universal-school-meals",
@@ -215,7 +234,7 @@
     "food",
     "education"
    ],
-   "who": "Students in New Mexico's public schools.",
+   "who": "All K–12 students attending public and public charter schools in New Mexico, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -223,10 +242,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "New Mexico Legislature: SB 4 (Healthy Universal School Meals Act, Laws 2023, Ch. 30)",
+     "url": "https://www.nmlegis.gov/Legislation/Legislation?Chamber=S&LegType=B&LegNo=4&year=23",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nmlegis.gov. Permanent statewide universal free breakfast and lunch enacted in 2023 (starting 2023–2024 school year).",
+   "agency": {
+    "name": "New Mexico Public Education Department (NMPED)",
+    "url": "https://web.ped.nm.gov/"
+   },
+   "apply": {
+    "url": "https://www.nmlegis.gov/Legislation/Legislation?Chamber=S&LegType=B&LegNo=4&year=23",
+    "site": "New Mexico Healthy Universal School Meals Act (SB 4)",
+    "notes": "No meal application is required for free breakfast and lunch at participating New Mexico public and charter schools.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nm-works",
@@ -240,7 +278,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in New Mexico. New Mexico sets the income limits, amounts and work rules.",
+   "who": "Low-income New Mexico families with minor children (or pregnant individuals) who meet income, resource, and work-program rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -250,6 +288,16 @@
     }
    },
    "sources": [
+    {
+     "title": "New Mexico HCA: Temporary Assistance for Needy Families (New Mexico Works)",
+     "url": "https://www.hca.nm.gov/get-help/programs-services-reforms-initiatives/financial-assistance-utility-programs/temporary-assistance-needy-families-tanf",
+     "type": "agency"
+    },
+    {
+     "title": "YES New Mexico Portal",
+     "url": "https://yes.nm.gov/",
+     "type": "application"
+    },
     {
      "title": "TANF Final State Plan 2024-2026, Section 9.8",
      "url": "https://www.hca.nm.gov/sites/default/files/wp/TANF-Final-State-Plan-2024-to-2026.pdf#page=21",
@@ -263,9 +311,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on hca.nm.gov. New Mexico Works is New Mexico's TANF cash assistance program, administered by the Health Care Authority (formerly HSD).",
+   "agency": {
+    "name": "New Mexico Health Care Authority (HCA)",
+    "url": "https://www.hca.nm.gov/"
+   },
+   "apply": {
+    "url": "https://yes.nm.gov/",
+    "site": "YES New Mexico",
+    "phone": "1-800-283-4465",
+    "notes": "Apply online via YES.NM.GOV or at a local New Mexico Health Care Authority (formerly HSD) field office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nm-ccap",
@@ -279,7 +341,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in New Mexico, and families in school or training, with children under 13.",
+   "who": "New Mexico families needing child care assistance while parents work, search for work, or attend school/training (New Mexico offers expansive no-cost child care eligibility).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -289,6 +351,11 @@
     }
    },
    "sources": [
+    {
+     "title": "New Mexico ECECD: Child Care Assistance",
+     "url": "https://www.nmececd.org/child-care-assistance/",
+     "type": "agency"
+    },
     {
      "title": "LFC Policy Brief, New Mexico Childcare Assistance Eligibility Changes (Dec 9 2025), p.2 (copay waiver expired 2023-07-01 for >200% FPL; no copays from 2025-11-01)",
      "url": "https://www.nmlegis.gov/handouts/ALFC%20120825%20Item%208%20Policy%20Brief%20Child%20Care%20Update.pdf#page=2",
@@ -326,9 +393,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nmececd.org.",
+   "agency": {
+    "name": "New Mexico Early Childhood Education and Care Department (ECECD)",
+    "url": "https://www.nmececd.org/"
+   },
+   "apply": {
+    "url": "https://www.nmececd.org/child-care-assistance/",
+    "site": "New Mexico ECECD — Child Care Assistance",
+    "notes": "Apply online through the New Mexico ECECD Amilia/Child Care Assistance portal linked from this page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nm-liheap",
@@ -342,7 +422,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in New Mexico that pay for home energy.",
+   "who": "Income-eligible New Mexico households needing help paying home heating or cooling bills, including expedited crisis assistance for shut-offs or low fuel.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -352,6 +432,16 @@
     }
    },
    "sources": [
+    {
+     "title": "New Mexico HCA: Low-Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://www.hca.nm.gov/get-help/programs-services-reforms-initiatives/financial-assistance-utility-programs/low-income-home-energy-assistance-program-liheap",
+     "type": "agency"
+    },
+    {
+     "title": "YES New Mexico Portal",
+     "url": "https://yes.nm.gov/",
+     "type": "application"
+    },
     {
      "title": "8.150.100.9 D NMAC",
      "url": "https://www.srca.nm.gov/parts/title08/08.150.0100.html",
@@ -389,9 +479,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on hca.nm.gov.",
+   "agency": {
+    "name": "New Mexico Health Care Authority (HCA)",
+    "url": "https://www.hca.nm.gov/"
+   },
+   "apply": {
+    "url": "https://yes.nm.gov/",
+    "site": "YES New Mexico",
+    "phone": "1-800-283-4465",
+    "notes": "Apply online via YES.NM.GOV or at a local HCA Income Support Division office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nm-ssi-state-supplement",
@@ -407,7 +511,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in New Mexico who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "SSI recipients in New Mexico residing in licensed adult residential shelter care homes. New Mexico does not pay a general community SSI supplement.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -416,10 +520,31 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SSA: State Assistance Programs for SSI Recipients — New Mexico",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/nm.html",
+     "type": "agency"
+    },
+    {
+     "title": "New Mexico Health Care Authority",
+     "url": "https://www.nm.gov/departments-and-agencies/human-services-department/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via SSA and New Mexico HCA. Limited to eligible SSI recipients living in licensed adult residential shelter care homes; no general community SSI supplement.",
+   "agency": {
+    "name": "New Mexico Health Care Authority (HCA)",
+    "url": "https://www.hca.nm.gov/"
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/nm.html",
+    "site": "SSA — New Mexico State Assistance for SSI Recipients",
+    "phone": "1-800-283-4465",
+    "notes": "Targeted strictly to eligible SSI recipients in licensed adult residential shelter care homes; contact New Mexico HCA for residential supplement details."
+   }
   },
   {
    "id": "nm-premium-assistance",
@@ -432,7 +557,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in New Mexico who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Income-eligible New Mexico residents buying health insurance on beWellnm (New Mexico's Health Insurance Marketplace), receiving state premium assistance and Turquoise Plan out-of-pocket savings.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -442,6 +567,16 @@
     }
    },
    "sources": [
+    {
+     "title": "New Mexico HCA: Marketplace Affordability Programs",
+     "url": "https://www.hca.nm.gov/get-help/programs-services-reforms-initiatives/medicaid-hcbs-health-coverage-programs/health-care-affordability-bureau-hcab-programs-services/marketplace-affordability-programs",
+     "type": "agency"
+    },
+    {
+     "title": "beWellnm: New Mexico's Health Insurance Marketplace",
+     "url": "https://bewellnm.com/about/",
+     "type": "agency"
+    },
     {
      "title": "PY2027 MAP Policy and Procedures Manual, Calculating Monthly New Mexico Premium Assistance Payments",
      "url": "https://www.hca.nm.gov/health-insurance-marketplace-affordability-program/#page=5",
@@ -473,9 +608,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on hca.nm.gov and bewellnm.com. Includes New Mexico Premium Assistance (NMPA) and State Out-of-Pocket Assistance (Turquoise Plans).",
+   "agency": {
+    "name": "New Mexico Health Care Authority (HCA) / beWellnm",
+    "url": "https://www.hca.nm.gov/"
+   },
+   "apply": {
+    "url": "https://bewellnm.com/about/",
+    "site": "beWellnm (New Mexico Health Insurance Marketplace)",
+    "notes": "Apply through beWellnm; state Marketplace Affordability Program savings are applied automatically during enrollment.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nm-ui",
@@ -486,13 +634,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "New Mexico Department of Workforce Solutions"
+    "name": "New Mexico Department of Workforce Solutions (NMDWS)",
+    "url": "https://www.dws.nm.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in New Mexico who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "New Mexico workers who lost their job through no fault of their own, meet base-period wage rules, and are able, available, and actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -502,6 +651,11 @@
     }
    },
    "sources": [
+    {
+     "title": "New Mexico Department of Workforce Solutions: Unemployment",
+     "url": "https://www.dws.nm.gov/Unemployment",
+     "type": "agency"
+    },
     {
      "title": "New Mexico DWS Your Unemployment Insurance claimant handbook",
      "url": "https://www.dws.nm.gov/Portals/0/DM/UI/Unemployment_Insurance_Handbook.pdf#page=6",
@@ -521,10 +675,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via New Mexico Department of Workforce Solutions (dws.nm.gov).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.dws.nm.gov/Unemployment",
+    "site": "New Mexico Department of Workforce Solutions — Unemployment",
+    "notes": "File initial claims and weekly certifications online through the New Mexico Workforce Connection UI Tax & Claims System."
+   }
   },
   {
    "id": "nm-ctc",

@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Oklahoma. Oklahoma sets the income limits, amounts and work rules.",
+   "who": "Low-income Oklahoma families with minor children who meet income standards, cooperate with Child Support Services, and participate in a TANF Work Plan.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -202,15 +202,34 @@
    },
    "sources": [
     {
+     "title": "Oklahoma Human Services — TANF Program Information",
+     "url": "https://oklahoma.gov/okdhs/services/tanf/tanfhome.html",
+     "type": "agency"
+    },
+    {
+     "title": "OKDHSLive Portal",
+     "url": "https://www.okdhslive.org/",
+     "type": "application"
+    },
+    {
      "title": "Oklahoma TANF State Plan, Appendix C-1, Schedule IX-B",
      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-pdf-library/adult-and-family-services/OklahomaTANFPlan.pdf#page=26",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides time-limited monthly cash assistance and employment support services through Oklahoma Human Services (OKDHS).",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "notes": "Apply online through OKDHSLive or at a local Oklahoma Human Services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ok-ccs",
@@ -224,7 +243,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Oklahoma, and families in school or training, with children under 13.",
+   "who": "Income-eligible Oklahoma parents and caretakers who are working, attending job training, or enrolled in school and need help paying for licensed child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -234,6 +253,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oklahoma Human Services — Child Care Subsidy",
+     "url": "https://oklahoma.gov/okdhs/services/adult/ccsubsidy/child-care-subsidy.html",
+     "type": "agency"
+    },
+    {
+     "title": "OKDHSLive Portal",
+     "url": "https://www.okdhslive.org/",
+     "type": "application"
+    },
     {
      "title": "OKDHS Appendix C-4-B, Child Care Provider Rate Schedule",
      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-4-b.pdf#page=3",
@@ -271,9 +300,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by Oklahoma Human Services; families may have a sliding-scale monthly copayment based on household size and income.",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "notes": "Apply online through OKDHSLive; subsidies are paid directly to participating providers.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ok-liheap",
@@ -287,7 +325,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Oklahoma that pay for home energy.",
+   "who": "Income-eligible Oklahoma households that need help paying seasonal home heating or cooling bills or resolving an energy crisis.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -297,6 +335,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oklahoma Human Services — LIHEAP Utility Services",
+     "url": "https://oklahoma.gov/okdhs/services/liheap/utilityservicesliheapmain.html",
+     "type": "agency"
+    },
+    {
+     "title": "OKDHSLive Portal",
+     "url": "https://www.okdhslive.org/",
+     "type": "application"
+    },
     {
      "title": "OKDHS Appendix C-7-A, Summer Cooling Program",
      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-7-a.pdf#page=2",
@@ -334,9 +382,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "OKDHS opens separate annual enrollment windows for Winter Heating, Summer Cooling, and the Energy Crisis Assistance Program (ECAP).",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "phone": "405-522-5050",
+    "notes": "Apply online at OKDHSLive during open seasonal enrollment windows for Winter Heating, Summer Cooling, or ECAP crisis assistance.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ok-liheap-cooling",
@@ -350,7 +408,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Oklahoma that pay for home energy.",
+   "who": "Income-eligible Oklahoma households needing help with electric or primary cooling utility bills during the summer cooling enrollment window.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -360,6 +418,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oklahoma Human Services — LIHEAP Utility Services",
+     "url": "https://oklahoma.gov/okdhs/services/liheap/utilityservicesliheapmain.html",
+     "type": "agency"
+    },
+    {
+     "title": "OKDHS Appendix C-7-A — LIHEAP Summer Cooling",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-7-a.pdf",
+     "type": "agency"
+    },
     {
      "title": "OKDHS Appendix C-7-A, Summer Cooling Program",
      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-7-a.pdf#page=2",
@@ -397,9 +465,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Seasonal summer cooling component of Oklahoma LIHEAP administered by OKDHS.",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "phone": "405-522-5050",
+    "notes": "Apply online at OKDHSLive when Summer Cooling enrollment opens (typically July); some current OKDHS recipients are pre-authorized automatically.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ok-ssp",
@@ -415,7 +493,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Oklahoma who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Aged (65+), blind, or disabled Oklahoma residents who receive federal SSI or meet OKDHS income and resource standards for the State Supplemental Payment.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -425,6 +503,16 @@
     }
    },
    "sources": [
+    {
+     "title": "OKDHS — Health Related and Medical Services Eligibility",
+     "url": "https://oklahoma.gov/okdhs/services/health/elig.html",
+     "type": "agency"
+    },
+    {
+     "title": "OKDHS Appendix C-1 — Income and Resource Standards (SSP)",
+     "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf",
+     "type": "agency"
+    },
     {
      "title": "OAC 317:35-5-42(g)(5)",
      "url": "https://www.oklahoma.gov/ohca/policies-and-rules/xpolicy/medical-assistance-for-adults-and-children-eligibility/eligibility-and-countable-income/countable-income-and-resources/determination-of-countable-income-for-individuals-categorically-.html",
@@ -444,9 +532,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement administered by Oklahoma Human Services alongside SoonerCare eligibility.",
+   "apply": {
+    "url": "https://www.okdhslive.org/",
+    "site": "OKDHSLive",
+    "notes": "Apply through Oklahoma Human Services via OKDHSLive or a local OKDHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ok-ui",
@@ -463,7 +560,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Oklahoma who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Oklahoma workers who lost their job through no fault of their own and meet base-period wage and work-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -473,6 +570,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Oklahoma Employment Security Commission — Unemployment Benefits",
+     "url": "https://oklahoma.gov/oesc/individuals/unemployment.html",
+     "type": "agency"
+    },
     {
      "title": "40 O.S. § 1-231 #page 53-54",
      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os40.pdf#page=53",
@@ -510,10 +612,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Oklahoma Employment Security Commission (OESC).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://oklahoma.gov/oesc/individuals/unemployment.html",
+    "site": "Oklahoma Employment Security Commission",
+    "phone": "405-525-1500",
+    "notes": "File an initial claim and weekly certifications online through OESC.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ok-eitc",

@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Rhode Island's public schools.",
+   "who": "Students in Rhode Island public, charter, and state schools who qualify for federal reduced-price school meals (130% to 185% FPL). State funding covers their meal copays so breakfast and lunch are free.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,26 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "RI Department of Education — Child Nutrition Programs",
+     "url": "https://ride.ri.gov/students-families/education-programs/child-nutrition-programs",
+     "type": "agency"
+    },
+    {
+     "title": "Office of the Governor — FY25 Team Rhode Island Budget (Reduced-Price School Meals)",
+     "url": "https://governor.ri.gov/press-releases/governor-mckee-signs-fy25-team-rhode-island-budget",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Rhode Island's enacted FY 2025 budget allocated state funds to eliminate reduced-price breakfast and lunch copays for eligible students across public, charter, and state schools.",
+   "apply": {
+    "url": "https://ride.ri.gov/students-families/education-programs/child-nutrition-programs",
+    "site": "RI Department of Education (RIDE)",
+    "notes": "Submit a Meal Benefit Application through your child's school district (students in SNAP or RI Works households are directly certified)."
+   }
   },
   {
    "id": "ri-works",
@@ -214,7 +230,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Rhode Island. Rhode Island sets the income limits, amounts and work rules.",
+   "who": "Low-income Rhode Island families with children or pregnant individuals who meet income and resource limits ($5,000 asset limit) and participate in employment or work-readiness activities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -223,10 +239,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "RI DHS — RI Works Eligibility and How to Apply",
+     "url": "https://dhs.ri.gov/programs-and-services/ri-works-program/eligibility-how-apply",
+     "type": "agency"
+    },
+    {
+     "title": "HealthyRhode Customer Portal",
+     "url": "https://healthyrhode.ri.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Rhode Island's TANF cash assistance and workforce support program administered by the RI Department of Human Services.",
+   "apply": {
+    "url": "https://healthyrhode.ri.gov/",
+    "site": "HealthyRhode",
+    "notes": "Apply online via HealthyRhode or submit Form DHS-2 at a Rhode Island DHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ri-ccap",
@@ -240,7 +276,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Rhode Island, and families in school or training, with children under 13.",
+   "who": "Income-eligible Rhode Island families who are working (generally at least 20 hours/week), participating in RI Works, enrolled in approved job training, or attending public higher education (CCRI, RIC, URI).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -249,10 +285,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "RI DHS — Child Care Assistance Program (CCAP) Eligibility and How to Apply",
+     "url": "https://dhs.ri.gov/programs-and-services/child-care/child-care-assistance-program-ccap/ccap-family-eligibility-how",
+     "type": "agency"
+    },
+    {
+     "title": "HealthyRhode Customer Portal",
+     "url": "https://healthyrhode.ri.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Rhode Island Department of Human Services to help eligible families pay for approved child care.",
+   "apply": {
+    "url": "https://healthyrhode.ri.gov/",
+    "site": "HealthyRhode",
+    "notes": "Apply online via HealthyRhode or with Form DHS-2 through Rhode Island DHS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ri-liheap",
@@ -266,7 +322,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Rhode Island that pay for home energy.",
+   "who": "Rhode Island households (renters or homeowners) with incomes at or below 60% of state median income who need help paying home heating bills or addressing heating emergencies.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -276,6 +332,11 @@
     }
    },
    "sources": [
+    {
+     "title": "RI DHS — Low-Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://dhs.ri.gov/programs-and-services/energy-assistance-programs-heating/low-income-home-energy-assistance-program",
+     "type": "agency"
+    },
     {
      "title": "Rhode Island FY2026 State Plan, Section 2.1",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/RI_Plan_2026.pdf#page=8",
@@ -313,9 +374,14 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by RI DHS and processed locally through regional Community Action Program (CAP) agencies.",
+   "apply": {
+    "url": "https://dhs.ri.gov/programs-and-services/energy-assistance-programs-heating/low-income-home-energy-assistance-program",
+    "site": "RI Department of Human Services",
+    "notes": "Apply online or through your regional Rhode Island Community Action Program (CAP) agency."
+   }
   },
   {
    "id": "ri-ssp",
@@ -331,7 +397,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Rhode Island who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Rhode Island residents who are 65 or older, blind, or disabled and receive federal Supplemental Security Income (SSI), including higher supplement tiers for residential care or assisted living.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -342,16 +408,14 @@
    },
    "sources": [
     {
-     "title": "R.I. Gen. Laws § 40-6-27(a)(1)(iii), (iv), (v), (a)(3)",
+     "title": "R.I. Gen. Laws § 40-6-27 — Supplemental Security Income",
      "url": "https://webserver.rilegislature.gov/Statutes/TITLE40/40-6/40-6-27.htm",
-     "type": "statute",
-     "via": "policyengine"
+     "type": "statute"
     },
     {
-     "title": "POMS SI BOS01415.012 B.1, Rhode Island residential care/assisted living (D)",
+     "title": "SSA POMS SI BOS01415.012 — Rhode Island Optional State Supplementary Payment",
      "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415012BOS",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     },
     {
      "title": "20 CFR 416.2025(b)(3)",
@@ -366,9 +430,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement added to federal SSI payments under R.I. Gen. Laws § 40-6-27, with payment levels depending on living arrangement.",
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration",
+    "notes": "Apply for federal SSI through SSA; state supplemental payments are coordinated with RI DHS under R.I. Gen. Laws § 40-6-27.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ri-ui",
@@ -385,7 +458,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Rhode Island who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Rhode Island workers who lost their job through no fault of their own and meet base-period wage and work-availability rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -396,10 +469,14 @@
    },
    "sources": [
     {
-     "title": "R.I. Gen. Laws § 28-44-6(b)",
+     "title": "RI DLT — Unemployment Insurance",
+     "url": "https://dlt.ri.gov/individuals/unemployment-insurance",
+     "type": "agency"
+    },
+    {
+     "title": "R.I. Gen. Laws § 28-44-6 — Weekly Benefits for Total Unemployment",
      "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-44/28-44-6.htm",
-     "type": "statute",
-     "via": "policyengine"
+     "type": "statute"
     },
     {
      "title": "R.I. Gen. Laws § 28-44-11(b)(1)",
@@ -432,10 +509,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Rhode Island Department of Labor and Training (DLT).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://dlt.ri.gov/individuals/unemployment-insurance",
+    "site": "RI Department of Labor and Training",
+    "notes": "File initial claims and weekly certifications online through the RI DLT Unemployment Insurance portal."
+   }
   },
   {
    "id": "ri-rimap",
@@ -451,7 +533,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Rhode Island who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Eligible HealthSource RI enrollees purchasing qualified health plans on the Rhode Island marketplace who qualify for state-funded premium assistance.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -462,10 +544,14 @@
    },
    "sources": [
     {
-     "title": "R.I. Gen. Laws 42-157.2-5(c)(3)(i)",
+     "title": "HealthSource RI",
+     "url": "https://healthsourceri.com/",
+     "type": "application"
+    },
+    {
+     "title": "R.I. Gen. Laws § 42-157.2-5 — Rhode Island Marketplace Affordability Program",
      "url": "https://webserver.rilegislature.gov/statutes/TITLE42/42-157.2/42-157.2-5.htm",
-     "type": "statute",
-     "via": "policyengine"
+     "type": "statute"
     },
     {
      "title": "R.I. Gen. Laws 42-157.2-4(c)(1)",
@@ -486,9 +572,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded marketplace premium assistance program administered through HealthSource RI under R.I. Gen. Laws Chapter 42-157.2.",
+   "apply": {
+    "url": "https://healthsourceri.com/",
+    "site": "HealthSource RI",
+    "notes": "Apply for health coverage through HealthSource RI; eligible customers receive RIMAP premium assistance automatically.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ri-ctc",
@@ -503,7 +598,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in Rhode Island with children who meet the credit's age and income rules.",
+   "who": "Eligible Rhode Island resident families with qualifying children who meet the income and age rules under Rhode Island's Child Tax Credit statute (R.I. Gen. Laws § 44-30-104).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -513,6 +608,16 @@
     }
    },
    "sources": [
+    {
+     "title": "RI Division of Taxation",
+     "url": "https://tax.ri.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "2026 R.I. H 7127 Sub A as amended (R.I. Gen. Laws § 44-30-104)",
+     "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7127Aaa.pdf",
+     "type": "statute"
+    },
     {
      "title": "Rhode Island Child Tax Credit",
      "url": "https://webserver.rilegislature.gov/BillText/BillText26/HouseText26/H7127Aaa.html#:~:text=44-30-104.%20Child%20Tax%20Credit",
@@ -538,9 +643,14 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Rhode Island state Child Tax Credit enacted in 2026 (R.I. Gen. Laws § 44-30-104) and administered by the RI Division of Taxation.",
+   "apply": {
+    "url": "https://tax.ri.gov/",
+    "site": "RI Division of Taxation",
+    "notes": "Claimed when filing a Rhode Island personal income tax return (Form RI-1040)."
+   }
   },
   {
    "id": "ri-eitc",
@@ -555,7 +665,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in Rhode Island who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "Low- to moderate-income working Rhode Island residents who qualify for the federal Earned Income Tax Credit.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -565,6 +675,11 @@
     }
    },
    "sources": [
+    {
+     "title": "RI Division of Taxation",
+     "url": "https://tax.ri.gov/",
+     "type": "agency"
+    },
     {
      "title": "2016 RI-1040 Instructions, RI Schedule EIC, lines 38-40",
      "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/forms/2016/Income/2016-Resident-Instructions_11302016.pdf#page=5",
@@ -602,9 +717,14 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Calculated as a state-set percentage of the federal Earned Income Tax Credit on Form RI-1040 (RI Schedule EIC).",
+   "apply": {
+    "url": "https://tax.ri.gov/",
+    "site": "RI Division of Taxation",
+    "notes": "Claimed on Form RI-1040 (Line 14d) using RI Schedule EIC."
+   }
   },
   {
    "id": "ri-refundable-eitc",

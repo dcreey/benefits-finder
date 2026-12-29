@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Georgia. Georgia sets the income limits, amounts and work rules.",
+   "who": "Very low-income Georgia families with minor children (under 18, or 18 and in school full-time) and pregnant women who meet state income and work requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -201,6 +201,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Apply for a Cash Assistance Program (TANF) - Georgia.gov",
+     "url": "https://georgia.gov/apply-cash-assistance-program",
+     "type": "agency"
+    },
+    {
+     "title": "Georgia Gateway Benefits Portal",
+     "url": "https://gateway.ga.gov/access/",
+     "type": "application"
+    },
     {
      "title": "Georgia DFCS TANF Policy Manual, Section 1210 (Grandparents Raising Grandchildren), Basic Eligibility Criteria",
      "url": "https://pamms.dhs.ga.gov/dfcs/tanf/1210/#basic-eligibility-criteria",
@@ -238,9 +248,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Georgia's TANF program providing temporary monthly cash assistance and employment support to eligible families with children.",
+   "agency": {
+    "name": "Georgia Department of Human Services, Division of Family & Children Services (DFCS)",
+    "url": "https://georgia.gov/apply-cash-assistance-program"
+   },
+   "apply": {
+    "url": "https://gateway.ga.gov/access/",
+    "site": "Georgia Gateway",
+    "notes": "Apply online via Georgia Gateway or at a local county DFCS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ga-caps",
@@ -254,7 +277,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Georgia, and families in school or training, with children under 13.",
+   "who": "Low-income Georgia families in priority groups (such as TANF, foster/child welfare, very low income, or students/working parents) who need child care while working or attending school/training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -264,6 +287,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Childcare and Parent Services (CAPS) - Georgia DECAL",
+     "url": "https://www.decal.ga.gov/caps/Default.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "Georgia Gateway Benefits Portal",
+     "url": "https://gateway.ga.gov/access/",
+     "type": "application"
+    },
     {
      "title": "Georgia CAPS Policy Manual, Section 6.8.1 (State-Approved Activities)",
      "url": "https://caps.decal.ga.gov/assets/downloads/CAPS/0-CAPS_Policy-Manual.pdf#page=33",
@@ -301,9 +334,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Georgia's CCDF-funded child care subsidy program helping eligible families pay for early learning and child care.",
+   "agency": {
+    "name": "Georgia Department of Early Care and Learning (DECAL)",
+    "url": "https://www.decal.ga.gov/caps/Default.aspx"
+   },
+   "apply": {
+    "url": "https://gateway.ga.gov/access/",
+    "site": "Georgia Gateway",
+    "notes": "Apply online through Georgia Gateway; check DECAL's CAPS website for current priority groups and eligibility rules.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ga-liheap",
@@ -317,7 +363,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Georgia that pay for home energy.",
+   "who": "Low-income Georgia households paying home heating or cooling bills whose income meets state LIHEAP thresholds.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -327,6 +373,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Low Income Home Energy Assistance Program (LIHEAP) - Georgia DFCS",
+     "url": "https://dfcs.georgia.gov/services/low-income-home-energy-assistance-program-liheap",
+     "type": "agency"
+    },
     {
      "title": "Georgia Benefit Matrix, FY2025 income guidelines, step 2 (cooling benefit, Level I and Level II)",
      "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/GA_BenefitMatrix_2025.pdf",
@@ -364,9 +415,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides seasonal home heating, cooling, and energy crisis bill assistance through local Community Action Agencies across Georgia.",
+   "agency": {
+    "name": "Georgia Department of Human Services, Division of Family & Children Services (DFCS)",
+    "url": "https://dfcs.georgia.gov/services/low-income-home-energy-assistance-program-liheap"
+   },
+   "apply": {
+    "url": "https://dfcs.georgia.gov/services/low-income-home-energy-assistance-program-liheap",
+    "site": "Georgia DFCS LIHEAP",
+    "notes": "Apply through the local Community Action Agency serving your Georgia county; priority enrollment (age 65+ and homebound) opens first each season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ga-liheap-cooling",
@@ -380,7 +444,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Georgia that pay for home energy.",
+   "who": "Low-income Georgia households paying summer cooling/electric bills that meet LIHEAP income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -390,6 +454,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Low Income Home Energy Assistance Program (LIHEAP) - Georgia DFCS",
+     "url": "https://dfcs.georgia.gov/services/low-income-home-energy-assistance-program-liheap",
+     "type": "agency"
+    },
     {
      "title": "Georgia Benefit Matrix, FY2025 income guidelines, step 2 (cooling benefit, Level I and Level II)",
      "url": "https://liheapch.acf.gov/docs/2025/benefits-matricies/GA_BenefitMatrix_2025.pdf",
@@ -427,9 +496,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Regular summer cooling assistance component of Georgia's LIHEAP program, administered locally by Community Action Agencies.",
+   "agency": {
+    "name": "Georgia Department of Human Services, Division of Family & Children Services (DFCS)",
+    "url": "https://dfcs.georgia.gov/services/low-income-home-energy-assistance-program-liheap"
+   },
+   "apply": {
+    "url": "https://dfcs.georgia.gov/services/low-income-home-energy-assistance-program-liheap",
+    "site": "Georgia DFCS LIHEAP",
+    "notes": "Cooling assistance is applied for through your county's local Community Action Agency when the summer LIHEAP cycle opens.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ga-ssp",
@@ -445,7 +527,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Georgia who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Georgia does not provide a general monthly state supplement for SSI recipients living independently; narrow state supplementation applies only to limited institutional/Medicaid-linked settings.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -454,10 +536,31 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "State Assistance Programs for SSI Recipients - Georgia (SSA)",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/ga.html",
+     "type": "agency"
+    },
+    {
+     "title": "SSI Benefits and State Supplements (SSA)",
+     "url": "https://www.ssa.gov/ssi/text-benefits-ussi.htm",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Georgia does not offer a general monthly cash supplement for SSI recipients living in the community; SSA lists Georgia's limited state supplementation only for narrow residential/institutional exceptions.",
+   "agency": {
+    "name": "Social Security Administration & Georgia Department of Human Services",
+    "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/ga.html"
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration (SSI)",
+    "phone": "1-800-772-1213",
+    "notes": "For federal SSI benefits, apply with the Social Security Administration at ssa.gov. Most Georgia SSI recipients receive only the federal SSI payment."
+   }
   },
   {
    "id": "ga-power-iqd",
@@ -470,7 +573,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Georgia who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Residential Georgia Power customers with combined household income at or below 200% of the federal poverty guideline, or who participate in qualifying assistance programs (such as SSI, SSDI, or HUD Section 8) or meet age 65+ income rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -480,6 +583,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Income-Qualified Discount - Georgia Power",
+     "url": "https://www.georgiapower.com/residential/assistance/income-qualified-discount.html",
+     "type": "agency"
+    },
     {
      "title": "Georgia Public Service Commission, Docket No. 29849, Order Adopting Stipulation, decided December 19, 2023 and filed January 31, 2024, item 16",
      "url": "https://psc.ga.gov/search/facts-document/?documentId=217284",
@@ -493,9 +601,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides a monthly bill discount (such as $33.50/month under Rider Schedule IQD-1) for income-qualified Georgia Power residential electric customers.",
+   "agency": {
+    "name": "Georgia Power",
+    "url": "https://www.georgiapower.com/residential/assistance/income-qualified-discount.html"
+   },
+   "apply": {
+    "url": "https://www.georgiapower.com/residential/assistance/income-qualified-discount.html",
+    "site": "Georgia Power Income-Qualified Discount",
+    "notes": "Check eligibility and enroll online through the Georgia Power Income-Qualified Discount portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ga-ui",
@@ -506,13 +627,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Georgia Department of Labor"
+    "name": "Georgia Department of Labor (GDOL)",
+    "url": "https://dol.georgia.gov/regular-unemployment-insurance-ui"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Georgia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Georgia workers who lost their job through no fault of their own, earned sufficient base-period wages, and are able, available, and actively searching for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -522,6 +644,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Regular Unemployment Insurance (UI) - Georgia DOL",
+     "url": "https://dol.georgia.gov/regular-unemployment-insurance-ui",
+     "type": "agency"
+    },
     {
      "title": "O.C.G.A. § 34-8-193(d)(3)",
      "url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t34-%28v26%29-pdf.pdf#page=70",
@@ -559,10 +686,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary unemployment compensation benefits administered by the Georgia Department of Labor.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://dol.georgia.gov/regular-unemployment-insurance-ui",
+    "site": "Georgia Department of Labor (MyUI)",
+    "notes": "File an initial claim and weekly certifications online via the GDOL MyUI Claimant Portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ga-ctc",
@@ -577,7 +713,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in Georgia with children who meet the credit's age and income rules.",
+   "who": "Georgia income taxpayers with qualifying dependent children under age 6, effective starting with tax year 2026 under House Bill 136.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -586,10 +722,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Georgia Child Tax Credit Signed Into Law (HB 136) - Office of the Lt. Governor",
+     "url": "https://ltgov.georgia.gov/press-releases/2025-05-13/lt-governor-jones-priority-signed-law-child-tax-credit-and-childcare-tax",
+     "type": "agency"
+    },
+    {
+     "title": "Georgia Department of Revenue",
+     "url": "https://dor.georgia.gov/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Enacted by HB 136 (signed May 2025) for tax years beginning on or after January 1, 2026: provides a non-refundable $250 state income tax credit per qualifying child under age 6.",
+   "agency": {
+    "name": "Georgia Department of Revenue",
+    "url": "https://dor.georgia.gov/"
+   },
+   "apply": {
+    "url": "https://dor.georgia.gov/",
+    "site": "Georgia Department of Revenue",
+    "notes": "Claim on your Georgia individual income tax return starting with tax year 2026.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

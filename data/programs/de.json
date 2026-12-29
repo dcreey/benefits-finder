@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Delaware's public schools.",
+   "who": "All students attending participating Delaware public schools receive free school breakfast regardless of household income under House Substitute 1 for House Bill 91.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "HS 1 for HB 91 (153rd General Assembly) - Universal Free School Breakfast",
+     "url": "https://legis.delaware.gov/BillDetail/142140",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Enacted by HS 1 for HB 91: Delaware reimburses participating public schools (outside CEP/Provisions 1–3) so all students receive free school breakfast regardless of income.",
+   "agency": {
+    "name": "Delaware Department of Education",
+    "url": "https://legis.delaware.gov/BillDetail/142140"
+   },
+   "apply": {
+    "url": "https://legis.delaware.gov/BillDetail/142140",
+    "site": "Delaware General Assembly (HS 1 for HB 91)",
+    "notes": "Free school breakfast is provided automatically at participating public schools with no application; families still submit meal applications through their school district for free or reduced-price lunch.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-tanf",
@@ -214,7 +233,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Delaware. Delaware sets the income limits, amounts and work rules.",
+   "who": "Low-income Delaware families with minor children who meet income, resource (generally under $10,000), and work-participation rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +243,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Temporary Assistance for Needy Families (TANF) - Delaware DHSS",
+     "url": "https://dhss.delaware.gov/dss/division-of-social-services/temporary-assistance-for-needy-families-tanf/",
+     "type": "agency"
+    },
+    {
+     "title": "Delaware ASSIST Portal",
+     "url": "https://assist.dhss.delaware.gov/",
+     "type": "application"
+    },
     {
      "title": "Delaware TANF State Plan 2011 - Exhibit 1 and Exhibit 2",
      "url": "https://dhss.delaware.gov/wp-content/uploads/sites/2/dss/pdf/tanf_ffy2012_stateplan.pdf#page=6",
@@ -249,9 +278,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash assistance (standard 36-month state time limit) and employment support services.",
+   "agency": {
+    "name": "Delaware Health and Social Services (DHSS), Division of Social Services",
+    "url": "https://dhss.delaware.gov/dss/division-of-social-services/temporary-assistance-for-needy-families-tanf/"
+   },
+   "apply": {
+    "url": "https://assist.dhss.delaware.gov/",
+    "site": "Delaware ASSIST",
+    "notes": "Apply online via Delaware ASSIST or in person at a local Delaware State Service Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-poc",
@@ -265,7 +307,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Delaware, and families in school or training, with children under 13.",
+   "who": "Low-income Delaware families (generally gross income at or below 200% of the federal poverty level) with children under 13 who need child care to work, attend training, or meet a documented need.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -274,10 +316,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Child Care Assistance (Purchase of Care) - Delaware DHSS",
+     "url": "https://dhss.delaware.gov/dss/division-of-social-services/child-care-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "Delaware ASSIST Portal",
+     "url": "https://assist.dhss.delaware.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Delaware's Purchase of Care (POC) child care subsidy pays licensed providers directly while families pay an income-based weekly copay.",
+   "agency": {
+    "name": "Delaware Health and Social Services (DHSS), Division of Social Services",
+    "url": "https://dhss.delaware.gov/dss/division-of-social-services/child-care-assistance/"
+   },
+   "apply": {
+    "url": "https://assist.dhss.delaware.gov/",
+    "site": "Delaware ASSIST",
+    "notes": "Apply online via Delaware ASSIST or at a local Division of Social Services / State Service Center office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-liheap",
@@ -291,7 +357,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Delaware that pay for home energy.",
+   "who": "Low-income Delaware homeowners and renters paying home heating or energy bills who meet federal/state income eligibility guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -301,6 +367,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Utility Assistance (DEAP / LIHEAP) - Delaware DHSS",
+     "url": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "LIHEAP / Utilities Assistance - Delaware DHSS",
+     "url": "https://dhss.delaware.gov/dss/services/liheap/",
+     "type": "agency"
+    },
     {
      "title": "Delaware FY2026 LIHEAP State Plan, section 3.6 (Maximum Benefit $1,000)",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/DE_Plan_2026.pdf#page=13",
@@ -332,9 +408,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Delaware Energy Assistance Program (DEAP / LIHEAP) provides seasonal heating payments and year-round utility crisis intervention.",
+   "agency": {
+    "name": "Delaware Health and Social Services (DHSS), Division of State Service Centers",
+    "url": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/"
+   },
+   "apply": {
+    "url": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/",
+    "site": "Delaware DHSS Utility Assistance",
+    "notes": "Apply during the winter heating season (October 1–March 31) or year-round for crisis help through DHSS / Catholic Charities or Delaware ASSIST.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-liheap-cooling-eligible",
@@ -348,7 +437,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Delaware that pay for home energy.",
+   "who": "Income-eligible Delaware households that applied for LIHEAP during the program year and need help with summer electric bills or a window air conditioner.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -358,6 +447,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Utility Assistance (Summer Cooling) - Delaware DHSS",
+     "url": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/",
+     "type": "agency"
+    },
     {
      "title": "Delaware FY2026 LIHEAP State Plan, section 3.6 (Maximum Benefit $1,000)",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/DE_Plan_2026.pdf#page=13",
@@ -371,9 +465,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "One-time seasonal electric bill benefit (and window air conditioners for qualifying households) under Delaware's LIHEAP Summer Cooling program.",
+   "agency": {
+    "name": "Delaware Health and Social Services (DHSS), Division of State Service Centers",
+    "url": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/"
+   },
+   "apply": {
+    "url": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/",
+    "site": "Delaware DHSS Utility Assistance",
+    "notes": "Applicants must have applied for LIHEAP during the same program year to receive Summer Cooling Assistance.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-ssp",
@@ -389,7 +496,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Delaware who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Delaware SSI recipients living in certified adult residential care, assisted living, or adult foster care facilities (federally administered by SSA), plus a narrow state-administered SSDI transition bridge via DHSS. Delaware does not pay a general supplement for independent living.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -398,10 +505,31 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "State Assistance Programs for SSI Recipients - Delaware (SSA)",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/de.html",
+     "type": "agency"
+    },
+    {
+     "title": "Supplemental Security Income (SSI) - SSA",
+     "url": "https://www.ssa.gov/ssi",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "No general supplement for SSI recipients living independently; applies specifically to certified adult residential care facilities (via SSA) and a narrow SSDI bridge (via DHSS).",
+   "agency": {
+    "name": "Delaware Health and Social Services (DHSS) & Social Security Administration",
+    "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/de.html"
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration (SSI)",
+    "phone": "1-800-772-1213",
+    "notes": "Residential care supplements are combined automatically with federal SSI by the Social Security Administration; state-administered bridge questions go to Delaware DHSS."
+   }
   },
   {
    "id": "de-ui",
@@ -412,13 +540,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Delaware Department of Labor"
+    "name": "Delaware Department of Labor, Division of Unemployment Insurance",
+    "url": "https://labor.delaware.gov/divisions/unemployment-insurance/claimant-services/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Delaware who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Delaware workers who lost their job through no fault of their own, meet base-period wage thresholds, and are able, available, and actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -428,6 +557,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Claimant Services - Delaware Division of Unemployment Insurance",
+     "url": "https://labor.delaware.gov/divisions/unemployment-insurance/claimant-services/",
+     "type": "agency"
+    },
     {
      "title": "19 Del. C. § 3315(6)a.",
      "url": "https://delcode.delaware.gov/title19/c033/sc02/index.html",
@@ -465,10 +599,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary weekly unemployment benefits administered by the Delaware Department of Labor.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://labor.delaware.gov/divisions/unemployment-insurance/claimant-services/",
+    "site": "Delaware Department of Labor",
+    "notes": "File an initial claim and weekly certifications online through the Delaware UI claimant portal (requires ID.me verification) or TeleBenefits.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-eitc",
@@ -570,7 +713,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in Delaware who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "Delaware residents who qualify for the federal Earned Income Tax Credit and choose Delaware's non-refundable option (20% of the federal EITC) to offset Delaware income tax owed.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -580,6 +723,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Personal Income Tax FAQs - Delaware Division of Revenue",
+     "url": "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/",
+     "type": "agency"
+    },
+    {
+     "title": "Delaware Division of Revenue",
+     "url": "https://revenue.delaware.gov/",
+     "type": "agency"
+    },
     {
      "title": "Delaware non-refundable EITC",
      "url": "https://revenuefiles.delaware.gov/2022/PIT-RES_TY22_2022-02_Instructions.pdf",
@@ -617,9 +770,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Delaware's non-refundable EITC equals 20% of the federal EITC (capped at state tax liability); taxpayers with little or no tax owed can instead elect the 4.5% refundable option.",
+   "agency": {
+    "name": "Delaware Division of Revenue",
+    "url": "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/"
+   },
+   "apply": {
+    "url": "https://revenue.delaware.gov/",
+    "site": "Delaware Division of Revenue",
+    "notes": "Claim on your Delaware Personal Income Tax Return (Form PIT-RES); eligible filers choose either the 20% non-refundable EITC or the 4.5% refundable EITC.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "de-refundable-eitc",
@@ -634,7 +800,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in Delaware who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "Delaware residents who qualify for the federal Earned Income Tax Credit and choose Delaware's refundable option (4.5% of the federal EITC) so they can receive a refund even if they owe no state income tax.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -644,6 +810,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Personal Income Tax FAQs - Delaware Division of Revenue",
+     "url": "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/",
+     "type": "agency"
+    },
+    {
+     "title": "Delaware Division of Revenue",
+     "url": "https://revenue.delaware.gov/",
+     "type": "agency"
+    },
     {
      "title": "Delaware refundable EITC",
      "url": "https://revenuefiles.delaware.gov/2022/PIT-RES_TY22_2022-02_Instructions.pdf",
@@ -681,9 +857,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Delaware's refundable EITC option equals 4.5% of the federal EITC, paying out any amount exceeding state tax liability as a refund.",
+   "agency": {
+    "name": "Delaware Division of Revenue",
+    "url": "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/"
+   },
+   "apply": {
+    "url": "https://revenue.delaware.gov/",
+    "site": "Delaware Division of Revenue",
+    "notes": "Claim on your Delaware Personal Income Tax Return (Form PIT-RES); eligible filers elect either the 4.5% refundable EITC or the 20% non-refundable EITC.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ]
 }

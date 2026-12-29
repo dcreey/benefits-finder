@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Connecticut's public schools.",
+   "who": "Ended temporary pandemic-transition program. Provided universal free school meals in participating Connecticut public schools during the 2022–23 school year using federal ARPA SMART funds.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,30 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "CSDE SMART Funds Questions and Answers (OM14-22)",
+     "url": "https://portal.ct.gov/-/media/SDE/Nutrition/NSLP/Memos/OM2022/OM14-22_Attachment_1_SMART_Funds_QA.pdf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Ended: Connecticut's School Meals Assistance Revenue for Transition (SMART) funds were temporary ARPA-funded universal school meals for SY 2022–23.",
+   "status": "ended",
+   "agency": {
+    "name": "Connecticut State Department of Education (CSDE)",
+    "url": "https://portal.ct.gov/-/media/SDE/Nutrition/NSLP/Memos/OM2022/OM14-22_Attachment_1_SMART_Funds_QA.pdf"
+   },
+   "apply": {
+    "url": "https://portal.ct.gov/-/media/SDE/Nutrition/NSLP/Memos/OM2022/OM14-22_Attachment_1_SMART_Funds_QA.pdf",
+    "site": "Connecticut State Department of Education",
+    "notes": "SMART funds were one-time transition funding for SY 2022–23 and have ended. See Connecticut's current state-funded free breakfast and reduced-price lunch copay coverage instead.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-connecticut-reduced-price-meal-copay-coverage-and-free-break",
@@ -218,7 +238,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Connecticut's public schools.",
+   "who": "Students in participating Connecticut public schools: all students in participating non-CEP schools receive free breakfast, and students qualifying for reduced-price meals receive lunch at no cost.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -226,10 +246,29 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "CSDE Operational Memorandum OM13-26: State School Meal Funding (RISE Funds)",
+     "url": "https://portal.ct.gov/-/media/sde/nutrition/nslp/memos/om2026/om13-26.pdf?rev=854615e285f640b59a27a063d2c29286&hash=79F4DC4423B9373CC95997712465E07D",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded initiative (RISE funds) covering free school breakfast for all students at participating schools and waiving reduced-price lunch copays for eligible students.",
+   "agency": {
+    "name": "Connecticut State Department of Education (CSDE)",
+    "url": "https://portal.ct.gov/sde"
+   },
+   "apply": {
+    "url": "https://portal.ct.gov/sde",
+    "site": "Connecticut State Department of Education",
+    "notes": "No application is required for free breakfast at participating schools; families should submit their school district's Free and Reduced-Price Meal application to receive no-cost reduced-price lunches.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-tfa",
@@ -243,7 +282,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Connecticut. Connecticut sets the income limits, amounts and work rules.",
+   "who": "Low-income Connecticut families with dependent children under 18 (or pregnant individuals) who meet state income, asset, and employment-service rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -253,6 +292,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Temporary Family Assistance (TFA) Fact Sheet - Connecticut DSS",
+     "url": "https://portal.ct.gov/dss/knowledge-base/articles/fact-sheets-and-brochures-articles/fact-sheets-articles/tfa-fact-sheet",
+     "type": "agency"
+    },
     {
      "title": "State of Connecticut TANF State Plan 2024-2026, Child Support Pass-Through",
      "url": "https://portal.ct.gov/dss/-/media/departments-and-agencies/dss/state-plans-and-federal-reports/tanf-state-plan/ct-tanf-state-plan-2024---2026---41524-amendment.pdf#page=10",
@@ -266,9 +310,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Connecticut's TANF cash assistance program providing monthly cash benefits and Jobs First employment services.",
+   "agency": {
+    "name": "Connecticut Department of Social Services (DSS)",
+    "url": "https://portal.ct.gov/dss/knowledge-base/articles/fact-sheets-and-brochures-articles/fact-sheets-articles/tfa-fact-sheet"
+   },
+   "apply": {
+    "url": "https://www.connect.ct.gov/",
+    "site": "ConneCT (Connecticut DSS)",
+    "phone": "1-855-626-6632",
+    "notes": "Apply online through ConneCT (connect.ct.gov), by mail, or at a DSS Regional Office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-c4k",
@@ -282,7 +340,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Connecticut, and families in school or training, with children under 13.",
+   "who": "Low- to moderate-income Connecticut families (and eligible foster/adoptive families) with children under 13 (or under 19 with special needs) whose parents are working or in approved job training/education.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -292,6 +350,11 @@
     }
    },
    "sources": [
+    {
+     "title": "What is Care 4 Kids? - Connecticut Office of Early Childhood",
+     "url": "https://www.ctcare4kids.com/care-4-kids-program/care4kids-info/",
+     "type": "agency"
+    },
     {
      "title": "RCSA 17b-749-13(d)(1)",
      "url": "https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_17bSubtitle_17b-749Section_17b-749-13/",
@@ -329,9 +392,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Connecticut's CCDF child care subsidy program paying a portion of child care costs directly to approved providers while families pay an income-based share.",
+   "agency": {
+    "name": "Connecticut Office of Early Childhood (OEC)",
+    "url": "https://www.ctcare4kids.com/care-4-kids-program/care4kids-info/"
+   },
+   "apply": {
+    "url": "https://www.ctcare4kids.com/care-4-kids-program/care4kids-info/",
+    "site": "Connecticut Care 4 Kids",
+    "notes": "Apply online or by paper application through the Care 4 Kids portal administered for the Office of Early Childhood.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-ceap",
@@ -345,7 +421,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Connecticut that pay for home energy.",
+   "who": "Low-income Connecticut homeowners and renters paying home heating costs (utility gas, electric heat, oil, propane, wood, or heat included in rent) who meet CEAP income guidelines or receive SNAP, TFA, or SSI.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -355,6 +431,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Connecticut Energy Assistance Program (CEAP) - CT.gov",
+     "url": "https://portal.ct.gov/heatinghelp/connecticut-energy-assistance-program-ceap",
+     "type": "agency"
+    },
+    {
+     "title": "CEAP Eligibility - Connecticut DSS",
+     "url": "https://portal.ct.gov/dss/economic-security/winter-heating-assistance/energy-assistance---winter-heating/eligibility",
+     "type": "agency"
+    },
     {
      "title": "Connecticut FY2026 LIHEAP State Plan, Section 2.1",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/CT_Plan_2026.pdf#page=9",
@@ -386,9 +472,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Connecticut's federally funded LIHEAP program providing primary heating bill assistance and winter crisis deliveries.",
+   "agency": {
+    "name": "Connecticut Department of Social Services (DSS)",
+    "url": "https://portal.ct.gov/heatinghelp/connecticut-energy-assistance-program-ceap"
+   },
+   "apply": {
+    "url": "https://portal.ct.gov/heatinghelp/connecticut-energy-assistance-program-ceap",
+    "site": "Connecticut Heating Help (CEAP)",
+    "notes": "Apply online through the CT.gov Heating Help portal or through your local Community Action Agency during the heating season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-ssp",
@@ -404,7 +503,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Connecticut who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Connecticut residents who are 65 or older, blind, or disabled (ages 18–64) and have another source of income (such as SSI, Social Security, or VA benefits) while meeting strict state income and asset limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -413,10 +512,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "State Supplement Cash Assistance - Connecticut DSS",
+     "url": "https://portal.ct.gov/dss/knowledge-base/articles/cash-assistance/state-supplement-cash-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "State Supplement to the Aged, Blind or Disabled Fact Sheet - DSS",
+     "url": "https://portal.ct.gov/dss/knowledge-base/articles/fact-sheets-and-brochures-articles/fact-sheets-articles/state-supplement-to-the-aged-blind-or-disabled-fact-sheet",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-administered monthly cash supplement helping aged, blind, or disabled residents cover living expenses or licensed boarding/residential care home costs.",
+   "agency": {
+    "name": "Connecticut Department of Social Services (DSS)",
+    "url": "https://portal.ct.gov/dss/knowledge-base/articles/cash-assistance/state-supplement-cash-assistance"
+   },
+   "apply": {
+    "url": "https://www.connect.ct.gov/",
+    "site": "ConneCT (Connecticut DSS)",
+    "phone": "1-855-626-6632",
+    "notes": "Apply online through ConneCT, by calling 1-855-626-6632, or at a local DSS Regional Office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-covered-connecticut",
@@ -429,7 +553,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Connecticut who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Eligible Connecticut residents ages 19–64 who meet income limits (just above Medicaid/HUSKY A/D thresholds), qualify for maximum federal ACA subsidies, and enroll in an eligible Silver plan through Access Health CT.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -439,6 +563,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Covered Connecticut Program - Connecticut DSS",
+     "url": "https://portal.ct.gov/dss/health-and-home-care/covered-connecticut-program",
+     "type": "agency"
+    },
+    {
+     "title": "About the Covered Connecticut Program - Access Health CT",
+     "url": "https://www.accesshealthct.com/article/active/3-things-every-resident-should-know-about-the-covered-ct-program/",
+     "type": "agency"
+    },
     {
      "title": "June Sp. Sess., Public Act No. 21-2 (2021), Sec. 16(b)(1)(B)(iv)",
      "url": "https://www.cga.ct.gov/2021/act/pa/pdf/2021PA-00002-R00SB-01202SS1-PA.pdf#page=23",
@@ -450,17 +584,24 @@
      "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00068-R00SB-00001-PA.PDF#page=706",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "Covered Connecticut Program (CT DSS)",
-     "url": "https://portal.ct.gov/dss/health-and-home-care/covered-connecticut-program",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides $0 monthly premiums and $0 out-of-pocket cost-sharing (deductibles and copays) plus dental and non-emergency medical transportation benefits.",
+   "agency": {
+    "name": "Connecticut Department of Social Services & Access Health CT",
+    "url": "https://portal.ct.gov/dss/health-and-home-care/covered-connecticut-program"
+   },
+   "apply": {
+    "url": "https://www.accesshealthct.com/article/active/3-things-every-resident-should-know-about-the-covered-ct-program/",
+    "site": "Access Health CT (Covered CT)",
+    "notes": "Apply through Access Health CT; eligible residents are automatically identified during enrollment.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-temporary-premium-assistance",
@@ -473,7 +614,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Connecticut who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Eligible Connecticut residents enrolled in Access Health CT marketplace plans in targeted income brackets affected by the expiration of enhanced federal premium tax credits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -484,10 +625,9 @@
    },
    "sources": [
     {
-     "title": "Connecticut Insurance Department, Consumer Notice (February 13, 2026)",
+     "title": "Consumer Notice: Temporary Premium Assistance (Feb. 13, 2026) - CT Insurance Department",
      "url": "https://portal.ct.gov/cid/consumer-information-center/consumer-alerts/2026-consumer-alerts/notice-2026-02-13",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     },
     {
      "title": "Governor Lamont and Insurance Commissioner Hershman, financial assistance for 2027 health coverage (November 5, 2026)",
@@ -520,9 +660,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded temporary premium relief available to eligible Access Health CT enrollees to reduce monthly health insurance premiums.",
+   "agency": {
+    "name": "Connecticut Insurance Department & Access Health CT",
+    "url": "https://portal.ct.gov/cid/consumer-information-center/consumer-alerts/2026-consumer-alerts/notice-2026-02-13"
+   },
+   "apply": {
+    "url": "https://portal.ct.gov/cid/consumer-information-center/consumer-alerts/2026-consumer-alerts/notice-2026-02-13",
+    "site": "Connecticut Insurance Department",
+    "notes": "Administered through Access Health CT to help offset expired enhanced federal ACA subsidies for eligible enrollees.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-ui",
@@ -533,13 +686,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Connecticut Department of Labor"
+    "name": "Connecticut Department of Labor",
+    "url": "https://portal.ct.gov/services/jobs-and-employment/unemployment"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Connecticut who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Connecticut workers who lost their job through no fault of their own, meet base-period wage requirements, and are able, available, and actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -549,6 +703,16 @@
     }
    },
    "sources": [
+    {
+     "title": "ReEmployCT Claimants - Connecticut Department of Labor",
+     "url": "https://portal.ct.gov/dolui/reemployctclaimants",
+     "type": "agency"
+    },
+    {
+     "title": "Unemployment Services - CT.gov",
+     "url": "https://portal.ct.gov/services/jobs-and-employment/unemployment",
+     "type": "agency"
+    },
     {
      "title": "Conn. Gen. Stat. § 31-230(a)",
      "url": "https://www.cga.ct.gov/current/pub/chap_567.htm#sec_31-230",
@@ -586,10 +750,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary unemployment compensation benefits administered through the ReEmployCT system.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://portal.ct.gov/dolui/reemployctclaimants",
+    "site": "ReEmployCT (Connecticut DOL)",
+    "notes": "Create an account and file initial and weekly claims online through ReEmployCT (linked from portal.ct.gov/dolui/reemployctclaimants).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ct-eitc",

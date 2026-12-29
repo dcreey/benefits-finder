@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in North Carolina's public schools.",
+   "who": "North Carolina public school students who qualify for reduced-price school meals (household income between 130% and 185% of the federal poverty guideline).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "NCDPI: Eligibility for Free or Reduced-Price Meals in the National School Lunch Program",
+     "url": "https://www.dpi.nc.gov/news/press-releases/2025/07/02/eligibility-free-or-reduced-price-meals-national-school-lunch-program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NCDPI. State funding eliminates reduced-price breakfast and lunch copayments for qualifying students.",
+   "agency": {
+    "name": "North Carolina Department of Public Instruction (NCDPI)",
+    "url": "https://www.dpi.nc.gov/"
+   },
+   "apply": {
+    "url": "https://www.dpi.nc.gov/news/press-releases/2025/07/02/eligibility-free-or-reduced-price-meals-national-school-lunch-program",
+    "site": "NC Department of Public Instruction",
+    "notes": "Apply for free or reduced-price meals through your local public school district; state appropriations cover reduced-price copays so eligible students pay $0.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nc-tanf",
@@ -217,7 +236,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in North Carolina. North Carolina sets the income limits, amounts and work rules.",
+   "who": "Low-income North Carolina families with minor children who meet income, resource, and Work First employment-plan rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +246,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NCDHHS: Work First Family Assistance",
+     "url": "https://www.ncdhhs.gov/divisions/social-services/work-first-family-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "North Carolina ePASS",
+     "url": "https://epass.nc.gov/",
+     "type": "application"
+    },
     {
      "title": "North Carolina TANF State Plan 2016-2019",
      "url": "https://www.ncdhhs.gov/documents/files/dss/dcdl/economicservices/efs-wf-29-2015a/download#page=34",
@@ -258,9 +287,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ncdhhs.gov. Work First is North Carolina's TANF program, offering cash assistance, diversion aid, and work support.",
+   "agency": {
+    "name": "North Carolina Department of Health and Human Services (NCDHHS)",
+    "url": "https://www.ncdhhs.gov/"
+   },
+   "apply": {
+    "url": "https://epass.nc.gov/",
+    "site": "North Carolina ePASS",
+    "phone": "1-800-662-7030",
+    "notes": "Apply through your local county Department of Social Services (DSS) office or screen/start online via ePASS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nc-scca",
@@ -274,7 +317,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in North Carolina, and families in school or training, with children under 13.",
+   "who": "Income-eligible North Carolina families who need help paying for child care while working, looking for work, attending school/training, or meeting child welfare priorities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -283,10 +326,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "NCDHHS: Child Care Subsidy (Subsidized Child Care Assistance)",
+     "url": "https://www.ncdhhs.gov/assistance/childrens-services/child-care-subsidy-help-paying-child-care",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ncdhhs.gov. Administered locally by county DSS offices under NCDHHS Division of Child Development and Early Education.",
+   "agency": {
+    "name": "North Carolina Department of Health and Human Services (NCDHHS)",
+    "url": "https://www.ncdhhs.gov/"
+   },
+   "apply": {
+    "url": "https://www.ncdhhs.gov/assistance/childrens-services/child-care-subsidy-help-paying-child-care",
+    "site": "NCDHHS Child Care Subsidy",
+    "notes": "Apply through your local county Department of Social Services (DSS) office or local purchasing agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nc-lieap",
@@ -300,7 +362,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in North Carolina that pay for home energy.",
+   "who": "Low-income North Carolina households responsible for home heating costs (priority window for households with a member age 60+ or receiving DAAS disability services).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -310,6 +372,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NCDHHS: Low Income Energy Assistance Program (LIEAP)",
+     "url": "https://www.ncdhhs.gov/divisions/social-services/energy-assistance/low-income-energy-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "North Carolina ePASS",
+     "url": "https://epass.nc.gov/",
+     "type": "application"
+    },
     {
      "title": "North Carolina Energy Programs Manual, Section 300.09 B.3, pages 12-13",
      "url": "https://policies.ncdhhs.gov/wp-content/uploads/EP-300-5.1.2026.pdf#page=12",
@@ -347,9 +419,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ncdhhs.gov. Provides a one-time vendor payment toward winter heating bills.",
+   "agency": {
+    "name": "North Carolina Department of Health and Human Services (NCDHHS)",
+    "url": "https://www.ncdhhs.gov/"
+   },
+   "apply": {
+    "url": "https://epass.nc.gov/",
+    "site": "North Carolina ePASS",
+    "notes": "Apply online via ePASS or through your local county DSS office during the annual winter LIEAP enrollment window (December–March).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nc-sa",
@@ -365,7 +450,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in North Carolina who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income aged, blind, or disabled North Carolina adults living in licensed adult care homes, or qualifying for Special Assistance In-Home to remain safely at home.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -375,6 +460,11 @@
     }
    },
    "sources": [
+    {
+     "title": "NCDHHS: State-County Special Assistance",
+     "url": "https://www.ncdhhs.gov/divisions/social-services/special-assistance",
+     "type": "agency"
+    },
     {
      "title": "North Carolina General Statutes § 108A-41(b)(1)",
      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_108A/GS_108A-41.pdf#page=1",
@@ -406,9 +496,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ncdhhs.gov. State-and-county funded cash supplement for eligible older and disabled adults in adult care homes or Special Assistance In-Home.",
+   "agency": {
+    "name": "North Carolina Department of Health and Human Services (NCDHHS)",
+    "url": "https://www.ncdhhs.gov/"
+   },
+   "apply": {
+    "url": "https://www.ncdhhs.gov/divisions/social-services/special-assistance",
+    "site": "NCDHHS Special Assistance",
+    "notes": "Apply through your local county Department of Social Services (DSS) office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nc-ui",
@@ -419,13 +522,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "North Carolina Division of Employment Security"
+    "name": "North Carolina Division of Employment Security (DES)",
+    "url": "https://www.des.nc.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in North Carolina who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "North Carolina workers who lost their job through no fault of their own, meet base-period earnings rules, and are actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -435,6 +539,11 @@
     }
    },
    "sources": [
+    {
+     "title": "North Carolina Division of Employment Security (DES)",
+     "url": "https://www.des.nc.gov/",
+     "type": "agency"
+    },
     {
      "title": "N.C. Gen. Stat. § 96-14.3(a)",
      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_96/GS_96-14.3.html",
@@ -472,10 +581,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on des.nc.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.des.nc.gov/",
+    "site": "NC Division of Employment Security",
+    "notes": "File initial claims and weekly certifications online at des.nc.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nc-ctc",
@@ -490,7 +608,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in North Carolina with children who meet the credit's age and income rules.",
+   "who": "This tax credit has ended. North Carolina repealed its Credit for Children and replaced it with the North Carolina Child Deduction for families claiming the federal Child Tax Credit.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -500,6 +618,11 @@
     }
    },
    "sources": [
+    {
+     "title": "NCDOR: North Carolina Child Deduction (replaced repealed Credit for Children)",
+     "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/north-carolina-child-deduction",
+     "type": "agency"
+    },
     {
      "title": "North Carolina credit for children",
      "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/credit-children",
@@ -525,9 +648,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ncdor.gov. North Carolina repealed the Credit for Children and replaced it with an income-tiered Child Deduction.",
+   "status": "ended",
+   "agency": {
+    "name": "North Carolina Department of Revenue (NCDOR)",
+    "url": "https://www.ncdor.gov/"
+   },
+   "apply": {
+    "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/north-carolina-child-deduction",
+    "site": "NCDOR — North Carolina Child Deduction",
+    "notes": "The former NC Credit for Children was repealed; eligible families instead claim the North Carolina Child Deduction on Form D-400.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

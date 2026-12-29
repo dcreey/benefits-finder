@@ -195,7 +195,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Arizona's public schools.",
+   "who": "Students in participating Arizona public schools who qualify for reduced-price school meals through a household meal application or direct certification.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -203,10 +203,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Health and Nutrition Services - Arizona Department of Education",
+     "url": "https://www.azed.gov/hns",
+     "type": "agency"
+    },
+    {
+     "title": "ADE HNS 08-2026: Reduced-Price Meals State-Funded Reimbursements",
+     "url": "https://www.azed.gov/sites/default/files/2026/06/HNS%2008-2026%20Reduced-Price%20Meals%20-%20State-funded%20Reimbursements%20in%20SY%202026-2027.pdf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Arizona state funds reimburse participating schools to eliminate copayments for students eligible for reduced-price breakfast and lunch.",
+   "agency": {
+    "name": "Arizona Department of Education, Health and Nutrition Services",
+    "url": "https://www.azed.gov/hns"
+   },
+   "apply": {
+    "url": "https://www.azed.gov/hns",
+    "site": "Arizona Department of Education",
+    "notes": "Families apply for free and reduced-price meals through their child's school district; state funding eliminates the reduced-price copay ($0.30 breakfast, $0.40 lunch)."
+   }
   },
   {
    "id": "az-tanf",
@@ -220,7 +240,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Arizona. Arizona sets the income limits, amounts and work rules.",
+   "who": "Low-income Arizona families with dependent children under 18 (or pregnant women in their last trimester) who meet state income, residency, and work requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -230,6 +250,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Cash Assistance (TANF) - Arizona DES",
+     "url": "https://des.az.gov/ca",
+     "type": "agency"
+    },
+    {
+     "title": "Apply for Cash Assistance - Arizona DES",
+     "url": "https://des.az.gov/apply-cash-assistance",
+     "type": "application"
+    },
     {
      "title": "Arizona LIHEAP FY2026 State Plan, Sections 1.4 and 1.4a (TANF and SNAP yes; SSI and means-tested veterans programs no)",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/AZ_Plan_2026.pdf#page=5",
@@ -249,9 +279,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Arizona's TANF Cash Assistance program provides temporary monthly financial aid and employment services to eligible families with children.",
+   "agency": {
+    "name": "Arizona Department of Economic Security (DES)",
+    "url": "https://des.az.gov/ca"
+   },
+   "apply": {
+    "url": "https://des.az.gov/apply-cash-assistance",
+    "site": "Arizona DES Cash Assistance",
+    "notes": "Apply online through the Health-e-Arizona Plus / A-to-Z Arizona portal linked from des.az.gov/apply-cash-assistance or at a local DES office."
+   }
   },
   {
    "id": "az-ccap",
@@ -265,7 +304,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Arizona, and families in school or training, with children under 13.",
+   "who": "Eligible low-income Arizona families with children under 13 who are working, in teen-parent education, homeless, or receiving TANF Cash Assistance or DCS referrals.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -276,6 +315,11 @@
    },
    "sources": [
     {
+     "title": "How to Apply for Child Care Assistance - Arizona DES",
+     "url": "https://des.az.gov/services/child-and-family/child-care/how-apply-for-child-care-assistance",
+     "type": "agency"
+    },
+    {
      "title": "Arizona DES Child Care Assistance Gross Monthly Income Eligibility Chart and Fee Schedule FFY 2026",
      "url": "https://des.az.gov/sites/default/files/dl/CCA-0229AFY26.pdf#page=1",
      "type": "agency",
@@ -284,12 +328,6 @@
     {
      "title": "Arizona Administrative Code R6-5-4911(D) Age of the Child (eligible child is birth through 12)",
      "url": "https://apps.azsos.gov/public_services/Title_06/6-05.pdf#page=26",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
-     "title": "Arizona DES How to Apply for Child Care Assistance",
-     "url": "https://des.az.gov/services/child-and-family/child-care/how-apply-for-child-care-assistance",
      "type": "agency",
      "via": "policyengine"
     },
@@ -312,9 +350,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps eligible families pay for child care through DES-contracted providers; check DES for current waitlist status for non-priority working families.",
+   "agency": {
+    "name": "Arizona Department of Economic Security (DES)",
+    "url": "https://des.az.gov/services/child-and-family/child-care/how-apply-for-child-care-assistance"
+   },
+   "apply": {
+    "url": "https://des.az.gov/services/child-and-family/child-care/how-apply-for-child-care-assistance",
+    "site": "Arizona DES Child Care Assistance",
+    "notes": "Apply online or through a local DES Child Care office. Note: DES maintains a waitlist for general low-income working families when funding is limited (priority groups such as TANF and DCS referrals are exempt)."
+   }
   },
   {
    "id": "az-liheap",
@@ -328,7 +375,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Arizona that pay for home energy.",
+   "who": "Low-income Arizona households that pay residential heating or cooling bills and meet federal/state income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -338,6 +385,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Low Income Home Energy Assistance Program (LIHEAP) - Arizona DES",
+     "url": "https://des.az.gov/liheap",
+     "type": "agency"
+    },
     {
      "title": "Arizona DES LIHEAP Policy, revision 16A (effective July 1, 2026), Categorical Eligibility definition and Section VI.A.6.a-b #page 3-4,7-8",
      "url": "https://des.az.gov/sites/default/files/dl/CCSD-LIHEAP-Policy.pdf#page=3",
@@ -367,17 +419,20 @@
      "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/AZ_BenefitMatrix_Heating_2026.pdf#page=1",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "Arizona DES, Low Income Home Energy Assistance Program page (benefit by points table)",
-     "url": "https://des.az.gov/liheap",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps eligible Arizona households pay heating and cooling utility bills and provides crisis assistance for energy emergencies.",
+   "agency": {
+    "name": "Arizona Department of Economic Security (DES)",
+    "url": "https://des.az.gov/liheap"
+   },
+   "apply": {
+    "url": "https://des.az.gov/liheap",
+    "site": "Arizona DES LIHEAP",
+    "notes": "Apply through the Arizona DES LIHEAP portal or through a participating local Community Action Agency."
+   }
   },
   {
    "id": "az-ui",
@@ -388,13 +443,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Arizona Department of Economic Security"
+    "name": "Arizona Department of Economic Security (DES)",
+    "url": "https://des.az.gov/services/employment/unemployment-individual"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Arizona who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Workers in Arizona who lost their job through no fault of their own, meet base-period wage requirements, and are able, available, and actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -404,6 +460,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Insurance Benefits - Arizona DES",
+     "url": "https://des.az.gov/services/employment/unemployment-individual",
+     "type": "agency"
+    },
     {
      "title": "A.R.S. § 23-780(C)",
      "url": "https://www.azleg.gov/ars/23/00780.htm",
@@ -441,10 +502,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary weekly wage-replacement benefits administered by the Arizona Department of Economic Security.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://des.az.gov/services/employment/unemployment-individual",
+    "site": "Arizona DES Unemployment Insurance",
+    "notes": "File an initial claim and weekly certifications online through the Arizona DES Unemployment Insurance portal."
+   }
   }
  ],
  "not_offered": [

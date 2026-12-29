@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Nevada's public schools.",
+   "who": "Temporary statewide universal free school meals ended after the 2023–2024 school year. Students now qualify under standard federal NSLP free/reduced-price guidelines or attend Community Eligibility Provision (CEP) schools.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Nevada Department of Agriculture: Nevada School Meals",
+     "url": "https://agri.nv.gov/schoolmeals/",
+     "type": "agency"
+    },
+    {
+     "title": "Nevada Department of Agriculture: 2025–26 School Meal Resources & CEP Sites",
+     "url": "https://agri.nv.gov/uploadedFiles/agrinvgov/Content/Food/National_School_Lunch_Program/2025-26%20School%20Meal%20Resources-CEP%20sites%201_r.pdf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on agri.nv.gov. Statewide ARPA-funded universal free school meals ended after the 2023–2024 school year; many high-need schools and districts (such as CCSD) still serve free meals via federal CEP.",
+   "status": "ended",
+   "agency": {
+    "name": "Nevada Department of Agriculture (NDA)",
+    "url": "https://agri.nv.gov/"
+   },
+   "apply": {
+    "url": "https://agri.nv.gov/schoolmeals/",
+    "site": "Nevada Department of Agriculture — School Meals",
+    "notes": "Statewide universal meal funding expired in June 2024; submit a school meal application through your district unless your child's school participates in CEP.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nv-tanf",
@@ -214,7 +239,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Nevada. Nevada sets the income limits, amounts and work rules.",
+   "who": "Low-income Nevada families with dependent children (or pregnant individuals) who meet income, resource, and work-readiness rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +249,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Nevada Division of Social Services: TANF",
+     "url": "https://www.dss.nv.gov/programs/tanf/",
+     "type": "agency"
+    },
     {
      "title": "Nevada TANF State Plan, Section 2.7 Need and Amount of Benefits",
      "url": "https://dss.nv.gov/uploadedFiles/dwssnvgov/content/TANF/TANF_State_Plan_FINAL%20_Effective_12.31.20.pdf#page=15",
@@ -261,9 +291,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dss.nv.gov (formerly DWSS).",
+   "agency": {
+    "name": "Nevada Division of Social Services (DSS)",
+    "url": "https://www.dss.nv.gov/"
+   },
+   "apply": {
+    "url": "https://www.dss.nv.gov/programs/tanf/",
+    "site": "Nevada DSS — TANF",
+    "notes": "Apply online via Access Nevada (linked from dss.nv.gov) or at a local DSS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nv-ccdp",
@@ -277,7 +320,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Nevada, and families in school or training, with children under 13.",
+   "who": "Income-eligible Nevada families who need help paying for child care while parents work, attend school, or participate in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -287,6 +330,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Nevada DSS: Application for Child Care Assistance",
+     "url": "https://www.dss.nv.gov/siteassets/dwss.nv.gov/content/access-nv/dss-application-and-forms/application-for-child-care-assistance/",
+     "type": "application"
+    },
     {
      "title": "Nevada Child Care Policy Manual, MS 631 Care Level & MS 633.1 Base Payment Rate age brackets (pp. 105-106)",
      "url": "https://www.dss.nv.gov/siteassets/dwss.nv.gov/content/care/Child_Care_Manual_July_2024.pdf#page=105",
@@ -324,9 +372,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dss.nv.gov.",
+   "agency": {
+    "name": "Nevada Division of Social Services (DSS)",
+    "url": "https://www.dss.nv.gov/"
+   },
+   "apply": {
+    "url": "https://www.dss.nv.gov/siteassets/dwss.nv.gov/content/access-nv/dss-application-and-forms/application-for-child-care-assistance/",
+    "site": "Nevada DSS — Child Care Assistance",
+    "notes": "Apply through Nevada DSS or regional child care partner agencies (The Children's Cabinet in northern/rural Nevada, Las Vegas Urban League in southern Nevada).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nv-liheap",
@@ -340,7 +401,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Nevada that pay for home energy.",
+   "who": "Income-eligible Nevada households needing help paying home heating and cooling utility bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -350,6 +411,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Nevada DSS: Energy Assistance Program (EAP / LIHEAP)",
+     "url": "https://www.dss.nv.gov/programs/energy/",
+     "type": "agency"
+    },
     {
      "title": "Nevada SFY2026 Energy Assistance Program Manual, Section 302 C I",
      "url": "https://dss.nv.gov/uploadedFiles/dwssnvgov/content/Energy/FY%202026%20EAP%20Manual%2008.2025%20ADA.pdf#page=22",
@@ -387,9 +453,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dss.nv.gov. Funded through federal LIHEAP and Nevada's Universal Energy Charge (UEC).",
+   "agency": {
+    "name": "Nevada Division of Social Services (DSS)",
+    "url": "https://www.dss.nv.gov/"
+   },
+   "apply": {
+    "url": "https://www.dss.nv.gov/programs/energy/",
+    "site": "Nevada DSS — Energy Assistance Program (EAP)",
+    "notes": "Apply online through Access Nevada or submit an Energy Assistance Program application via dss.nv.gov/programs/energy/.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nv-oss",
@@ -405,7 +484,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Nevada who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Nevada residents who are aged (65+) or legally blind and receive federal SSI (Nevada's state supplement does not cover non-blind disabled adults under 65).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -415,6 +494,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SSA POMS SI 01415.058: Federally Administered Optional Supplementary Payments — Nevada",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058",
+     "type": "agency"
+    },
     {
      "title": "POMS SI 01415.058 I.2.b - Nevada payment levels for January 2026",
      "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#i2b",
@@ -428,9 +512,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on secure.ssa.gov. Administered by SSA for aged and blind SSI recipients under NRS 422A.070.",
+   "agency": {
+    "name": "Nevada DSS / Social Security Administration",
+    "url": "https://www.dss.nv.gov/"
+   },
+   "apply": {
+    "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058",
+    "site": "SSA — Nevada Optional State Supplementation",
+    "notes": "Federally administered by the Social Security Administration; automatically included in monthly SSI payments for eligible aged and blind Nevada recipients.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nv-ui",
@@ -441,13 +538,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Nevada Department of Employment, Training and Rehabilitation"
+    "name": "Nevada Department of Employment, Training and Rehabilitation (DETR)",
+    "url": "https://ui.nv.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Nevada who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Nevada workers who lost their job through no fault of their own, meet base-period wage rules, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -457,6 +555,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Nevada DETR: Unemployment Insurance Portal",
+     "url": "https://ui.nv.gov/",
+     "type": "application"
+    },
     {
      "title": "NRS 612.030(1)",
      "url": "https://www.leg.state.nv.us/NRS/NRS-612.html#NRS612Sec030",
@@ -488,10 +591,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ui.nv.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://ui.nv.gov/",
+    "site": "Nevada Unemployment Insurance",
+    "notes": "File initial claims and weekly certifications online at ui.nv.gov."
+   }
   }
  ],
  "not_offered": [

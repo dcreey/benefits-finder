@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Illinois. Illinois sets the income limits, amounts and work rules.",
+   "who": "Low-income Illinois families with minor children (under 18, or 18 in high school) and pregnant women who meet state income and work-readiness rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -201,6 +201,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Temporary Assistance for Needy Families (TANF) - Illinois DHS",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=30358",
+     "type": "agency"
+    },
     {
      "title": "586 - TANF Temporary Assistance For Needy Families",
      "url": "https://www.dhs.state.il.us/page.aspx?item=49833",
@@ -238,9 +243,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash assistance and employment/training support for eligible Illinois families with children.",
+   "agency": {
+    "name": "Illinois Department of Human Services (IDHS)",
+    "url": "https://www.dhs.state.il.us/page.aspx?item=30358"
+   },
+   "apply": {
+    "url": "https://www.dhs.state.il.us/page.aspx?item=30358",
+    "site": "Illinois DHS (TANF)",
+    "notes": "Apply online through Illinois ABE (abe.illinois.gov) or at a local IDHS Family Community Resource Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-ccap",
@@ -254,7 +272,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Illinois, and families in school or training, with children under 13.",
+   "who": "Low-income Illinois families with children under 13 (or older with special needs) whose parents are working, attending school or job training, or receiving TANF.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -264,6 +282,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Child Care Assistance Program (CCAP) - Illinois DHS",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=87061",
+     "type": "agency"
+    },
     {
      "title": "CCAP Eligibility",
      "url": "https://www.dhs.state.il.us/page.aspx?item=104995",
@@ -301,9 +324,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps eligible Illinois families pay for child care on a sliding-scale monthly copayment based on household size and income.",
+   "agency": {
+    "name": "Illinois Department of Human Services (IDHS)",
+    "url": "https://www.dhs.state.il.us/page.aspx?item=87061"
+   },
+   "apply": {
+    "url": "https://www.dhs.state.il.us/page.aspx?item=87061",
+    "site": "Illinois DHS Child Care Assistance (CCAP)",
+    "notes": "Apply online or through your local Child Care Resource & Referral (CCR&R) agency listed on the IDHS CCAP page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-liheap",
@@ -317,7 +353,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Illinois that pay for home energy.",
+   "who": "Low-income Illinois households paying home energy bills (gas, electric, propane) whose 30-day gross income meets state LIHEAP thresholds.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -327,6 +363,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Office of Community Assistance (LIHEAP) - Illinois DCEO",
+     "url": "https://dceo.illinois.gov/aboutdceo/communityassistance.html",
+     "type": "agency"
+    },
     {
      "title": "Illinois DCEO Utility Bill Assistance",
      "url": "https://dceo.illinois.gov/communityservices/utilitybillassistance.html",
@@ -364,9 +405,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides direct utility bill payments, disconnection emergency assistance, and monthly utility bill discounts through local Community Action Agencies.",
+   "agency": {
+    "name": "Illinois Department of Commerce and Economic Opportunity (DCEO)",
+    "url": "https://dceo.illinois.gov/aboutdceo/communityassistance.html"
+   },
+   "apply": {
+    "url": "https://dceo.illinois.gov/aboutdceo/communityassistance.html",
+    "site": "Illinois DCEO (Help Illinois Families)",
+    "phone": "1-833-711-0374",
+    "notes": "Apply through your local Community Action Agency or call the Help Illinois Families call center at 1-833-711-0374 (priority groups open in October, all eligible households in November).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-aabd",
@@ -382,7 +437,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Illinois who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Illinois residents who are 65 or older, blind, or disabled and receive SSI (or meet AABD financial and medical criteria) with income below state standards.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -391,10 +446,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "AABD Cash: Aid to the Aged, Blind or Disabled - Illinois DHS",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=45317",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-administered monthly cash supplement and Medicaid pathway for eligible aged, blind, or disabled Illinois residents.",
+   "agency": {
+    "name": "Illinois Department of Human Services (IDHS)",
+    "url": "https://www.dhs.state.il.us/page.aspx?item=45317"
+   },
+   "apply": {
+    "url": "https://www.dhs.state.il.us/page.aspx?item=45317",
+    "site": "Illinois DHS (AABD Cash)",
+    "notes": "Apply online through Illinois ABE (abe.illinois.gov) or at a local IDHS Family Community Resource Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-fpp",
@@ -407,7 +481,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Illinois who meet the program's rules.",
+   "who": "Illinois residents of any age or gender who meet program income limits and do not otherwise qualify for full-benefit Medicaid, seeking reproductive health and family planning services.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -417,6 +491,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Family Planning Program - Illinois HFS",
+     "url": "https://hfs.illinois.gov/medicalclients/familyplanning.html",
+     "type": "agency"
+    },
     {
      "title": "IDHS Program Standards",
      "url": "https://www.dhs.state.il.us/page.aspx?item=21741",
@@ -434,17 +513,24 @@
      "url": "https://www.ecfr.gov/current/title-42/section-435.603#p-435.603(k)",
      "type": "regulation",
      "via": "policyengine"
-    },
-    {
-     "title": "HFS Family Planning Program",
-     "url": "https://hfs.illinois.gov/medicalclients/familyplanning.html",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Covers contraception, annual reproductive preventive exams, and STI/HIV testing and treatment for eligible residents outside full-benefit Medicaid.",
+   "agency": {
+    "name": "Illinois Department of Healthcare and Family Services (HFS)",
+    "url": "https://hfs.illinois.gov/medicalclients/familyplanning.html"
+   },
+   "apply": {
+    "url": "https://hfs.illinois.gov/medicalclients/familyplanning.html",
+    "site": "Illinois HFS Family Planning Program",
+    "notes": "Apply online via Illinois ABE (abe.illinois.gov) or get immediate temporary coverage (FPPE) through a participating clinic.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-ibccp",
@@ -457,7 +543,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Illinois who meet the program's rules.",
+   "who": "Uninsured or underinsured Illinois residents needing free breast and cervical cancer screenings (via IDPH IBCCP), and anyone diagnosed with breast or cervical cancer or qualifying precancerous conditions needing treatment coverage (via HFS BCC, regardless of income).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -468,21 +554,38 @@
    },
    "sources": [
     {
+     "title": "Illinois Breast and Cervical Cancer Program (IBCCP) - IDPH",
+     "url": "https://dph.illinois.gov/topics-services/life-stages-populations/womens-health-services/ibccp.html",
+     "type": "agency"
+    },
+    {
+     "title": "IDHS Policy Manual PM 06-20-02: BCC Eligibility Criteria",
+     "url": "https://www.dhs.state.il.us/page.aspx?item=33528",
+     "type": "agency"
+    },
+    {
      "title": "305 ILCS 5/5-2(12) - Medical Assistance Eligibility",
      "url": "https://www.ilga.gov/legislation/ilcs/documents/030500050K5-2.htm",
      "type": "statute",
      "via": "policyengine"
-    },
-    {
-     "title": "IDHS PM 06-20-02 - BCC Eligibility Criteria",
-     "url": "https://www.dhs.state.il.us/page.aspx?item=33528",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "IDPH's IBCCP provides free breast and cervical cancer screenings, while HFS's BCC program provides full medical treatment coverage with all income and assets exempt.",
+   "agency": {
+    "name": "Illinois Department of Public Health (IDPH) & HFS",
+    "url": "https://dph.illinois.gov/topics-services/life-stages-populations/womens-health-services/ibccp.html"
+   },
+   "apply": {
+    "url": "https://dph.illinois.gov/topics-services/life-stages-populations/womens-health-services/ibccp.html",
+    "site": "Illinois DPH (IBCCP)",
+    "notes": "Enroll for screenings through a local IBCCP lead agency listed by IDPH; those diagnosed and needing treatment enroll in HFS BCC Medicaid coverage through their provider or IDHS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-hbwd",
@@ -495,7 +598,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Illinois who meet the program's rules.",
+   "who": "Working Illinois residents ages 16–64 who have a qualifying disability, meet higher Medicaid buy-in income limits, and hold $25,000 or less in non-exempt assets.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -506,10 +609,14 @@
    },
    "sources": [
     {
-     "title": "Health Benefits for Workers with Disabilities Eligibility | HFS",
+     "title": "Health Benefits for Workers with Disabilities (HBWD) - Illinois HFS",
+     "url": "https://hfs.illinois.gov/medicalprograms/hbwd.html",
+     "type": "agency"
+    },
+    {
+     "title": "HBWD Eligibility - Illinois HFS",
      "url": "https://hfs.illinois.gov/medicalprograms/hbwd/eligibility.html",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     },
     {
      "title": "305 ILCS 5/5-2 - Classes of Persons Eligible (11)(c)",
@@ -524,9 +631,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Illinois's Medicaid buy-in program allowing working adults with disabilities to keep comprehensive health coverage for a sliding-scale monthly premium.",
+   "agency": {
+    "name": "Illinois Department of Healthcare and Family Services (HFS)",
+    "url": "https://hfs.illinois.gov/medicalprograms/hbwd.html"
+   },
+   "apply": {
+    "url": "https://hfs.illinois.gov/medicalprograms/hbwd.html",
+    "site": "Illinois HFS (HBWD)",
+    "notes": "Apply online through Illinois ABE (abe.illinois.gov) or submit an HBWD application to HFS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-ihwap",
@@ -539,7 +659,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Illinois.",
+   "who": "Low-income Illinois homeowners and renters (generally at or below 200% of the federal poverty level, or categorically eligible via LIHEAP/SSI/TANF) seeking free home energy-efficiency upgrades.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -550,15 +670,14 @@
    },
    "sources": [
     {
+     "title": "Illinois Home Weatherization Assistance Program (IHWAP) - Illinois DCEO",
+     "url": "https://dceo.illinois.gov/communityservices/homeweatherization.html",
+     "type": "agency"
+    },
+    {
      "title": "42 U.S.C. 6862(7) - Definition of low-income",
      "url": "https://uscode.house.gov/us/usc/119-136/t42/s6862/",
      "type": "statute",
-     "via": "policyengine"
-    },
-    {
-     "title": "Illinois DCEO Home Weatherization Assistance Program",
-     "url": "https://dceo.illinois.gov/communityservices/homeweatherization.html",
-     "type": "agency",
      "via": "policyengine"
     },
     {
@@ -586,9 +705,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides free home weatherization improvements (insulation, air sealing, HVAC/water heater repair or replacement, and health/safety measures) to lower utility bills.",
+   "agency": {
+    "name": "Illinois Department of Commerce and Economic Opportunity (DCEO)",
+    "url": "https://dceo.illinois.gov/communityservices/homeweatherization.html"
+   },
+   "apply": {
+    "url": "https://dceo.illinois.gov/communityservices/homeweatherization.html",
+    "site": "Illinois DCEO (IHWAP)",
+    "phone": "1-833-711-0374",
+    "notes": "Apply through your local Community Action Agency or call Help Illinois Families at 1-833-711-0374.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-scretd",
@@ -601,7 +734,7 @@
    "categories": [
     "tax-credit"
    ],
-   "who": "People in Illinois who meet the program's rules.",
+   "who": "Illinois homeowners age 65 or older (by June 1) who have owned and occupied their home for at least 3 years and have household income within the statutory deferral limit.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -611,6 +744,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Senior Citizens Real Estate Tax Deferral Program (PIO-64) - Illinois DOR",
+     "url": "https://tax.illinois.gov/research/publications/pio-64.html",
+     "type": "agency"
+    },
     {
      "title": "320 ILCS 30/2 - Senior Citizens Real Estate Tax Deferral Act - Definitions",
      "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1454&ChapterID=31",
@@ -630,12 +768,6 @@
      "via": "policyengine"
     },
     {
-     "title": "Illinois Department of Revenue PIO-64, What is included in household income",
-     "url": "https://tax.illinois.gov/research/publications/pio-64.html",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
      "title": "SB1821 - Public Act (Effective 2025)",
      "url": "https://www.ilga.gov/legislation/BillStatus?DocNum=1821&GAID=18&DocTypeID=SB&LegId=160970&SessionID=114",
      "type": "statute",
@@ -648,9 +780,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Allows qualifying senior homeowners to defer property taxes as a low-interest (3% simple interest) state loan repaid when the home is sold or transferred.",
+   "agency": {
+    "name": "Illinois Department of Revenue & County Collectors",
+    "url": "https://tax.illinois.gov/research/publications/pio-64.html"
+   },
+   "apply": {
+    "url": "https://tax.illinois.gov/research/publications/pio-64.html",
+    "site": "Illinois Department of Revenue (PIO-64)",
+    "notes": "Apply annually by March 1 through your county collector / treasurer's office (such as the Cook County Treasurer).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-ipass-assist",
@@ -663,7 +808,7 @@
    "categories": [
     "tax-credit"
    ],
-   "who": "People in Illinois who meet the program's rules.",
+   "who": "Illinois residents (and nonresidents paying Illinois income tax) with household income at or below 250% of the federal poverty guideline driving passenger vehicles.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -672,10 +817,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "I-PASS Assist Program - Illinois Tollway",
+     "url": "https://agency.illinoistollway.com/assist",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides 50% toll savings on passenger vehicles, lowers upfront prepaid toll requirements, waives transponder deposits, and helps dismiss eligible past invoice fees.",
+   "agency": {
+    "name": "Illinois Tollway",
+    "url": "https://agency.illinoistollway.com/assist"
+   },
+   "apply": {
+    "url": "https://agency.illinoistollway.com/assist",
+    "site": "Illinois Tollway I-PASS Assist",
+    "notes": "Apply online through the Illinois Tollway I-PASS Assist portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-bap",
@@ -689,7 +853,7 @@
    "categories": [
     "transportation"
    ],
-   "who": "Riders in Chicago, Illinois with low incomes, older adults or people with disabilities, depending on the program.",
+   "who": "Low-income Illinois seniors (age 65+) and adults with disabilities (age 16+) who meet statewide Benefit Access Program income thresholds.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -700,15 +864,27 @@
    },
    "sources": [
     {
-     "title": "Illinois Department on Aging Benefit Access Program",
+     "title": "Benefit Access Program - Illinois Department on Aging",
      "url": "https://ilaging.illinois.gov/benefitsaccess.html",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Statewide program run by the Illinois Department on Aging (used in Chicago and across Illinois) unlocking free fixed-route transit rides and Secretary of State license plate discounts.",
+   "agency": {
+    "name": "Illinois Department on Aging",
+    "url": "https://ilaging.illinois.gov/benefitsaccess.html"
+   },
+   "apply": {
+    "url": "https://ilaging.illinois.gov/benefitsaccess.html",
+    "site": "Illinois Department on Aging",
+    "notes": "Apply online through the Illinois Department on Aging Benefit Access portal; approval qualifies riders for Seniors/Persons with Disabilities Ride Free transit passes and license plate fee discounts.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-cta-benefit",
@@ -722,7 +898,7 @@
    "categories": [
     "transportation"
    ],
-   "who": "Riders in Chicago, Illinois with low incomes, older adults or people with disabilities, depending on the program.",
+   "who": "Chicago-area transit riders who are seniors (65+), people with disabilities, students/children, or income-eligible SNAP/IDHS households (through RTA Access and Benefit Access free/reduced fare permits).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -731,10 +907,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "CTA Reduced Fare & Free Ride Programs - Chicago Transit Authority",
+     "url": "https://www.transitchicago.com/reduced-fare-programs/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides reduced-fare and free-ride transit passes on CTA buses and trains (coordinated regionally with RTA).",
+   "agency": {
+    "name": "Chicago Transit Authority (CTA) & Regional Transportation Authority (RTA)",
+    "url": "https://www.transitchicago.com/reduced-fare-programs/"
+   },
+   "apply": {
+    "url": "https://www.transitchicago.com/reduced-fare-programs/",
+    "site": "CTA Reduced Fare & Free Ride Programs",
+    "notes": "Apply for Reduced Fare, Ride Free (via Illinois Benefit Access), or Access permits through the RTA Fare Programs portal linked from transitchicago.com.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-ui",
@@ -745,13 +940,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Illinois Department of Employment Security"
+    "name": "Illinois Department of Employment Security (IDES)",
+    "url": "https://ides.illinois.gov/unemployment.html"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Illinois who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Illinois workers who lost their job through no fault of their own, earned sufficient base-period wages, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -761,6 +957,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Insurance - Illinois DES",
+     "url": "https://ides.illinois.gov/unemployment.html",
+     "type": "agency"
+    },
+    {
+     "title": "Unemployment Insurance Information - Illinois DES",
+     "url": "https://ides.illinois.gov/unemployment/insurance.html",
+     "type": "agency"
+    },
     {
      "title": "820 ILCS 405/401(I)(C)",
      "url": "https://ftp.ilga.gov/ILCS/Ch%200820/Act%200405/082004050K401.html",
@@ -798,10 +1004,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary weekly unemployment compensation benefits (with optional spouse or child dependent allowances) administered by IDES.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://ides.illinois.gov/unemployment.html",
+    "site": "Illinois DES Unemployment Insurance",
+    "notes": "File an initial claim and biweekly certifications online via IDES (requires an ILogin account).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "il-ctc",

@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Alabama. Alabama sets the income limits, amounts and work rules.",
+   "who": "Very low-income Alabama families with dependent minor children (or pregnant individuals) who meet income, resource, and JOBS work-program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -201,6 +201,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Family Assistance (TANF) - Alabama DHR",
+     "url": "https://dhr.alabama.gov/family-assistance/",
+     "type": "agency"
+    },
     {
      "title": "Alabama 2021 TANF State Plan - Attachment E Payment Standards",
      "url": "https://dhr.alabama.gov/wp-content/uploads/2021/09/2021-TANF-State-Plan.pdf#page=21",
@@ -214,9 +219,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Alabama's TANF cash assistance and JOBS employment-preparation program, administered through county DHR offices.",
+   "agency": {
+    "name": "Alabama Department of Human Resources",
+    "url": "https://dhr.alabama.gov/"
+   },
+   "apply": {
+    "url": "https://dhr.alabama.gov/family-assistance/",
+    "site": "Alabama DHR Family Assistance",
+    "notes": "Apply through your local county Department of Human Resources office; benefits are issued on an EBT card.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "al-ccsp",
@@ -230,7 +248,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Alabama, and families in school or training, with children under 13.",
+   "who": "Low- and moderate-income Alabama families with children under 13 (or older with special needs) whose parents are working, in school, or in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -240,6 +258,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Child Care Subsidy Overview - Alabama DHR",
+     "url": "https://dhr.alabama.gov/child-care/subsidy-overview/",
+     "type": "agency"
+    },
     {
      "title": "Alabama CCDF State Plan 2025-2027, Section 2.2.2",
      "url": "https://dhr.alabama.gov/wp-content/uploads/2023/04/2025-2027-CCDF-State-Plan-with-Approval-Letter.pdf#page=22",
@@ -265,9 +288,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Subsidizes child care costs for eligible working and student families; parents pay a sliding-scale weekly copayment based on income and family size.",
+   "agency": {
+    "name": "Alabama Department of Human Resources, Child Care Services Division",
+    "url": "https://dhr.alabama.gov/child-care/subsidy-overview/"
+   },
+   "apply": {
+    "url": "https://dhr.alabama.gov/child-care/subsidy-overview/",
+    "site": "Alabama DHR Child Care Subsidy",
+    "notes": "Apply through the regional Child Care Management Agency (CMA) serving your county, listed on the Alabama DHR website.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "al-liheap",
@@ -281,7 +317,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Alabama that pay for home energy.",
+   "who": "Low-income Alabama households that pay home energy costs and meet federal poverty income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -291,6 +327,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Low-Income Home Energy Assistance Program (LIHEAP) - ADECA",
+     "url": "https://adeca.alabama.gov/liheap/",
+     "type": "agency"
+    },
     {
      "title": "Alabama FY2026 LIHEAP State Plan, sections 1.1 and 3.5 (May-September cooling season; adopt the 2026 guidelines upon release) #page 4,12",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/AL_Plan_2026.pdf#page=4",
@@ -322,9 +363,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides regular winter heating, summer cooling, and crisis utility assistance through local Community Action Agencies across Alabama.",
+   "agency": {
+    "name": "Alabama Department of Economic and Community Affairs (ADECA)",
+    "url": "https://adeca.alabama.gov/liheap/"
+   },
+   "apply": {
+    "url": "https://adeca.alabama.gov/liheap/",
+    "site": "ADECA LIHEAP",
+    "notes": "Apply through the local Community Action Agency (CAA) serving your Alabama county; ADECA lists each county's agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "al-liheap-cooling",
@@ -338,7 +392,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Alabama that pay for home energy.",
+   "who": "Low-income Alabama households that pay electric or home cooling bills and meet LIHEAP income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -348,6 +402,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Low-Income Home Energy Assistance Program (LIHEAP) - ADECA",
+     "url": "https://adeca.alabama.gov/liheap/",
+     "type": "agency"
+    },
     {
      "title": "Alabama FY2026 LIHEAP State Plan, sections 1.1 and 3.5 (May-September cooling season; adopt the 2026 guidelines upon release) #page 4,12",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/AL_Plan_2026.pdf#page=4",
@@ -379,9 +438,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "The regular summer cooling component of Alabama's LIHEAP program, helping eligible households pay warm-weather electric bills.",
+   "agency": {
+    "name": "Alabama Department of Economic and Community Affairs (ADECA)",
+    "url": "https://adeca.alabama.gov/liheap/"
+   },
+   "apply": {
+    "url": "https://adeca.alabama.gov/liheap/",
+    "site": "ADECA LIHEAP",
+    "notes": "Cooling assistance is part of Alabama LIHEAP; apply during the summer open period through your local county Community Action Agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "al-ssp",
@@ -397,7 +469,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Alabama who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Very narrow group of Alabama aged, blind, or disabled adults in specialized care arrangements (such as licensed personal care or adult foster care) who meet state criteria; Alabama does not pay a general SSI supplement for people living independently.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -406,10 +478,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "State Assistance Programs for SSI Recipients - Alabama (SSA)",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/al.html",
+     "type": "agency"
+    },
+    {
+     "title": "SSI Benefits and State Supplements (SSA)",
+     "url": "https://www.ssa.gov/ssi/text-benefits-ussi.htm",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Alabama does not provide a general statewide SSI supplement for independent living. Its limited state-administered optional supplement applies only to specific specialized care arrangements through county DHR offices.",
+   "agency": {
+    "name": "Alabama Department of Human Resources",
+    "url": "https://dhr.alabama.gov/"
+   },
+   "apply": {
+    "url": "https://dhr.alabama.gov/",
+    "site": "Alabama Department of Human Resources",
+    "notes": "State-administered through local county DHR offices for specialized care settings only. For federal SSI, apply with the Social Security Administration at ssa.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "al-ui",
@@ -420,13 +516,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Alabama Department of Workforce"
+    "name": "Alabama Department of Labor",
+    "url": "https://adol.alabama.gov/claimants/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Alabama who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Workers in Alabama who became unemployed through no fault of their own, earned sufficient base-period wages, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -436,6 +533,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Claimants - Alabama Department of Labor",
+     "url": "https://adol.alabama.gov/claimants/",
+     "type": "agency"
+    },
     {
      "title": "Code of Alabama 1975, Section 25-4-74(d)",
      "url": "https://alaleg.gov/code-of-alabama?section=25-4-74",
@@ -473,10 +575,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary weekly unemployment compensation benefits administered by the Alabama Department of Labor.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://adol.alabama.gov/claimants/",
+    "site": "Alabama Department of Labor",
+    "phone": "1-866-234-5382",
+    "notes": "File an initial claim and weekly certifications online through the Alabama UI Claimant Portal (linked from adol.alabama.gov/claimants) or by calling 1-866-234-5382.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

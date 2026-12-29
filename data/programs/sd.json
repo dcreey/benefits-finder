@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in South Dakota's public schools.",
+   "who": "South Dakota students whose households qualify for federal reduced-price school meals. State funding under HB 1082 covers the copay so reduced-price breakfast and lunch cost $0.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SD Department of Education — Child and Adult Nutrition Services",
+     "url": "https://doe.sd.gov/cans/",
+     "type": "agency"
+    },
+    {
+     "title": "State of South Dakota News — Free and Reduced-Price School Meals",
+     "url": "https://news.sd.gov/news?id=news_kb_article_view&sysparm_article=KB0047111",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Under South Dakota HB 1082, the state covers reduced-price school meal copays so eligible students receive breakfast and lunch at $0.00.",
+   "apply": {
+    "url": "https://doe.sd.gov/cans/",
+    "site": "SD Department of Education",
+    "notes": "Submit a Free and Reduced-Price School Meals application through your child's school district (SNAP/TANF households are directly certified).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sd-tanf",
@@ -214,7 +234,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in South Dakota. South Dakota sets the income limits, amounts and work rules.",
+   "who": "Low-income South Dakota families with dependent children (or pregnant individuals) who meet income, resource, and work-program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -225,15 +245,29 @@
    },
    "sources": [
     {
+     "title": "SD DSS — Temporary Assistance for Needy Families (TANF)",
+     "url": "https://dss.sd.gov/economicassistance/tanf.aspx",
+     "type": "agency"
+    },
+    {
      "title": "South Dakota TANF State Plan - Income Requirements",
      "url": "https://dss.sd.gov/docs/economicassistance/tanf/TANFStatePlan.pdf#page=5",
      "type": "state-plan",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary cash assistance and employment support services through the South Dakota Department of Social Services.",
+   "apply": {
+    "url": "https://dss.sd.gov/economicassistance/tanf.aspx",
+    "site": "SD Department of Social Services",
+    "notes": "Apply online or through a local South Dakota DSS Economic Assistance office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sd-cca",
@@ -247,7 +281,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in South Dakota, and families in school or training, with children under 13.",
+   "who": "Low-income South Dakota families with children who need help paying for child care while parents work, attend school, or complete approved training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -257,6 +291,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SD DSS — Child Care Assistance",
+     "url": "https://dss.sd.gov/childcare/childcareassistance/",
+     "type": "agency"
+    },
     {
      "title": "South Dakota Child Care Assistance Rates, effective 8/3/2026",
      "url": "https://dss.sd.gov/docs/childcare/assistance/CCA_Weekly_Reimbursement_Rates.pdf",
@@ -294,9 +333,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the South Dakota Department of Social Services Division of Child Care Services.",
+   "apply": {
+    "url": "https://dss.sd.gov/childcare/childcareassistance/",
+    "site": "SD Department of Social Services",
+    "notes": "Apply through the South Dakota DSS Child Care Assistance program; families may pay a sliding-scale copayment.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sd-liheap",
@@ -310,7 +358,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in South Dakota that pay for home energy.",
+   "who": "Income-eligible South Dakota households that need help paying winter home heating bills or resolving energy emergencies.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -320,6 +368,16 @@
     }
    },
    "sources": [
+    {
+     "title": "SD DSS — Energy Assistance (LIEAP)",
+     "url": "https://dss.sd.gov/economicassistance/energyassistance/",
+     "type": "agency"
+    },
+    {
+     "title": "SD DSS — Energy Assistance Application",
+     "url": "https://dss.sd.gov/formsandpubs/docs/ENERGY/energyassistanceapplication.pdf",
+     "type": "form"
+    },
     {
      "title": "South Dakota Administrative Rule 67:15:01:18(1), Income exclusions",
      "url": "https://sdlegislature.gov/Rules/Administrative/67:15:01:18",
@@ -357,9 +415,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "South Dakota's Low Income Energy Assistance Program (LIEAP) helps eligible households pay heating fuel and utility costs.",
+   "apply": {
+    "url": "https://dss.sd.gov/economicassistance/energyassistance/",
+    "site": "SD Department of Social Services",
+    "notes": "Apply online or submit the Energy Assistance application to South Dakota DSS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sd-ssp",
@@ -375,7 +442,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in South Dakota who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "South Dakota residents who are 65 or older, blind, or disabled and receive federal SSI (modest monthly supplement for independent living; higher rates for assisted living or adult foster care).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -385,6 +452,16 @@
     }
    },
    "sources": [
+    {
+     "title": "SSA POMS SI DEN01415.011 — State Supplementation Payments in South Dakota",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415011DEN",
+     "type": "agency"
+    },
+    {
+     "title": "SD DSS — Economic Assistance",
+     "url": "https://dss.sd.gov/economicassistance/",
+     "type": "agency"
+    },
     {
      "title": "LTSS fee schedule effective July 2025, State Optional Supplemental Assisted Living (08054), note 2",
      "url": "https://www.dhs.sd.gov/content/dam/digital/united-states/south-dakota/sdo/pdf/long-term-services-and-supports/provider-portal/fee-schedules/LTSS-Fee-Schedule-and-In-Home-Services-Fee-Schedule-Effective-7-1-25.pdf#page=1",
@@ -404,12 +481,6 @@
      "via": "policyengine"
     },
     {
-     "title": "SSA POMS SI DEN01415.011 B.5.b",
-     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415011DEN",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
      "title": "ARSD 67:12:14:04",
      "url": "https://sdlegislature.gov/Rules/Administrative/67:12:14:04",
      "type": "regulation",
@@ -422,9 +493,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Optional state supplement administered by South Dakota DSS for eligible SSI recipients, with higher payment tiers for assisted living and adult foster care.",
+   "apply": {
+    "url": "https://dss.sd.gov/economicassistance/",
+    "site": "SD Department of Social Services",
+    "notes": "Apply for SSI through SSA and contact South Dakota DSS Economic Assistance regarding state supplemental payments.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sd-ui",
@@ -441,7 +521,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in South Dakota who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "South Dakota workers who lost their job through no fault of their own and meet base-period wage and active job-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -451,6 +531,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SD DLR — Division of Reemployment Assistance",
+     "url": "https://dlr.sd.gov/ra/",
+     "type": "agency"
+    },
     {
      "title": "SDCL § 61-6-4",
      "url": "https://sdlegislature.gov/api/Statutes/Statute/61-6-4",
@@ -482,10 +567,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Officially called Reemployment Assistance (formerly Unemployment Insurance) and administered by the South Dakota Department of Labor and Regulation.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://dlr.sd.gov/ra/",
+    "site": "SD Reemployment Assistance",
+    "notes": "File initial claims and weekly requests for payment through the SD Department of Labor and Regulation.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

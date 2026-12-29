@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Massachusetts's public schools.",
+   "who": "All K–12 students attending participating public schools in Massachusetts, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Massachusetts DESE: Office for Food and Nutrition Programs",
+     "url": "https://www.doe.mass.edu/cnp/",
+     "type": "agency"
+    },
+    {
+     "title": "Massachusetts FY24 Budget: Permanent Universal School Meals",
+     "url": "https://budget.digital.mass.gov/summary/fy24/outside-section/section-34-universal-school-meals-1/",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov and DESE. Permanent statewide universal free school breakfast and lunch for all participating public school students.",
+   "agency": {
+    "name": "Massachusetts Department of Elementary and Secondary Education (DESE)",
+    "url": "https://www.doe.mass.edu/"
+   },
+   "apply": {
+    "url": "https://www.doe.mass.edu/cnp/",
+    "site": "Massachusetts DESE Office for Food and Nutrition Programs",
+    "notes": "No meal application is needed for free breakfast and lunch; schools may still request household income forms to secure federal education funding.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-tafdc",
@@ -217,7 +241,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Massachusetts. Massachusetts sets the income limits, amounts and work rules.",
+   "who": "Low-income Massachusetts families with dependent children, pregnant individuals, and relative caregivers who meet income and program rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -226,10 +250,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Mass.gov: Transitional Aid to Families with Dependent Children (TAFDC)",
+     "url": "https://www.mass.gov/how-to/transitional-aid-to-families-with-dependent-children-tafdc",
+     "type": "agency"
+    },
+    {
+     "title": "DTA Connect",
+     "url": "https://dtaconnect.eohhs.mass.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov. TAFDC is Massachusetts's TANF cash assistance program, providing monthly grants plus employment, training, and child care referrals.",
+   "agency": {
+    "name": "Massachusetts Department of Transitional Assistance (DTA)",
+    "url": "https://www.mass.gov/orgs/department-of-transitional-assistance"
+   },
+   "apply": {
+    "url": "https://dtaconnect.eohhs.mass.gov/",
+    "site": "DTA Connect",
+    "notes": "Apply online via DTA Connect, by phone, or at a local DTA office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-ccfa",
@@ -243,7 +291,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Massachusetts, and families in school or training, with children under 13.",
+   "who": "Income-eligible Massachusetts families who need help paying for child care or out-of-school-time care while working, in school, or in approved training (or via DTA/DCF referral).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -252,10 +300,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Mass.gov: Apply for funds to help pay for child care (CCFA)",
+     "url": "https://www.mass.gov/how-to/apply-for-funds-to-help-pay-for-child-care",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov. Pays child care subsidies directly to participating providers with a sliding-scale parent fee (often $0 for lower-income families).",
+   "agency": {
+    "name": "Massachusetts Department of Early Education and Care (EEC)",
+    "url": "https://www.mass.gov/orgs/department-of-early-education-and-care"
+   },
+   "apply": {
+    "url": "https://www.mass.gov/how-to/apply-for-funds-to-help-pay-for-child-care",
+    "site": "Mass.gov Child Care Financial Assistance",
+    "notes": "Apply via Mass.gov / MyChildCareMA or through a local Family Access Administrator (call Mass 211 for help).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-liheap",
@@ -269,7 +336,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Massachusetts that pay for home energy.",
+   "who": "Income-eligible Massachusetts homeowners and renters who pay for home heating bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -279,6 +346,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Mass.gov: Learn about Home Energy Assistance (HEAP)",
+     "url": "https://www.mass.gov/info-details/learn-about-home-energy-assistance-heap",
+     "type": "agency"
+    },
+    {
+     "title": "Massachusetts HEAP Online Application Portal",
+     "url": "https://www.toapply.org/MassLIHEAP",
+     "type": "application"
+    },
     {
      "title": "Massachusetts HEAP FY 2026 Cold Relief Brochure",
      "url": "https://www.mass.gov/doc/fy-2026-cold-relief-brochure-0/download#page=1",
@@ -304,21 +381,28 @@
      "via": "policyengine"
     },
     {
-     "title": "Fiscal Year 2026 Home Energy Assistance Program (HEAP) Income Eligibility and Benefit Levels",
-     "url": "https://www.mass.gov/info-details/learn-about-home-energy-assistance-heap",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
      "title": "Executive Office of Housing and Livable Communities, Enrollment Now Open for Massachusetts Home Energy Assistance Program",
      "url": "https://www.mass.gov/news/enrollment-now-open-for-massachusetts-home-energy-assistance-program",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov. Commonly called Fuel Assistance or HEAP; helps pay winter heating bills and connects households to heating system repair and weatherization.",
+   "agency": {
+    "name": "Massachusetts Executive Office of Housing and Livable Communities",
+    "url": "https://www.mass.gov/orgs/executive-office-of-housing-and-livable-communities"
+   },
+   "apply": {
+    "url": "https://www.toapply.org/MassLIHEAP",
+    "site": "Massachusetts Home Energy Assistance Portal",
+    "notes": "Apply online through the state HEAP portal or through your local Community Action Agency during the winter heating season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-state-supplement",
@@ -334,7 +418,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Massachusetts who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Massachusetts residents who receive federal SSI (aged 65+, blind, or disabled), or who would qualify for SSI except for slightly higher income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -343,10 +427,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Mass.gov: Massachusetts State Supplement Program (SSP)",
+     "url": "https://www.mass.gov/massachusetts-state-supplement-program-ssp",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov. Adds a monthly state-funded payment on top of federal SSI based on living arrangement and category.",
+   "agency": {
+    "name": "Massachusetts Department of Transitional Assistance (DTA)",
+    "url": "https://www.mass.gov/orgs/department-of-transitional-assistance"
+   },
+   "apply": {
+    "url": "https://www.mass.gov/massachusetts-state-supplement-program-ssp",
+    "site": "Mass.gov State Supplement Program (SSP)",
+    "notes": "Eligibility is usually set up automatically when you are approved for federal SSI through SSA; manage SSP benefits through Massachusetts DTA.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-mbta-reduced-fare",
@@ -359,7 +462,7 @@
    "categories": [
     "transportation"
    ],
-   "who": "Riders in Massachusetts with low incomes, older adults or people with disabilities, depending on the program.",
+   "who": "Massachusetts riders ages 18 to 64 with low incomes enrolled in qualifying programs (such as SNAP, MassHealth, TAFDC, EAEDC, or MassGrant), plus separate reduced-fare passes for seniors 65+, youth, and riders with disabilities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -368,10 +471,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "MBTA: Income-Eligible Reduced Fares",
+     "url": "https://www.mbta.com/fares/reduced/income-eligible",
+     "type": "agency"
+    },
+    {
+     "title": "MyCharlie Reduced Fares Application",
+     "url": "https://mycharlie.mbta.com/reduced",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on mbta.com. Provides roughly 50% off subway, bus, Commuter Rail, and ferry fares (plus reduced RIDE fares).",
+   "agency": {
+    "name": "Massachusetts Bay Transportation Authority (MBTA)",
+    "url": "https://www.mbta.com/"
+   },
+   "apply": {
+    "url": "https://mycharlie.mbta.com/reduced",
+    "site": "MyCharlie Reduced Fares",
+    "notes": "Apply online through MyCharlie or at a participating community partner location.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-eaedc",
@@ -384,7 +511,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Massachusetts who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Very low-income Massachusetts residents who do not qualify for TAFDC, including adults 65+, people unable to work for at least 60 days due to a disability, certain caretakers, and children cared for by non-relatives.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -394,6 +521,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Mass.gov: Emergency Aid to the Elderly, Disabled, and Children (EAEDC)",
+     "url": "https://www.mass.gov/info-details/emergency-aid-to-the-elderly-disabled-and-children-eaedc",
+     "type": "agency"
+    },
+    {
+     "title": "DTA Connect",
+     "url": "https://dtaconnect.eohhs.mass.gov/",
+     "type": "application"
+    },
     {
      "title": "Emergency Aid to the Elderly Disabled and Children (EAEDC) Living Arrangement",
      "url": "https://www.mass.gov/lists/emergency-aid-to-the-elderly-disabled-and-children-eaedc-living-arrangement",
@@ -425,9 +562,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov. State-funded cash assistance program run by Massachusetts DTA.",
+   "agency": {
+    "name": "Massachusetts Department of Transitional Assistance (DTA)",
+    "url": "https://www.mass.gov/orgs/department-of-transitional-assistance"
+   },
+   "apply": {
+    "url": "https://dtaconnect.eohhs.mass.gov/",
+    "site": "DTA Connect",
+    "notes": "Apply online through DTA Connect, by phone, or at a local DTA office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-connector-care",
@@ -440,7 +590,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Massachusetts who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Income-eligible Massachusetts residents who qualify for subsidized coverage through the Massachusetts Health Connector (including expanded income pilot tiers).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -450,6 +600,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Massachusetts Health Connector: Affordable Health Insurance Programs (ConnectorCare)",
+     "url": "https://www.mahealthconnector.org/learn/programs",
+     "type": "agency"
+    },
+    {
+     "title": "Massachusetts Health Connector",
+     "url": "https://www.mahealthconnector.org/",
+     "type": "application"
+    },
     {
      "title": "956 CMR 12.04(3)(a)2 and (b)1-2",
      "url": "https://www.mass.gov/doc/956-cmr-12-eligibility-enrollment-and-hearing-process-for-connector-programs/download#page=5",
@@ -487,9 +647,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on mahealthconnector.org. State-and-federally subsidized plans featuring low or $0 monthly premiums, low copays, and no deductibles.",
+   "agency": {
+    "name": "Massachusetts Health Connector",
+    "url": "https://www.mahealthconnector.org/"
+   },
+   "apply": {
+    "url": "https://www.mahealthconnector.org/",
+    "site": "Massachusetts Health Connector",
+    "notes": "Apply through the Massachusetts Health Connector; eligibility for ConnectorCare is determined automatically during your Marketplace application.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-ui",
@@ -500,13 +673,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Massachusetts Department of Unemployment Assistance"
+    "name": "Massachusetts Department of Unemployment Assistance (DUA)",
+    "url": "https://www.mass.gov/orgs/department-of-unemployment-assistance-dua"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Massachusetts who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Massachusetts workers who lost their job or had hours significantly reduced through no fault of their own and meet state base-period earnings rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -516,6 +690,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Mass.gov: Unemployment Insurance for Workers",
+     "url": "https://www.mass.gov/unemployment-insurance-for-workers",
+     "type": "agency"
+    },
     {
      "title": "M.G.L. c. 151A, § 29(c)",
      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151a/Section29",
@@ -553,10 +732,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Mass.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.mass.gov/unemployment-insurance-for-workers",
+    "site": "Mass.gov Unemployment Insurance",
+    "notes": "File new claims and request weekly benefits online through Mass.gov using a MyMassGov account.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ma-child-and-family-credit-or-dependent-care-credit",

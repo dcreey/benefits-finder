@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Idaho. Idaho sets the income limits, amounts and work rules.",
+   "who": "Very low-income Idaho families with minor children (and eligible relative caregivers) who meet state income, resource, and work-preparation rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "About TAFI - Idaho Department of Health and Welfare",
+     "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/about-tafi",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary Assistance for Families in Idaho (TANF) provides temporary monthly cash aid (up to a 24-month lifetime limit for most families) and work services.",
+   "agency": {
+    "name": "Idaho Department of Health and Welfare (IDHW)",
+    "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/about-tafi"
+   },
+   "apply": {
+    "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/about-tafi",
+    "site": "Idaho DHW (TAFI)",
+    "notes": "Apply online via Idalink (idalink.idaho.gov) or at an Idaho Department of Health and Welfare office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "id-iccp",
@@ -214,7 +233,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Idaho, and families in school or training, with children under 13.",
+   "who": "Low-income Idaho families with children under 13 (or older with a qualifying disability) whose parents are working, attending school or job training, or participating in TAFI.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +243,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Idaho Child Care Program (ICCP) - Idaho DHW",
+     "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/idaho-child-care-program",
+     "type": "agency"
+    },
     {
      "title": "Idaho Child Care Program Local Market Rates, effective July 1, 2025",
      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?dbid=0&id=19508&repo=PUBLIC-DOCUMENTS",
@@ -249,21 +273,28 @@
      "via": "policyengine"
     },
     {
-     "title": "Idaho Department of Health and Welfare, Idaho Child Care Program",
-     "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/idaho-child-care-program",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
      "title": "Idaho CCDF Plan FFY 2022-2024, sec. 4.4.1(c)(i), part time is 24 or fewer and full time is 25 or more qualifying activity hours per week",
      "url": "https://acf.gov/sites/default/files/documents/occ/4.4.1c-FFY2022.pdf#page=3",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps eligible families pay for state-registered child care providers on a sliding-scale copayment basis.",
+   "agency": {
+    "name": "Idaho Department of Health and Welfare (IDHW)",
+    "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/idaho-child-care-program"
+   },
+   "apply": {
+    "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/idaho-child-care-program",
+    "site": "Idaho Child Care Program (IDHW)",
+    "notes": "Apply online via Idalink (idalink.idaho.gov) or submit an application to Idaho DHW.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "id-liheap",
@@ -277,7 +308,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Idaho that pay for home energy.",
+   "who": "Low-income Idaho households paying home heating bills whose income meets state LIHEAP guidelines (generally up to 60% of State Median Income).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -287,6 +318,11 @@
     }
    },
    "sources": [
+    {
+     "title": "About Heating Assistance (LIHEAP) - Idaho DHW",
+     "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/home-heating-and-utility-assistance/about-heating-assistance",
+     "type": "agency"
+    },
     {
      "title": "Idaho FY2026 LIHEAP State Plan",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/ID_Plan_2026.pdf#page=8",
@@ -324,9 +360,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides one-time winter heating payments directly to utility/fuel vendors, year-round crisis heating aid, and weatherization referrals through local Community Action Agencies.",
+   "agency": {
+    "name": "Idaho Department of Health and Welfare (IDHW)",
+    "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/home-heating-and-utility-assistance/about-heating-assistance"
+   },
+   "apply": {
+    "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/home-heating-and-utility-assistance/about-heating-assistance",
+    "site": "Idaho DHW Heating Assistance",
+    "notes": "Apply through your local Community Action Agency (seasonal heating opens in October for vulnerable households and November for all others; crisis help is available year-round).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "id-aabd",
@@ -342,7 +391,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Idaho who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Idaho residents who are 65 or older, blind, or disabled and meet strict state income and resource guidelines (supplementing federal SSI).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -351,10 +400,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Financial Assistance (AABD) - Idaho DHW",
+     "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Aid to the Aged, Blind, and Disabled (AABD) provides state-administered monthly cash assistance supplementing income for eligible low-income Idaho seniors and people with disabilities.",
+   "agency": {
+    "name": "Idaho Department of Health and Welfare (IDHW)",
+    "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance"
+   },
+   "apply": {
+    "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance",
+    "site": "Idaho DHW Financial Assistance",
+    "notes": "Apply online through Idalink (idalink.idaho.gov) or through an Idaho Department of Health and Welfare office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "id-ui",
@@ -365,13 +433,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Idaho Department of Labor"
+    "name": "Idaho Department of Labor",
+    "url": "https://www2.labor.idaho.gov/ClaimantPortal/Login"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Idaho who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Idaho workers who lost their job through no fault of their own, meet base-period wage requirements, and are able, available, and actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -381,6 +450,11 @@
     }
    },
    "sources": [
+    {
+     "title": "IDOL Claimant Portal - Idaho Department of Labor",
+     "url": "https://www2.labor.idaho.gov/ClaimantPortal/Login",
+     "type": "application"
+    },
     {
      "title": "Idaho Code § 72-1367(3)",
      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title72/T72CH13/SECT72-1367/",
@@ -418,10 +492,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary weekly unemployment compensation benefits administered by the Idaho Department of Labor.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www2.labor.idaho.gov/ClaimantPortal/Login",
+    "site": "Idaho DOL Claimant Portal",
+    "notes": "File initial and weekly claims online through the Idaho Department of Labor Claimant Portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "id-ctc",
@@ -436,7 +519,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in Idaho with children who meet the credit's age and income rules.",
+   "who": "Expired tax credit. Idaho's non-refundable Child Tax Credit ($205 per qualifying child under Idaho Code § 63-3029L) applied only to tax years beginning before January 1, 2026.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -446,6 +529,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Idaho Code § 63-3029L (Child Tax Credit Sunset Provision)",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3029l/",
+     "type": "statute"
+    },
     {
      "title": "Idaho child tax credit worksheet amount",
      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH30/SECT63-3029L/",
@@ -483,9 +571,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Ended: Idaho Code § 63-3029L sunsetted on January 1, 2026 and is no longer available for tax year 2026 and later.",
+   "status": "ended",
+   "agency": {
+    "name": "Idaho State Tax Commission",
+    "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3029l/"
+   },
+   "apply": {
+    "url": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3029l/",
+    "site": "Idaho Code § 63-3029L",
+    "notes": "Sunsetted effective for tax years beginning on or after January 1, 2026 (still applicable only when filing or amending 2018–2025 Idaho returns).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

@@ -195,7 +195,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Washington's public schools.",
+   "who": "Students in Washington public schools who qualify for federal reduced-price school meals. State legislation (HB 1342) eliminated reduced-price breakfast and lunch copays so eligible students eat at no cost; HB 1238 also provides universal free meals at elementary schools with 30%+ free/reduced eligibility.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -203,10 +203,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Washington OSPI — Meals for Washington Students",
+     "url": "https://ospi.k12.wa.us/policy-funding/child-nutrition/school-meals/meals-washington-students",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Washington state law eliminates family copays for students certified for reduced-price breakfast and lunch and funds universal free meals at qualifying elementary schools.",
+   "apply": {
+    "url": "https://ospi.k12.wa.us/policy-funding/child-nutrition/school-meals/meals-washington-students",
+    "site": "Washington OSPI",
+    "notes": "Submit the Child Nutrition Eligibility and Education Benefit (CNEEB) application through your local school district.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-tanf",
@@ -220,7 +235,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Washington. Washington sets the income limits, amounts and work rules.",
+   "who": "Low-income Washington families with children (or pregnant individuals) who need temporary monthly cash assistance and WorkFirst employment and training support.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -230,6 +245,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Washington DSHS — TANF, State Family Assistance, and WorkFirst",
+     "url": "https://www.dshs.wa.gov/family-food-and-housing-services/cash-assistance/temporary-assistance-needy-families-state-family-assistance-and-workfirst",
+     "type": "agency"
+    },
+    {
+     "title": "Washington Connection Portal",
+     "url": "https://www.washingtonconnection.org/",
+     "type": "application"
+    },
     {
      "title": "WAC 388-404-0005(3)(b) - How Does a Child's Age and Attendance in School Affect Their Eligibility for TANF and SFA",
      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=388-404-0005",
@@ -267,9 +292,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "WorkFirst is Washington's TANF cash assistance and workforce support program administered by DSHS.",
+   "apply": {
+    "url": "https://www.washingtonconnection.org/",
+    "site": "Washington Connection",
+    "notes": "Apply online via Washington Connection or at a local DSHS Community Services Office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-wccc",
@@ -283,7 +317,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Washington, and families in school or training, with children under 13.",
+   "who": "Income-eligible Washington families with children under 13 (or under 19 with special needs) who need help paying for child care while parents work or participate in approved education or training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -292,10 +326,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Washington DCYF — Working Connections Child Care (WCCC)",
+     "url": "https://dcyf.wa.gov/services/earlylearning-childcare/getting-help/wccc",
+     "type": "agency"
+    },
+    {
+     "title": "Washington Connection Portal",
+     "url": "https://www.washingtonconnection.org/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Washington State Department of Children, Youth, and Families (DCYF); eligible families pay a sliding-scale monthly copayment.",
+   "apply": {
+    "url": "https://www.washingtonconnection.org/",
+    "site": "Washington Connection",
+    "notes": "Apply online via Washington Connection or call the DCYF Child Care Subsidy Contact Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-eceap",
@@ -310,7 +364,7 @@
     "child-care",
     "education"
    ],
-   "who": "Young children in Washington from families with low incomes.",
+   "who": "Washington children ages 3 and 4 from families furthest from opportunity (generally up to 36% of state median income, tribal families up to 100% SMI, children experiencing homelessness, or children qualifying for special education).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -320,6 +374,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Washington DCYF — Early Childhood Education and Assistance Program (ECEAP)",
+     "url": "https://dcyf.wa.gov/services/earlylearning-childcare/find-child-care/eceap",
+     "type": "agency"
+    },
     {
      "title": "RCW 43.216.505 Eligible children",
      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=43.216.505",
@@ -357,9 +416,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Free state-funded comprehensive preschool program for eligible 3- and 4-year-olds administered by Washington DCYF.",
+   "apply": {
+    "url": "https://dcyf.wa.gov/services/earlylearning-childcare/find-child-care/eceap",
+    "site": "Washington DCYF (ECEAP)",
+    "notes": "Use DCYF's provider locator to apply through a local ECEAP program in your area.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-birth-to-three-eceap",
@@ -374,7 +442,7 @@
     "child-care",
     "education"
    ],
-   "who": "Young children in Washington from families with low incomes.",
+   "who": "Income-eligible Washington infants and toddlers under age 3 (and pregnant individuals) served by Washington's Birth-to-Three ECEAP early learning and family support program under RCW 43.216.578.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -385,10 +453,14 @@
    },
    "sources": [
     {
-     "title": "RCW 43.216.578 Birth-to-three ECEAP — Eligibility",
+     "title": "RCW 43.216.578 — Birth-to-Three ECEAP Eligibility",
      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=43.216.578",
-     "type": "statute",
-     "via": "policyengine"
+     "type": "statute"
+    },
+    {
+     "title": "Washington DCYF — ECEAP",
+     "url": "https://dcyf.wa.gov/services/earlylearning-childcare/find-child-care/eceap",
+     "type": "agency"
     },
     {
      "title": "WAC 110-425 Birth to Three ECEAP definition (birth to age 3)",
@@ -403,9 +475,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded infant and toddler counterpart to ECEAP (Early ECEAP / Birth-to-Three ECEAP) authorized under RCW 43.216.578 and overseen by DCYF.",
+   "apply": {
+    "url": "https://dcyf.wa.gov/services/earlylearning-childcare/find-child-care/eceap",
+    "site": "Washington DCYF (ECEAP)",
+    "notes": "Contact a participating local ECEAP/Early ECEAP provider through Washington DCYF.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-liheap",
@@ -419,7 +500,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Washington that pay for home energy.",
+   "who": "Income-eligible Washington households needing assistance paying home heating, cooling, or utility bills or preventing shut-offs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -429,6 +510,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Washington Dept. of Commerce — Low-Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://www.commerce.wa.gov/community-opportunities/liheap/",
+     "type": "agency"
+    },
     {
      "title": "FY2026 State Plan, section 2.1",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/WA_Plan_2026.pdf#page=8",
@@ -448,9 +534,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Overseen by the Washington State Department of Commerce and delivered locally by Community Action Agencies and tribal organizations.",
+   "apply": {
+    "url": "https://www.commerce.wa.gov/community-opportunities/liheap/",
+    "site": "Washington Dept. of Commerce",
+    "notes": "Find your local Community Action Agency on the WA Department of Commerce LIHEAP page to apply.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-ssp",
@@ -466,7 +561,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Washington who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Certain Washington residents who receive federal SSI (aged 65+, blind, disabled, or eligible couples/institutional categories defined by DSHS) and qualify for Washington's State Supplementary Payment.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -476,6 +571,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Washington DSHS — State Supplemental Payment (SSP) Fact Sheet",
+     "url": "https://www.dshs.wa.gov/sites/default/files/2026-09/rev1397.pdf",
+     "type": "agency"
+    },
     {
      "title": "WAC 388-478-0055(2)(a) Monthly state supplemental payment standards — STANDARD rates",
      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=388-478-0055",
@@ -513,9 +613,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement managed by Washington DSHS for qualifying SSI recipient groups under WAC 388-478-0055.",
+   "apply": {
+    "url": "https://www.washingtonconnection.org/",
+    "site": "Washington Connection (DSHS)",
+    "notes": "Federal SSI is handled by SSA; Washington DSHS administers the State Supplementary Payment for eligible SSI groups.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-ui",
@@ -532,7 +641,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Washington who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Washington workers who lost their job through no fault of their own and meet Employment Security Department base-year hours (at least 680 hours) and work-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -542,6 +651,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Washington Employment Security Department — Unemployment Benefits",
+     "url": "https://esd.wa.gov/get-financial-help/unemployment-benefits",
+     "type": "agency"
+    },
     {
      "title": "RCW 50.04.030",
      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=50.04.030",
@@ -579,10 +693,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Washington State Employment Security Department (ESD).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://esd.wa.gov/get-financial-help/unemployment-benefits",
+    "site": "Washington ESD",
+    "notes": "Apply online via eServices on esd.wa.gov and file weekly claims.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-cascade-care-savings",
@@ -598,7 +721,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Washington who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Washington residents with household incomes up to 250% FPL who enroll in a Cascade Care Silver or Gold health plan through Washington Healthplanfinder.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -609,15 +732,29 @@
    },
    "sources": [
     {
+     "title": "Washington Healthplanfinder — Cascade Care Plans & Savings",
+     "url": "https://www.wahealthplanfinder.org/us/en/my-account/my-coverage/cascade-care-health-plans.html",
+     "type": "agency"
+    },
+    {
      "title": "RCW 43.71.110 (Washington state premium assistance)",
      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=43.71.110",
      "type": "statute",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded premium assistance program (RCW 43.71.110) that stacks on top of federal marketplace tax credits for eligible Cascade Care Silver and Gold plan enrollees.",
+   "apply": {
+    "url": "https://www.wahealthplanfinder.org/us/en/my-account/my-coverage/cascade-care-health-plans.html",
+    "site": "Washington Healthplanfinder",
+    "notes": "Apply through Washington Healthplanfinder and select a Cascade Care Silver or Gold plan; savings apply automatically.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wa-working-families-tax-credit",

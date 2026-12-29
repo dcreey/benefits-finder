@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Vermont's public schools.",
+   "who": "Vermont public school students eligible for reduced-price meals. Under Vermont's permanent Universal School Meals law (Act 64), breakfast and lunch are free for all public school students, eliminating reduced-price meal copays.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Vermont Agency of Education — Universal School Meals Implementation Guidance",
+     "url": "https://education.vermont.gov/documents/guidance-universal-meals-2023-24",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Superseded/absorbed into Vermont's permanent Universal School Meals program (Act 64 of 2023), which covers breakfast and lunch at $0 for all public school students.",
+   "apply": {
+    "url": "https://education.vermont.gov/documents/guidance-universal-meals-2023-24",
+    "site": "Vermont Agency of Education",
+    "notes": "No application is required for free school meals at Vermont public schools; schools still collect Household Income Forms for education funding.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-vermont-universal-school-meals",
@@ -218,7 +233,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Vermont's public schools.",
+   "who": "All students enrolled in Vermont public schools and approved independent schools participating in federal school meal programs receive free breakfast and lunch regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -226,10 +241,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Vermont Agency of Education — Universal School Meals Implementation Guidance",
+     "url": "https://education.vermont.gov/documents/guidance-universal-meals-2023-24",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Made permanent by Vermont Act 64 (2023) and administered by the Vermont Agency of Education.",
+   "apply": {
+    "url": "https://education.vermont.gov/documents/guidance-universal-meals-2023-24",
+    "site": "Vermont Agency of Education",
+    "notes": "Meals are provided automatically at no cost at participating schools; families do not need to qualify by income.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-reach-up",
@@ -243,7 +273,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Vermont. Vermont sets the income limits, amounts and work rules.",
+   "who": "Low-income Vermont families with dependent children who need monthly cash assistance and case management to support employment, education, and family stability.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -254,15 +284,34 @@
    },
    "sources": [
     {
+     "title": "Vermont DCF — Reach Up",
+     "url": "https://dcf.vermont.gov/benefits/reachup",
+     "type": "agency"
+    },
+    {
+     "title": "Vermont DCF — Benefits & Services",
+     "url": "https://dcf.vermont.gov/benefits",
+     "type": "application"
+    },
+    {
      "title": "Vermont TANF State Plan 2024-2027, Attachment C",
      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Benefits/VT-TANF-State-Plan-2024-2027.pdf#page=23",
      "type": "state-plan",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Vermont's TANF cash assistance and family support program administered by DCF Economic Services Division.",
+   "apply": {
+    "url": "https://dcf.vermont.gov/benefits/reachup",
+    "site": "Vermont DCF (Reach Up)",
+    "notes": "Apply online via MyBenefits or through the Vermont DCF Economic Services Division.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-ccfap",
@@ -276,7 +325,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Vermont, and families in school or training, with children under 13.",
+   "who": "Eligible Vermont families with children who have an accepted service need (work, job training, education, or family support) and meet income guidelines for regulated child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -285,10 +334,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Vermont DCF — Child Care Financial Assistance Program (CCFAP)",
+     "url": "https://dcf.vermont.gov/benefits/ccfap",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Vermont DCF Child Development Division to help families pay for regulated child care.",
+   "apply": {
+    "url": "https://dcf.vermont.gov/benefits/ccfap",
+    "site": "Vermont DCF (CCFAP)",
+    "notes": "Apply online via the CDDIS Parent Portal or through your local community child care support agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-liheap",
@@ -302,7 +366,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Vermont that pay for home energy.",
+   "who": "Income-eligible Vermont households (renters or homeowners) needing help paying seasonal home heating bills or heating emergencies.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -312,6 +376,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Vermont DCF — Seasonal Fuel Assistance",
+     "url": "https://dcf.vermont.gov/benefits/fuel",
+     "type": "agency"
+    },
     {
      "title": "33 V.S.A. § 2604(a)",
      "url": "https://legislature.vermont.gov/statutes/section/33/026/02604",
@@ -349,9 +418,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Vermont's LIHEAP heating program; eligibility can also qualify households for weatherization and higher 3SquaresVT (SNAP) benefits.",
+   "apply": {
+    "url": "https://dcf.vermont.gov/benefits/fuel",
+    "site": "Vermont DCF (Fuel Assistance)",
+    "notes": "Apply online via Vermont DCF Benefits or submit a Fuel Assistance application.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-aabd",
@@ -367,7 +445,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Vermont who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Vermont residents who are 65 or older, blind, or disabled and qualify for federal SSI, receiving an optional state cash supplement under 33 V.S.A. Chapter 13.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -377,6 +455,16 @@
     }
    },
    "sources": [
+    {
+     "title": "33 V.S.A. § 1302 — State Aid to the Aged, Blind, and Disabled",
+     "url": "https://legislature.vermont.gov/statutes/section/33/013/01302",
+     "type": "statute"
+    },
+    {
+     "title": "SSA POMS SI 01415.058 — Vermont Optional Supplementary Payment",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058",
+     "type": "agency"
+    },
     {
      "title": "POMS SI 01415.058 M.2.b, Vermont January 2026 couple payment levels",
      "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#m2b",
@@ -414,9 +502,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement added to federal SSI under 33 V.S.A. Chapter 13, with amounts based on living arrangement.",
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration",
+    "notes": "Apply for federal SSI through SSA; Vermont's AABD optional state supplement is coordinated with federal SSI eligibility.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-ui",
@@ -433,7 +530,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Vermont who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Vermont workers who lost their job through no fault of their own and meet Vermont Department of Labor base-period wage and work-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -443,6 +540,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Vermont Department of Labor — Unemployment Insurance",
+     "url": "https://labor.vermont.gov/unemployment-insurance",
+     "type": "agency"
+    },
     {
      "title": "21 V.S.A. § 1338(d)(1)(B)",
      "url": "https://legislature.vermont.gov/statutes/section/21/017/01338",
@@ -480,10 +582,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Vermont Department of Labor.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://labor.vermont.gov/unemployment-insurance",
+    "site": "Vermont Department of Labor",
+    "notes": "File initial claims and weekly certifications through the Vermont Department of Labor online claimant portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-premium-assistance",
@@ -499,7 +610,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Vermont who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Income-eligible Vermont Health Connect enrollees purchasing qualified health plans who qualify for additional state-funded premium subsidies on top of federal APTC.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -510,15 +621,19 @@
    },
    "sources": [
     {
+     "title": "Vermont Health Connect — Financial Help (Vermont Premium Assistance)",
+     "url": "https://info.healthconnect.vermont.gov/financial-help",
+     "type": "agency"
+    },
+    {
+     "title": "Vermont Health Connect — Eligibility Tables",
+     "url": "https://info.healthconnect.vermont.gov/compare-plans/eligibility-tables",
+     "type": "agency"
+    },
+    {
      "title": "33 V.S.A. § 1812(a)(2)",
      "url": "https://legislature.vermont.gov/statutes/section/33/018/01812",
      "type": "statute",
-     "via": "policyengine"
-    },
-    {
-     "title": "Vermont Health Connect — VPA lowers your bill by 1.5% of household income",
-     "url": "https://info.healthconnect.vermont.gov/financial-help",
-     "type": "agency",
      "via": "policyengine"
     },
     {
@@ -546,9 +661,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded health insurance premium subsidy administered by the Department of Vermont Health Access through Vermont Health Connect.",
+   "apply": {
+    "url": "https://info.healthconnect.vermont.gov/financial-help",
+    "site": "Vermont Health Connect",
+    "notes": "Apply for coverage through Vermont Health Connect; Vermont Premium Assistance is calculated automatically alongside federal tax credits.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "vt-ctc",

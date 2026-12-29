@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Virginia. Virginia sets the income limits, amounts and work rules.",
+   "who": "Low-income Virginia families with dependent children who meet income, resource, and VIEW employment program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -201,6 +201,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Virginia DSS — Temporary Assistance for Needy Families (TANF)",
+     "url": "https://www.dss.virginia.gov/relief/tanf/",
+     "type": "agency"
+    },
+    {
+     "title": "Virginia CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
     {
      "title": "Virginia TANF Manual Section 302 - Child Support Disregard",
      "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/tanfx2fview/tanf/Chapter-300---Need-and-Amount-of-Assistance.pdf#page=61",
@@ -238,9 +248,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash assistance and employment support (VIEW) through the Virginia Department of Social Services.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "notes": "Apply online via CommonHelp or through your local Department of Social Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-ccsp",
@@ -254,7 +273,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Virginia, and families in school or training, with children under 13.",
+   "who": "Income-eligible Virginia families with children who need help paying for child care while parents work, look for work, or attend school or job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -264,6 +283,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Child Care VA (Virginia DOE) — Paying for Child Care (Child Care Subsidy Program)",
+     "url": "https://www.childcare.virginia.gov/families/paying-for-child-care",
+     "type": "agency"
+    },
+    {
+     "title": "Virginia CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
     {
      "title": "8VAC20-790-30",
      "url": "https://law.lis.virginia.gov/admincode/title8/agency20/chapter790/section30/",
@@ -301,9 +330,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Overseen by the Virginia Department of Education and administered locally by Departments of Social Services.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "notes": "Apply online through CommonHelp or contact your local Department of Social Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-eap",
@@ -317,7 +355,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Virginia that pay for home energy.",
+   "who": "Income-eligible Virginia households that need help paying home heating bills (Fuel Assistance), energy emergencies (Crisis Assistance), or summer cooling bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -327,6 +365,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Virginia DSS — Energy Assistance Program (EAP)",
+     "url": "https://www.dss.virginia.gov/relief/ea/",
+     "type": "agency"
+    },
+    {
+     "title": "Virginia CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
     {
      "title": "Virginia Energy Assistance Manual, Volume IX, Chapter B.6.c Income Disregard/Medical Deduction and Chapter D.5 Benefit Determinations #page 31,52",
      "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/eap/Complete_Manual.pdf#page=31",
@@ -364,9 +412,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Virginia's LIHEAP program administered by VDSS with separate seasonal windows for Fuel, Crisis, and Cooling Assistance.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "notes": "Apply online via CommonHelp during seasonal Fuel, Crisis, or Cooling Assistance application windows.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-eap-cooling",
@@ -380,7 +437,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Virginia that pay for home energy.",
+   "who": "Income-eligible Virginia households with a vulnerable member (age 60+, disabled, or child under 6) needing summer Cooling Assistance for electric bills or cooling equipment.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -390,6 +447,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Virginia DSS — Energy Assistance Program (EAP)",
+     "url": "https://www.dss.virginia.gov/relief/ea/",
+     "type": "agency"
+    },
+    {
+     "title": "Virginia CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
     {
      "title": "Virginia Energy Assistance Manual, Volume IX, Chapter J.6 Authorizations, J.7.g Payment of Electric Bill and J.8 Cooling Assistance Benefits #page 123,127-129",
      "url": "https://www.dss.virginia.gov/media/vdss/benefit-programs/documents/eap/Complete_Manual.pdf#page=123",
@@ -409,9 +476,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Summer Cooling Assistance component of Virginia's Energy Assistance Program (LIHEAP).",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "notes": "Apply online via CommonHelp during Virginia's summer Cooling Assistance window (typically June 15 to August 15).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-ag",
@@ -427,7 +503,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Virginia who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Virginia residents who are 65 or older, blind, or disabled (including SSI recipients) residing in a licensed Assisted Living Facility, approved Adult Foster Care home, or Supportive Housing.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -437,6 +513,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Virginia DARS — Auxiliary Grant Provider Information",
+     "url": "https://dars.virginia.gov/wp-content/uploads/2025/05/Auxiliary-Grant-Provider-Information-8.2024.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "Virginia CommonHelp",
+     "url": "https://commonhelp.virginia.gov/",
+     "type": "application"
+    },
     {
      "title": "Virginia Auxiliary Grant Manual, Supportive Housing, AG rate and approved provider listing",
      "url": "https://townhall.virginia.gov/l/GetFile.cfm?File=C:%5CTownHall%5Cdocroot%5CGuidanceDocs%5C262%5CGDoc_DARS_5346_v2.pdf#page=542",
@@ -474,9 +560,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Overseen by the Virginia Department for Aging and Rehabilitative Services (DARS) and administered by local Departments of Social Services.",
+   "apply": {
+    "url": "https://commonhelp.virginia.gov/",
+    "site": "CommonHelp",
+    "notes": "Apply through your local Department of Social Services (LDSS) for financial and level-of-care assessment.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-ui",
@@ -493,7 +588,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Virginia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Virginia workers who lost their job through no fault of their own and meet VEC base-period earnings and weekly job-search rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -503,6 +598,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Virginia Employment Commission — Online Services",
+     "url": "https://www.vec.virginia.gov/online-services",
+     "type": "agency"
+    },
     {
      "title": "Virginia Employment Commission, Benefit Table #page 1-18",
      "url": "https://vec.virginia.gov/sites/default/files/bentable.pdf#page=1",
@@ -540,10 +640,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Virginia Employment Commission (VEC).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.vec.virginia.gov/online-services",
+    "site": "Virginia Employment Commission",
+    "notes": "File initial claims and weekly certifications online via the VEC Claimant Self-Service portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-eitc",
@@ -645,7 +754,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in Virginia who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "Low- to moderate-income Virginia taxpayers who qualify for the federal Earned Income Tax Credit and elect Virginia's non-refundable EITC option (20% of federal EITC) instead of the refundable EITC or Low-Income Individuals Credit.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -655,6 +764,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Virginia Tax — Virginia EITC & Credit for Low-Income Individuals",
+     "url": "https://www.tax.virginia.gov/low-income-individuals-credit",
+     "type": "agency"
+    },
     {
      "title": "Virginia non-refundable EITC",
      "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2022-760-instructions.pdf#page=32",
@@ -692,9 +806,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Non-refundable Virginia EITC option under Code of Virginia § 58.1-339.8; mutually exclusive with the refundable VA EITC and Credit for Low-Income Individuals.",
+   "apply": {
+    "url": "https://www.tax.virginia.gov/low-income-individuals-credit",
+    "site": "Virginia Tax",
+    "notes": "Claimed on Virginia Form 760 (Schedule ADJ); taxpayers choose one among the Low-Income Credit, non-refundable EITC, or refundable EITC.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "va-refundable-eitc",

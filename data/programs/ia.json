@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Iowa. Iowa sets the income limits, amounts and work rules.",
+   "who": "Low-income Iowa families with minor children (or pregnant individuals) who meet state income, resource, and PROMISE JOBS work-readiness requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -199,15 +199,33 @@
    },
    "sources": [
     {
+     "title": "Family Investment Program (FIP / TANF) - Iowa HHS",
+     "url": "https://hhs.iowa.gov/assistance-programs/cash-assistance/fip-tanf",
+     "type": "agency"
+    },
+    {
      "title": "Iowa TANF State Plan 2025, Section (3)",
      "url": "https://hhs.iowa.gov/media/17445/download?inline#page=7",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Iowa's TANF program providing temporary monthly cash assistance (generally up to 60 months lifetime) along with PROMISE JOBS employment services.",
+   "agency": {
+    "name": "Iowa Department of Health and Human Services (HHS)",
+    "url": "https://hhs.iowa.gov/assistance-programs/cash-assistance/fip-tanf"
+   },
+   "apply": {
+    "url": "https://hhs.iowa.gov/assistance-programs/cash-assistance/fip-tanf",
+    "site": "Iowa HHS (FIP / TANF)",
+    "notes": "Apply online through the Iowa HHS Benefits Portal, by mail, or at a local Iowa HHS county office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ia-cca",
@@ -221,7 +239,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Iowa, and families in school or training, with children under 13.",
+   "who": "Low-income Iowa families with children under age 13 (or under 19 with special needs) whose parents are working, attending school or training, participating in PROMISE JOBS, or looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -231,6 +249,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Child Care Assistance (CCA) - Iowa HHS",
+     "url": "https://hhs.iowa.gov/assistance-programs/child-care-assistance",
+     "type": "agency"
+    },
     {
      "title": "IAC 441-170.2(2)\"b\"(2) — Need for service (employment 32 hours per week)",
      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.170.pdf#page=6",
@@ -262,9 +285,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps eligible working and student families pay for child care with approved providers; FIP recipients automatically meet financial eligibility.",
+   "agency": {
+    "name": "Iowa Department of Health and Human Services (HHS)",
+    "url": "https://hhs.iowa.gov/assistance-programs/child-care-assistance"
+   },
+   "apply": {
+    "url": "https://hhs.iowa.gov/assistance-programs/child-care-assistance",
+    "site": "Iowa HHS Child Care Assistance",
+    "notes": "Apply online through the Iowa HHS Benefits Portal or submit an application to your local Iowa HHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ia-liheap",
@@ -278,7 +314,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Iowa that pay for home energy.",
+   "who": "Iowa homeowners and renters paying winter home heating costs with household income at or below 200% of the federal poverty guideline.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -288,6 +324,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Low-Income Home Energy Assistance Program (LIHEAP) - Iowa HHS",
+     "url": "https://hhs.iowa.gov/assistance-programs/housing-rent-assistance/low-income-home-energy-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "Iowa LIHEAP Application Portal - Iowa HHS",
+     "url": "https://liheap-apply.hhs.iowa.gov/s/",
+     "type": "application"
+    },
     {
      "title": "Iowa LIHEAP FY26 Policy and Procedures Manual, Section 5.10 Eligibility Criteria (income 200% or below of the federal poverty guidelines), Appendix B Poverty Guidelines and Appendix I Payment Matrix (over 200% ineligible) #page 18,89,137",
      "url": "https://hhs.iowa.gov/media/17262/download?inline#page=18",
@@ -325,9 +371,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides a one-time winter heating bill payment paid directly to the utility or fuel vendor, plus crisis utility help through local Community Action Agencies.",
+   "agency": {
+    "name": "Iowa Department of Health and Human Services (HHS)",
+    "url": "https://liheap-apply.hhs.iowa.gov/s/"
+   },
+   "apply": {
+    "url": "https://liheap-apply.hhs.iowa.gov/s/",
+    "site": "Iowa LIHEAP Online Application",
+    "notes": "Apply online via liheap-apply.hhs.iowa.gov or through your local Community Action Agency (applications typically open October 1 for older/disabled households and November 1 through April 30 for all eligible households).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ia-ssa",
@@ -343,7 +402,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Iowa who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Iowa residents who are aged, blind, or disabled under Social Security standards (receiving SSI or meeting SSA criteria in eligible living/care arrangements) and meet Iowa resource and income limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -353,6 +412,11 @@
     }
    },
    "sources": [
+    {
+     "title": "State Supplementary Assistance (SSA) - Iowa HHS",
+     "url": "https://hhs.iowa.gov/assistance-programs/state-supplementary-assistance",
+     "type": "agency"
+    },
     {
      "title": "Iowa HHS Employees' Manual 6-B (revised May 22, 2026), Blind Supplement",
      "url": "https://hhs.iowa.gov/media/3987/download?inline=#page=20",
@@ -390,9 +454,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Iowa's state supplement program supporting eligible aged, blind, or disabled residents with monthly cash payments or care-setting assistance.",
+   "agency": {
+    "name": "Iowa Department of Health and Human Services (HHS)",
+    "url": "https://hhs.iowa.gov/assistance-programs/state-supplementary-assistance"
+   },
+   "apply": {
+    "url": "https://hhs.iowa.gov/assistance-programs/state-supplementary-assistance",
+    "site": "Iowa HHS State Supplementary Assistance",
+    "notes": "Apply through Iowa HHS (for state-administered categories like residential care or in-home health care) or via SSA (for federally administered categories).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ia-ui",
@@ -403,13 +480,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Iowa Workforce Development"
+    "name": "Iowa Workforce Development (IWD)",
+    "url": "https://workforce.iowa.gov/unemployment"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Iowa who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Iowa workers who lost their job through no fault of their own, earned sufficient base-period wages, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -419,6 +497,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Insurance - Iowa Workforce Development",
+     "url": "https://workforce.iowa.gov/unemployment",
+     "type": "agency"
+    },
     {
      "title": "Iowa Code §96.3(4)(a)",
      "url": "https://www.legis.iowa.gov/docs/code/2026/96.3.pdf",
@@ -456,10 +539,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary unemployment compensation benefits administered by Iowa Workforce Development.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://workforce.iowa.gov/unemployment",
+    "site": "Iowa Workforce Development (IowaWORKS)",
+    "notes": "File initial and weekly unemployment claims online through IowaWORKS (iowaworks.gov, linked from workforce.iowa.gov/unemployment; requires ID.me verification).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ia-eitc",

@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Louisiana's public schools.",
+   "who": "Louisiana public school students who qualify for reduced-price school meals (household income between 130% and 185% of the federal poverty guideline).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Louisiana Legislature: Reduced-Price School Meal Copay Coverage",
+     "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1255774",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Louisiana legislative records. State funding covers the reduced-price breakfast and lunch copayments so qualifying students receive meals at no charge.",
+   "agency": {
+    "name": "Louisiana Department of Education",
+    "url": "https://doe.louisiana.gov/"
+   },
+   "apply": {
+    "url": "https://doe.louisiana.gov/",
+    "site": "Louisiana Department of Education",
+    "notes": "Submit a household school meal application through your child's school district (unless directly certified via SNAP/TANF or attending a Community Eligibility Provision school).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-fitap",
@@ -214,7 +233,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Louisiana. Louisiana sets the income limits, amounts and work rules.",
+   "who": "Low-income Louisiana families with minor children (under 18, or 18 and in high school/vocational school) who meet income, resource, child support, and work-program (STEP) rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -225,15 +244,38 @@
    },
    "sources": [
     {
+     "title": "Louisiana Department of Health: Family Independence Temporary Assistance (FITAP)",
+     "url": "https://ldh.la.gov/page/fitap",
+     "type": "agency"
+    },
+    {
+     "title": "Louisiana CAFÉ Customer Portal",
+     "url": "https://sspweb.ie.dcfs.la.gov/selfservice/",
+     "type": "application"
+    },
+    {
      "title": "Louisiana DCFS FITAP Benefits Increase Announcement (January 2022)",
      "url": "https://www.dcfs.louisiana.gov/news/louisiana-to-increase-tanf-cash-assistance-benefits-beginning-january-2022",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Louisiana Department of Health (ldh.la.gov). FITAP is Louisiana's TANF cash assistance program; administration moved from DCFS to LDH on October 1, 2025.",
+   "agency": {
+    "name": "Louisiana Department of Health (LDH)",
+    "url": "https://ldh.la.gov/"
+   },
+   "apply": {
+    "url": "https://sspweb.ie.dcfs.la.gov/selfservice/",
+    "site": "Louisiana CAFÉ Customer Portal",
+    "notes": "Apply online via the Louisiana CAFÉ self-service portal. Administration of FITAP transitioned from DCFS to the Louisiana Department of Health on October 1, 2025.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-ccap",
@@ -247,7 +289,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Louisiana, and families in school or training, with children under 13.",
+   "who": "Low-income Louisiana families with children needing child care so parents or guardians can work, attend school, or participate in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -257,6 +299,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Louisiana Department of Education: Child Care Assistance Program (CCAP)",
+     "url": "https://doe.louisiana.gov/families-and-students/early-childhood-families/child-care-assistance-program-(ccap)",
+     "type": "agency"
+    },
+    {
+     "title": "Louisiana CAFÉ (LDOE)",
+     "url": "https://cafe-cp.doe.louisiana.gov/edselfservice/",
+     "type": "application"
+    },
     {
      "title": "LAC 28:CLXV.509.A.5.d (Bulletin 139), reduction to 15 hours per week",
      "url": "https://www.doa.la.gov/media/043btqeh/28v165.docx",
@@ -294,9 +346,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Louisiana Department of Education (doe.louisiana.gov).",
+   "agency": {
+    "name": "Louisiana Department of Education",
+    "url": "https://doe.louisiana.gov/"
+   },
+   "apply": {
+    "url": "https://cafe-cp.doe.louisiana.gov/edselfservice/",
+    "site": "Louisiana CAFÉ (Department of Education)",
+    "notes": "Apply online through the Louisiana Department of Education CAFÉ portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-liheap",
@@ -310,7 +375,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Louisiana that pay for home energy.",
+   "who": "Low-income Louisiana households that need help paying home heating and utility bills or resolving an energy crisis.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -320,6 +385,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Louisiana Housing Corporation: Energy Assistance (LIHEAP)",
+     "url": "https://www.lhc.la.gov/energy-assistance",
+     "type": "agency"
+    },
     {
      "title": "Louisiana LIHEAP Service Delivery Guide, revised January 1, 2024, Sections 4.1 C and 4.2 A #page 40-41",
      "url": "https://www.lhc.la.gov/hubfs/Document%20Libraries/Energy%20Assistance/Louisiana%20LIHEAP%20Service%20Delivery%20Guide%20-%20REVISED%20January%201_%202024.pdf#page=40",
@@ -357,9 +427,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Louisiana Housing Corporation (lhc.la.gov). Covers non-crisis utility assistance and emergency energy crisis assistance.",
+   "agency": {
+    "name": "Louisiana Housing Corporation (LHC)",
+    "url": "https://www.lhc.la.gov/"
+   },
+   "apply": {
+    "url": "https://www.lhc.la.gov/energy-assistance",
+    "site": "Louisiana Housing Corporation — Energy Assistance",
+    "notes": "Apply through your parish's local Community Action Agency listed on LHC's Energy Assistance page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-liheap-cooling",
@@ -373,7 +456,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Louisiana that pay for home energy.",
+   "who": "Low-income Louisiana households that need help paying electric and home cooling bills under Louisiana's LIHEAP program.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -383,6 +466,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Louisiana Housing Corporation: Energy Assistance (LIHEAP)",
+     "url": "https://www.lhc.la.gov/energy-assistance",
+     "type": "agency"
+    },
     {
      "title": "Louisiana LIHEAP Service Delivery Guide, revised January 1, 2024, Sections 4.1 C and 4.2 A #page 40-41",
      "url": "https://www.lhc.la.gov/hubfs/Document%20Libraries/Energy%20Assistance/Louisiana%20LIHEAP%20Service%20Delivery%20Guide%20-%20REVISED%20January%201_%202024.pdf#page=40",
@@ -420,9 +508,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Louisiana Housing Corporation (lhc.la.gov). Cooling assistance is delivered as part of Louisiana's LIHEAP energy assistance program.",
+   "agency": {
+    "name": "Louisiana Housing Corporation (LHC)",
+    "url": "https://www.lhc.la.gov/"
+   },
+   "apply": {
+    "url": "https://www.lhc.la.gov/energy-assistance",
+    "site": "Louisiana Housing Corporation — Energy Assistance",
+    "notes": "Apply through your parish's local Community Action Agency listed on LHC's Energy Assistance page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-oss",
@@ -438,7 +539,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Louisiana who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "SSI recipients in Louisiana who reside in Medicaid long-term care facilities (such as nursing homes). Louisiana does not pay a general community SSI supplement.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -447,10 +548,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Louisiana Department of Health: Medicaid Eligibility Manual (Optional State Supplementation)",
+     "url": "https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/J-0000.pdf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Louisiana Department of Health Medicaid eligibility policy. Strictly limited to residents of Medicaid long-term care facilities; no general community SSI supplement is offered.",
+   "agency": {
+    "name": "Louisiana Department of Health (LDH)",
+    "url": "https://ldh.la.gov/"
+   },
+   "apply": {
+    "url": "https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/J-0000.pdf",
+    "site": "Louisiana Department of Health — Medicaid Eligibility Policy",
+    "notes": "Administered by the Louisiana Department of Health alongside Medicaid long-term care; provides a small monthly personal care needs supplement (up to $15/month).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-ui",
@@ -461,13 +581,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Louisiana Workforce Commission"
+    "name": "Louisiana Workforce Commission",
+    "url": "https://www.louisianaworks.net/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Louisiana who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Louisiana workers who lost their job through no fault of their own, earned sufficient base-period wages, and meet weekly job-search rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -478,16 +599,31 @@
    },
    "sources": [
     {
+     "title": "Louisiana Workforce Commission: HiRE Unemployment Portal",
+     "url": "https://www.louisianaworks.net/hire/vosnet/Default.aspx",
+     "type": "application"
+    },
+    {
      "title": "Louisiana Employment Security Law",
      "url": "https://www.legis.la.gov/Legis/LawPrint.aspx?d=83605",
      "type": "statute",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Louisiana Workforce Commission's HiRE portal.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.louisianaworks.net/hire/vosnet/Default.aspx",
+    "site": "Louisiana HiRE Portal",
+    "phone": "1-866-783-5567",
+    "notes": "File new claims and weekly certifications online through the Louisiana HiRE portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "la-eitc",

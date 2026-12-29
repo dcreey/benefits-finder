@@ -253,7 +253,7 @@
     "food",
     "education"
    ],
-   "who": "Students in District of Columbia's public schools.",
+   "who": "Students attending DC public schools, public charter schools, and participating private schools: all students receive free breakfast, and reduced-price meal copayments are eliminated.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -261,10 +261,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Healthy Schools Act - DC OSSE",
+     "url": "https://osse.dc.gov/service/healthy-schools-act",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Established under the DC Healthy Schools Act to provide universal free school breakfast, eliminate reduced-price copays, and fund enhanced local meal reimbursements.",
+   "agency": {
+    "name": "DC Office of the State Superintendent of Education (OSSE)",
+    "url": "https://osse.dc.gov/service/healthy-schools-act"
+   },
+   "apply": {
+    "url": "https://osse.dc.gov/service/healthy-schools-act",
+    "site": "DC OSSE Healthy Schools Act",
+    "notes": "Free school breakfast is provided universally at participating DC schools with no application; families in non-CEP schools submit meal forms to receive no-cost reduced-price lunches.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-tanf",
@@ -278,7 +297,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in District of Columbia. District of Columbia sets the income limits, amounts and work rules.",
+   "who": "Low-income District of Columbia families with minor children (or pregnant individuals) who meet income, residency, and work-readiness guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -288,6 +307,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Temporary Cash Assistance for Needy Families (TANF) - DC DHS",
+     "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+     "type": "agency"
+    },
     {
      "title": "TANF for District Families",
      "url": "https://dhs.dc.gov/service/tanf-district-families",
@@ -317,17 +341,24 @@
      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-205.19f",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "DC Department of Human Services, Temporary Cash Assistance for Needy Families",
-     "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash assistance, employment coaching, and supportive services to eligible DC families with children.",
+   "agency": {
+    "name": "DC Department of Human Services (DHS)",
+    "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf"
+   },
+   "apply": {
+    "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+    "site": "DC DHS (TANF)",
+    "notes": "Apply online via District Direct (districtdirect.dc.gov) or in person at a DC DHS Service Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-ccsp",
@@ -341,7 +372,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in District of Columbia, and families in school or training, with children under 13.",
+   "who": "Low- and moderate-income DC families with children under 13 (or older with special needs) whose parents are working, in school/training, or receiving TANF (subject to priority groups and waitlist rules).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -350,10 +381,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Child Care Services - DC DHS",
+     "url": "https://dhs.dc.gov/service/child-care-services",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps eligible DC families pay for licensed child care providers or in-home care through OSSE-funded subsidies administered with DHS.",
+   "agency": {
+    "name": "DC Office of the State Superintendent of Education (OSSE) & DHS",
+    "url": "https://dhs.dc.gov/service/child-care-services"
+   },
+   "apply": {
+    "url": "https://dhs.dc.gov/service/child-care-services",
+    "site": "DC Child Care Services (DHS)",
+    "notes": "Apply through DC DHS Child Care Services or participating Level II child care providers; check OSSE/DHS for current waitlist and priority-group status.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-liheap-payment",
@@ -367,7 +417,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in District of Columbia that pay for home energy.",
+   "who": "Income-eligible District of Columbia households (generally at or below 60% of State Median Income) responsible for paying residential electricity, gas, or heating fuel bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -377,6 +427,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Receive Assistance With Your Utility Bills (LIHEAP) - DC DOEE",
+     "url": "https://doee.dc.gov/liheap",
+     "type": "agency"
+    },
     {
      "title": "LIHEAP Information Memoranda, annual poverty guideline memoranda",
      "url": "https://acf.gov/ocs/policy-guidance/liheap-information-memoranda",
@@ -414,9 +469,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides a one-time regular energy benefit (typically $250–$1,800) paid directly to utility vendors plus emergency crisis assistance for disconnection notices.",
+   "agency": {
+    "name": "DC Department of Energy & Environment (DOEE)",
+    "url": "https://doee.dc.gov/liheap"
+   },
+   "apply": {
+    "url": "https://doee.dc.gov/liheap",
+    "site": "DC DOEE LIHEAP",
+    "phone": "202-737-4404",
+    "notes": "Apply online via the DOEE Energy Community Online System (ECOS) linked from doee.dc.gov/liheap, or call 311 / (202) 737-4404.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-ossp",
@@ -432,7 +501,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in District of Columbia who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "District of Columbia SSI recipients (or adults meeting SSI disability criteria) residing in certified Community Residence Facilities (CRFs) or Assisted Living Facilities (ALFs).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -441,10 +510,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Optional State Supplement Payment Program - DC DHCF",
+     "url": "https://dhcf.dc.gov/service/optional-state-supplement-payment-program",
+     "type": "agency"
+    },
+    {
+     "title": "OSSP Application Instructions (May 2025) - DC DHCF",
+     "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/service_content/attachments/Optional%20State%20Supplemental%20Payment%20Application%20Instructions%205.2025.pdf",
+     "type": "form"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Supplements federal SSI to help cover room, board, and care costs in certified DC Adult Foster Care / Community Residence and Assisted Living facilities.",
+   "agency": {
+    "name": "DC Department of Health Care Finance (DHCF)",
+    "url": "https://dhcf.dc.gov/service/optional-state-supplement-payment-program"
+   },
+   "apply": {
+    "url": "https://dhcf.dc.gov/service/optional-state-supplement-payment-program",
+    "site": "DC DHCF Optional State Supplement",
+    "notes": "Applications and facility certifications are submitted through DC DHCF and coordinated with federal SSI payments from the Social Security Administration.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-power",
@@ -457,7 +550,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in District of Columbia who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "DC TANF families whose head of household has a physical or mental incapacity lasting over 30 days, cares for an incapacitated household member, is age 60+, is a qualifying teen parent under 19, or has a domestic violence waiver.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -466,10 +559,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "POWER Program Fact Sheet - DC DHS",
+     "url": "https://dhs.dc.gov/sites/default/files/dc/sites/dhs/publication/attachments/Power%20Program%20Fact%20Sheet.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "Temporary Cash Assistance for Needy Families (TANF) - DC DHS",
+     "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Program on Work, Employment, and Responsibility (POWER) exempts eligible TANF recipients from standard work rules and pauses the 60-month TANF time limit while providing tailored support.",
+   "agency": {
+    "name": "DC Department of Human Services (DHS)",
+    "url": "https://dhs.dc.gov/sites/default/files/dc/sites/dhs/publication/attachments/Power%20Program%20Fact%20Sheet.pdf"
+   },
+   "apply": {
+    "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+    "site": "DC DHS (TANF / POWER)",
+    "notes": "TANF applicants or recipients request POWER enrollment through a DHS Social Services Representative or Vocational Development Specialist.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-gac",
@@ -482,7 +599,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in District of Columbia who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "District of Columbia adults caring for unrelated minor children whose parents or relatives are absent and unable to provide financial support.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -491,10 +608,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "TANF & Family Cash Assistance Customer Booklet (includes GAC) - DC DHS",
+     "url": "https://dhs.dc.gov/sites/default/files/dc/sites/dhs/publication/attachments/TANF_Customer_Booklet_Ver_13%20FINAL-V9_0.pdf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Locally funded DC cash assistance program supporting households caring for unrelated children who do not qualify for TANF.",
+   "agency": {
+    "name": "DC Department of Human Services (DHS)",
+    "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf"
+   },
+   "apply": {
+    "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+    "site": "DC DHS",
+    "notes": "Apply through DC DHS (via District Direct or a local DHS Service Center) alongside family cash assistance programs.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-ui",
@@ -505,13 +641,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "District of Columbia Department of Employment Services"
+    "name": "DC Department of Employment Services (DOES)",
+    "url": "https://unemployment.dc.gov/page/apply-benefits"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in District of Columbia who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Workers employed in the District of Columbia who lost their job through no fault of their own, meet base-period wage requirements, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -521,6 +658,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Apply for Unemployment Benefits - DC DOES",
+     "url": "https://unemployment.dc.gov/page/apply-benefits",
+     "type": "application"
+    },
     {
      "title": "D.C. Code § 51-107",
      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/51-107",
@@ -558,10 +700,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary unemployment insurance benefits administered by the DC Department of Employment Services.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://unemployment.dc.gov/page/apply-benefits",
+    "site": "DC DOES Unemployment Portal",
+    "phone": "202-724-7000",
+    "notes": "File an initial claim and weekly certifications online via unemployment.dc.gov (requires ID.me identity verification) or call the Customer Navigation Center at 202-724-7000.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-ctc",
@@ -576,7 +728,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in District of Columbia with children who meet the credit's age and income rules.",
+   "who": "Full-year DC resident families with qualifying children under age 6 (up to 3 children) meeting statutory income thresholds under D.C. Code § 47-1806.17, subject to active budget/decoupling legislation.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -587,10 +739,19 @@
    },
    "sources": [
     {
-     "title": "DC Child Tax Credit",
+     "title": "D.C. Code § 47-1806.17 (Child Tax Credit)",
      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1806.17",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "statute"
+    },
+    {
+     "title": "Notice of Oct. 1, 2025 Tax Changes - DC OTR",
+     "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2025-tax-changes",
+     "type": "agency"
+    },
+    {
+     "title": "MyTax.DC.gov",
+     "url": "https://mytax.dc.gov/",
+     "type": "application"
     },
     {
      "title": "D.C. Law 26-55, sections 7062 and 7063",
@@ -609,17 +770,24 @@
      "url": "https://oag.dc.gov/sites/default/files/2026-02/AG-Opinion-Decoupling-Retroactivity-and-Validity-.pdf#page=1",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "Code of the District of Columbia § 47-1806.17(b)(1)(B)",
-     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1806.17#(b)(1)",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Statutory refundable credit of up to $420 per child under 6 (up to 3 children, indexed for inflation). Because the FY 2026 budget initially repealed it and temporary legislation (D.C. Law 26-89) amended it, check current OTR filing instructions.",
+   "agency": {
+    "name": "DC Office of Tax and Revenue (OTR)",
+    "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2025-tax-changes"
+   },
+   "apply": {
+    "url": "https://mytax.dc.gov/",
+    "site": "MyTax.DC.gov",
+    "notes": "Claimed on your DC Individual Income Tax Return (Form D-40) via MyTax.DC.gov. Note: the FY 2026 Budget Support Act initially repealed this credit before temporary reinstatement legislation (D.C. Law 26-89); confirm current tax-year availability with DC OTR before filing.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "dc-eitc",

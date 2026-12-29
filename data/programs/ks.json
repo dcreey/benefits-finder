@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Kansas. Kansas sets the income limits, amounts and work rules.",
+   "who": "Low-income Kansas families with a child under 18 (or a pregnant person) who meet income, resource, child support cooperation, and work-program rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -202,15 +202,34 @@
    },
    "sources": [
     {
+     "title": "Kansas DCF: Cash Assistance (TANF)",
+     "url": "https://www.dcf.ks.gov/services/ees/pages/cash/cashassistance.aspx",
+     "type": "agency"
+    },
+    {
      "title": "Kansas TANF State Plan FFY 2024-2026",
      "url": "https://www.dcf.ks.gov/services/ees/Documents/Reports/TANF%20State%20Plan%20FFY%202024%20-%202026.pdf#page=28",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kansas DCF's Cash Assistance page. Monthly cash benefits are issued on the Kansas Benefits Card (EBT) to help families with children cover basic needs.",
+   "agency": {
+    "name": "Kansas Department for Children and Families",
+    "url": "https://www.dcf.ks.gov/"
+   },
+   "apply": {
+    "url": "https://www.dcf.ks.gov/services/ees/pages/cash/cashassistance.aspx",
+    "site": "Kansas DCF Cash Assistance",
+    "phone": "1-888-369-4777",
+    "notes": "Apply online through the Kansas DCF Self-Service Portal or at a local DCF office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ks-child-care-subsidies",
@@ -224,7 +243,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Kansas, and families in school or training, with children under 13.",
+   "who": "Low-income Kansas families (and teen parents or foster families) with children under 13 who are working, in approved education or training, or looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -234,6 +253,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Kansas DCF: Child Care Assistance Program",
+     "url": "https://www.dcf.ks.gov/services/ees/pages/child_care/childcaresubsidy.aspx",
+     "type": "agency"
+    },
     {
      "title": "KEESM Appendix C-18 — Maximum Hourly Child Care Benefit/Provider Rate Schedule (center age columns)",
      "url": "https://content.dcf.ks.gov/ees/keesm/appendix/c-18_providerratecht.pdf#page=8",
@@ -271,9 +295,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kansas DCF's Child Care Assistance Program page. Helps pay a portion of regular child care costs and enrollment fees at participating providers.",
+   "agency": {
+    "name": "Kansas Department for Children and Families",
+    "url": "https://www.dcf.ks.gov/"
+   },
+   "apply": {
+    "url": "https://www.dcf.ks.gov/services/ees/pages/child_care/childcaresubsidy.aspx",
+    "site": "Kansas DCF Child Care Assistance",
+    "phone": "1-888-369-4777",
+    "notes": "Apply online through the Kansas DCF Self-Service Portal; families pay a sliding-scale family share based on household size and income.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ks-liheap",
@@ -287,7 +325,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Kansas that pay for home energy.",
+   "who": "Low-income Kansas households that are directly responsible for home heating costs and meet household income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -297,6 +335,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Kansas DCF: Energy Assistance (LIEAP)",
+     "url": "https://www.dcf.ks.gov/services/ees/pages/energyassistance.aspx",
+     "type": "agency"
+    },
     {
      "title": "KEESM 13360 Income Eligibility, October 2024 edition",
      "url": "https://content.dcf.ks.gov/ees/KEESM/Robo10-24/Robo_10_01_24/keesm13360.htm",
@@ -334,9 +377,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kansas DCF's Energy Assistance page. Provides a once-per-year winter payment toward home heating costs.",
+   "agency": {
+    "name": "Kansas Department for Children and Families",
+    "url": "https://www.dcf.ks.gov/"
+   },
+   "apply": {
+    "url": "https://www.dcf.ks.gov/services/ees/pages/energyassistance.aspx",
+    "site": "Kansas DCF Energy Assistance (LIEAP)",
+    "phone": "1-888-369-4777",
+    "notes": "One-time annual winter heating benefit; applications open during the seasonal LIEAP filing window via DCF.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ks-sspp",
@@ -352,7 +409,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Kansas who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Certain low-income SSI recipients in Kansas who reside in Medicaid-approved institutional facilities (such as nursing homes). Kansas does not pay a general community SSI supplement.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -361,10 +418,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SSA: State Assistance Programs for SSI Recipients — Kansas",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/ks.html",
+     "type": "agency"
+    },
+    {
+     "title": "Kansas KEES Notice: State Supplemental Payment Program (SSPP)",
+     "url": "https://khap.kdhe.ks.gov/kees-train/Info/Training/Content/KeesNotices/KEES_Website_notices/v118_sspp_approval_with_dd.docx",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via SSA and Kansas KDHE/KEES documentation. Limited strictly to qualifying SSI recipients in Medicaid-approved facilities; Kansas offers no general community SSI supplement.",
+   "agency": {
+    "name": "Kansas Department for Children and Families / KDHE",
+    "url": "https://www.dcf.ks.gov/"
+   },
+   "apply": {
+    "url": "https://www.dcf.ks.gov/services/ees/pages/cash/cashassistance.aspx",
+    "site": "Kansas DCF",
+    "phone": "1-888-369-4777",
+    "notes": "Coordinated through Kansas DCF/KDHE alongside KanCare institutional Medicaid; not available to SSI recipients living independently in the community.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ks-ui",
@@ -375,13 +457,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Kansas Department of Labor"
+    "name": "Kansas Department of Labor",
+    "url": "https://www.dol.ks.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Kansas who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Kansas workers who lost their job through no fault of their own, meet base-period wage requirements, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -391,6 +474,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Kansas Department of Labor: Unemployment",
+     "url": "https://www.dol.ks.gov/unemployment",
+     "type": "agency"
+    },
     {
      "title": "Kansas Statutes Annotated 44-704",
      "url": "https://www.ksrevisor.gov/statutes/chapters/ch44/044_007_0004.html",
@@ -428,10 +516,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on the Kansas Department of Labor website. Provides weekly partial wage replacement while searching for new employment.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.dol.ks.gov/unemployment",
+    "site": "Kansas Department of Labor — Unemployment",
+    "notes": "Start a claim and file weekly certifications through KDOL's unemployment portal linked from this page."
+   }
   },
   {
    "id": "ks-refundable-eitc",

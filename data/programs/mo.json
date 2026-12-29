@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Missouri. Missouri sets the income limits, amounts and work rules.",
+   "who": "Low-income Missouri families with children under 18 (or pregnant individuals) who meet income, resource, and Missouri Work Assistance (MWA) rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Missouri DSS: Temporary Assistance",
+     "url": "https://dss.mo.gov/temporary-assistance",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dss.mo.gov. Missouri's TANF temporary cash assistance program.",
+   "agency": {
+    "name": "Missouri Department of Social Services (DSS)",
+    "url": "https://dss.mo.gov/"
+   },
+   "apply": {
+    "url": "https://dss.mo.gov/temporary-assistance",
+    "site": "Missouri DSS — Temporary Assistance",
+    "notes": "Apply online through Missouri DSS / myDSS, by mail, or at a local Family Support Division resource center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mo-ccs",
@@ -217,7 +236,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Missouri, and families in school or training, with children under 13.",
+   "who": "Income-eligible Missouri families needing help paying for child care while parents or guardians work, attend school or job training, or meet protective/homelessness criteria.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +246,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Missouri DESE: Child Care Subsidy",
+     "url": "https://dese.mo.gov/child-care-subsidy-1",
+     "type": "agency"
+    },
     {
      "title": "FFY 2025-2027 CCDF State Plan, Amendment 2, Section 5.2.2 Age classifications",
      "url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/04/ACF-118%20CCDF%20FFY%202025-2027%20For%20Missouri%20-%20Approved%203.26.2026.pdf#page=66",
@@ -264,9 +288,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dese.mo.gov.",
+   "agency": {
+    "name": "Missouri Department of Elementary and Secondary Education (DESE) — Office of Childhood",
+    "url": "https://dese.mo.gov/"
+   },
+   "apply": {
+    "url": "https://dese.mo.gov/child-care-subsidy-1",
+    "site": "Missouri DESE — Child Care Subsidy",
+    "notes": "Apply online through the Missouri Office of Childhood Child Care Subsidy portal linked from this page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mo-liheap",
@@ -280,7 +317,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Missouri that pay for home energy.",
+   "who": "Low-income Missouri households responsible for home heating or cooling utility bills (Energy Assistance and Energy Crisis Intervention Program).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -290,6 +327,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Missouri DSS: Utility Assistance (LIHEAP)",
+     "url": "https://dss.mo.gov/utility-assistance",
+     "type": "agency"
+    },
     {
      "title": "Missouri LIHEAP FFY2026 State Plan, Sections 2.5 and 2.6",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/MO_Plan_2026.pdf#page=9",
@@ -327,9 +369,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dss.mo.gov. Includes regular winter Energy Assistance (EA) and winter/summer Energy Crisis Intervention Program (ECIP).",
+   "agency": {
+    "name": "Missouri Department of Social Services (DSS)",
+    "url": "https://dss.mo.gov/"
+   },
+   "apply": {
+    "url": "https://dss.mo.gov/utility-assistance",
+    "site": "Missouri DSS — Utility Assistance (LIHEAP)",
+    "notes": "Apply online or through your local Contracted Agency listed on Missouri DSS's Utility Assistance page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mo-ssp",
@@ -345,7 +400,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Missouri who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Eligible Missouri residents who are blind or visually impaired (Supplemental Aid to the Blind and Blind Pension) or qualifying grandfathered/nursing care SSI supplement recipients.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -355,6 +410,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Missouri DSS: Blind and Visually Impaired Financial Assistance",
+     "url": "https://dss.mo.gov/blind-financial-assistance",
+     "type": "agency"
+    },
     {
      "title": "RSMo § 209.030 — Aid to the blind eligibility (age 18+)",
      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=209.030",
@@ -392,9 +452,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dss.mo.gov. Missouri does not pay a general community SSI supplement to all SSI recipients, but provides state-funded cash grants including Supplemental Aid to the Blind and Supplemental Nursing Care.",
+   "agency": {
+    "name": "Missouri Department of Social Services (DSS)",
+    "url": "https://dss.mo.gov/"
+   },
+   "apply": {
+    "url": "https://dss.mo.gov/blind-financial-assistance",
+    "site": "Missouri DSS — Blind Financial Assistance",
+    "notes": "Apply through Missouri DSS Family Support Division; includes Supplemental Aid to the Blind (SAB) and Blind Pension programs.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mo-ui",
@@ -405,13 +478,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Missouri Department of Labor and Industrial Relations"
+    "name": "Missouri Department of Labor and Industrial Relations (DOLIR)",
+    "url": "https://labor.mo.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Missouri who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Missouri workers who lost their job through no fault of their own, earned enough base-period wages, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -421,6 +495,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Missouri DOLIR: Unemployed Workers",
+     "url": "https://labor.mo.gov/unemployed-workers",
+     "type": "agency"
+    },
     {
      "title": "RSMo § 288.030.1(3) (benefit year)",
      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=288.030",
@@ -458,10 +537,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on labor.mo.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://labor.mo.gov/unemployed-workers",
+    "site": "Missouri DOLIR — Unemployed Workers (UInteract)",
+    "notes": "File initial claims and weekly payment requests online via UInteract (linked from this page).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mo-wftc",

@@ -255,7 +255,7 @@
     "food",
     "education"
    ],
-   "who": "Students in New York's public schools.",
+   "who": "New York students eligible for reduced-price school meals (now covered along with all students at participating schools under New York Universal Free School Meals).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -263,10 +263,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "New York State: Universal School Meals Program (in effect 2025–26)",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-celebrates-universal-school-meals-program-effect-during-first-week-2025-26",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on governor.ny.gov. Reduced-price meal copays are eliminated and superseded by New York's statewide Universal School Meals program.",
+   "agency": {
+    "name": "New York State Education Department (NYSED)",
+    "url": "https://www.nysed.gov/"
+   },
+   "apply": {
+    "url": "https://www.governor.ny.gov/news/governor-hochul-celebrates-universal-school-meals-program-effect-during-first-week-2025-26",
+    "site": "New York State Universal School Meals",
+    "notes": "Superseded and covered automatically by New York's statewide Universal School Meals program starting in 2025–2026; eligible students pay $0.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ny-new-york-universal-free-school-meals",
@@ -281,7 +300,7 @@
     "food",
     "education"
    ],
-   "who": "Students in New York's public schools.",
+   "who": "All students attending New York school districts, charter schools, and nonpublic schools participating in the National School Lunch and Breakfast Programs, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -289,10 +308,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "New York State: Universal School Meals Program (in effect 2025–26)",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-celebrates-universal-school-meals-program-effect-during-first-week-2025-26",
+     "type": "agency"
+    },
+    {
+     "title": "New York State Education Department (NYSED)",
+     "url": "https://www.nysed.gov/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on governor.ny.gov and nysed.gov. Statewide universal free school breakfast and lunch took effect in the 2025–2026 school year.",
+   "agency": {
+    "name": "New York State Education Department (NYSED)",
+    "url": "https://www.nysed.gov/"
+   },
+   "apply": {
+    "url": "https://www.governor.ny.gov/news/governor-hochul-celebrates-universal-school-meals-program-effect-during-first-week-2025-26",
+    "site": "New York State Universal School Meals",
+    "notes": "No meal application is needed for free breakfast and lunch starting in the 2025–2026 school year; schools may still ask for a Family Income Inquiry form for school funding.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ny-tanf",
@@ -306,7 +349,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in New York. New York sets the income limits, amounts and work rules.",
+   "who": "Low-income New York families with minor children (Family Assistance / TANF) and qualifying adults without children (Safety Net Assistance) who meet income and work rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -317,15 +360,38 @@
    },
    "sources": [
     {
+     "title": "New York OTDA: Temporary Assistance",
+     "url": "https://otda.ny.gov/programs/temporary-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "myBenefits NY",
+     "url": "https://mybenefits.ny.gov/",
+     "type": "application"
+    },
+    {
      "title": "New York TANF State Plan 2024-2026",
      "url": "https://otda.ny.gov/policy/tanf/TANF-State-Plan-2024-2026.pdf#page=77",
      "type": "state-plan",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NY OTDA and mybenefits.ny.gov. Family Assistance is New York's TANF cash assistance program.",
+   "agency": {
+    "name": "New York State Office of Temporary and Disability Assistance (OTDA)",
+    "url": "https://otda.ny.gov/"
+   },
+   "apply": {
+    "url": "https://mybenefits.ny.gov/",
+    "site": "myBenefits NY",
+    "notes": "Apply online via myBenefits.ny.gov (outside NYC) or ACCESS HRA (in NYC), or at your local Department of Social Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ny-ccap",
@@ -339,7 +405,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in New York, and families in school or training, with children under 13.",
+   "who": "Income-eligible New York families needing help paying for child care while parents work, look for work, or attend approved school or training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -349,6 +415,11 @@
     }
    },
    "sources": [
+    {
+     "title": "New York OCFS: Child Care Assistance Program (CCAP)",
+     "url": "https://ocfs.ny.gov/programs/childcare/ccap/",
+     "type": "agency"
+    },
     {
      "title": "24-OCFS-LCM-22, §III.3, age groups for market rates, center-based and home-based provider sets",
      "url": "https://ocfs.ny.gov/main/policies/external/2024/lcm/24-OCFS-LCM-22.pdf#page=4",
@@ -386,9 +457,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NY OCFS (ocfs.ny.gov).",
+   "agency": {
+    "name": "New York State Office of Children and Family Services (OCFS)",
+    "url": "https://ocfs.ny.gov/"
+   },
+   "apply": {
+    "url": "https://ocfs.ny.gov/programs/childcare/ccap/",
+    "site": "New York OCFS — Child Care Assistance Program",
+    "notes": "Check eligibility and apply online through the NY OCFS Child Care Assistance Portal or through your local social services district (MyCity in NYC)."
+   }
   },
   {
    "id": "ny-heap",
@@ -402,7 +482,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in New York that pay for home energy.",
+   "who": "Income-eligible New York households needing help paying home heating bills, heating equipment repair/replacement, or summer cooling assistance.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -412,6 +492,16 @@
     }
    },
    "sources": [
+    {
+     "title": "New York OTDA: Home Energy Assistance Program (HEAP)",
+     "url": "https://otda.ny.gov/programs/heap/",
+     "type": "agency"
+    },
+    {
+     "title": "myBenefits NY",
+     "url": "https://mybenefits.ny.gov/",
+     "type": "application"
+    },
     {
      "title": "HEAP Manual (edition dated 7/1/2021), Chapter 8 D.9(c)",
      "url": "https://otda.ny.gov/programs/heap/HEAP-manual.pdf#page=37",
@@ -449,9 +539,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NY OTDA and mybenefits.ny.gov. New York's LIHEAP program covering Regular, Emergency, Heating Equipment, and Cooling Assistance benefits.",
+   "agency": {
+    "name": "New York State Office of Temporary and Disability Assistance (OTDA)",
+    "url": "https://otda.ny.gov/"
+   },
+   "apply": {
+    "url": "https://mybenefits.ny.gov/",
+    "site": "myBenefits NY (HEAP)",
+    "notes": "Apply online via myBenefits.ny.gov (outside NYC) or ACCESS HRA (in NYC) during open HEAP enrollment periods.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ny-ssp",
@@ -467,7 +570,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in New York who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Aged, blind, or disabled New York residents who receive federal SSI (or have slightly higher income within New York's SSP limits).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -477,6 +580,11 @@
     }
    },
    "sources": [
+    {
+     "title": "New York OTDA: State Supplement Program (SSP)",
+     "url": "https://otda.ny.gov/programs/ssp/",
+     "type": "agency"
+    },
     {
      "title": "New York 2026 SSI and SSP maximum monthly benefit levels",
      "url": "https://opwdd.ny.gov/system/files/documents/2025/11/25-inf-06-attachment-1.pdf#page=1",
@@ -490,9 +598,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NY OTDA (otda.ny.gov). State-administered monthly cash supplement paid in addition to federal SSI.",
+   "agency": {
+    "name": "New York State Office of Temporary and Disability Assistance (OTDA)",
+    "url": "https://otda.ny.gov/"
+   },
+   "apply": {
+    "url": "https://otda.ny.gov/programs/ssp/",
+    "site": "New York OTDA — State Supplement Program",
+    "notes": "Most SSI recipients are enrolled automatically when approved for federal SSI by SSA; manage your case through OTDA's mySSP portal."
+   }
   },
   {
    "id": "ny-drive-clean-rebate",
@@ -506,7 +623,7 @@
     "energy",
     "transportation"
    ],
-   "who": "People in New York who meet the program's rules.",
+   "who": "New York residents, businesses, and government entities purchasing or leasing an eligible new plug-in hybrid or battery electric vehicle through a participating dealership.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -517,15 +634,29 @@
    },
    "sources": [
     {
+     "title": "NYSERDA: Drive Clean Rebate for Electric Cars",
+     "url": "https://www.nyserda.ny.gov/All-Programs/Drive-Clean-Rebate-For-Electric-Cars-Program",
+     "type": "agency"
+    },
+    {
      "title": "NYSERDA Drive Clean Implementation Manual",
      "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Programs/Drive-Clean-NY/implementation-manual.pdf#page=8",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NYSERDA (nyserda.ny.gov). Point-of-sale electric vehicle rebate of up to $2,000 depending on electric range and MSRP.",
+   "agency": {
+    "name": "New York State Energy Research and Development Authority (NYSERDA)",
+    "url": "https://www.nyserda.ny.gov/"
+   },
+   "apply": {
+    "url": "https://www.nyserda.ny.gov/All-Programs/Drive-Clean-Rebate-For-Electric-Cars-Program",
+    "site": "NYSERDA — Drive Clean Rebate",
+    "notes": "Point-of-sale rebate up to $2,000 applied directly at participating New York dealerships; no separate post-purchase application is required."
+   }
   },
   {
    "id": "ny-ui",
@@ -536,13 +667,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "New York State Department of Labor"
+    "name": "New York State Department of Labor (NYSDOL)",
+    "url": "https://dol.ny.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in New York who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "New York workers who lost their job through no fault of their own, earned enough wages in covered employment, and are ready, willing, and able to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -552,6 +684,11 @@
     }
    },
    "sources": [
+    {
+     "title": "New York State: Unemployment Insurance",
+     "url": "https://www.ny.gov/unemployment",
+     "type": "agency"
+    },
     {
      "title": "N.Y. Labor Law § 527(1)(d)",
      "url": "https://www.nysenate.gov/legislation/laws/LAB/527",
@@ -589,10 +726,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on ny.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.ny.gov/unemployment",
+    "site": "New York State Unemployment Services",
+    "notes": "File initial claims and weekly certifications online through NYSDOL using your NY.gov ID.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ny-ctc",
@@ -776,7 +922,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in New York who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "This was a one-time 2022 supplemental payment (25% of the 2021 NY EITC for residents who received at least $100) and is no longer active. New York's regular annual Earned Income Credit remains available.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -786,6 +932,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NY Tax: Summary of 2022 Personal Income Tax Changes (One-Time Supplemental EIC)",
+     "url": "https://www.tax.ny.gov/legal/2022/pit-corp-changes.htm",
+     "type": "agency"
+    },
+    {
+     "title": "NY Tax: Earned Income Credit (New York State)",
+     "url": "https://www.tax.ny.gov/pit/credits/earned_income_credit.htm",
+     "type": "agency"
+    },
     {
      "title": "New York supplemental EITC",
      "url": "https://www.nysenate.gov/legislation/laws/TAX/606",
@@ -823,9 +979,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on tax.ny.gov. Enacted as a one-time 2022 supplemental payment equal to 25% of 2021 NY EITC (or Noncustodial Parent EIC) for eligible filers; regular NY EITC continues separately.",
+   "status": "ended",
+   "agency": {
+    "name": "New York State Department of Taxation and Finance",
+    "url": "https://www.tax.ny.gov/"
+   },
+   "apply": {
+    "url": "https://www.tax.ny.gov/pit/credits/earned_income_credit.htm",
+    "site": "NY Department of Taxation and Finance — EIC",
+    "notes": "The 2022 one-time supplemental EITC payment has ended; claim New York's ongoing Earned Income Credit on Form IT-215 with your state tax return.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ]
 }

@@ -250,7 +250,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Oregon's public schools.",
+   "who": "Students in Oregon public schools, public charter schools, and ESDs whose families qualify for federal reduced-price meals or Oregon's Expanded Income Guidelines (EIG) under the Student Success Act.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -258,10 +258,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Oregon Department of Education — Meal Access and Reimbursement",
+     "url": "https://www.oregon.gov/ode/students-and-family/childnutrition/snp/pages/meal-access-and-reimbursement-.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "Oregon Department of Education — School Nutrition Programs",
+     "url": "https://www.oregon.gov/ode/students-and-family/childnutrition/SNP/Pages/Default.aspx",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State funding through the Student Success Act eliminates reduced-price meal copays and expands no-cost school meals to higher income thresholds via Oregon Expanded Income Guidelines.",
+   "apply": {
+    "url": "https://www.oregon.gov/ode/students-and-family/childnutrition/SNP/Pages/Default.aspx",
+    "site": "Oregon Department of Education",
+    "notes": "Submit the Oregon Confidential Household Application for Free and Reduced Price Meals through your local school district (no application needed at CEP schools).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "or-tanf",
@@ -275,7 +295,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Oregon. Oregon sets the income limits, amounts and work rules.",
+   "who": "Low-income Oregon families with children or pregnant individuals who meet income limits and work toward self-sufficiency through ODHS.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -285,6 +305,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oregon Department of Human Services — Cash Benefits (TANF)",
+     "url": "https://www.oregon.gov/odhs/cash/pages/default.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "ONE Oregon Portal",
+     "url": "https://one.oregon.gov/",
+     "type": "application"
+    },
     {
      "title": "OAR 461-155-0030(4)(a) - Income and Payment Standards; REF, TANF",
      "url": "https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=268185",
@@ -304,9 +334,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides monthly cash benefits on an EBT card along with JOBS employment and training services through ODHS.",
+   "apply": {
+    "url": "https://one.oregon.gov/",
+    "site": "ONE Oregon",
+    "phone": "1-800-699-9075",
+    "notes": "Apply online via the ONE Applicant Portal, by phone, or at a local ODHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "or-erdc",
@@ -320,7 +360,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Oregon, and families in school or training, with children under 13.",
+   "who": "Eligible low- and moderate-income Oregon families with children who need help paying for child care while parents work, attend school, or participate in approved activities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -330,6 +370,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oregon Department of Early Learning and Care — ERDC",
+     "url": "https://www.oregon.gov/delc/programs/pages/erdc.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "ONE Oregon Portal",
+     "url": "https://one.oregon.gov/",
+     "type": "application"
+    },
     {
      "title": "OAR 414-175-0075(1)(a)",
      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=414-175-0075",
@@ -367,9 +417,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Oregon Department of Early Learning and Care (DELC) with intake through ODHS ONE; families pay a sliding-scale monthly copay.",
+   "apply": {
+    "url": "https://one.oregon.gov/",
+    "site": "ONE Oregon",
+    "notes": "Apply through the ONE portal; note that DELC may maintain a waitlist when funding is limited.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "or-liheap",
@@ -383,7 +442,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Oregon that pay for home energy.",
+   "who": "Income-eligible Oregon households that need help paying home heating, cooling, or utility bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -393,6 +452,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Oregon Housing and Community Services — Energy Assistance Programs",
+     "url": "https://www.oregon.gov/ohcs/energy-weatherization/pages/utility-bill-payment-assistance.aspx",
+     "type": "agency"
+    },
     {
      "title": "LIHEAP IM 2024-02, Attachment 2, poverty guidelines for mandatory use in FY25",
      "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM%202024-02_Att2FPGTables_States.pdf#page=1",
@@ -430,9 +494,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Overseen by Oregon Housing and Community Services (OHCS) and delivered locally by Community Action Agencies.",
+   "apply": {
+    "url": "https://www.oregon.gov/ohcs/energy-weatherization/pages/utility-bill-payment-assistance.aspx",
+    "site": "Oregon Housing and Community Services",
+    "notes": "Find your local Community Action Agency on the OHCS website to apply for LIHEAP.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "or-ssp",
@@ -448,7 +521,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Oregon who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Aged (65+), blind, or disabled Oregon residents receiving federal SSI or meeting Oregon Supplemental Income Program (OSIP) eligibility rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -458,6 +531,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oregon ODHS — OAR 461-155-0250 OSIP Standards",
+     "url": "https://ch461rules.odhs.oregon.gov/rules/461-155-0250.pdf",
+     "type": "regulation"
+    },
+    {
+     "title": "Oregon ODHS — OEP Transmittal PT-25-045",
+     "url": "https://www.oregon.gov/odhs/transmittals/oeptransmittals/pt25045.pdf",
+     "type": "agency"
+    },
     {
      "title": "OAR 461-145-0030(4)",
      "url": "https://ch461rules.odhs.oregon.gov/rules/461-145-0030.pdf#page=2",
@@ -495,9 +578,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by ODHS under the Oregon Supplemental Income Program (OSIP) for qualifying aged, blind, or disabled individuals.",
+   "apply": {
+    "url": "https://one.oregon.gov/",
+    "site": "ONE Oregon",
+    "phone": "1-800-699-9075",
+    "notes": "Managed by ODHS under the Oregon Supplemental Income Program (OSIP).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "or-ui",
@@ -514,7 +607,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Oregon who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Oregon workers who lost their job or had hours reduced through no fault of their own and meet Oregon Employment Department base-year earnings requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -524,6 +617,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Oregon Employment Department — Unemployment Insurance",
+     "url": "https://unemployment.oregon.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "Frances Online Claimant Portal",
+     "url": "https://frances.oregon.gov/claimant",
+     "type": "application"
+    },
     {
      "title": "ORS 657.150(2)(a)(A)",
      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors657.html",
@@ -561,10 +664,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Oregon Employment Department through the Frances Online claimant portal.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://frances.oregon.gov/claimant",
+    "site": "Frances Online",
+    "notes": "Create a Frances Online account to file an initial claim and submit weekly claims.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "or-ctc",
@@ -743,7 +855,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in Oregon with children who meet the credit's age and income rules.",
+   "who": "Low- to moderate-income Oregon taxpayers who pay for child care or dependent care while working, looking for work, or attending school.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -753,6 +865,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Oregon Department of Revenue — Working Family Household and Dependent Care Credit",
+     "url": "https://www.oregon.gov/dor/programs/individuals/pages/working-family-credit.aspx",
+     "type": "agency"
+    },
     {
      "title": "Oregon working family household and dependent care credit",
      "url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-wfhdc-tb_101-458_2022.pdf",
@@ -790,9 +907,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Refundable state tax credit administered by the Oregon Department of Revenue to help offset qualifying child and dependent care expenses.",
+   "apply": {
+    "url": "https://www.oregon.gov/dor/programs/individuals/pages/working-family-credit.aspx",
+    "site": "Oregon Department of Revenue",
+    "notes": "Claimed on your Oregon personal income tax return using Schedule OR-WFHDC.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ]
 }

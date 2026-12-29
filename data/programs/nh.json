@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in New Hampshire's public schools.",
+   "who": "New Hampshire public school students eligible for reduced-price school meals attending schools that participate in the National School Breakfast Program with an approved wellness policy.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,30 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "New Hampshire RSA 189:11-a (Food and Nutrition Programs)",
+     "url": "https://gc.nh.gov/rsa/html/xv/189/189-11-a.htm",
+     "type": "statute"
+    },
+    {
+     "title": "NH Department of Education: National School Lunch & Breakfast Programs",
+     "url": "https://www.education.nh.gov/who-we-are/division-of-learner-support/bureau-wellness-and-nutrition/national-school-lunch-program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified directly in NH RSA 189:11-a VII(b). Provides a 3-cent base reimbursement plus 27-cent reduced-price reimbursement per breakfast so reduced-price eligible students receive breakfast at no cost.",
+   "agency": {
+    "name": "New Hampshire Department of Education",
+    "url": "https://www.education.nh.gov/"
+   },
+   "apply": {
+    "url": "https://www.education.nh.gov/who-we-are/division-of-learner-support/bureau-wellness-and-nutrition/national-school-lunch-program",
+    "site": "NH Department of Education — School Nutrition",
+    "notes": "Apply for free or reduced-price meals through your local school district; under RSA 189:11-a VII(b), state reimbursements cover the 30-cent reduced-price breakfast copay so eligible students eat breakfast at no cost."
+   }
   },
   {
    "id": "nh-fanf",
@@ -214,7 +234,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in New Hampshire. New Hampshire sets the income limits, amounts and work rules.",
+   "who": "Low-income New Hampshire families with dependent children (or pregnant individuals) who meet income, resource, and New Hampshire Employment Program rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +244,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NH DHHS: Temporary Assistance for Needy Families (FANF/TANF)",
+     "url": "https://www.dhhs.nh.gov/temporary-assistance-needy-families-tanf",
+     "type": "agency"
+    },
+    {
+     "title": "NH EASY Gateway",
+     "url": "https://nheasy.nh.gov/",
+     "type": "application"
+    },
     {
      "title": "New Hampshire TANF State Plan - Policy Changes (BFA SR 22-18)",
      "url": "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/tanf-state-plan.pdf#page=25",
@@ -243,9 +273,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.nh.gov. Financial Assistance to Needy Families (FANF) is New Hampshire's TANF cash assistance program.",
+   "agency": {
+    "name": "New Hampshire Department of Health and Human Services (DHHS)",
+    "url": "https://www.dhhs.nh.gov/"
+   },
+   "apply": {
+    "url": "https://nheasy.nh.gov/",
+    "site": "NH EASY Gateway",
+    "notes": "Apply online via NH EASY or at a local DHHS District Office."
+   }
   },
   {
    "id": "nh-ccap",
@@ -259,7 +298,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in New Hampshire, and families in school or training, with children under 13.",
+   "who": "Income-eligible New Hampshire families needing help paying for child care while parents work, search for work, or attend approved education or training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -268,10 +307,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "NH EASY Gateway",
+     "url": "https://nheasy.nh.gov/",
+     "type": "application"
+    },
+    {
+     "title": "NH DHHS: Child Care Scholarship Resources",
+     "url": "https://www.dhhs.nh.gov/programs-services/childcare-parenting-childbirth/child-development-and-head-start/child-care",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.nh.gov and nheasy.nh.gov.",
+   "agency": {
+    "name": "New Hampshire Department of Health and Human Services (DHHS)",
+    "url": "https://www.dhhs.nh.gov/"
+   },
+   "apply": {
+    "url": "https://nheasy.nh.gov/",
+    "site": "NH EASY Gateway",
+    "notes": "Apply online for the NH Child Care Scholarship Program via NH EASY."
+   }
   },
   {
    "id": "nh-fap",
@@ -285,7 +344,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in New Hampshire that pay for home energy.",
+   "who": "Income-eligible New Hampshire households needing help paying winter home heating bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -295,6 +354,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NH Department of Energy: Fuel Assistance Program (FAP/LIHEAP)",
+     "url": "https://www.energy.nh.gov/fap",
+     "type": "agency"
+    },
+    {
+     "title": "NH Department of Energy: Fuel Assistance Program Highlights",
+     "url": "https://www.energy.nh.gov/consumers/help-energy-and-utility-bills/fuel-assistance-program/highlights",
+     "type": "agency"
+    },
     {
      "title": "PY2027 New Hampshire Fuel Assistance Program Procedures Manual, Income Guidelines and Federal Poverty Guideline Updates #page 10,17,74",
      "url": "https://www.energy.nh.gov/sites/g/files/ehbemt551/files/inline-documents/sonh/fuel-assistance-program-procedures-manual.pdf#page=10",
@@ -332,9 +401,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on energy.nh.gov. New Hampshire's LIHEAP heating assistance program.",
+   "agency": {
+    "name": "New Hampshire Department of Energy",
+    "url": "https://www.energy.nh.gov/"
+   },
+   "apply": {
+    "url": "https://www.energy.nh.gov/fap",
+    "site": "NH Department of Energy — Fuel Assistance Program",
+    "notes": "Apply through your local Community Action Agency (listed on energy.nh.gov/fap)."
+   }
   },
   {
    "id": "nh-ssp",
@@ -350,7 +428,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in New Hampshire who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income New Hampshire residents who are 65 or older (Old Age Assistance), blind (Aid to the Needy Blind), or permanently and totally disabled (APTD), including SSI recipients.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -360,6 +438,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NH DHHS: Adult Financial Assistance / State Supplement Overview (Form 77C)",
+     "url": "https://nheasy.nh.gov/forms/E/77C.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "NH EASY Gateway",
+     "url": "https://nheasy.nh.gov/",
+     "type": "application"
+    },
     {
      "title": "RSA 167:6 VI",
      "url": "https://gc.nh.gov/rsa/html/XII/167/167-6.htm",
@@ -397,9 +485,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via NH DHHS / NH EASY. State-administered cash supplement programs (OAA, ANB, APTD) paid alongside SSI.",
+   "agency": {
+    "name": "New Hampshire Department of Health and Human Services (DHHS)",
+    "url": "https://www.dhhs.nh.gov/"
+   },
+   "apply": {
+    "url": "https://nheasy.nh.gov/",
+    "site": "NH EASY Gateway",
+    "notes": "Apply online via NH EASY or at a local DHHS District Office."
+   }
   },
   {
    "id": "nh-ui",
@@ -410,13 +507,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "New Hampshire Employment Security"
+    "name": "New Hampshire Employment Security (NHES)",
+    "url": "https://www.nhes.nh.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in New Hampshire who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "New Hampshire workers who lost their job through no fault of their own, meet base-period wage rules, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -426,6 +524,11 @@
     }
    },
    "sources": [
+    {
+     "title": "New Hampshire Employment Security: Individuals",
+     "url": "https://www.nhes.nh.gov/individuals",
+     "type": "agency"
+    },
     {
      "title": "New Hampshire Revised Statutes Annotated § 282-A:25",
      "url": "https://gc.nh.gov/rsa/html/XXIII/282-A/282-A-25.htm",
@@ -463,10 +566,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nhes.nh.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.nhes.nh.gov/individuals",
+    "site": "NH Employment Security — Individuals",
+    "notes": "File initial claims and weekly certifications online through NHES."
+   }
   }
  ],
  "not_offered": [

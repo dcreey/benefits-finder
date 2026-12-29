@@ -191,7 +191,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Florida. Florida sets the income limits, amounts and work rules.",
+   "who": "Very low-income Florida families with minor children (and pregnant women in their 9th month, or 6th month if unable to work) who meet income, asset, and work rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Temporary Cash Assistance (TCA) - Florida DCF",
+     "url": "https://www.myflfamilies.com/services/public-assistance/temporary-cash-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "MyACCESS Portal - Florida DCF",
+     "url": "https://myaccess.myflfamilies.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Florida's TANF cash assistance program helping low-income families with children meet basic needs while working toward self-sufficiency.",
+   "agency": {
+    "name": "Florida Department of Children and Families (DCF)",
+    "url": "https://www.myflfamilies.com/services/public-assistance/temporary-cash-assistance"
+   },
+   "apply": {
+    "url": "https://myaccess.myflfamilies.com/",
+    "site": "Florida MyACCESS",
+    "notes": "Apply online through the Florida DCF MyACCESS portal or at a local ACCESS community partner site.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "fl-sr",
@@ -217,7 +241,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Florida, and families in school or training, with children under 13.",
+   "who": "Low-income Florida families whose parents work or attend school/training (generally at least 20 hours per week) and meet state income limits, with children from birth to age 12.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +251,16 @@
     }
    },
    "sources": [
+    {
+     "title": "What is School Readiness (SR)? - Florida DOE",
+     "url": "https://www.fldoe.org/schools/early-learning/parents/school-readiness.stml",
+     "type": "agency"
+    },
+    {
+     "title": "Florida Early Learning Family Portal",
+     "url": "https://familyservices.floridaearlylearning.com/",
+     "type": "application"
+    },
     {
      "title": "Fla. Stat. § 1002.81(9) (full-time care -- at least 6 hours within a 24-hour period) and (11) (part-time care -- less than 6 hours within a 24-hour period)",
      "url": "https://www.flsenate.gov/Laws/Statutes/2025/1002.81",
@@ -264,9 +298,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Florida's CCDF-funded child care and early education financial assistance program administered with local Early Learning Coalitions.",
+   "agency": {
+    "name": "Florida Department of Education, Division of Early Learning",
+    "url": "https://www.fldoe.org/schools/early-learning/parents/school-readiness.stml"
+   },
+   "apply": {
+    "url": "https://familyservices.floridaearlylearning.com/",
+    "site": "Florida Early Learning Family Portal",
+    "notes": "Pre-qualify and apply online through the Florida Early Learning Family Portal, which connects to your local Early Learning Coalition.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "fl-liheap",
@@ -280,7 +327,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Florida that pay for home energy.",
+   "who": "Low-income Florida households that pay home heating or cooling bills and meet federal poverty income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -290,6 +337,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Low-Income Home Energy Assistance Program (LIHEAP) - FloridaCommerce",
+     "url": "https://floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program",
+     "type": "agency"
+    },
     {
      "title": "Florida FY2026 LIHEAP State Plan, Sections 1.4-1.6 (categorical income eligibility)",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/FL_Plan_2026.pdf#page=5",
@@ -327,9 +379,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Helps income-qualified Florida households pay regular electric/heating bills, resolve disconnection crises, and cover weather-related energy emergencies.",
+   "agency": {
+    "name": "FloridaCommerce (Florida Department of Commerce)",
+    "url": "https://floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program"
+   },
+   "apply": {
+    "url": "https://floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program",
+    "site": "FloridaCommerce LIHEAP",
+    "notes": "Apply through the local Community Action Agency or county provider serving your Florida county (directory on FloridaCommerce's LIHEAP page)."
+   }
   },
   {
    "id": "fl-oss",
@@ -345,7 +406,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Florida who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Florida residents who are 65 or older, blind, or disabled, need assistance with daily living, and live in a licensed Assisted Living Facility, Adult Family Care Home, or Mental Health Residential Treatment Facility that accepts OSS.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -354,10 +415,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Optional State Supplementation (OSS) - Florida DCF MyACCESS",
+     "url": "https://myaccess.myflfamilies.com/Help/HCPDE?identity=oss",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash payment supplementing SSI or other income to help pay room and board in participating licensed residential care facilities.",
+   "agency": {
+    "name": "Florida Department of Children and Families (DCF)",
+    "url": "https://myaccess.myflfamilies.com/Help/HCPDE?identity=oss"
+   },
+   "apply": {
+    "url": "https://myaccess.myflfamilies.com/",
+    "site": "Florida MyACCESS",
+    "notes": "Apply through Florida DCF's MyACCESS portal; OSS is only for residents of qualifying licensed care facilities, not independent living.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "fl-ui",
@@ -368,13 +448,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Florida Department of Commerce"
+    "name": "FloridaCommerce (Florida Department of Commerce)",
+    "url": "https://floridajobs.org/workforce-resources/reemployment-assistance"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Florida who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Florida workers who lost their job through no fault of their own, earned sufficient base-period wages, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -384,6 +465,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Reemployment Assistance - FloridaCommerce",
+     "url": "https://floridajobs.org/workforce-resources/reemployment-assistance",
+     "type": "agency"
+    },
     {
      "title": "Florida Statutes § 443.111(5)(c)",
      "url": "https://www.flsenate.gov/Laws/Statutes/2026/443.111",
@@ -421,10 +507,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Florida's Unemployment Insurance program (officially called Reemployment Assistance), providing temporary weekly wage-replacement payments.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://floridajobs.org/workforce-resources/reemployment-assistance",
+    "site": "FloridaCommerce Reemployment Assistance",
+    "notes": "File initial claims and biweekly certifications online through Florida's Reconnect portal (requires ID.me verification)."
+   }
   }
  ],
  "not_offered": [

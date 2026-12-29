@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in New Jersey's public schools.",
+   "who": "New Jersey public (and eligible nonpublic) school students qualifying for reduced-price meals and expanded working-class free school meals (up to 224% of the federal poverty level under the Working Class Families Anti-Hunger Act).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "NJ Legislature: Working Class Families Anti-Hunger Act (A2368 / P.L. 2022, c.104)",
+     "url": "https://njleg.gov/bill-search/2022/A2368/bill-text?f=A2500&n=2368_R1",
+     "type": "statute"
+    },
+    {
+     "title": "State of New Jersey: School Meals Expansion Legislation",
+     "url": "https://www.nj.gov/governor/news/2026/20260618a.shtml",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on njleg.gov and nj.gov. Eliminates reduced-price meal copays and expands free school meals to higher-income working-class households.",
+   "agency": {
+    "name": "New Jersey Department of Agriculture / Department of Education",
+    "url": "https://www.nj.gov/"
+   },
+   "apply": {
+    "url": "https://www.nj.gov/governor/news/2026/20260618a.shtml",
+    "site": "State of New Jersey — School Meals",
+    "notes": "Submit a school meal application through your local school district to qualify for free meals at no copay.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-wfnj",
@@ -217,7 +241,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in New Jersey. New Jersey sets the income limits, amounts and work rules.",
+   "who": "Low-income New Jersey families with children (WFNJ/TANF) and single adults or childless couples (WFNJ/GA) who meet income, resource, and work-readiness rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +251,11 @@
     }
    },
    "sources": [
+    {
+     "title": "NJ DHS: Work First New Jersey (WFNJ)",
+     "url": "https://www.nj.gov/humanservices/wfnj/",
+     "type": "agency"
+    },
     {
      "title": "New Jersey State Plan for TANF FFY 2024-2026",
      "url": "https://www.nj.gov/humanservices/notices/documents/public-notices/Draft%20New%20Jersey%20State%20Plan%20for%20Temporary%20Assistance%20for%20Needy%20Families%20(TANF)%20FFY%202024%20-%20FFY%202026.pdf#page=22",
@@ -240,9 +269,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nj.gov. Provides temporary cash assistance, housing and child care support, and employment services.",
+   "agency": {
+    "name": "New Jersey Department of Human Services (DHS)",
+    "url": "https://www.nj.gov/humanservices/"
+   },
+   "apply": {
+    "url": "https://www.nj.gov/humanservices/wfnj/",
+    "site": "Work First New Jersey (WFNJ)",
+    "notes": "Apply online via NJHelps.gov or at your county Board of Social Services (or municipal welfare office for GA).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-ccap",
@@ -256,7 +298,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in New Jersey, and families in school or training, with children under 13.",
+   "who": "Income-eligible New Jersey families who need help paying for child care while parents work, attend school, or participate in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -266,6 +308,11 @@
     }
    },
    "sources": [
+    {
+     "title": "ChildCareNJ: Child Care Assistance Program (CCAP)",
+     "url": "https://www.childcarenj.gov/parents/ccap",
+     "type": "agency"
+    },
     {
      "title": "CCDF State Plan for NJ FFY 2025-2027, Section 2.2.2d",
      "url": "https://www.childcarenj.gov/ChildCareNJ/media/media_library/CCDF_State_Plan_for_New_Jersey_FFY25-27.pdf#page=21",
@@ -303,9 +350,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on childcarenj.gov (NJ DHS).",
+   "agency": {
+    "name": "New Jersey Department of Human Services (DHS)",
+    "url": "https://www.nj.gov/humanservices/"
+   },
+   "apply": {
+    "url": "https://www.childcarenj.gov/parents/ccap",
+    "site": "ChildCareNJ — Child Care Assistance Program",
+    "notes": "Check eligibility on ChildCareNJ.gov and apply online via MyNJHelps or through your county Child Care Resource and Referral agency."
+   }
   },
   {
    "id": "nj-liheap",
@@ -319,7 +375,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in New Jersey that pay for home energy.",
+   "who": "Low-income New Jersey households needing help paying home heating bills and energy costs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -329,6 +385,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NJ DCA: Home Energy Assistance (LIHEAP)",
+     "url": "https://www.nj.gov/dca/dhcr/offices/hea.shtml",
+     "type": "agency"
+    },
+    {
+     "title": "NJ DCAid Online Portal",
+     "url": "https://www.nj.gov/dca/dcaid/",
+     "type": "application"
+    },
     {
      "title": "FY2026 LIHEAP Handbook, section 3.4.A",
      "url": "https://www.nj.gov/dca/dhcr/offices/docs/FY2026%20LIHEAP%20Handbook%20.pdf#page=13",
@@ -366,9 +432,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nj.gov/dca.",
+   "agency": {
+    "name": "New Jersey Department of Community Affairs (DCA)",
+    "url": "https://www.nj.gov/dca/"
+   },
+   "apply": {
+    "url": "https://www.nj.gov/dca/dcaid/",
+    "site": "NJ DCAid Portal",
+    "phone": "1-800-510-3102",
+    "notes": "Apply online via DCAid or through your county's local LIHEAP application agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-liheap-cooling",
@@ -382,7 +462,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in New Jersey that pay for home energy.",
+   "who": "Low-income New Jersey households with a documented medical need for air conditioning/cooling assistance under NJ LIHEAP.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -392,6 +472,16 @@
     }
    },
    "sources": [
+    {
+     "title": "NJ DCA: USF & Home Energy Assistance Fact Sheet (Medically Necessary Cooling)",
+     "url": "https://www.nj.gov/dca/dhcr/offices/USFHEA_factsheet.shtml",
+     "type": "agency"
+    },
+    {
+     "title": "NJ DCAid Online Portal",
+     "url": "https://www.nj.gov/dca/dcaid/",
+     "type": "application"
+    },
     {
      "title": "FY2026 LIHEAP Handbook, section 3.4.A",
      "url": "https://www.nj.gov/dca/dhcr/offices/docs/FY2026%20LIHEAP%20Handbook%20.pdf#page=13",
@@ -429,9 +519,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nj.gov/dca. Provides cooling assistance for eligible LIHEAP households with a verified medical necessity.",
+   "agency": {
+    "name": "New Jersey Department of Community Affairs (DCA)",
+    "url": "https://www.nj.gov/dca/"
+   },
+   "apply": {
+    "url": "https://www.nj.gov/dca/dcaid/",
+    "site": "NJ DCAid Portal",
+    "phone": "1-800-510-3102",
+    "notes": "Apply online via DCAid or through your local LIHEAP agency with required medical verification.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-ssp",
@@ -447,7 +551,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in New Jersey who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "New Jersey residents who receive federal SSI (aged 65+, blind, or disabled), with payment levels based on living arrangement.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -458,15 +562,29 @@
    },
    "sources": [
     {
+     "title": "SSA Publication: Supplemental Security Income (SSI) in New Jersey",
+     "url": "https://www.ssa.gov/pubs/EN-05-11148.pdf",
+     "type": "agency"
+    },
+    {
      "title": "POMS SI 01415.058 J.2.b, New Jersey January 2026 couple payment levels",
      "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#j2b",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via SSA's official New Jersey SSI publication. Federally administered by SSA alongside federal SSI.",
+   "agency": {
+    "name": "New Jersey DHS / Social Security Administration",
+    "url": "https://www.nj.gov/humanservices/"
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/pubs/EN-05-11148.pdf",
+    "site": "SSA — Supplemental Security Income in New Jersey",
+    "notes": "No separate state application is needed; SSA automatically adds New Jersey's state supplement to your monthly SSI payment."
+   }
   },
   {
    "id": "nj-njhps",
@@ -477,12 +595,13 @@
     "es": "Ayuda para pagar el seguro médico"
    },
    "agency": {
-    "name": "DOBI (Get Covered New Jersey)"
+    "name": "New Jersey Department of Banking and Insurance — Get Covered New Jersey",
+    "url": "https://www.nj.gov/getcoverednj/"
    },
    "categories": [
     "health"
    ],
-   "who": "People in New Jersey who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Income-eligible New Jersey residents who enroll in health coverage through Get Covered New Jersey, stacking state savings on top of federal premium tax credits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -493,14 +612,13 @@
    },
    "sources": [
     {
-     "title": "Treasury Office of Tax Analysis Section 1332 methodology addendum, Table 2 (Enhanced subsidy schedule, 138% FPL floor)",
-     "url": "https://www.cms.gov/files/document/1332-ota-methodology-addendum-nj-pass-through.pdf#page=12",
-     "type": "agency",
-     "via": "policyengine"
+     "title": "Get Covered New Jersey: New Jersey Health Plan Savings (NJHPS)",
+     "url": "https://www.nj.gov/getcoverednj/financialhelp/premiums/",
+     "type": "agency"
     },
     {
-     "title": "Get Covered NJ - New Jersey Health Plan Savings",
-     "url": "https://www.nj.gov/getcoverednj/financialhelp/premiums/",
+     "title": "Treasury Office of Tax Analysis Section 1332 methodology addendum, Table 2 (Enhanced subsidy schedule, 138% FPL floor)",
+     "url": "https://www.cms.gov/files/document/1332-ota-methodology-addendum-nj-pass-through.pdf#page=12",
      "type": "agency",
      "via": "policyengine"
     },
@@ -523,9 +641,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nj.gov/getcoverednj. State-funded Marketplace premium subsidies.",
+   "apply": {
+    "url": "https://www.nj.gov/getcoverednj/financialhelp/premiums/",
+    "site": "Get Covered New Jersey — NJ Health Plan Savings",
+    "notes": "Apply through Get Covered New Jersey; NJHPS state subsidies are calculated and applied automatically.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-ui",
@@ -536,13 +663,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "NJ Department of Labor and Workforce Development"
+    "name": "New Jersey Department of Labor and Workforce Development",
+    "url": "https://www.nj.gov/labor/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in New Jersey who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "New Jersey workers who lost their job through no fault of their own, meet base-year earnings requirements, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -552,6 +680,11 @@
     }
    },
    "sources": [
+    {
+     "title": "NJ Department of Labor: Division of Unemployment Insurance",
+     "url": "https://www.nj.gov/labor/myunemployment/",
+     "type": "agency"
+    },
     {
      "title": "N.J.S.A. 43:21-3(c)(2)(A)",
      "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/40032/41223?f=templates$fn=document-frameset.htm",
@@ -589,10 +722,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nj.gov/labor.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.nj.gov/labor/myunemployment/",
+    "site": "NJ Division of Unemployment Insurance",
+    "notes": "File initial claims and certify weekly benefits online at myunemployment.nj.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-ctc",
@@ -607,7 +749,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in New Jersey with children who meet the credit's age and income rules.",
+   "who": "New Jersey resident taxpayers with New Jersey taxable income of $80,000 or less who have qualifying children age 5 or younger at the end of the tax year.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -617,6 +759,11 @@
     }
    },
    "sources": [
+    {
+     "title": "NJ Division of Taxation: New Jersey Child Tax Credit",
+     "url": "https://www.nj.gov/treasury/taxation/individuals/childtaxcredit.shtml",
+     "type": "agency"
+    },
     {
      "title": "New Jersey Child Tax Credit",
      "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/tgi-ee/2021/1040i.pdf#page=44",
@@ -654,9 +801,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on nj.gov/treasury/taxation. Refundable credit up to $1,000 per qualifying child age 5 or under.",
+   "agency": {
+    "name": "New Jersey Division of Taxation",
+    "url": "https://www.nj.gov/treasury/taxation/"
+   },
+   "apply": {
+    "url": "https://www.nj.gov/treasury/taxation/individuals/childtaxcredit.shtml",
+    "site": "NJ Division of Taxation — Child Tax Credit",
+    "notes": "Claim on your New Jersey Resident Income Tax Return (Form NJ-1040); refundable even if you owe no state income tax.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "nj-eitc",

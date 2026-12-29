@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Nebraska's public schools.",
+   "who": "Nebraska public school students eligible for reduced-price school meals (household income between 130% and 185% of the federal poverty guideline), starting in the 2026–2027 school year.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Nebraska Department of Education: Meal Prices and Charge Policy (LB 966)",
+     "url": "https://www.education.ne.gov/ns/forms-resources/national-school-lunch-program/charge-policy/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on education.ne.gov. Enacted via LB 966 (Hunger-Free Schools Act), eliminating reduced-price breakfast and lunch copays starting in the 2026–2027 school year.",
+   "agency": {
+    "name": "Nebraska Department of Education (NDE)",
+    "url": "https://www.education.ne.gov/"
+   },
+   "apply": {
+    "url": "https://www.education.ne.gov/ns/forms-resources/national-school-lunch-program/charge-policy/",
+    "site": "Nebraska Department of Education — Meal Prices & Policy",
+    "notes": "Submit a Free and Reduced-Price Meal application through your school district; under LB 966, participating schools charge $0 for reduced-price breakfast and lunch starting 2026–2027.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-adc",
@@ -214,7 +233,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Nebraska. Nebraska sets the income limits, amounts and work rules.",
+   "who": "Low-income Nebraska families with children 18 or younger (or pregnant individuals) who meet income, resource, child support, and Employment First rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +243,16 @@
     }
    },
    "sources": [
+    {
+     "title": "iServe Nebraska Benefits Portal (DHHS)",
+     "url": "https://iserve.nebraska.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Nebraska DHHS: Economic Assistance Programs",
+     "url": "https://dhhs.ne.gov/Pages/Child-Care-Assistance.aspx",
+     "type": "agency"
+    },
     {
      "title": "ACF-202 TANF Caseload Reduction Report (2017, 2019 SON values)",
      "url": "https://dhhs.ne.gov/Documents/Nebraska-State-TANF-Plan-2025.pdf#page=3",
@@ -237,9 +266,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.ne.gov and iserve.nebraska.gov. Aid to Dependent Children (ADC) is Nebraska's TANF cash assistance program.",
+   "agency": {
+    "name": "Nebraska Department of Health and Human Services (DHHS)",
+    "url": "https://dhhs.ne.gov/"
+   },
+   "apply": {
+    "url": "https://iserve.nebraska.gov/",
+    "site": "iServe Nebraska",
+    "notes": "Apply online via iServe Nebraska or through ACCESSNebraska.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-child-care-subsidy",
@@ -253,7 +295,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Nebraska, and families in school or training, with children under 13.",
+   "who": "Income-eligible Nebraska families with children age 12 or under (or up to 19 with special needs) needing child care while parents work, attend school, or are in approved training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -263,6 +305,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Nebraska DHHS: Child Care Subsidy Information for Parents",
+     "url": "https://dhhs.ne.gov/Pages/Child-Care-Subsidy-Information-for-Parents.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "iServe Nebraska",
+     "url": "https://iserve.nebraska.gov/",
+     "type": "application"
+    },
     {
      "title": "392 NAC 2-013.03(B)",
      "url": "https://rules.nebraska.gov/api/fileStorage/GetAsByteArray/title-pdfs/Title_392.pdf/180#page=16",
@@ -300,9 +352,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.ne.gov.",
+   "agency": {
+    "name": "Nebraska Department of Health and Human Services (DHHS)",
+    "url": "https://dhhs.ne.gov/"
+   },
+   "apply": {
+    "url": "https://iserve.nebraska.gov/",
+    "site": "iServe Nebraska",
+    "notes": "Apply online via iServe Nebraska.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-liheap",
@@ -316,7 +381,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Nebraska that pay for home energy.",
+   "who": "Low-income Nebraska households needing help paying home heating bills, crisis utility bills, or weatherization.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -326,6 +391,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Nebraska DHHS: Low Income Home Energy Assistance (LIHEAP)",
+     "url": "https://dhhs.ne.gov/pages/energy-assistance.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "iServe Nebraska",
+     "url": "https://iserve.nebraska.gov/",
+     "type": "application"
+    },
     {
      "title": "476 NAC 2-003(A) Cooling Assistance (a household member who \"is a child under age 6 who receives Aid to Dependent Children\")",
      "url": "https://rules.nebraska.gov/api/fileStorage/GetAsByteArray/chapter-pdfs/476%20NAC%202%20(06-26-2022).pdf/1747#page=2",
@@ -363,9 +438,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.ne.gov.",
+   "agency": {
+    "name": "Nebraska Department of Health and Human Services (DHHS)",
+    "url": "https://dhhs.ne.gov/"
+   },
+   "apply": {
+    "url": "https://iserve.nebraska.gov/",
+    "site": "iServe Nebraska",
+    "notes": "Apply online via iServe Nebraska during open heating/cooling assistance periods.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-liheap-cooling",
@@ -379,7 +467,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Nebraska that pay for home energy.",
+   "who": "Low-income Nebraska households needing help paying summer cooling utility costs (or fan/AC assistance where eligible) under Nebraska's LIHEAP program.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -389,6 +477,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Nebraska DHHS: Low Income Home Energy Assistance (LIHEAP)",
+     "url": "https://dhhs.ne.gov/pages/energy-assistance.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "iServe Nebraska",
+     "url": "https://iserve.nebraska.gov/",
+     "type": "application"
+    },
     {
      "title": "476 NAC 2-003(A) Cooling Assistance (a household member who \"is a child under age 6 who receives Aid to Dependent Children\")",
      "url": "https://rules.nebraska.gov/api/fileStorage/GetAsByteArray/chapter-pdfs/476%20NAC%202%20(06-26-2022).pdf/1747#page=2",
@@ -426,9 +524,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.ne.gov. Cooling assistance component of Nebraska LIHEAP.",
+   "agency": {
+    "name": "Nebraska Department of Health and Human Services (DHHS)",
+    "url": "https://dhhs.ne.gov/"
+   },
+   "apply": {
+    "url": "https://iserve.nebraska.gov/",
+    "site": "iServe Nebraska",
+    "notes": "Apply online via iServe Nebraska during the summer cooling assistance window.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-aabd",
@@ -444,7 +555,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Nebraska who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Nebraska residents who are 65 or older, legally blind, or meet Social Security disability criteria, providing state cash assistance supplementing SSI or on its own.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -455,6 +566,16 @@
    },
    "sources": [
     {
+     "title": "Nebraska DHHS: Aid to the Aged, Blind, or Disabled (AABD)",
+     "url": "https://dhhs.ne.gov/Pages/Aged-Blind-or-Disabled.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "iServe Nebraska",
+     "url": "https://iserve.nebraska.gov/",
+     "type": "application"
+    },
+    {
      "title": "Neb. Rev. Stat. 68-1006.01",
      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=68-1006.01",
      "type": "statute",
@@ -491,9 +612,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.ne.gov. State-administered cash supplement for low-income aged, blind, or disabled Nebraskans.",
+   "agency": {
+    "name": "Nebraska Department of Health and Human Services (DHHS)",
+    "url": "https://dhhs.ne.gov/"
+   },
+   "apply": {
+    "url": "https://iserve.nebraska.gov/",
+    "site": "iServe Nebraska",
+    "notes": "Apply online via iServe Nebraska or through ACCESSNebraska.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-aabd-2",
@@ -504,12 +638,13 @@
     "es": "Ayuda en efectivo"
    },
    "agency": {
-    "name": "DHHS"
+    "name": "Nebraska Department of Health and Human Services (DHHS)",
+    "url": "https://dhhs.ne.gov/"
    },
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Nebraska who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Low-income Nebraska residents who are 65 or older, legally blind, or disabled who qualify for AABD cash payments (same state program as Nebraska AABD SSI supplement).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -519,6 +654,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Nebraska DHHS: Aid to the Aged, Blind, or Disabled (AABD)",
+     "url": "https://dhhs.ne.gov/Pages/Aged-Blind-or-Disabled.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "iServe Nebraska",
+     "url": "https://iserve.nebraska.gov/",
+     "type": "application"
+    },
     {
      "title": "Neb. Rev. Stat. 68-1006.01",
      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=68-1006.01",
@@ -556,9 +701,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhhs.ne.gov. Refers to the same Nebraska DHHS AABD cash program as ne-aabd (listed separately because PolicyEngine indexes it under both SSI supplements and standalone cash aid).",
+   "apply": {
+    "url": "https://iserve.nebraska.gov/",
+    "site": "iServe Nebraska",
+    "notes": "Apply online via iServe Nebraska. This record reflects the same Nebraska DHHS AABD cash assistance program as ne-aabd.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-ui",
@@ -569,13 +723,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Nebraska Department of Labor"
+    "name": "Nebraska Department of Labor (NDOL)",
+    "url": "https://dol.nebraska.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Nebraska who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Nebraska workers who lost their job through no fault of their own, meet base-period wage rules, and maintain active work-search/NEworks registration.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -585,6 +740,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Nebraska Department of Labor: Unemployment Benefits",
+     "url": "https://dol.nebraska.gov/uibenefits",
+     "type": "agency"
+    },
     {
      "title": "Neb. Rev. Stat. § 48-627.01",
      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=48-627.01",
@@ -622,10 +782,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dol.nebraska.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://dol.nebraska.gov/uibenefits",
+    "site": "Nebraska Department of Labor — Unemployment",
+    "notes": "File initial claims and weekly certifications online through NEworks (linked from dol.nebraska.gov/uibenefits).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ne-eitc",

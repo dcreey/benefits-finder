@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Pennsylvania's public schools.",
+   "who": "All Pennsylvania public school students receive free school breakfast regardless of household income, and students eligible for reduced-price lunch receive free lunch under state budget funding.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "PA Department of Education — School Breakfast Program",
+     "url": "https://www.pa.gov/agencies/education/programs-and-services/schools/food-and-nutrition/programs/school-breakfast-program",
+     "type": "agency"
+    },
+    {
+     "title": "PA Department of Education — National School Lunch Program",
+     "url": "https://www.pa.gov/agencies/education/programs-and-services/schools/food-and-nutrition/programs/national-school-lunch-program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State funding through the PA Department of Education covers universal free breakfast for all participating public school students and eliminates copays for reduced-price eligible lunches.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "notes": "Universal free breakfast requires no application; apply for free or reduced-price lunch through your school district or COMPASS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "pa-tanf",
@@ -217,7 +237,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Pennsylvania. Pennsylvania sets the income limits, amounts and work rules.",
+   "who": "Low-income Pennsylvania families with dependent children and pregnant individuals who meet income and program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -228,15 +248,35 @@
    },
    "sources": [
     {
+     "title": "Commonwealth of Pennsylvania — Apply for Cash Assistance",
+     "url": "https://www.pa.gov/services/dhs/apply-for-cash-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "COMPASS Benefits Portal",
+     "url": "https://www.compass.dhs.pa.gov/",
+     "type": "application"
+    },
+    {
      "title": "PA DHS TANF State Plan 2024",
      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/services/assistance/documents/tanf/tanf-state-plan-effective-october-1-2024.pdf#page=13",
      "type": "state-plan",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary cash assistance and employment support services through the Pennsylvania Department of Human Services.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "phone": "1-866-550-4355",
+    "notes": "Apply online via COMPASS, by phone, or at a local County Assistance Office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "pa-ccw",
@@ -250,7 +290,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Pennsylvania, and families in school or training, with children under 13.",
+   "who": "Low-income Pennsylvania families (generally at or below 200% FPL at entry) who work or attend approved education or training programs and need help paying for child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -259,10 +299,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "PA Department of Human Services — Child Care Works (CCW)",
+     "url": "https://www.pa.gov/agencies/dhs/resources/early-learning-child-care/child-care-works",
+     "type": "agency"
+    },
+    {
+     "title": "COMPASS Benefits Portal",
+     "url": "https://www.compass.dhs.pa.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Managed locally by Early Learning Resource Centers (ELRCs); families pay a sliding-scale copayment based on income and household size.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "notes": "Apply online through COMPASS or through your county Early Learning Resource Center (ELRC).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "pa-liheap",
@@ -276,7 +336,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Pennsylvania that pay for home energy.",
+   "who": "Income-eligible Pennsylvania households (renters or homeowners) that need cash or crisis grants to pay winter home heating bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -286,6 +346,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Commonwealth of Pennsylvania — Apply for LIHEAP",
+     "url": "https://www.pa.gov/services/dhs/apply-for-the-low-income-home-energy-assistance-program-liheap",
+     "type": "agency"
+    },
+    {
+     "title": "COMPASS Benefits Portal",
+     "url": "https://www.compass.dhs.pa.gov/",
+     "type": "application"
+    },
     {
      "title": "Pennsylvania FY2027 LIHEAP State Plan, income eligibility #page 9,35",
      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/services/assistance/documents/heating-assistance_liheap/2027-liheap-state-plan.pdf#page=9",
@@ -315,17 +385,20 @@
      "url": "https://www.pa.gov/agencies/dhs/newsroom/shapiro-administration-announces-opening-of-2025-26-liheap-seaso",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "Pennsylvania DHS LIHEAP income requirements effective February 1, 2026",
-     "url": "https://www.pa.gov/services/dhs/apply-for-the-low-income-home-energy-assistance-program-liheap",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Offers seasonal Cash Grants and Crisis Grants through PA DHS to help low-income households pay heating bills or resolve heating emergencies.",
+   "apply": {
+    "url": "https://www.compass.dhs.pa.gov/",
+    "site": "COMPASS",
+    "notes": "Apply online via COMPASS, by paper application, or at a local County Assistance Office during the LIHEAP season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "pa-ssp",
@@ -341,7 +414,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Pennsylvania who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Pennsylvania residents who are 65 or older, blind, or disabled and qualify for federal Supplemental Security Income (SSI).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -352,10 +425,19 @@
    },
    "sources": [
     {
-     "title": "55 Pa. Code § 299.37, Optional SSP levels",
+     "title": "55 Pa. Code § 299.37 — Optional SSP Levels",
      "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/055/chapter299/s299.37.html",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "regulation"
+    },
+    {
+     "title": "PA DHS — State Supplementary Payment Information (Pub 266)",
+     "url": "https://www.humanservices.dhs.pa.gov/csws/csws/forms/Pub%20266%207-15.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "SSA POMS SI 01415.058 — Pennsylvania Optional Supplementary Payment",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058",
+     "type": "agency"
     },
     {
      "title": "POMS SI 01415.058 K.2.b, Couple payment levels for Pennsylvania (January 2026)",
@@ -364,9 +446,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement paid by PA DHS on top of federal SSI, with payment levels varying by living arrangement.",
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration",
+    "phone": "1-800-451-5886",
+    "notes": "Apply for federal SSI through SSA; eligible PA residents are evaluated for SSP through PA DHS (SSP Hotline: 1-800-451-5886).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "pa-ui",
@@ -383,7 +475,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Pennsylvania who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Pennsylvania workers who lost their job or had hours reduced through no fault of their own and meet base-year earnings and eligibility rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -393,6 +485,16 @@
     }
    },
    "sources": [
+    {
+     "title": "PA Department of Labor & Industry — Unemployment Compensation",
+     "url": "https://www.pa.gov/agencies/dli/programs-services/unemployment",
+     "type": "agency"
+    },
+    {
+     "title": "Pennsylvania UC Benefits Portal",
+     "url": "https://benefits.uc.pa.gov/",
+     "type": "application"
+    },
     {
      "title": "Pennsylvania Unemployment Compensation Law § 404(e)(3), 43 P.S. § 804(e)(3) (L&I 2022 reprint, not an official copy)",
      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/uc_law.pdf#page=159",
@@ -430,10 +532,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Pennsylvania Department of Labor & Industry.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://benefits.uc.pa.gov/",
+    "site": "Pennsylvania Unemployment Compensation",
+    "notes": "File initial claims and weekly certifications online through the PA UC system.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "pa-eitc",

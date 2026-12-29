@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Indiana. Indiana sets the income limits, amounts and work rules.",
+   "who": "Very low-income Indiana families with minor children (or pregnant women) who meet state income, asset, and IMPACT work-program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -198,6 +198,16 @@
     }
    },
    "sources": [
+    {
+     "title": "TANF Cash Assistance - Indiana FSSA DFR",
+     "url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "FSSA Benefits Portal",
+     "url": "https://fssabenefits.in.gov/bp/",
+     "type": "application"
+    },
     {
      "title": "FSSA DFR - About TANF",
      "url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/about-tanf/",
@@ -211,9 +221,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash assistance and employment/training services to eligible Indiana families with children.",
+   "agency": {
+    "name": "Indiana Family and Social Services Administration (FSSA), Division of Family Resources",
+    "url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/"
+   },
+   "apply": {
+    "url": "https://fssabenefits.in.gov/bp/",
+    "site": "Indiana FSSA Benefits Portal",
+    "notes": "Apply online via the FSSA Benefits Portal or at a local Division of Family Resources office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "in-ccdf",
@@ -227,7 +250,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Indiana, and families in school or training, with children under 13.",
+   "who": "Low-income Indiana families with children under 13 (or older with special needs) who are working, attending school or training, and meet CCDF income limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -237,6 +260,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Child Care Vouchers (CCDF) - Indiana FSSA",
+     "url": "https://www.in.gov/fssa/carefinder/child-care-vouchers/",
+     "type": "agency"
+    },
+    {
+     "title": "Child Care Assistance - Indiana FSSA",
+     "url": "https://www.in.gov/fssa/carefinder/child-care-assistance/",
+     "type": "agency"
+    },
     {
      "title": "Indiana CCDF Provider Manual, CCDF Reimbursement Rate Categories",
      "url": "https://www.in.gov/fssa/carefinder/files/CCDF-Provider-Manual.pdf#page=11",
@@ -274,9 +307,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Indiana's Child Care and Development Fund (CCDF) voucher program helping income-eligible working and student families pay for approved child care.",
+   "agency": {
+    "name": "Indiana FSSA, Office of Early Childhood and Out-of-School Learning",
+    "url": "https://www.in.gov/fssa/carefinder/child-care-vouchers/"
+   },
+   "apply": {
+    "url": "https://www.in.gov/fssa/carefinder/child-care-vouchers/",
+    "site": "Indiana FSSA Child Care Vouchers",
+    "notes": "Apply online via Early Ed Connect (linked from in.gov/fssa/carefinder/child-care-vouchers) or through your local county CCDF intake agent.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "in-eap",
@@ -290,7 +336,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Indiana that pay for home energy.",
+   "who": "Low-income Indiana homeowners and renters paying home heating or electric utility bills who meet Energy Assistance Program income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -300,6 +346,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Energy Assistance Program (EAP / LIHEAP) - Indiana IHCDA",
+     "url": "https://www.in.gov/ihcda/homeowners-and-renters/low-income-home-energy-assistance-program-liheap/",
+     "type": "agency"
+    },
     {
      "title": "Indiana PY2026 EAP Intake and Operations Manual, Section 8.11, page 77",
      "url": "https://www.in.gov/ihcda/files/Indiana-LIHEAP-Intake-and-Operations-Program-Manual-PY2026.pdf#page=77",
@@ -337,9 +388,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Indiana's federally funded LIHEAP program providing one-time winter energy assistance and utility crisis protection through local service providers.",
+   "agency": {
+    "name": "Indiana Housing and Community Development Authority (IHCDA)",
+    "url": "https://www.in.gov/ihcda/homeowners-and-renters/low-income-home-energy-assistance-program-liheap/"
+   },
+   "apply": {
+    "url": "https://www.in.gov/ihcda/homeowners-and-renters/low-income-home-energy-assistance-program-liheap/",
+    "site": "Indiana IHCDA Energy Assistance Program",
+    "notes": "Apply online via the IHCDA EAP portal or through your local Local Service Provider (LSP) during the program season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "in-ssp",
@@ -355,7 +419,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Indiana who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Indiana aged, blind, or disabled adults residing in licensed residential care facilities or county homes under the Residential Care Assistance Program (RCAP) / Room and Board Assistance (RBA). Indiana does not pay a general SSI supplement for people living independently.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -364,10 +428,39 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SSA POMS SI CHI01401.001: Indiana State Supplementary Payments",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501401001CHI",
+     "type": "regulation"
+    },
+    {
+     "title": "State Assistance Programs for SSI Recipients - Indiana (SSA)",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/in.html",
+     "type": "agency"
+    },
+    {
+     "title": "Division of Family Resources - Indiana FSSA",
+     "url": "https://www.in.gov/fssa/dfr/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Indiana does not provide a general state cash supplement for independent SSI recipients; state supplementation (RCAP / RBA) helps cover room and board in state-licensed residential care facilities.",
+   "agency": {
+    "name": "Indiana Family and Social Services Administration (FSSA)",
+    "url": "https://www.in.gov/fssa/dfr/"
+   },
+   "apply": {
+    "url": "https://www.in.gov/fssa/dfr/",
+    "site": "Indiana FSSA Division of Family Resources",
+    "notes": "Administered through Indiana FSSA / Division of Family Resources for licensed residential care settings; for federal SSI, apply with the Social Security Administration at ssa.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "in-ui",
@@ -378,13 +471,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Indiana Department of Workforce Development"
+    "name": "Indiana Department of Workforce Development (DWD)",
+    "url": "https://www.in.gov/dwd/indiana-unemployment/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Indiana who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Indiana workers who lost their job through no fault of their own, meet base-period wage requirements, and are able, available, and actively searching for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -394,6 +488,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Indiana Unemployment Insurance - Indiana DWD",
+     "url": "https://www.in.gov/dwd/indiana-unemployment/",
+     "type": "agency"
+    },
     {
      "title": "Indiana Code § 22-4-14-5, 2025 compilation",
      "url": "https://iga.in.gov/ic/2025/Title_22/Article_4/Chapter_14.pdf#page=5",
@@ -431,10 +530,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Temporary weekly unemployment compensation benefits administered by the Indiana Department of Workforce Development.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.in.gov/dwd/indiana-unemployment/",
+    "site": "Indiana Unemployment (DWD)",
+    "notes": "File initial and weekly unemployment claims online through the Uplink Claimant Self-Service portal linked from in.gov/dwd/indiana-unemployment.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "in-eitc",

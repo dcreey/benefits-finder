@@ -195,7 +195,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Colorado's public schools.",
+   "who": "Students in participating Colorado public schools who qualify for reduced-price school meals through a household application or direct certification.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -203,10 +203,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "School Nutrition Programs - Colorado Department of Education",
+     "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Colorado state funding (including Start Smart for breakfast) covers reduced-price meal copayments so qualifying students eat at no charge.",
+   "agency": {
+    "name": "Colorado Department of Education, School Nutrition",
+    "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs"
+   },
+   "apply": {
+    "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs",
+    "site": "Colorado Department of Education",
+    "notes": "Submit a Free and Reduced-Price Meal application through your child's school district; Colorado's Start Smart and state reduced-price lunch funding eliminate student copays."
+   }
   },
   {
    "id": "co-colorado-healthy-school-meals-for-all",
@@ -221,7 +236,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Colorado's public schools.",
+   "who": "All students attending participating Colorado public school districts, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -229,10 +244,30 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "School Nutrition Programs - Colorado Department of Education",
+     "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs",
+     "type": "agency"
+    },
+    {
+     "title": "Colorado Free and Reduced-Price School Meal Policy - CDE",
+     "url": "https://ed.cde.state.co.us/newsbureau/newsrelease/co-free-reduced-price-school-meal-policy-2026-27",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Voter-approved statewide program reimbursing participating public school food authorities to offer free breakfast and lunch to all students.",
+   "agency": {
+    "name": "Colorado Department of Education, School Nutrition",
+    "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs"
+   },
+   "apply": {
+    "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs",
+    "site": "Colorado Department of Education",
+    "notes": "No application is needed for free breakfast and lunch at participating public schools; families are still encouraged to submit their district's household income form for school funding and fee waivers."
+   }
   },
   {
    "id": "co-tanf",
@@ -246,7 +281,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Colorado. Colorado sets the income limits, amounts and work rules.",
+   "who": "Low-income Colorado families with minor children or pregnant individuals who meet income and work-readiness requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -255,10 +290,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Colorado Works (TANF) - CDHS",
+     "url": "https://cdhs.colorado.gov/colorado-works",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Colorado's TANF program providing monthly cash assistance, employment support, and short-term diversion assistance through county human services offices.",
+   "agency": {
+    "name": "Colorado Department of Human Services (CDHS)",
+    "url": "https://cdhs.colorado.gov/colorado-works"
+   },
+   "apply": {
+    "url": "https://cdhs.colorado.gov/colorado-works",
+    "site": "CDHS Colorado Works",
+    "notes": "Apply online via Colorado PEAK or through your local county Department of Human Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-ccap-subsidy",
@@ -272,7 +326,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Colorado, and families in school or training, with children under 13.",
+   "who": "Low-income Colorado families with children under 13 (or older with special needs) who are working, searching for work, in school/training, or participating in Colorado Works.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -281,10 +335,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Colorado Child Care Assistance Program (CCCAP) for Families - CDEC",
+     "url": "https://cdec.colorado.gov/for-families/colorado-child-care-assistance-program-cccap-for-families",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Locally administered child care subsidy overseen by CDEC, paying qualified providers directly while families pay an income-based copayment.",
+   "agency": {
+    "name": "Colorado Department of Early Childhood (CDEC)",
+    "url": "https://cdec.colorado.gov/for-families/colorado-child-care-assistance-program-cccap-for-families"
+   },
+   "apply": {
+    "url": "https://cdec.colorado.gov/for-families/colorado-child-care-assistance-program-cccap-for-families",
+    "site": "CDEC Child Care Assistance (CCCAP)",
+    "notes": "Apply online through Colorado PEAK or through your county Department of Human Services (income limits and waitlists vary by county).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-leap",
@@ -298,7 +371,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Colorado that pay for home energy.",
+   "who": "Low-income Colorado households (homeowners or renters) that pay winter home heating costs and meet LEAP income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -309,15 +382,33 @@
    },
    "sources": [
     {
+     "title": "Colorado Low-income Energy Assistance Program (LEAP) - CDHS",
+     "url": "https://cdhs.colorado.gov/leap",
+     "type": "agency"
+    },
+    {
      "title": "Colorado FY2026 LEAP benefit methodology and annual rates",
      "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/CO_BenefitMatrix_Heat-Crisis_2026.pdf#page=6",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Colorado's federally funded LIHEAP program paying a portion of winter home heating bills directly to utility companies or fuel vendors.",
+   "agency": {
+    "name": "Colorado Department of Human Services (CDHS)",
+    "url": "https://cdhs.colorado.gov/leap"
+   },
+   "apply": {
+    "url": "https://cdhs.colorado.gov/leap",
+    "site": "Colorado LEAP (CDHS)",
+    "notes": "Applications are accepted seasonally from November 1 through April 30 online via Colorado PEAK, by mail, or through local county/LEAP offices.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-state-supplement",
@@ -333,7 +424,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Colorado who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Colorado adults who are disabled (ages 18–59) or blind and receive federal SSI (or await SSI approval under AND-State Only) and meet Adult Financial income and resource rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -342,10 +433,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Adult Financial Programs - CDHS",
+     "url": "https://cdhs.colorado.gov/adult-financial-programs",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Part of Colorado's Adult Financial Programs (including Aid to the Needy Disabled – Colorado Supplement for SSI recipients and AND – State Only interim cash aid).",
+   "agency": {
+    "name": "Colorado Department of Human Services (CDHS)",
+    "url": "https://cdhs.colorado.gov/adult-financial-programs"
+   },
+   "apply": {
+    "url": "https://cdhs.colorado.gov/adult-financial-programs",
+    "site": "CDHS Adult Financial Programs",
+    "notes": "Apply online via Colorado PEAK or through your local county Department of Human Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-oap",
@@ -358,7 +468,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Colorado who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Low-income Colorado residents aged 60 and older who meet state income and resource limits (such as $2,000 for an individual or $3,000 for a couple).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -368,6 +478,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Adult Financial Programs (Old Age Pension) - CDHS",
+     "url": "https://cdhs.colorado.gov/adult-financial-programs",
+     "type": "agency"
+    },
     {
      "title": "ADULT FINANCIAL PROGRAMS | Income Maintenance (Volume 3)",
      "url": "https://www.coloradosos.gov/CCR/GenerateRulePdf.do?ruleVersionId=10694#page=25",
@@ -405,9 +520,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded program established by the Colorado Constitution providing monthly cash grants up to the OAP income standard and limited health coverage for eligible adults 60+.",
+   "agency": {
+    "name": "Colorado Department of Human Services (CDHS)",
+    "url": "https://cdhs.colorado.gov/adult-financial-programs"
+   },
+   "apply": {
+    "url": "https://cdhs.colorado.gov/adult-financial-programs",
+    "site": "CDHS Adult Financial Programs",
+    "notes": "Apply online via Colorado PEAK or at your county Department of Human Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-chp",
@@ -420,7 +548,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Colorado who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Uninsured Colorado children age 18 and under and pregnant people whose household income is too high for Health First Colorado (Medicaid) but within CHP+ limits (up to 260% of the federal poverty level).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -430,6 +558,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Child Health Plan Plus (CHP+) - Colorado HCPF",
+     "url": "https://hcpf.colorado.gov/chp",
+     "type": "agency"
+    },
     {
      "title": "Medical Services Board | DEPARTMENT OF HEALTH CARE POLICY AND FINANCING",
      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=10779#page=2",
@@ -467,9 +600,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Colorado's low-cost public health and dental insurance program (CHIP) for eligible children and pregnant individuals.",
+   "agency": {
+    "name": "Colorado Department of Health Care Policy and Financing (HCPF)",
+    "url": "https://hcpf.colorado.gov/chp"
+   },
+   "apply": {
+    "url": "https://hcpf.colorado.gov/chp",
+    "site": "Colorado HCPF (CHP+)",
+    "phone": "1-800-221-3943",
+    "notes": "Apply any time of year online via Colorado PEAK, by phone at 1-800-221-3943, or through your county human services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-omnisalud",
@@ -482,7 +629,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Colorado who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Colorado residents who are undocumented or otherwise ineligible for federal marketplace coverage, with SilverEnhanced Savings available to eligible lower-income enrollees (subject to annual slot caps).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -491,10 +638,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "OmniSalud - Connect for Health Colorado",
+     "url": "https://connectforhealthco.com/new-customers/omnisalud/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Secure state platform allowing Coloradans regardless of immigration status to buy health insurance, with state-funded SilverEnhanced Savings for eligible low-income enrollees.",
+   "agency": {
+    "name": "Connect for Health Colorado",
+    "url": "https://connectforhealthco.com/new-customers/omnisalud/"
+   },
+   "apply": {
+    "url": "https://connectforhealthco.com/new-customers/omnisalud/",
+    "site": "Connect for Health Colorado (OmniSalud)",
+    "notes": "Shop and enroll during Open Enrollment (or a Special Enrollment Period) through Colorado Connect, linked from Connect for Health Colorado's OmniSalud page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-premium-assistance",
@@ -507,7 +673,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Colorado who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Eligible Coloradans buying individual or family health coverage through Connect for Health Colorado who qualify for state-funded premium wrap assistance alongside federal tax credits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -517,6 +683,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Colorado Premium Assistance - Connect for Health Colorado",
+     "url": "https://connectforhealthco.com/new-customers/tips-for-choosing-a-plan/colorado-premium-assistance/",
+     "type": "agency"
+    },
     {
      "title": "Colorado DOI Notice of Adoption of Amended Regulation 4-2-78 (403s to non-browser user agents)",
      "url": "https://doi.colorado.gov/announcements/notice-of-adoption-amended-regulation-4-2-78-concerning-health-insurance",
@@ -554,9 +725,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded premium assistance authorized through Colorado's Health Insurance Affordability Enterprise to lower monthly marketplace health insurance bills.",
+   "agency": {
+    "name": "Connect for Health Colorado",
+    "url": "https://connectforhealthco.com/new-customers/tips-for-choosing-a-plan/colorado-premium-assistance/"
+   },
+   "apply": {
+    "url": "https://connectforhealthco.com/new-customers/tips-for-choosing-a-plan/colorado-premium-assistance/",
+    "site": "Connect for Health Colorado",
+    "notes": "Colorado Premium Assistance is calculated and applied automatically when you apply for financial help on Connect for Health Colorado.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-ui",
@@ -567,13 +751,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Colorado Department of Labor and Employment"
+    "name": "Colorado Department of Labor and Employment (CDLE)",
+    "url": "https://cdle.colorado.gov/ui/claimants"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Colorado who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Colorado workers who lost their job through no fault of their own, meet base-period earnings thresholds, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -583,6 +768,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Insurance Claimants - Colorado CDLE",
+     "url": "https://cdle.colorado.gov/ui/claimants",
+     "type": "agency"
+    },
     {
      "title": "Colorado Legislative Council 1999 Digest of Bills (SB 99-34)",
      "url": "https://spl.cde.state.co.us/artemis/gaserials/ga61509internet/ga615091999internet.pdf#page=131",
@@ -620,10 +810,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary wage-replacement benefits administered by the Colorado Department of Labor and Employment.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://cdle.colorado.gov/ui/claimants",
+    "site": "Colorado CDLE (MyUI+)",
+    "notes": "File initial and weekly claims online through MyUI+ (linked from cdle.colorado.gov/ui/claimants) and register for work on ConnectingColorado.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "co-ctc",

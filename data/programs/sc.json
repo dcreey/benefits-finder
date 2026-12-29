@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in South Carolina's public schools.",
+   "who": "All South Carolina public school students may receive one free school breakfast per day upon request under state budget proviso funding, and students eligible for reduced-price meals have meal copays covered.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SC Department of Education — Proviso 1.103 Free School Breakfast Memorandum",
+     "url": "https://ed.sc.gov/newsroom/school-district-memoranda-archive/proviso-1103-of-the-fiscal-year-fy-2026-2027-general-appropriations-act/proviso-1103-of-the-fiscal-year-fy-2026-2027-general-appropriations-act-memo/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Funded by the South Carolina General Assembly through annual budget proviso (Proviso 1.103) and administered by the SC Department of Education.",
+   "apply": {
+    "url": "https://ed.sc.gov/newsroom/school-district-memoranda-archive/proviso-1103-of-the-fiscal-year-fy-2026-2027-general-appropriations-act/proviso-1103-of-the-fiscal-year-fy-2026-2027-general-appropriations-act-memo/",
+    "site": "SC Department of Education",
+    "notes": "Free breakfast is available upon request at participating public schools; apply through your school district for free or reduced-price lunch.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-tanf",
@@ -214,7 +229,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in South Carolina. South Carolina sets the income limits, amounts and work rules.",
+   "who": "Low-income South Carolina families with dependent children who meet income, resource, and Family Independence work-activity requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -225,15 +240,34 @@
    },
    "sources": [
     {
+     "title": "SC DSS — Temporary Assistance for Needy Families (Family Independence)",
+     "url": "https://dss.sc.gov/assistance-programs/tanf/",
+     "type": "agency"
+    },
+    {
+     "title": "SC DSS Benefits Portal",
+     "url": "https://benefitsportal.dss.sc.gov/",
+     "type": "application"
+    },
+    {
      "title": "SC DSS TANF Policy Manual (Volume 67), Section 8.12.4",
      "url": "https://dss.sc.gov/media/bxwc1jdj/tanf-policy-manual-volume-67-final.pdf#page=132",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Family Independence (FI) is South Carolina's TANF cash assistance and employment preparation program administered by SC DSS.",
+   "apply": {
+    "url": "https://benefitsportal.dss.sc.gov/",
+    "site": "SC DSS Benefits Portal",
+    "notes": "Apply online via the SC DSS Benefits Portal or at your county Department of Social Services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-ccap",
@@ -247,7 +281,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in South Carolina, and families in school or training, with children under 13.",
+   "who": "Low-income South Carolina parents and guardians who are working, attending school or job training, or meeting priority criteria and need help paying for child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -256,10 +290,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SC DSS — SC Child Care Services (SC Voucher)",
+     "url": "https://scchildcare.org/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Also known as SC Voucher / Child Care Scholarships; administered by the SC DSS Division of Early Care and Education.",
+   "apply": {
+    "url": "https://scchildcare.org/",
+    "site": "SC Child Care Services",
+    "notes": "Apply through SC Child Care Services (SC Voucher / Child Care Scholarships), administered by SC DSS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-liheap",
@@ -273,7 +322,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in South Carolina that pay for home energy.",
+   "who": "Income-eligible South Carolina households that need financial help with home heating or cooling bills or energy emergencies.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -283,6 +332,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SC Office of Economic Opportunity — LIHEAP",
+     "url": "https://oeo.sc.gov/managedsites/prd/oeo/liheap.html",
+     "type": "agency"
+    },
     {
      "title": "South Carolina FY2026 LIHEAP Detailed Model Plan, items 3.3, 3.5 and 3.6 #page 10-11",
      "url": "https://oeo.sc.gov/managedsites/prd/oeo/documents/2026%20LIHEAP%20State%20Plan.pdf#page=10",
@@ -314,9 +368,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the South Carolina Office of Economic Opportunity through local Community Action Agencies across the state.",
+   "apply": {
+    "url": "https://oeo.sc.gov/managedsites/prd/oeo/liheap.html",
+    "site": "SC Office of Economic Opportunity",
+    "notes": "Use the SC OEO website to locate and apply through your local Community Action Agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-liheap-cooling",
@@ -330,7 +393,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in South Carolina that pay for home energy.",
+   "who": "Income-eligible South Carolina households needing cooling-season Direct Assistance for summer electric or air-conditioning utility bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -340,6 +403,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SC Office of Economic Opportunity — LIHEAP",
+     "url": "https://oeo.sc.gov/managedsites/prd/oeo/liheap.html",
+     "type": "agency"
+    },
     {
      "title": "South Carolina FY2026 LIHEAP Detailed Model Plan, items 3.3, 3.5 and 3.6 #page 10-11",
      "url": "https://oeo.sc.gov/managedsites/prd/oeo/documents/2026%20LIHEAP%20State%20Plan.pdf#page=10",
@@ -371,9 +439,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Cooling-season Direct Assistance component of South Carolina's LIHEAP program administered through SC OEO and local Community Action Agencies.",
+   "apply": {
+    "url": "https://oeo.sc.gov/managedsites/prd/oeo/liheap.html",
+    "site": "SC Office of Economic Opportunity",
+    "notes": "Apply during the summer cooling period through your local Community Action Agency listed on the SC OEO site.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-ssi-state-supplement",
@@ -389,7 +466,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in South Carolina who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income South Carolina residents who are 65 or older, blind, or disabled and reside in a licensed Community Residential Care Facility (CRCF).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -398,10 +475,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "SC Department on Aging / SCDHHS — Medicaid Optional State Supplementation (OSS) Fact Sheet",
+     "url": "https://aging.sc.gov/sites/default/files/documents/PrivateVAGAL/FactSheets/Medicaid%20OSS.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "SC Department of Health and Human Services",
+     "url": "https://www.scdhhs.gov/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "South Carolina's Optional State Supplementation (OSS) provides state-funded monthly room-and-board supplements for eligible individuals in licensed Community Residential Care Facilities.",
+   "apply": {
+    "url": "https://www.scdhhs.gov/",
+    "site": "SC Department of Health and Human Services",
+    "notes": "Apply for Optional State Supplementation (OSS) through SCDHHS alongside Medicaid eligibility.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-ui",
@@ -418,7 +515,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in South Carolina who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "South Carolina workers who lost their job or had hours reduced through no fault of their own and meet SC DEW base-period wage and work-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -428,6 +525,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SC Department of Employment and Workforce (DEW)",
+     "url": "https://dew.sc.gov/",
+     "type": "agency"
+    },
     {
      "title": "S.C. Code § 41-27-310",
      "url": "https://www.scstatehouse.gov/code/t41c027.php",
@@ -465,10 +567,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the South Carolina Department of Employment and Workforce (SC DEW).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://dew.sc.gov/",
+    "site": "SC Department of Employment and Workforce",
+    "notes": "File an unemployment claim and weekly certifications online through the SC DEW MyBenefits Portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "sc-eitc",

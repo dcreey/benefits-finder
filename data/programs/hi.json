@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Hawaii's public schools.",
+   "who": "Students in Hawaiʻi public schools whose households qualify for free or reduced-price school meals (expanded under Act 139 to cover families up to 300% of the federal poverty level, with no copay for reduced-price meals).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Free and Reduced Priced Meals Program - Hawaiʻi State Department of Education",
+     "url": "https://hawaiipublicschools.org/school-services/school-food-services/free-and-reduced-priced-meals-program/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Eliminates reduced-price copays so qualifying students receive one free breakfast and one free lunch daily, and expands state-funded free meal eligibility up to 300% FPL under Act 139.",
+   "agency": {
+    "name": "Hawaiʻi State Department of Education",
+    "url": "https://hawaiipublicschools.org/school-services/school-food-services/free-and-reduced-priced-meals-program/"
+   },
+   "apply": {
+    "url": "https://hawaiipublicschools.org/school-services/school-food-services/free-and-reduced-priced-meals-program/",
+    "site": "Hawaiʻi State Department of Education",
+    "notes": "Families apply online through EZMealApp (linked from hawaiipublicschools.org) or submit a paper meal application at their child's school.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "hi-tanf",
@@ -217,7 +236,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Hawaii. Hawaii sets the income limits, amounts and work rules.",
+   "who": "Low-income Hawaiʻi families with minor dependent children (or pregnant individuals) who meet income, asset, and work-participation rules (including state-funded TAONF for eligible non-citizens).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +246,16 @@
     }
    },
    "sources": [
+    {
+     "title": "TANF and TAONF - Hawaiʻi DHS BESSD",
+     "url": "https://humanservices.hawaii.gov/bessd/tanf/",
+     "type": "agency"
+    },
+    {
+     "title": "Public Assistance Information System (PAIS) - Hawaiʻi DHS",
+     "url": "https://pais.dhs.hawaii.gov/PAIS/",
+     "type": "application"
+    },
     {
      "title": "Hawaii TANF State Plan 10.2.2 (Effective October 1, 2023)",
      "url": "https://humanservices.hawaii.gov/wp-content/uploads/2024/12/Hawaii_TANF_State_Plan_Signed_Certified-Eff_20231001.pdf#page=20",
@@ -240,9 +269,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash assistance and First-To-Work employment services for eligible families with children.",
+   "agency": {
+    "name": "Hawaiʻi Department of Human Services, Benefit, Employment & Support Services Division (BESSD)",
+    "url": "https://humanservices.hawaii.gov/bessd/tanf/"
+   },
+   "apply": {
+    "url": "https://pais.dhs.hawaii.gov/PAIS/",
+    "site": "Hawaiʻi DHS Public Assistance Information System (PAIS)",
+    "notes": "Apply online via the Hawaiʻi DHS PAIS portal or at a local BESSD Financial Assistance office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "hi-ccap",
@@ -256,7 +298,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Hawaii, and families in school or training, with children under 13.",
+   "who": "Low-income Hawaiʻi families with children under 13 (or older with special needs) whose parents are working, attending school, or in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -266,6 +308,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Benefit, Employment & Support Services Division (Child Care) - Hawaiʻi DHS",
+     "url": "https://humanservices.hawaii.gov/bessd/",
+     "type": "agency"
+    },
+    {
+     "title": "Public Assistance Information System (PAIS) - Hawaiʻi DHS",
+     "url": "https://pais.dhs.hawaii.gov/PAIS/",
+     "type": "application"
+    },
     {
      "title": "HAR 17-798.2-9(a)(1)",
      "url": "https://humanservices.hawaii.gov/bessd/files/2013/01/HAR-17-798.2-Child-Care-Services-Rules.pdf#page=14",
@@ -291,9 +343,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Child Care Connection Hawaiʻi (CCCH) subsidizes monthly child care costs for eligible working and student families.",
+   "agency": {
+    "name": "Hawaiʻi Department of Human Services, Benefit, Employment & Support Services Division (BESSD)",
+    "url": "https://humanservices.hawaii.gov/bessd/"
+   },
+   "apply": {
+    "url": "https://pais.dhs.hawaii.gov/PAIS/",
+    "site": "Hawaiʻi DHS (Child Care Connection Hawaiʻi)",
+    "notes": "Apply online through Hawaiʻi DHS (Child Care Connection Hawaiʻi / PAIS) or through your local Child Care Connection office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "hi-liheap",
@@ -307,7 +372,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Hawaii that pay for home energy.",
+   "who": "Low-income Hawaiʻi households responsible for electric or gas utility bills that meet H-HEAP income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -317,6 +382,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Hawaiʻi Home Energy Assistance Program (H-HEAP / LIHEAP) - Hawaiʻi DHS",
+     "url": "https://humanservices.hawaii.gov/bessd/liheap/",
+     "type": "agency"
+    },
     {
      "title": "Hawaii FY2026 LIHEAP State Plan, section 1.4",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/HI_Plan_2026.pdf#page=5",
@@ -354,9 +424,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Officially called the Hawaiʻi Home Energy Assistance Program (H-HEAP); provides one annual utility bill credit (regular Energy Credit or Energy Crisis Intervention) per household through island Community Action Agencies.",
+   "agency": {
+    "name": "Hawaiʻi Department of Human Services (DHS)",
+    "url": "https://humanservices.hawaii.gov/bessd/liheap/"
+   },
+   "apply": {
+    "url": "https://humanservices.hawaii.gov/bessd/liheap/",
+    "site": "Hawaiʻi DHS H-HEAP (LIHEAP)",
+    "notes": "Do not submit applications to DHS directly; apply through your island's designated Community Action Agency (Energy Credit opens June 1–30; Energy Crisis Intervention accepts applications year-round while funds last).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "hi-oss",
@@ -372,7 +455,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Hawaii who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Hawaiʻi SSI recipients living in specialized care arrangements (such as Adult Residential Care Homes or domiciliary care facilities) authorized under HRS § 346-53; does not pay a general supplement for independent living.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -383,10 +466,14 @@
    },
    "sources": [
     {
-     "title": "SSA POMS SI SF01415.210 A - Hawaii Optional State Supplementation – Current Living Arrangements",
-     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415210SF#a",
-     "type": "agency",
-     "via": "policyengine"
+     "title": "State Assistance Programs for SSI Recipients - Hawaii (SSA)",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/hi.html",
+     "type": "agency"
+    },
+    {
+     "title": "SSA POMS SI SF01415.210: Hawaii Optional State Supplementation",
+     "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415210SF",
+     "type": "regulation"
     },
     {
      "title": "Hawaii Administrative Rules § 11-800-6(b) - Required license or certificate of approval",
@@ -419,9 +506,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Supplements federal SSI specifically for eligible aged, blind, or disabled residents living in licensed Adult Residential Care Homes or similar supervised care settings.",
+   "agency": {
+    "name": "Hawaiʻi Department of Human Services & Social Security Administration",
+    "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/hi.html"
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration (SSI)",
+    "phone": "1-800-772-1213",
+    "notes": "Federally administered by the Social Security Administration in coordination with Hawaiʻi DHS care-home certification."
+   }
   },
   {
    "id": "hi-ui",
@@ -432,13 +529,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Hawaii Department of Labor and Industrial Relations"
+    "name": "Hawaiʻi Department of Labor and Industrial Relations (DLIR)",
+    "url": "https://labor.hawaii.gov/ui/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Hawaii who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Hawaiʻi workers who lost their job through no fault of their own, earned sufficient base-period wages, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -448,6 +546,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Insurance - Hawaiʻi DLIR",
+     "url": "https://labor.hawaii.gov/ui/",
+     "type": "agency"
+    },
     {
      "title": "HRS §383-29(a)(5)",
      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0383/HRS_0383-0029.htm",
@@ -485,10 +588,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary unemployment compensation benefits administered by the Hawaiʻi Department of Labor and Industrial Relations.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://labor.hawaii.gov/ui/",
+    "site": "Hawaiʻi Unemployment Insurance (DLIR)",
+    "phone": "1-833-901-2272",
+    "notes": "File an initial claim and weekly certifications online through huiclaims.hawaii.gov (linked from labor.hawaii.gov/ui) or call 1-833-901-2272.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "hi-eitc",

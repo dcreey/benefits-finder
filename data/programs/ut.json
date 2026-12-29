@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Utah's public schools.",
+   "who": "Utah public school students whose families qualify for federal reduced-price school meals. Under Utah HB 100 (2025), state funding eliminates reduced-price copays so eligible students receive school meals at no cost.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,25 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Utah Legislature — 2025 HB 100 Food Security Amendments",
+     "url": "https://le.utah.gov/~2025/bills/static/HB0100.html",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Enacted by 2025 Utah HB 100 (Food Security Amendments) and administered through the Utah State Board of Education and local school districts.",
+   "apply": {
+    "url": "https://le.utah.gov/~2025/bills/static/HB0100.html",
+    "site": "Utah Legislature (HB 100)",
+    "notes": "Submit a Free and Reduced-Price School Meals application through your child's local school district.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ut-fep",
@@ -214,7 +229,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Utah. Utah sets the income limits, amounts and work rules.",
+   "who": "Low-income Utah families with dependent children who need temporary cash assistance (up to 36 months) and employment counseling to achieve self-sufficiency.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -223,10 +238,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Utah DWS — Family Employment Program (FEP)",
+     "url": "https://jobs.utah.gov/customereducation/services/financialhelp/family/program.html",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Utah's TANF cash assistance and workforce support program administered by the Utah Department of Workforce Services.",
+   "apply": {
+    "url": "https://jobs.utah.gov/",
+    "site": "Utah Department of Workforce Services",
+    "notes": "Apply online via MyCase on jobs.utah.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ut-ccap",
@@ -240,7 +270,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Utah, and families in school or training, with children under 13.",
+   "who": "Income-eligible Utah parents and caretakers who are working or participating in approved job training/education and need help paying for child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -250,6 +280,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Utah DWS — Child Care Assistance",
+     "url": "https://jobs.utah.gov/customereducation/services/childcare/index.html",
+     "type": "agency"
+    },
     {
      "title": "Utah DWS Table 4 - Child Care Income Eligibility and Co-Payment (effective October 1, 2026)",
      "url": "https://jobs.utah.gov/occ/provider/table1026.pdf#page=1",
@@ -275,9 +310,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Utah Department of Workforce Services Office of Child Care.",
+   "apply": {
+    "url": "https://jobs.utah.gov/",
+    "site": "Utah Department of Workforce Services",
+    "notes": "Apply online through jobs.utah.gov (MyCase); families may have a sliding-scale monthly copayment.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ut-heat",
@@ -291,7 +335,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Utah that pay for home energy.",
+   "who": "Income-eligible Utah households that need winter home heating and utility bill assistance or energy crisis support.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -301,6 +345,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Utah DWS — Home Energy Assistance Target (HEAT) Program",
+     "url": "https://jobs.utah.gov/heat/",
+     "type": "agency"
+    },
     {
      "title": "Utah HEAT Benefit Calculation Worksheet, Section 2",
      "url": "https://jobs.utah.gov/infosource/heatpolicy/assets/docs/Training/FY26/3.1.26%20Benefit%20Calculation%20Worksheet.pdf#page=1",
@@ -338,9 +387,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Utah's LIHEAP home energy assistance program administered by the Utah Department of Workforce Services.",
+   "apply": {
+    "url": "https://jobs.utah.gov/heat/",
+    "site": "Utah HEAT Program",
+    "notes": "Apply online through Utah DWS or at your local HEAT office during the heating season.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ut-ssp",
@@ -356,7 +414,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Utah who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Utah Medicaid/SSI recipients residing in qualifying Medicaid-certified medical institutions (such as nursing homes) who receive Utah's $15/month State Supplemental Payment.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -367,15 +425,23 @@
    },
    "sources": [
     {
-     "title": "Utah Medicaid Manual 661, Eligibility for the Supplemental Payment",
+     "title": "Utah DHHS Medicaid Policy Manual § 661 — Fifteen Dollar State Supplemental Payment (SSP)",
      "url": "https://oepmanuals.dhhs.utah.gov/600_Program_Benefits/661_Fifteen_Dollar_State_Supplemental_Payment_%28SSP%29.htm",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides a $15/month state supplement for eligible institutionalized SSI/Medicaid recipients under Utah DHHS Policy Manual § 661.",
+   "apply": {
+    "url": "https://jobs.utah.gov/",
+    "site": "Utah Department of Workforce Services",
+    "notes": "Determined by Utah DHHS/DWS alongside institutional Medicaid and SSI eligibility.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ut-ui",
@@ -392,7 +458,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Utah who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Utah workers who lost their job through no fault of their own and meet DWS base-period wage and work-search requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -402,6 +468,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Utah Department of Workforce Services",
+     "url": "https://jobs.utah.gov/",
+     "type": "agency"
+    },
     {
      "title": "Utah Code § 35A-4-403(1)(f)(i)",
      "url": "https://le.utah.gov/xcode/Title35A/Chapter4/C35A-4-S403_2014040320140513.html",
@@ -433,10 +504,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Utah Department of Workforce Services Unemployment Insurance Division.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://jobs.utah.gov/",
+    "site": "Utah Department of Workforce Services",
+    "notes": "File an unemployment claim and weekly certifications online through jobs.utah.gov.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ut-ctc",
@@ -451,7 +531,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Families in Utah with children who meet the credit's age and income rules.",
+   "who": "Utah resident taxpayers with qualifying young children who meet the income phase-out rules under Utah Code § 59-10-1047.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -462,6 +542,16 @@
    },
    "sources": [
     {
+     "title": "Utah Code § 59-10-1047 — Nonrefundable Child Tax Credit",
+     "url": "https://le.utah.gov/xcode/Title59/Chapter10/59-10-S1047.html",
+     "type": "statute"
+    },
+    {
+     "title": "Utah State Tax Commission — Individual Income Tax Credits",
+     "url": "https://tax.utah.gov/commission/econstats/income/credits-checkoffs/",
+     "type": "agency"
+    },
+    {
      "title": "Utah Code §59-10-1047 (2)",
      "url": "https://le.utah.gov/xcode/Title59/Chapter10/59-10-S1047.html?v=C59-10-S1047_2023050320240101",
      "type": "agency",
@@ -470,12 +560,6 @@
     {
      "title": "Utah Code §59-10-1047 (2)",
      "url": "https://le.utah.gov/xcode/Title59/Chapter10/59-10-S1047.html?v=C59-10-S1047_2025010120240501",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
-     "title": "Utah Code §59-10-1047 (4)",
-     "url": "https://le.utah.gov/xcode/Title59/Chapter10/59-10-S1047.html",
      "type": "agency",
      "via": "policyengine"
     },
@@ -498,9 +582,14 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Nonrefundable Utah state Child Tax Credit enacted under Utah Code § 59-10-1047 and administered by the Utah State Tax Commission.",
+   "apply": {
+    "url": "https://tax.utah.gov/commission/econstats/income/credits-checkoffs/",
+    "site": "Utah State Tax Commission",
+    "notes": "Claimed on your Utah individual income tax return (Form TC-40)."
+   }
   },
   {
    "id": "ut-eitc",

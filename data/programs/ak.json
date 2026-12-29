@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Alaska. Alaska sets the income limits, amounts and work rules.",
+   "who": "Low-income Alaska families with minor children (or pregnant individuals in their third trimester) who meet income, resource, and work-participation rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Alaska Temporary Assistance Program (ATAP)",
+     "url": "https://health.alaska.gov/en/services/alaska-temporary-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "Alaska Division of Public Assistance",
+     "url": "https://health.alaska.gov/en/division-of-public-assistance/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Alaska's TANF program, providing temporary monthly cash assistance and work services to eligible families with children.",
+   "agency": {
+    "name": "Alaska Department of Health, Division of Public Assistance",
+    "url": "https://health.alaska.gov/en/division-of-public-assistance/"
+   },
+   "apply": {
+    "url": "https://health.alaska.gov/en/services/alaska-temporary-assistance/",
+    "site": "Alaska Division of Public Assistance",
+    "notes": "Apply online through the Alaska Connect Portal or submit a paper application to the Division of Public Assistance.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ak-ccap",
@@ -214,7 +238,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Alaska, and families in school or training, with children under 13.",
+   "who": "Low-income Alaska families who are working, attending school or job training, or participating in ATAP, with children under age 13 (or under 19 with special needs).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -223,10 +247,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Get Help Paying for Child Care (Alaska Department of Health)",
+     "url": "https://health.alaska.gov/en/topics/child-care/child-care-for-alaska-families/get-help-paying-for-child-care/",
+     "type": "agency"
+    },
+    {
+     "title": "Alaska Child Care Program Office",
+     "url": "https://health.alaska.gov/en/division-of-public-assistance/child-care-program-office/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Alaska's Child Care Assistance Program (PASS I, II, and III) helps eligible families pay a portion of their child care costs.",
+   "agency": {
+    "name": "Alaska Department of Health, Child Care Program Office",
+    "url": "https://health.alaska.gov/en/division-of-public-assistance/child-care-program-office/"
+   },
+   "apply": {
+    "url": "https://health.alaska.gov/en/topics/child-care/child-care-for-alaska-families/get-help-paying-for-child-care/",
+    "site": "Alaska Child Care Program Office",
+    "notes": "Apply through your local Child Care Assistance agency listed by the Alaska Child Care Program Office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ak-hap",
@@ -240,7 +288,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Alaska that pay for home energy.",
+   "who": "Low-income Alaska households responsible for home heating costs (including fuel oil, natural gas, electricity, propane, wood, or coal) that meet gross monthly income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -250,6 +298,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Heating Assistance Program (HAP) - Alaska Department of Health",
+     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/heating-assistance/",
+     "type": "agency"
+    },
     {
      "title": "Census 2025 Alaska Places Gazetteer",
      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_02.txt",
@@ -275,9 +328,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Combines federal LIHEAP and the state-funded Alaska Affordable Heating Program (AAHP) to pay a portion of annual home heating costs directly to fuel vendors or utilities.",
+   "agency": {
+    "name": "Alaska Department of Health, Division of Public Assistance",
+    "url": "https://health.alaska.gov/en/division-of-public-assistance/"
+   },
+   "apply": {
+    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/heating-assistance/",
+    "site": "Alaska Heating Assistance Program",
+    "notes": "Applications are accepted seasonally (typically October through April) via the Division of Public Assistance or participating Tribal heating programs.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ak-ssp",
@@ -293,7 +359,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Alaska who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income Alaska residents who are 65 or older, blind, or disabled—including federal SSI recipients and some adults whose income is slightly above federal SSI limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -302,10 +368,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Adult Public Assistance (APA) - Alaska Department of Health",
+     "url": "https://health.alaska.gov/en/services/adult-public-assistance-apa/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Alaska's state-administered cash supplement for aged, blind, and disabled residents; approved recipients also generally qualify for Alaska Medicaid.",
+   "agency": {
+    "name": "Alaska Department of Health, Division of Public Assistance",
+    "url": "https://health.alaska.gov/en/division-of-public-assistance/"
+   },
+   "apply": {
+    "url": "https://health.alaska.gov/en/services/adult-public-assistance-apa/",
+    "site": "Alaska Division of Public Assistance",
+    "notes": "Apply through the Alaska Division of Public Assistance via the Alaska Connect Portal, by mail, or at a local DPA office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ak-ui",
@@ -316,13 +401,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Alaska Department of Labor and Workforce Development"
+    "name": "Alaska Department of Labor and Workforce Development",
+    "url": "https://labor.alaska.gov/unemployment/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Alaska who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Workers in Alaska who lost their job through no fault of their own, meet base-period wage requirements, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -333,15 +419,14 @@
    },
    "sources": [
     {
+     "title": "Alaska Unemployment Insurance (DOLWD)",
+     "url": "https://labor.alaska.gov/unemployment/",
+     "type": "agency"
+    },
+    {
      "title": "Enrolled HB 302 (34th Alaska Legislature), sections 11 and 18, amending AS 23.20.350(f)(1)",
      "url": "https://www.akleg.gov/basis/Bill/Text/34?Hsid=HB0302Z",
      "type": "statute",
-     "via": "policyengine"
-    },
-    {
-     "title": "Alaska DOLWD Unemployment Insurance, notice of weekly benefit increases for new claims from January 3, 2027",
-     "url": "https://labor.alaska.gov/unemployment/",
-     "type": "agency",
      "via": "policyengine"
     },
     {
@@ -369,10 +454,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly wage-replacement benefits administered by the Alaska Department of Labor and Workforce Development, with optional dependent allowances.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://labor.alaska.gov/unemployment/",
+    "site": "Alaska Unemployment Insurance",
+    "phone": "1-888-252-2557",
+    "notes": "File initial and biweekly claims online through myAlaska (linked from labor.alaska.gov/unemployment) or by calling an Alaska UI Claim Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

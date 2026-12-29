@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Arkansas's public schools.",
+   "who": "All students in participating Arkansas public schools receive one free school breakfast daily regardless of income, and students who qualify for reduced-price lunches receive them with state-covered copays.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "ADE Commissioner's Memo COM-25-080: Universal Free Breakfast in Arkansas Public Schools",
+     "url": "https://adecm.ade.arkansas.gov/ViewApprovedMemo.aspx?Id=5752",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Arkansas provides state funding so participating public schools offer one free breakfast daily to all students and waive reduced-price meal copayments for qualifying families.",
+   "agency": {
+    "name": "Arkansas Department of Education, Division of Elementary and Secondary Education",
+    "url": "https://adecm.ade.arkansas.gov/ViewApprovedMemo.aspx?Id=5752"
+   },
+   "apply": {
+    "url": "https://adecm.ade.arkansas.gov/ViewApprovedMemo.aspx?Id=5752",
+    "site": "Arkansas Department of Education",
+    "notes": "Universal free breakfast requires no application at participating public schools; families should still submit their school district's Free and Reduced-Price Meal application to qualify for reduced-price lunch copay waivers and related benefits.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ar-tea",
@@ -214,7 +233,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Arkansas. Arkansas sets the income limits, amounts and work rules.",
+   "who": "Very low-income Arkansas families with minor children under 18 (or pregnant women) who meet state net income limits and work-activity rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -223,10 +242,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Transitional Employment Assistance (TEA)/Work Pays - Arkansas DHS",
+     "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/temporary-assistance-for-needy-families/transitional-employment-assistance-tea-work-pays/",
+     "type": "agency"
+    },
+    {
+     "title": "Apply for Services - Arkansas DHS",
+     "url": "https://humanservices.arkansas.gov/apply-for-services/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Arkansas's TANF cash assistance program providing short-term monthly cash help (generally up to a 12-month state limit) plus employment support.",
+   "agency": {
+    "name": "Arkansas Department of Human Services",
+    "url": "https://humanservices.arkansas.gov/"
+   },
+   "apply": {
+    "url": "https://access.arkansas.gov/Learn/Home",
+    "site": "Access Arkansas",
+    "notes": "Apply online through Access Arkansas, by mail, or in person at your local county DHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ar-sra",
@@ -240,7 +283,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Arkansas, and families in school or training, with children under 13.",
+   "who": "Low-income Arkansas families who are working, attending school or job training, or participating in TEA, with children needing child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -250,6 +293,11 @@
     }
    },
    "sources": [
+    {
+     "title": "School Readiness Assistance Portal - Arkansas Department of Education",
+     "url": "https://sra.ade.arkansas.gov/",
+     "type": "application"
+    },
     {
      "title": "FSU Procedural Manual (June 2023), Section 4.1.5.1 Employment",
      "url": "https://dese.ade.arkansas.gov/Files/FSU-Procedural-Manual-June-2023_UPDATED_20230629075344.pdf#page=16",
@@ -287,9 +335,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Arkansas's CCDF-funded child care subsidy program (formerly the Child Care Assistance voucher program), administered by the ADE Office of Early Childhood.",
+   "agency": {
+    "name": "Arkansas Department of Education, Office of Early Childhood",
+    "url": "https://sra.ade.arkansas.gov/"
+   },
+   "apply": {
+    "url": "https://sra.ade.arkansas.gov/",
+    "site": "Arkansas School Readiness Assistance Portal",
+    "notes": "Apply online through the ADE Office of Early Childhood School Readiness Assistance (SRA) Portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ar-liheap",
@@ -303,7 +364,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Arkansas that pay for home energy.",
+   "who": "Low-income Arkansas households paying home energy costs (electricity, natural gas, propane, wood, etc.) whose income meets state LIHEAP guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -313,6 +374,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Energy Assistance (LIHEAP) - Arkansas Department of Energy and Environment",
+     "url": "https://www.adeq.state.ar.us/energy/assistance/",
+     "type": "agency"
+    },
     {
      "title": "Arkansas FY2026 State Plan, Section 1.8",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/AR_Plan_2026.pdf#page=5",
@@ -350,9 +416,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides regular seasonal heating and cooling bill assistance plus crisis intervention through local Community Action Agencies across all 75 Arkansas counties.",
+   "agency": {
+    "name": "Arkansas Department of Energy and Environment, Office of Energy",
+    "url": "https://www.adeq.state.ar.us/energy/assistance/"
+   },
+   "apply": {
+    "url": "https://www.adeq.state.ar.us/energy/assistance/",
+    "site": "Arkansas Office of Energy (DEQ)",
+    "notes": "Apply during winter or summer enrollment periods through the local Community Action Agency serving your Arkansas county.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ar-liheap-cooling",
@@ -366,7 +445,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Arkansas that pay for home energy.",
+   "who": "Low-income Arkansas households paying summer electric or home cooling bills that meet LIHEAP income eligibility limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -376,6 +455,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Energy Assistance (LIHEAP) - Arkansas Department of Energy and Environment",
+     "url": "https://www.adeq.state.ar.us/energy/assistance/",
+     "type": "agency"
+    },
     {
      "title": "Arkansas FY2026 State Plan, Section 1.8",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/AR_Plan_2026.pdf#page=5",
@@ -413,9 +497,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Summer cooling benefit component of Arkansas's LIHEAP program, delivered via local Community Action Agencies.",
+   "agency": {
+    "name": "Arkansas Department of Energy and Environment, Office of Energy",
+    "url": "https://www.adeq.state.ar.us/energy/assistance/"
+   },
+   "apply": {
+    "url": "https://www.adeq.state.ar.us/energy/assistance/",
+    "site": "Arkansas Office of Energy (DEQ)",
+    "notes": "Summer regular cooling assistance is applied for through your county's local Community Action Agency when the summer LIHEAP window opens.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ar-ui",
@@ -426,13 +523,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Arkansas Division of Workforce Services"
+    "name": "Arkansas Department of Commerce, Division of Workforce Services",
+    "url": "https://portal.arkansas.gov/service/ar-regular-unemployment/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Arkansas who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Workers in Arkansas who lost their job through no fault of their own, meet base-period earnings requirements, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -442,6 +540,16 @@
     }
    },
    "sources": [
+    {
+     "title": "EZARC Easy Arkansas Claims (Unemployment) - Arkansas.gov",
+     "url": "https://portal.arkansas.gov/service/ar-regular-unemployment/",
+     "type": "agency"
+    },
+    {
+     "title": "EZARC Online Unemployment Filing",
+     "url": "https://www.ezarc.adws.arkansas.gov/",
+     "type": "application"
+    },
     {
      "title": "Arkansas Act 587 of 2023, § 2, Ark. Code § 11-10-507(a)(5)(A)",
      "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT587.pdf#page=4",
@@ -479,10 +587,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly unemployment insurance benefits administered by the Arkansas Division of Workforce Services / Division of Reemployment.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.ezarc.adws.arkansas.gov/",
+    "site": "EZARC (Easy Arkansas Claims)",
+    "phone": "1-844-908-2178",
+    "notes": "File an initial claim online via EZARC (Monday–Friday 6 a.m.–6 p.m., Sunday 7 a.m.–6 p.m.) or get help at an Arkansas Workforce Center.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

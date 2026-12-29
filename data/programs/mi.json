@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Michigan's public schools.",
+   "who": "All students attending participating Michigan public school districts, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,25 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Michigan Department of Education: Michigan School Meals",
+     "url": "https://www.michigan.gov/mde/services/food/michigan-school-meals",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on michigan.gov. Provides free school breakfast and lunch to students at participating public schools statewide.",
+   "agency": {
+    "name": "Michigan Department of Education (MDE)",
+    "url": "https://www.michigan.gov/mde"
+   },
+   "apply": {
+    "url": "https://www.michigan.gov/mde/services/food/michigan-school-meals",
+    "site": "Michigan Department of Education — Michigan School Meals",
+    "notes": "No meal application is needed for free breakfast and lunch at participating schools; schools may still ask families to complete an Education Benefits Form for district funding."
+   }
   },
   {
    "id": "mi-fip",
@@ -217,7 +232,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Michigan. Michigan sets the income limits, amounts and work rules.",
+   "who": "Low-income Michigan families with minor children (or pregnant individuals) who meet income, asset, and PATH work-participation rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,6 +242,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Michigan MDHHS: Who is eligible for FIP?",
+     "url": "https://www.michigan.gov/mdhhs/faq/family-independence/who-is-eligible-for-fip",
+     "type": "agency"
+    },
+    {
+     "title": "MI Bridges",
+     "url": "https://newmibridges.michigan.gov/",
+     "type": "application"
+    },
     {
      "title": "Michigan TANF State Plan 2023",
      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Inside-MDHHS/Reports-and-Statistics---Human-Services/State-Plans-and-Federal-Regulations/TANF_State_Plan_2023.pdf",
@@ -246,9 +271,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on michigan.gov. FIP is Michigan's TANF temporary cash assistance program.",
+   "agency": {
+    "name": "Michigan Department of Health and Human Services (MDHHS)",
+    "url": "https://www.michigan.gov/mdhhs"
+   },
+   "apply": {
+    "url": "https://newmibridges.michigan.gov/",
+    "site": "MI Bridges",
+    "notes": "Apply online through MI Bridges or at a local MDHHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mi-child-care-subsidies",
@@ -262,7 +300,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Michigan, and families in school or training, with children under 13.",
+   "who": "Low-income Michigan families with children under 13 who need help paying for child care while working, attending school, or in approved training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -272,6 +310,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Michigan MDHHS: Child Care Assistance (CDC)",
+     "url": "https://www.michigan.gov/mdhhs/assistance-programs/child-care-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "MI Bridges",
+     "url": "https://newmibridges.michigan.gov/",
+     "type": "application"
+    },
     {
      "title": "RFT 270, Department Hourly Rates (effective September 22, 2024)",
      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EX/RF/Public/RFT/270.pdf#page=4",
@@ -309,9 +357,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on michigan.gov. Officially the Child Development and Care (CDC) program.",
+   "agency": {
+    "name": "Michigan Department of Health and Human Services (MDHHS)",
+    "url": "https://www.michigan.gov/mdhhs"
+   },
+   "apply": {
+    "url": "https://newmibridges.michigan.gov/",
+    "site": "MI Bridges",
+    "notes": "Apply online for Child Development and Care (CDC) assistance through MI Bridges.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mi-home-heating-credit",
@@ -325,7 +386,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Michigan that pay for home energy.",
+   "who": "Low-income Michigan homeowners and renters who meet household income and homestead eligibility rules for help with winter heating costs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -336,15 +397,29 @@
    },
    "sources": [
     {
+     "title": "Michigan Department of Treasury: Home Heating Credit Information",
+     "url": "https://www.michigan.gov/taxes/questions/iit/accordion/heating/home-heating-credit-information-1",
+     "type": "agency"
+    },
+    {
      "title": "Michigan Section 206.527a, Income Tax Act of 1967(Exerpt)Act 281 of 1967, (1)(a)",
      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-206-527a",
      "type": "statute",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on michigan.gov. Refundable state heating assistance credit funded in part by LIHEAP and issued via energy draft or direct credit.",
+   "agency": {
+    "name": "Michigan Department of Treasury",
+    "url": "https://www.michigan.gov/treasury"
+   },
+   "apply": {
+    "url": "https://www.michigan.gov/taxes/questions/iit/accordion/heating/home-heating-credit-information-1",
+    "site": "Michigan Department of Treasury — Home Heating Credit",
+    "notes": "File Form MI-1040CR-7 (Home Heating Credit Claim) by the annual September 30 deadline; you do not have to file a Michigan income tax return to claim it."
+   }
   },
   {
    "id": "mi-ssp",
@@ -360,7 +435,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Michigan who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Michigan residents receiving federal SSI; those living independently receive a state supplement paid quarterly, while those in adult foster care or homes for the aged receive higher monthly amounts.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -370,6 +445,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Michigan MDHHS Bridges Eligibility Manual (BEM 660): State SSI Payment (SSP)",
+     "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/ex/BP/Public/BEM/660.pdf",
+     "type": "agency"
+    },
     {
      "title": "MDHHS RFT 248, SSI Payment Levels",
      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/ex/RF/Public/RFT/248.pdf#page=2",
@@ -395,9 +475,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Michigan MDHHS Bridges Eligibility Manual (BEM 660). Independent-living SSP is issued quarterly (March, June, September, December).",
+   "agency": {
+    "name": "Michigan Department of Health and Human Services (MDHHS)",
+    "url": "https://www.michigan.gov/mdhhs"
+   },
+   "apply": {
+    "url": "https://newmibridges.michigan.gov/",
+    "site": "MI Bridges / MDHHS",
+    "notes": "Automatically established for most SSI recipients via SSA data exchange; manage or check status through MDHHS / MI Bridges.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mi-ui",
@@ -408,13 +501,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Michigan Unemployment Insurance Agency"
+    "name": "Michigan Unemployment Insurance Agency (UIA)",
+    "url": "https://www.michigan.gov/leo/bureaus-agencies/uia"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Michigan who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Michigan workers who lost their job through no fault of their own, meet base-period wage requirements, and are able and available for full-time work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -424,6 +518,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Michigan LEO: Unemployment Insurance Agency (UIA)",
+     "url": "https://www.michigan.gov/leo/bureaus-agencies/uia",
+     "type": "agency"
+    },
     {
      "title": "MCL 421.27(b)(1) and (r)",
      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-421-27",
@@ -461,10 +560,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on michigan.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.michigan.gov/leo/bureaus-agencies/uia",
+    "site": "Michigan Unemployment Insurance Agency",
+    "notes": "File claims and bi-weekly certifications online through Michigan's UIA portal linked from this page."
+   }
   },
   {
    "id": "mi-eitc",

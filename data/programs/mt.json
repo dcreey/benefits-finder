@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Montana. Montana sets the income limits, amounts and work rules.",
+   "who": "Low-income Montana families with dependent children (or pregnant individuals) who meet income, resource, and Pathways work-program rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -198,6 +198,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Montana DPHHS: Temporary Assistance for Needy Families (TANF)",
+     "url": "https://dphhs.mt.gov/HCSD/tanf",
+     "type": "agency"
+    },
     {
      "title": "Mont. Admin. r. 37.78.103 (35) - TEMPORARY ASSISTANCE FOR NEEDY FAMILIES (TANF) DEFINITIONS",
      "url": "https://rules.mt.gov/gateway/ruleno.asp?RN=37.78.103",
@@ -235,9 +240,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dphhs.mt.gov.",
+   "agency": {
+    "name": "Montana Department of Public Health and Human Services (DPHHS)",
+    "url": "https://dphhs.mt.gov/"
+   },
+   "apply": {
+    "url": "https://dphhs.mt.gov/HCSD/tanf",
+    "site": "Montana DPHHS — TANF",
+    "phone": "1-888-706-1535",
+    "notes": "Apply online via apply.mt.gov, by phone at 1-888-706-1535, or at a local Office of Public Assistance.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mt-child-care-subsidies",
@@ -251,7 +270,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Montana, and families in school or training, with children under 13.",
+   "who": "Low-income Montana families with children needing child care while parents work, attend school, or participate in approved training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -261,6 +280,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Montana DPHHS: Best Beginnings Child Care Scholarship Program",
+     "url": "https://dphhs.mt.gov/ecfsd/ChildCare/BestBeginningsScholarships",
+     "type": "agency"
+    },
     {
      "title": "Best Beginnings Scholarship Half-Time & Full-Time Monthly Rates (single page)",
      "url": "https://dphhs.mt.gov/assets/ecfsd/childcare/documentsandresources/BBSProviderRatesMonthly.pdf#page=1",
@@ -298,9 +322,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dphhs.mt.gov.",
+   "agency": {
+    "name": "Montana Department of Public Health and Human Services (DPHHS)",
+    "url": "https://dphhs.mt.gov/"
+   },
+   "apply": {
+    "url": "https://dphhs.mt.gov/ecfsd/ChildCare/BestBeginningsScholarships",
+    "site": "Montana Best Beginnings Child Care Scholarship",
+    "notes": "Apply online via the Montana Applicant Portal or through your local Child Care Resource and Referral (CCR&R) agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mt-liheap",
@@ -314,7 +351,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Montana that pay for home energy.",
+   "who": "Income-eligible Montana households that pay winter home heating costs (heating season October 1 through April 30) or face a heating emergency.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -324,6 +361,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Montana DPHHS: Low Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://dphhs.mt.gov/hcsd/energyassistance/",
+     "type": "agency"
+    },
     {
      "title": "Admin. R. Mont. 37.70.401(4), effective May 27, 2023 to May 22, 2026",
      "url": "https://rules.mt.gov/policy-library-documents/application/pdf/325b36e5abb6a3bfa036c3802fc997ed50711b5407868ec8f4b61eabc538e3ed#page=1",
@@ -361,9 +403,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dphhs.mt.gov.",
+   "agency": {
+    "name": "Montana Department of Public Health and Human Services (DPHHS)",
+    "url": "https://dphhs.mt.gov/"
+   },
+   "apply": {
+    "url": "https://dphhs.mt.gov/hcsd/energyassistance/",
+    "site": "Montana DPHHS — LIHEAP",
+    "phone": "1-800-551-3191",
+    "notes": "Apply online via apply.mt.gov or submit an application to your local LIHEAP eligibility or Tribal office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mt-ssp",
@@ -379,7 +435,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Montana who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "SSI recipients in Montana living in specific state-certified care settings (personal care facilities, community group homes, or foster care). Montana does not pay a state supplement for independent living.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -389,6 +445,11 @@
     }
    },
    "sources": [
+    {
+     "title": "SSA POMS: Supplementary Payments in Montana",
+     "url": "https://secure.ssa.gov/poms.Nsf/lnx/0501415010DEN",
+     "type": "agency"
+    },
     {
      "title": "POMS SI 01415.058 H.2.b, Montana couple payment levels (January 2026)",
      "url": "https://secure.ssa.gov/poms.nsf/lnx/0501415058#h2b",
@@ -408,9 +469,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via SSA POMS. Applies only to SSI recipients in specific certified care facilities; no supplement is paid for independent community living.",
+   "agency": {
+    "name": "Montana DPHHS / Social Security Administration",
+    "url": "https://dphhs.mt.gov/"
+   },
+   "apply": {
+    "url": "https://secure.ssa.gov/poms.Nsf/lnx/0501415010DEN",
+    "site": "Social Security Administration — Montana SSP",
+    "notes": "Federally administered by the Social Security Administration when you apply for SSI and live in an eligible Montana care facility.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mt-ui",
@@ -421,13 +495,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Montana Department of Labor and Industry"
+    "name": "Montana Department of Labor & Industry",
+    "url": "https://uid.dli.mt.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Montana who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Montana workers who lost their job through no fault of their own, meet base-period wage rules, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -437,6 +512,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Montana DLI: Unemployment Insurance Division",
+     "url": "https://uid.dli.mt.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "Montana UI Claimant Portal",
+     "url": "https://uiclaimant.mt.gov/",
+     "type": "application"
+    },
     {
      "title": "MCA 39-51-2201(2)",
      "url": "https://mca.legmt.gov/bills/mca/title_0390/chapter_0510/part_0220/section_0010/0390-0510-0220-0010.html",
@@ -474,10 +559,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on uid.dli.mt.gov and uiclaimant.mt.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://uiclaimant.mt.gov/",
+    "site": "Montana UI Claimant Portal (MUSE)",
+    "notes": "File new claims and weekly payment requests online through Montana's UI Claimant Portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "mt-eitc",

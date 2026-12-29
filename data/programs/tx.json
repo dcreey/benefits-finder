@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Texas's public schools.",
+   "who": "Texas students who qualify for federal reduced-price school meals. State appropriations through the Texas Department of Agriculture cover reduced-price meal copays so eligible students receive breakfast and lunch at no cost.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Texas Department of Agriculture — Free Breakfast and Lunch for Reduced-Price Eligible Students",
+     "url": "https://texasagriculture.gov/DesktopModules/DigArticle/Print.aspx?Article=10504&ModuleId=6765&PortalId=0",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State funding administered by the Texas Department of Agriculture eliminates family copays for students certified for reduced-price breakfast and lunch.",
+   "apply": {
+    "url": "https://texasagriculture.gov/DesktopModules/DigArticle/Print.aspx?Article=10504&ModuleId=6765&PortalId=0",
+    "site": "Texas Department of Agriculture",
+    "notes": "Submit a Free and Reduced-Price School Meals application through your child's school district (unless the school participates in CEP).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-tanf",
@@ -214,7 +229,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Texas. Texas sets the income limits, amounts and work rules.",
+   "who": "Low-income Texas families with children age 18 and younger who meet income and resource guidelines and follow TANF work and personal responsibility rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +239,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Texas HHS — TANF Cash Help",
+     "url": "https://www.hhs.texas.gov/services/financial/cash/tanf-cash-help",
+     "type": "agency"
+    },
+    {
+     "title": "Your Texas Benefits",
+     "url": "https://www.yourtexasbenefits.com/",
+     "type": "application"
+    },
     {
      "title": "Texas Works Handbook - A-220 TANF Eligible Child",
      "url": "https://www.hhs.texas.gov/handbooks/texas-works-handbook/a-220-tanf",
@@ -249,9 +274,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by Texas Health and Human Services (HHSC) with Choices employment services through the Texas Workforce Commission.",
+   "apply": {
+    "url": "https://www.yourtexasbenefits.com/",
+    "site": "Your Texas Benefits",
+    "notes": "Apply online at YourTexasBenefits.com, by calling 2-1-1, or at a local Texas HHSC office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-ccs",
@@ -265,7 +299,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Texas, and families in school or training, with children under 13.",
+   "who": "Low-income Texas families with children under 13 (or under 19 with a disability) who are working, attending school, or in job training and need child care scholarships.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -274,10 +308,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Texas Workforce Commission — Child Care & Early Learning Program",
+     "url": "https://www.twc.texas.gov/programs/child-care",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Texas Workforce Commission through local Workforce Solutions boards; families may pay a sliding-scale share of cost.",
+   "apply": {
+    "url": "https://www.twc.texas.gov/programs/child-care",
+    "site": "Texas Workforce Commission",
+    "notes": "Apply through your local Workforce Solutions board or the Texas Child Care Connection (TX3C) portal linked from TWC.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-ceap",
@@ -291,7 +340,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Texas that pay for home energy.",
+   "who": "Income-eligible Texas households needing assistance paying electric, gas, or home energy bills or resolving utility crises.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -301,6 +350,11 @@
     }
    },
    "sources": [
+    {
+     "title": "TDHCA — Comprehensive Energy Assistance Program (CEAP)",
+     "url": "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
+     "type": "agency"
+    },
     {
      "title": "Texas LIHEAP State Plan FY 2026, Section 1.9 (page 9)",
      "url": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/docs/26-LIHEAP-Plan-Amend1.pdf#page=9",
@@ -338,9 +392,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Texas's LIHEAP utility assistance program, administered by TDHCA through local community action agencies and service providers.",
+   "apply": {
+    "url": "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
+    "site": "Texas Dept. of Housing and Community Affairs",
+    "notes": "Use the TDHCA website to find and apply through the local subrecipient agency serving your county.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-ssi-state-supplement",
@@ -356,7 +419,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Texas who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Texas SSI recipients residing in Medicaid-certified nursing facilities or ICF/IID institutional care who receive a state supplement so their monthly Personal Needs Allowance reaches $75.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -365,10 +428,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Texas HHSC — Medicaid for the Elderly and People with Disabilities Handbook H-1500 (Personal Needs Allowance)",
+     "url": "https://fhb.hhs.texas.gov/handbooks/medicaid-elderly-people-disabilities-handbook/h-1500-personal-needs-allowance",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Texas does not pay a general state SSI supplement for independent living; state supplementation raises the Personal Needs Allowance for institutionalized SSI recipients (set to $75/month effective Jan 1, 2024 under HB 54).",
+   "apply": {
+    "url": "https://www.yourtexasbenefits.com/",
+    "site": "Your Texas Benefits",
+    "notes": "Texas does not offer a general state supplement for SSI recipients living independently; the state supplement applies to eligible institutionalized Medicaid/SSI residents.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-ui",
@@ -385,7 +463,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Texas who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Texas workers who lost their job or had hours reduced through no fault of their own and meet TWC base-period wage and work-search rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -395,6 +473,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Texas Workforce Commission — Unemployment Benefits Program",
+     "url": "https://www.twc.texas.gov/programs/unemployment-benefits",
+     "type": "agency"
+    },
     {
      "title": "Tex. Labor Code § 201.011(5)",
      "url": "https://tcss.legis.texas.gov/resources/LA/htm/LA.201.htm#201.011",
@@ -432,10 +515,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Texas Workforce Commission (TWC).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.twc.texas.gov/programs/unemployment-benefits",
+    "site": "Texas Workforce Commission",
+    "notes": "Apply online via Unemployment Benefit Services (UBS) on the Texas Workforce Commission website.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-fpp-benefit",
@@ -448,7 +540,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Texas who meet the program's rules.",
+   "who": "Low-income Texas men and women (generally up to 250% FPL) who need free or low-cost family planning, contraception, and preventive reproductive health services.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -458,6 +550,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Healthy Texas Women — Family Planning Program",
+     "url": "https://www.healthytexaswomen.org/healthcare-programs/family-planning-program",
+     "type": "agency"
+    },
+    {
+     "title": "Texas HHS — Family Planning Program Providers",
+     "url": "https://www.hhs.texas.gov/providers/health-services-providers/family-planning-program-providers",
+     "type": "agency"
+    },
     {
      "title": "Texas Women's Health Programs Report FY 2024 Page 4",
      "url": "https://www.hhs.texas.gov/sites/default/files/documents/texas-womens-health-programs-report-2024.pdf#page=4",
@@ -477,9 +579,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Funded by Texas Health and Human Services Commission (HHSC) through participating clinics across Texas.",
+   "apply": {
+    "url": "https://www.healthytexaswomen.org/healthcare-programs/family-planning-program",
+    "site": "Healthy Texas Women (Texas HHS)",
+    "notes": "Find a participating Family Planning Program clinic and apply directly at the clinic.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-dart-benefit",
@@ -493,7 +604,7 @@
    "categories": [
     "transportation"
    ],
-   "who": "Riders in Dallas County, TX, Texas with low incomes, older adults or people with disabilities, depending on the program.",
+   "who": "Eligible Dallas Area Rapid Transit (DART) riders — including seniors 65+, people with disabilities, veterans, students, and participants in qualifying low-income assistance programs — who receive 50% off transit fares via a Discount GoPass Tap Card.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -502,10 +613,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "DART — Reduced Fare GoPass Tap Card",
+     "url": "https://www.dart.org/fare/general-fares-and-overview/reduced-fares",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides 50% reduced fares on DART buses, light rail, and TRE for qualifying riders in the DART service area.",
+   "apply": {
+    "url": "https://www.dart.org/fare/general-fares-and-overview/reduced-fares",
+    "site": "Dallas Area Rapid Transit (DART)",
+    "notes": "Apply for a Discount GoPass Tap Card online or at the DARTmart Store with proof of eligibility.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "tx-harris-rides-subsidy",
@@ -519,7 +645,7 @@
    "categories": [
     "transportation"
    ],
-   "who": "Riders in Harris County, TX, Texas with low incomes, older adults or people with disabilities, depending on the program.",
+   "who": "Eligible Harris County seniors (65+) and people with disabilities living in areas without accessible fixed-route transit who receive subsidized curb-to-curb shared-ride or taxi trips (riders/partners pay 40%, county subsidizes 60%).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -530,21 +656,29 @@
    },
    "sources": [
     {
+     "title": "Harris County RIDES — Subsidized Transportation Program",
+     "url": "https://rides.harriscountytx.gov/",
+     "type": "agency"
+    },
+    {
      "title": "Harris County RIDES Registration Information",
      "url": "https://rides.harriscountytx.gov/Registration/Registration-Information",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "Harris County RIDES",
-     "url": "https://rides.harriscountytx.gov/",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by Harris County Transit; uses an electronic fare card that covers 60% of eligible trip costs.",
+   "apply": {
+    "url": "https://rides.harriscountytx.gov/",
+    "site": "Harris County RIDES",
+    "notes": "Register through Harris County Transit / RIDES or a participating sponsor agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

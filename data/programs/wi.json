@@ -196,7 +196,7 @@
    "categories": [
     "tax-credit"
    ],
-   "who": "People in Wisconsin who meet the program's rules.",
+   "who": "Employed Wisconsin residents who meet the federal definition of legal blindness and pay out-of-pocket for commuting via mass transit, paratransit, taxis, or rideshare services.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -206,6 +206,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Wis. Stat. § 71.07(11) — Qualifying Transportation Services Credit",
+     "url": "https://docs.legis.wisconsin.gov/statutes/statutes/71/i/07/11",
+     "type": "statute"
+    },
+    {
+     "title": "Wisconsin DOR — Form 1 Instructions (2025)",
+     "url": "https://www.revenue.wi.gov/TaxForms2025/2025-Form1-inst.pdf",
+     "type": "form"
+    },
     {
      "title": "Wisconsin Statutes 71.07(11)(c)3",
      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/71.pdf#page=56",
@@ -225,9 +235,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Established by Wisconsin Act 142 (effective tax year 2024) under Wis. Stat. § 71.07(11); provides a nonrefundable credit up to $1,500 per qualifying blind worker.",
+   "apply": {
+    "url": "https://www.revenue.wi.gov/Pages/Individuals/home.aspx",
+    "site": "Wisconsin Department of Revenue",
+    "notes": "Claimed on Wisconsin Form 1 (nonrefundable credit equal to 50% of qualifying commuting expenses, up to $1,500 per qualifying individual or $3,000 for two qualifying spouses).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wi-veterans-property-tax-credit",
@@ -243,7 +262,7 @@
    "categories": [
     "tax-credit"
    ],
-   "who": "People in Wisconsin who meet the program's rules.",
+   "who": "Eligible Wisconsin veterans with a 100% service-connected disability rating (or 100% Individual Unemployability) and qualifying unremarried surviving spouses who pay property taxes on their primary Wisconsin residence.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -253,6 +272,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Wisconsin DOR — Veterans and Surviving Spouses Property Tax Credit",
+     "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-vetprop.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "Wisconsin DVA — Veterans and Surviving Spouses Property Tax Credit",
+     "url": "https://dva.wi.gov/services/housing-and-financial-services/property-tax-credit/",
+     "type": "agency"
+    },
     {
      "title": "Wis. Stat. 71.07(6e)(b)",
      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/71/i/07/6e/b",
@@ -272,9 +301,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Refundable income tax credit equal to 100% of property taxes paid on an eligible veteran's or surviving spouse's primary residence under Wis. Stat. § 71.07(6e).",
+   "apply": {
+    "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-vetprop.aspx",
+    "site": "Wisconsin Department of Revenue",
+    "notes": "Obtain eligibility verification from the Wisconsin Department of Veterans Affairs (WDVA), then claim the refundable credit on Wisconsin Form 1.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wi-works",
@@ -288,7 +326,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Wisconsin. Wisconsin sets the income limits, amounts and work rules.",
+   "who": "Low-income Wisconsin parents and pregnant individuals who need cash assistance, job preparation, and case management to move toward employment.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -299,15 +337,34 @@
    },
    "sources": [
     {
+     "title": "Wisconsin DCF — Wisconsin Works (W-2) Overview",
+     "url": "https://dcf.wisconsin.gov/w2/parents/w2",
+     "type": "agency"
+    },
+    {
+     "title": "ACCESS Wisconsin",
+     "url": "https://access.wi.gov/",
+     "type": "application"
+    },
+    {
      "title": "Legislative Fiscal Bureau 2025-27 Budget Paper 211, Wisconsin Shares Child Care Subsidy Program",
      "url": "https://docs.legis.wisconsin.gov/misc/lfb/budget/2025_27_biennial_budget/302_budget_papers/211_children_and_families_tanf_and_economic_support_wisconsin_shares_child_care_subsidy_program.pdf#page=2",
      "type": "statute",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Wisconsin's TANF cash assistance and work-preparation program administered by the Department of Children and Families (DCF).",
+   "apply": {
+    "url": "https://access.wi.gov/",
+    "site": "ACCESS Wisconsin",
+    "notes": "Apply online via ACCESS Wisconsin or through a local Wisconsin Works (W-2) agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wi-shares",
@@ -321,7 +378,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Wisconsin, and families in school or training, with children under 13.",
+   "who": "Income-eligible Wisconsin families with children under 13 (or under 19 with special needs) who are working or participating in approved education or job-training activities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -331,6 +388,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Wisconsin DCF — Wisconsin Shares Child Care Subsidy Program",
+     "url": "https://dcf.wisconsin.gov/wishares",
+     "type": "agency"
+    },
+    {
+     "title": "ACCESS Wisconsin",
+     "url": "https://access.wi.gov/",
+     "type": "application"
+    },
     {
      "title": "Wisconsin Shares Handbook (July 2026), Section 18.5.1 Subsidy Maximum Rates",
      "url": "https://dcf.wisconsin.gov/wisconsin-shares/wisconsin-shares-handbook-july-2026#page=156",
@@ -368,9 +435,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by Wisconsin DCF; subsidies are loaded onto a MyWIChildCare EBT card to pay approved child care providers.",
+   "apply": {
+    "url": "https://access.wi.gov/",
+    "site": "ACCESS Wisconsin",
+    "notes": "Apply online via ACCESS Wisconsin or through your county/tribal human services agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wi-wheap",
@@ -384,7 +460,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Wisconsin that pay for home energy.",
+   "who": "Income-eligible Wisconsin households needing help paying seasonal heating bills, non-heating electric utility costs, or energy crises.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -394,6 +470,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Wisconsin Home Energy Plus — Online Application Portal",
+     "url": "https://energybenefit.wi.gov/",
+     "type": "application"
+    },
+    {
+     "title": "Wisconsin DEHCR — Energy and Housing Services",
+     "url": "https://energyandhousing.wi.gov/Pages/Home.aspx",
+     "type": "agency"
+    },
     {
      "title": "Wisconsin HE+ Benefit Calculator FFY2026, Computation!C6:C8",
      "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/WI_BenefitMatrix_2026.xlsx",
@@ -419,9 +505,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Wisconsin's LIHEAP program administered by the Wisconsin DOA Division of Energy, Housing and Community Resources (DEHCR).",
+   "apply": {
+    "url": "https://energybenefit.wi.gov/",
+    "site": "Home Energy Plus (Wisconsin)",
+    "phone": "1-866-432-8947",
+    "notes": "Apply online at energybenefit.wi.gov, by calling 1-866-HEATWIS (1-866-432-8947), or through a local energy assistance agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wi-ssp",
@@ -437,7 +533,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Wisconsin who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Wisconsin residents who are 65 or older, blind, or disabled and receive federal Supplemental Security Income (SSI), including additional Caretaker Supplement benefits for eligible parents.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -447,6 +543,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Wisconsin DHS — Supplemental Security Income in Wisconsin",
+     "url": "https://www.dhs.wisconsin.gov/ssi/index.htm",
+     "type": "agency"
+    },
     {
      "title": "Wisconsin DMS Operations Memo 26-12, Increase to SSI State Supplementary Payments",
      "url": "https://www.dhs.wisconsin.gov/dms/memos/ops/dms-ops-2026-12.pdf#page=2",
@@ -472,9 +573,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement administered by the Wisconsin Department of Health Services alongside federal SSI.",
+   "apply": {
+    "url": "https://www.dhs.wisconsin.gov/ssi/index.htm",
+    "site": "Wisconsin DHS (SSI)",
+    "notes": "Federal SSI eligibility through SSA generally triggers Wisconsin's state SSI supplement through Wisconsin DHS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wi-ui",
@@ -491,7 +601,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Wisconsin who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Wisconsin workers who lost their job through no fault of their own and meet DWD base-period wage and weekly work-search rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -501,6 +611,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Wisconsin DWD — Unemployment Insurance Benefits",
+     "url": "https://dwd.wisconsin.gov/uiben/",
+     "type": "agency"
+    },
     {
      "title": "Wis. Stat. § 108.02(5)",
      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/108/02/5",
@@ -538,10 +653,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Wisconsin Department of Workforce Development (DWD).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://dwd.wisconsin.gov/uiben/",
+    "site": "Wisconsin DWD Unemployment",
+    "notes": "File initial claims and weekly certifications online through the Wisconsin Department of Workforce Development."
+   }
   },
   {
    "id": "wi-earned-income-credit",

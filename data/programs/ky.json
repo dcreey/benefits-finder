@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Kentucky. Kentucky sets the income limits, amounts and work rules.",
+   "who": "Low-income Kentucky families with dependent children who meet income, resource, and Kentucky Works Program work-participation rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Kentucky CHFS: Kentucky Transitional Assistance Program (KTAP)",
+     "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/fssb/Pages/ktap.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "kynect benefits portal",
+     "url": "https://kynect.ky.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kentucky CHFS. KTAP is Kentucky's TANF cash assistance program, generally subject to a 60-month lifetime limit and employment support via Kentucky Works.",
+   "agency": {
+    "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
+    "url": "https://www.chfs.ky.gov/"
+   },
+   "apply": {
+    "url": "https://kynect.ky.gov/",
+    "site": "kynect benefits",
+    "phone": "1-855-306-8959",
+    "notes": "Apply online via kynect or at a local Department for Community Based Services (DCBS) office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ky-ccap",
@@ -214,7 +239,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Kentucky, and families in school or training, with children under 13.",
+   "who": "Low-income Kentucky families with children under 13 (or up to 19 with a qualifying disability) whose parents or caretakers work, seek work, or attend approved education or training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -224,6 +249,11 @@
     }
    },
    "sources": [
+    {
+     "title": "kynect: Child Care Assistance Program (CCAP)",
+     "url": "https://kynect.ky.gov/benefits/s/child-care-program?language=en_US",
+     "type": "application"
+    },
     {
      "title": "922 KAR 2:160 Section 1(18), (22), (29), (33) — Infant, Preschool, School-age, Toddler (pp.2-3)",
      "url": "https://apps.legislature.ky.gov/services/karmaservice/documents/10239/ToPDF?markup=false#page=2",
@@ -261,9 +291,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on kynect (CHFS). Helps working and student families pay for child care with participating providers.",
+   "agency": {
+    "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
+    "url": "https://www.chfs.ky.gov/"
+   },
+   "apply": {
+    "url": "https://kynect.ky.gov/benefits/s/child-care-program?language=en_US",
+    "site": "kynect Child Care Assistance",
+    "phone": "1-855-306-8959",
+    "notes": "Apply and search for participating providers online through kynect.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ky-liheap",
@@ -277,7 +321,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Kentucky that pay for home energy.",
+   "who": "Low-income Kentucky households needing help with home heating bills (Subsidy component) or facing a utility disconnection or fuel shortage (Crisis component).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -287,6 +331,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Kentucky CHFS: Low Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx",
+     "type": "agency"
+    },
     {
      "title": "Kentucky FY2026 state plan, Section 1.9, page 6 (earned income of a child under 18 not counted)",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/KY_Plan_2026.pdf#page=6",
@@ -318,9 +367,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kentucky CHFS. Offers seasonal heating subsidy and crisis energy assistance administered through local Community Action Agencies.",
+   "agency": {
+    "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
+    "url": "https://www.chfs.ky.gov/"
+   },
+   "apply": {
+    "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx",
+    "site": "Kentucky CHFS LIHEAP",
+    "phone": "1-800-456-3452",
+    "notes": "Applications are taken locally through Kentucky's Community Action Agencies during open Subsidy and Crisis enrollment periods.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ky-liheap-cooling",
@@ -334,7 +397,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Kentucky that pay for home energy.",
+   "who": "Low-income Kentucky households needing help paying electric bills during the summer cooling season under Kentucky's LIHEAP Summer Cooling component.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -344,6 +407,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Kentucky CHFS: Low Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx",
+     "type": "agency"
+    },
     {
      "title": "Kentucky FY2026 state plan, Section 1.9, page 6 (earned income of a child under 18 not counted)",
      "url": "https://liheapch.acf.gov/docs/2026/state-plans/KY_Plan_2026.pdf#page=6",
@@ -375,9 +443,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kentucky CHFS. Part of Kentucky's LIHEAP program providing seasonal summer electric bill relief.",
+   "agency": {
+    "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
+    "url": "https://www.chfs.ky.gov/"
+   },
+   "apply": {
+    "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx",
+    "site": "Kentucky CHFS LIHEAP",
+    "phone": "1-800-456-3452",
+    "notes": "Apply through your local Community Action Agency when the seasonal Summer Cooling component opens.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ky-ssp",
@@ -393,7 +475,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Kentucky who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Aged, blind, or disabled Kentucky residents with limited income who live in a licensed personal care home, family care home, or receive caretaker/community integration services.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -402,10 +484,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Kentucky CHFS DCBS Operations Manual: State Supplementation",
+     "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/Documents/OMVOLV.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "kynect benefits portal",
+     "url": "https://kynect.ky.gov/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Kentucky CHFS DCBS policy documentation. Supplements SSI/income for aged, blind, or disabled individuals in qualifying care settings or caretaker arrangements.",
+   "agency": {
+    "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
+    "url": "https://www.chfs.ky.gov/"
+   },
+   "apply": {
+    "url": "https://kynect.ky.gov/",
+    "site": "kynect benefits / Kentucky DCBS",
+    "phone": "1-855-306-8959",
+    "notes": "Apply through kynect or your local DCBS county office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ky-ui",
@@ -416,13 +523,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Kentucky Education and Labor Cabinet"
+    "name": "Kentucky Education and Labor Cabinet — Office of Unemployment Insurance",
+    "url": "https://elc.ky.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Kentucky who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Kentucky workers who lost their job through no fault of their own, meet wage requirements, and are able, available, and actively seeking work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -432,6 +540,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Kentucky Office of Unemployment Insurance",
+     "url": "https://elc.ky.gov/Agencies/Pages/Office-of-Unemployment-Insurance.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "Kentucky Unemployment Insurance Self-Service Portal",
+     "url": "https://ui.ky.gov/",
+     "type": "application"
+    },
     {
      "title": "KRS 341.385",
      "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54211#page=1",
@@ -469,10 +587,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Kentucky Education and Labor Cabinet and ui.ky.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://ui.ky.gov/",
+    "site": "Kentucky Unemployment Insurance Portal",
+    "notes": "File initial claims and bi-weekly payment requests online through Kentucky's Unemployment Insurance self-service portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

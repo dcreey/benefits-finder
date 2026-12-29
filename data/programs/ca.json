@@ -195,7 +195,7 @@
     "food",
     "education"
    ],
-   "who": "Students in California's public schools.",
+   "who": "All TK–12 students attending California public school districts, county offices of education, and charter schools, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -203,10 +203,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "California Universal Meals - California Department of Education",
+     "url": "https://www.cde.ca.gov/ls/nu/sn/cauniversalmeals.asp",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Under California Education Code § 49501.5, all public schools (TK–12) provide two free meals per school day (breakfast and lunch) to any student who requests them.",
+   "agency": {
+    "name": "California Department of Education",
+    "url": "https://www.cde.ca.gov/ls/nu/sn/cauniversalmeals.asp"
+   },
+   "apply": {
+    "url": "https://www.cde.ca.gov/ls/nu/sn/cauniversalmeals.asp",
+    "site": "California Department of Education",
+    "notes": "No application is needed to receive free breakfast and lunch at school; families may still complete their school's meal or income form to help qualify for school funding and other benefits like Summer EBT.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-tanf",
@@ -220,7 +239,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in California. California sets the income limits, amounts and work rules.",
+   "who": "Low-income California families with minor children (or pregnant individuals) who meet income, property, and Welfare-to-Work rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -229,10 +248,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "CalWORKs - California Department of Social Services",
+     "url": "https://www.cdss.ca.gov/calworks",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "California's TANF program (California Work Opportunity and Responsibility to Kids), administered locally by county welfare departments to provide monthly cash aid, housing support, and employment services.",
+   "agency": {
+    "name": "California Department of Social Services (CDSS)",
+    "url": "https://www.cdss.ca.gov/calworks"
+   },
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "notes": "Apply online via BenefitsCal or at your county human services / social services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-calworks-child-care",
@@ -246,7 +289,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in California, and families in school or training, with children under 13.",
+   "who": "Current and former CalWORKs cash aid recipients in California who are working or participating in approved Welfare-to-Work activities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -255,10 +298,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "CalWORKs Child Care - California Department of Social Services",
+     "url": "https://www.cdss.ca.gov/inforesources/calworks-child-care",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Subsidized child care delivered in three stages to support current and transitioning CalWORKs families.",
+   "agency": {
+    "name": "California Department of Social Services (CDSS)",
+    "url": "https://www.cdss.ca.gov/inforesources/calworks-child-care"
+   },
+   "apply": {
+    "url": "https://www.cdss.ca.gov/inforesources/calworks-child-care",
+    "site": "CDSS CalWORKs Child Care",
+    "notes": "Stage One is arranged through your county CalWORKs caseworker; Stages Two and Three are administered through local Alternative Payment Program (APP) agencies.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-liheap-utility-heating",
@@ -272,7 +334,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in California that pay for home energy.",
+   "who": "Low-income California households paying home heating or cooling bills whose gross monthly income meets California LIHEAP limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -282,6 +344,16 @@
     }
    },
    "sources": [
+    {
+     "title": "LIHEAP Program - California CSD",
+     "url": "https://www.csd.ca.gov/pages/liheapprogram.aspx",
+     "type": "agency"
+    },
+    {
+     "title": "Find Local Energy Assistance Services - California CSD",
+     "url": "https://www.csd.ca.gov/energybills",
+     "type": "application"
+    },
     {
      "title": "California FY2026 LIHEAP State Plan",
      "url": "https://www.csd.ca.gov/Shared%20Documents/2026-Final-LIHEAP-State-Plan.pdf#page=219",
@@ -307,9 +379,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "California's Home Energy Assistance Program (HEAP) under LIHEAP provides one-time utility bill payments, crisis intervention (ECIP), and weatherization through local service providers.",
+   "agency": {
+    "name": "California Department of Community Services and Development (CSD)",
+    "url": "https://www.csd.ca.gov/pages/liheapprogram.aspx"
+   },
+   "apply": {
+    "url": "https://www.csd.ca.gov/energybills",
+    "site": "California CSD Energy Bill Assistance",
+    "phone": "1-866-675-6623",
+    "notes": "Apply through your local county LIHEAP service provider listed on csd.ca.gov/energybills or call 1-866-675-6623."
+   }
   },
   {
    "id": "ca-state-supplement",
@@ -325,7 +407,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in California who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "California residents who are 65 or older, blind, or disabled and qualify for federal Supplemental Security Income (SSI) with limited income and resources.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -335,6 +417,16 @@
     }
    },
    "sources": [
+    {
+     "title": "SSI/SSP Programs - California Department of Social Services",
+     "url": "https://cdss.ca.gov/inforesources/ssi-ssp",
+     "type": "agency"
+    },
+    {
+     "title": "Supplemental Security Income (SSI) - SSA",
+     "url": "https://www.ssa.gov/ssi",
+     "type": "application"
+    },
     {
      "title": "California Eligibility and Assistance Standards Chapter 49-025 (.1)",
      "url": "https://www.cdss.ca.gov/Portals/9/CAPI/CAPI_Regulations-Accessible.pdf#page=19",
@@ -372,9 +464,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "California augments federal SSI with a state-funded SSP payment paid automatically alongside federal SSI by the Social Security Administration.",
+   "agency": {
+    "name": "California Department of Social Services (CDSS)",
+    "url": "https://cdss.ca.gov/inforesources/ssi-ssp"
+   },
+   "apply": {
+    "url": "https://www.ssa.gov/ssi",
+    "site": "Social Security Administration (SSI)",
+    "phone": "1-800-772-1213",
+    "notes": "California's State Supplementary Payment (SSP) is combined with federal SSI into a single monthly check administered by the Social Security Administration; no separate state application is needed."
+   }
   },
   {
    "id": "ca-premium-subsidy",
@@ -387,7 +489,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in California who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Eligible California residents buying individual or family health insurance through Covered California who qualify for state-funded premium assistance or enhanced cost-sharing reductions.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -397,6 +499,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Financial Help - Covered California",
+     "url": "https://www.coveredca.com/costs/financial-help",
+     "type": "agency"
+    },
+    {
+     "title": "Covered California Financial Help Basics",
+     "url": "https://hbex.coveredca.com/toolkit/downloads/Financial_Help_Basics.pdf",
+     "type": "agency"
+    },
     {
      "title": "CA Gov. Code Section 100800(c) (Exchange adopts annual program design upon appropriation)",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=100800.",
@@ -410,9 +522,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded affordability assistance administered through Covered California to reduce monthly premiums and out-of-pocket costs alongside federal ACA tax credits.",
+   "agency": {
+    "name": "Covered California",
+    "url": "https://www.coveredca.com/costs/financial-help"
+   },
+   "apply": {
+    "url": "https://www.coveredca.com/costs/financial-help",
+    "site": "Covered California",
+    "notes": "Eligibility for state and federal financial help is checked automatically when you apply for coverage through Covered California.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-cvrp",
@@ -426,7 +551,7 @@
     "energy",
     "transportation"
    ],
-   "who": "People in California who meet the program's rules.",
+   "who": "Closed to new applications as of November 8, 2023. Previously offered point-of-sale and post-purchase rebates for eligible zero-emission vehicles in California.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -437,10 +562,14 @@
    },
    "sources": [
     {
-     "title": "California Air Resources Board Clean Vehicle Rebate Project",
+     "title": "Clean Vehicle Rebate Project - California Air Resources Board",
      "url": "https://ww2.arb.ca.gov/our-work/programs/clean-vehicle-rebate-project",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
+    },
+    {
+     "title": "Clean Vehicle Rebate Project Closure Notice",
+     "url": "https://cleanvehiclerebate.org/en",
+     "type": "agency"
     },
     {
      "title": "California Air Resources Board Proposed FY 2024-25 Funding Plan",
@@ -449,9 +578,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Ended: CVRP closed to new applications on November 8, 2023 after exhausting program funds.",
+   "status": "ended",
+   "agency": {
+    "name": "California Air Resources Board (CARB)",
+    "url": "https://ww2.arb.ca.gov/our-work/programs/clean-vehicle-rebate-project"
+   },
+   "apply": {
+    "url": "https://ww2.arb.ca.gov/our-work/programs/clean-vehicle-rebate-project",
+    "site": "CARB Clean Vehicle Rebate Project",
+    "notes": "Program ended November 8, 2023. CARB directs lower-income Californians seeking vehicle incentives to active programs such as Clean Cars 4 All.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-capi",
@@ -464,7 +607,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Aged (65+), blind, or disabled non-citizens living in California who meet all SSI/SSP income and resource rules but are ineligible for federal SSI solely because of immigration status.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -474,6 +617,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Cash Assistance Program for Immigrants (CAPI) - CDSS",
+     "url": "https://cdss.ca.gov/inforesources/cash-assistance-for-immigrants",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
     {
      "title": "California Eligibility and Assistance Standards Chapter 49-050 (.12)",
      "url": "https://www.cdss.ca.gov/Portals/9/CAPI/CAPI_Regulations-Accessible.pdf#page=44",
@@ -499,9 +652,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "A 100% state-funded monthly cash assistance program providing SSI/SSP-equivalent support to eligible aged, blind, and disabled immigrants.",
+   "agency": {
+    "name": "California Department of Social Services (CDSS)",
+    "url": "https://cdss.ca.gov/inforesources/cash-assistance-for-immigrants"
+   },
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "notes": "Apply through your county human services agency or online at BenefitsCal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-la-infant-supplement",
@@ -514,7 +680,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Parents in California who meet the program's rules.",
+   "who": "Minor and non-minor dependent foster youth in California (under AFDC-FC, ARC, or Kin-GAP) who are parenting a non-dependent child living with them in an eligible placement.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -524,6 +690,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Foster Care - California Department of Social Services",
+     "url": "https://www.cdss.ca.gov/inforesources/foster-care",
+     "type": "agency"
+    },
+    {
+     "title": "CDSS All County Letter 26-44 (Foster Care & Infant Supplement Rates)",
+     "url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2026/26-44.pdf",
+     "type": "agency"
+    },
     {
      "title": "California Welfare and Institutions Code, Section 11465",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=11465.",
@@ -549,9 +725,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Statewide monthly supplement (paid to the placement provider, or directly to non-minor dependents in a Supervised Independent Living Placement) to support a foster youth's child.",
+   "agency": {
+    "name": "California Department of Social Services (CDSS)",
+    "url": "https://www.cdss.ca.gov/inforesources/foster-care"
+   },
+   "apply": {
+    "url": "https://www.cdss.ca.gov/inforesources/foster-care",
+    "site": "CDSS Foster Care",
+    "notes": "Administered statewide by county child welfare and probation agencies; parenting foster youth notify their social worker or probation officer when their child is born.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-la-expectant-parent",
@@ -564,7 +753,7 @@
    "categories": [
     "transportation"
    ],
-   "who": "Riders in California with low incomes, older adults or people with disabilities, depending on the program.",
+   "who": "Pregnant minor and non-minor dependent youth in California foster care (receiving AFDC-FC or ARC payments) during the final three months of pregnancy.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -574,6 +763,16 @@
     }
    },
    "sources": [
+    {
+     "title": "CDSS All County Letter 21-123: Expectant Parent Payment",
+     "url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2021/21-123.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "Foster Care - California Department of Social Services",
+     "url": "https://www.cdss.ca.gov/inforesources/foster-care",
+     "type": "agency"
+    },
     {
      "title": "California Welfare and Institutions Code, Section 11465",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=11465.",
@@ -591,17 +790,24 @@
      "url": "https://cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2026/26-44.pdf#page=5",
      "type": "agency",
      "via": "policyengine"
-    },
-    {
-     "title": "California Department of Social Services All County Letter 21-123",
-     "url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2021/21-123.pdf#page=4",
-     "type": "agency",
-     "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides an amount equal to three months of the Infant Supplement directly to pregnant foster youth to help prepare for their baby's arrival.",
+   "agency": {
+    "name": "California Department of Social Services (CDSS)",
+    "url": "https://www.cdss.ca.gov/inforesources/foster-care"
+   },
+   "apply": {
+    "url": "https://www.cdss.ca.gov/inforesources/foster-care",
+    "site": "CDSS Foster Care",
+    "notes": "Administered statewide by county child welfare and probation agencies; pregnant foster youth request the Expectant Parent Payment through their social worker or probation officer.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-care",
@@ -614,7 +820,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in California.",
+   "who": "Low-income residential customers of participating California investor-owned utilities (PG&E, SCE, SDG&E, SoCalGas, and others) who meet income limits or participate in qualifying public assistance programs (such as Medi-Cal, CalFresh, WIC, SSI, or LIHEAP).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -625,15 +831,14 @@
    },
    "sources": [
     {
+     "title": "CARE/FERA Program - California Public Utilities Commission",
+     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
+     "type": "agency"
+    },
+    {
      "title": "California Public Utilities Code 739.1(c)(1)",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=739.1",
      "type": "statute",
-     "via": "policyengine"
-    },
-    {
-     "title": "CPUC CARE/FERA Program",
-     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
-     "type": "agency",
      "via": "policyengine"
     },
     {
@@ -655,9 +860,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides a 30%–35% monthly discount on electricity bills and a 20% discount on natural gas bills for income-qualified utility customers.",
+   "agency": {
+    "name": "California Public Utilities Commission (CPUC)",
+    "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program"
+   },
+   "apply": {
+    "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
+    "site": "CPUC CARE/FERA Program",
+    "notes": "Apply directly through your gas or electric utility company; the CPUC page links to participating utilities and current income guidelines.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-fera",
@@ -670,7 +888,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in California.",
+   "who": "Residential customers of participating California electric utilities (PG&E, SCE, SDG&E) whose household income slightly exceeds CARE limits and meets FERA income guidelines.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -681,15 +899,14 @@
    },
    "sources": [
     {
+     "title": "CARE/FERA Program - California Public Utilities Commission",
+     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
+     "type": "agency"
+    },
+    {
      "title": "California Public Utilities Code 739.12(b)",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=739.12",
      "type": "statute",
-     "via": "policyengine"
-    },
-    {
-     "title": "CPUC CARE/FERA Program",
-     "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
-     "type": "agency",
      "via": "policyengine"
     },
     {
@@ -705,9 +922,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides an 18% monthly discount on electricity bills for income-qualified households just above CARE income limits (expanded by SB 1130 beyond 3+ person households).",
+   "agency": {
+    "name": "California Public Utilities Commission (CPUC)",
+    "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program"
+   },
+   "apply": {
+    "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program",
+    "site": "CPUC CARE/FERA Program",
+    "notes": "Apply directly through your electric utility company using the same CARE/FERA application form.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-ui",
@@ -718,13 +948,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "California Employment Development Department"
+    "name": "California Employment Development Department (EDD)",
+    "url": "https://edd.ca.gov/en/unemployment/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in California who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "California workers who are unemployed or working reduced hours through no fault of their own, earned enough wages in their base period, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -734,6 +965,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Unemployment Benefits - California EDD",
+     "url": "https://edd.ca.gov/en/unemployment/",
+     "type": "agency"
+    },
     {
      "title": "California Unemployment Insurance Code Section 1276",
      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=1276.",
@@ -771,10 +1007,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Weekly temporary wage-replacement benefits administered by the California Employment Development Department.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://edd.ca.gov/en/unemployment/",
+    "site": "California EDD Unemployment",
+    "notes": "File a claim online through myEDD / UI Online, or apply by phone, mail, or fax.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-ez-save",
@@ -788,7 +1033,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Los Angeles County, California.",
+   "who": "Income-qualified residential electricity, water, and sewer customers of the Los Angeles Department of Water and Power (LADWP).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -797,10 +1042,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "EZ-SAVE Program - LADWP",
+     "url": "https://www.ladwp.com/residential-services/assistance-programs/ez-save-program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides monthly discounts on LADWP electric, water, and sewer bills and unlocks eligibility for related rebates such as Cool LA and used EV rebates.",
+   "agency": {
+    "name": "Los Angeles Department of Water and Power (LADWP)",
+    "url": "https://www.ladwp.com/residential-services/assistance-programs/ez-save-program"
+   },
+   "apply": {
+    "url": "https://www.ladwp.com/residential-services/assistance-programs/ez-save-program",
+    "site": "LADWP EZ-SAVE Program",
+    "notes": "Apply online, by mail, or by phone through LADWP; no upfront income proof is required at application (selected accounts may be audited later).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-la-general-relief",
@@ -814,7 +1078,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Los Angeles County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Los Angeles County adult residents without minor children who have very low income and assets and do not qualify for federal or state cash aid.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -825,15 +1089,39 @@
    },
    "sources": [
     {
+     "title": "General Relief - Los Angeles County DPSS",
+     "url": "https://dpss.lacounty.gov/en/cash/gr.html",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
+    {
      "title": "GR Housing Subsidy and Case Management Program",
      "url": "https://dpss.lacounty.gov/en/cash/gr/housing.html",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded monthly cash aid, housing support, and START employment services (9 months per 12-month period for employable adults; unemployable adults are exempt from the time limit).",
+   "agency": {
+    "name": "Los Angeles County Department of Public Social Services (DPSS)",
+    "url": "https://dpss.lacounty.gov/en/cash/gr.html"
+   },
+   "apply": {
+    "url": "https://dpss.lacounty.gov/en/cash/gr.html",
+    "site": "LA County DPSS General Relief",
+    "phone": "1-866-613-3777",
+    "notes": "Apply online via BenefitsCal, by phone at 1-866-613-3777, or in person at a local DPSS District Office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-marin-general-relief",
@@ -847,7 +1135,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Marin County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Marin County adults (18 or older) without dependent children who have little or no income or assets and are ineligible for other state or federal cash programs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -857,6 +1145,16 @@
     }
    },
    "sources": [
+    {
+     "title": "General Relief - Marin County HHS",
+     "url": "https://hhs.marincounty.gov/services/general-relief",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
     {
      "title": "Marin County HHS, General Relief Cash Assistance",
      "url": "https://hhs.marincounty.gov/services/get-cash-assistance-myself-general-relief/general-relief-cash-assistance",
@@ -870,9 +1168,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded temporary cash assistance (structured as a repayable loan) for eligible indigent Marin County adults.",
+   "agency": {
+    "name": "Marin County Health and Human Services",
+    "url": "https://hhs.marincounty.gov/services/general-relief"
+   },
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "notes": "Apply online through BenefitsCal or through Marin County Health and Human Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-oc-general-relief",
@@ -886,7 +1197,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Orange County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Orange County adult lawful residents without minor children who do not qualify for other federal or state cash assistance programs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -895,10 +1206,29 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "General Relief - Orange County Social Services Agency",
+     "url": "https://ssa.ocgov.com/cash-calfresh/general-relief",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded temporary cash assistance for indigent Orange County adults meeting strict income, asset, and residency rules.",
+   "agency": {
+    "name": "Orange County Social Services Agency",
+    "url": "https://ssa.ocgov.com/cash-calfresh/general-relief"
+   },
+   "apply": {
+    "url": "https://ssa.ocgov.com/cash-calfresh/general-relief",
+    "site": "Orange County Social Services Agency",
+    "notes": "Apply online via BenefitsCal or through an Orange County Social Services Agency regional office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-riv-general-relief",
@@ -912,7 +1242,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Riverside County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Riverside County adult residents (18+) without minor children who meet strict income and asset limits and are ineligible for other state or federal cash aid.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -921,10 +1251,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Riverside County DPSS Office Locations and Services",
+     "url": "https://rivcodpss.org/dpss-office-locations-home-supportive-services",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded short-term cash assistance loan program covering basic needs for indigent Riverside County adults.",
+   "agency": {
+    "name": "Riverside County Department of Public Social Services (DPSS)",
+    "url": "https://rivcodpss.org/dpss-office-locations-home-supportive-services"
+   },
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "notes": "Apply online via BenefitsCal or at a Riverside County DPSS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-riv-liheap",
@@ -938,7 +1292,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Riverside County, California.",
+   "who": "Low-income Riverside County households with gross income at or below 60% of California State Median Income (or receiving qualifying public benefits) that pay home energy bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -948,6 +1302,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Utility Assistance Program (LIHEAP) - CAP Riverside",
+     "url": "https://capriverside.org/utility-assistance-program",
+     "type": "agency"
+    },
     {
      "title": "LIHEAP Information Memoranda, annual poverty guideline memoranda",
      "url": "https://acf.gov/ocs/policy-guidance/liheap-information-memoranda",
@@ -973,9 +1332,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Riverside County's local LIHEAP administration providing one-time utility payment assistance, crisis help for shut-off notices, and weatherization.",
+   "agency": {
+    "name": "Community Action Partnership (CAP) of Riverside County",
+    "url": "https://capriverside.org/utility-assistance-program"
+   },
+   "apply": {
+    "url": "https://capriverside.org/utility-assistance-program",
+    "site": "CAP Riverside Utility Assistance",
+    "phone": "951-955-4900",
+    "notes": "Apply through CAP Riverside online, by mail, or by appointment (call 951-955-4900)."
+   }
   },
   {
    "id": "ca-share",
@@ -989,7 +1358,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Riverside County, California.",
+   "who": "Low-income residential customers of Riverside Public Utilities (electric and water) and City of Riverside trash services who meet federal poverty income guidelines or participate in qualifying assistance programs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1000,10 +1369,9 @@
    },
    "sources": [
     {
-     "title": "SHARE Program Guidelines",
+     "title": "SHARE Program - Riverside Public Utilities",
      "url": "https://riversideca.gov/utilities/residents/assistance-programs/share-english",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     },
     {
      "title": "Riverside Public Utilities SHARE Program Application (REV 7/2026), SHARE Program Guidelines",
@@ -1012,9 +1380,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Sharing Households Assist Riverside's Energy (SHARE) provides monthly electric and water bill credits and deposit/emergency help for income-qualified RPU customers.",
+   "agency": {
+    "name": "Riverside Public Utilities (RPU)",
+    "url": "https://riversideca.gov/utilities/residents/assistance-programs/share-english"
+   },
+   "apply": {
+    "url": "https://riversideca.gov/utilities/residents/assistance-programs/share-english",
+    "site": "Riverside Public Utilities SHARE",
+    "notes": "Download and submit the SHARE application from riversideca.gov/utilities or through CAP Riverside / RPU customer resource centers.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-sbd-general-relief",
@@ -1028,7 +1409,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in San Bernardino County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent San Bernardino County adult residents without minor children who have very low income and assets and do not qualify for federal or state cash assistance.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1038,6 +1419,16 @@
     }
    },
    "sources": [
+    {
+     "title": "General Relief Brochure - San Bernardino County TAD",
+     "url": "https://wp.sbcounty.gov/tad/wp-content/uploads/sites/25/2021/06/gr-brochure.pdf",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
     {
      "title": "San Bernardino County Transitional Assistance Department, General Relief 101 brochure (May 2022, earliest broader non-citizen wording)",
      "url": "https://wp.sbcounty.gov/tad/wp-content/uploads/sites/25/2022/06/gr000101.pdf#page=2",
@@ -1057,9 +1448,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded public assistance loan program providing temporary cash aid for basic needs to indigent San Bernardino County adults.",
+   "agency": {
+    "name": "San Bernardino County Transitional Assistance Department (TAD)",
+    "url": "https://wp.sbcounty.gov/tad/wp-content/uploads/sites/25/2021/06/gr-brochure.pdf"
+   },
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "notes": "Apply online via BenefitsCal or at a local San Bernardino County Transitional Assistance Department (TAD) office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-ala-general-assistance",
@@ -1073,7 +1477,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Alameda County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Alameda County adult residents without dependent children (and emancipated minors) who have no other means of support and meet county income and property limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1084,15 +1488,33 @@
    },
    "sources": [
     {
+     "title": "General Assistance - Alameda County Social Services Agency",
+     "url": "https://socialservices.alamedacountyca.gov/our-services/Work-and-Money/General-Assistance/index",
+     "type": "agency"
+    },
+    {
      "title": "Alameda County GA-Regulations",
      "url": "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/GA-Policies/GA-Regulations.pdf#page=28",
      "type": "regulation",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded repayable cash assistance (up to 3 months in a 12-month period for employable adults; exemptions for disabled adults, seniors 64+, and former foster youth).",
+   "agency": {
+    "name": "Alameda County Social Services Agency",
+    "url": "https://socialservices.alamedacountyca.gov/our-services/Work-and-Money/General-Assistance/index"
+   },
+   "apply": {
+    "url": "https://socialservices.alamedacountyca.gov/our-services/Work-and-Money/General-Assistance/index",
+    "site": "Alameda County Social Services Agency",
+    "notes": "Apply online via BenefitsCal or the Alameda County GA portal, by mail, or at an ACSSA district office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-smc-general-assistance",
@@ -1106,7 +1528,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in San Mateo County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent San Mateo County adult residents without dependent children who meet county income, asset, and residency requirements and do not qualify for state or federal cash aid.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1117,15 +1539,39 @@
    },
    "sources": [
     {
+     "title": "General Assistance - San Mateo County HSA",
+     "url": "https://www.smcgov.org/hsa/general-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    },
+    {
      "title": "7 CFR 273.9(d)(2), CalFresh (SNAP) Earned Income Deduction",
      "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-273/subpart-D/section-273.9#p-273.9(d)(2)",
      "type": "regulation",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides temporary monthly cash aid and employment services (6-month limit within a 12-month period for employable adults; exemptions for unemployable adults).",
+   "agency": {
+    "name": "San Mateo County Human Services Agency",
+    "url": "https://www.smcgov.org/hsa/general-assistance"
+   },
+   "apply": {
+    "url": "https://www.smcgov.org/hsa/general-assistance",
+    "site": "San Mateo County Human Services Agency",
+    "phone": "1-800-223-8383",
+    "notes": "Apply online via BenefitsCal, by phone at 1-800-223-8383, or at a San Mateo County HSA regional office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-scc-general-assistance",
@@ -1139,7 +1585,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Santa Clara County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Santa Clara County adults without dependent children who have no other means of support and are ineligible for CalWORKs or SSI.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1148,10 +1594,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Financial Assistance - Santa Clara County Social Services Agency",
+     "url": "https://ssa.santaclaracounty.gov/financial-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "General Assistance Information (GA 62) - Santa Clara County DEBS",
+     "url": "https://stgenssa.sccgov.org/debs/Forms/GA_62_en.pdf",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "County-funded cash assistance, employment services for employable adults, and SSI advocacy for adults unable to work due to medical conditions.",
+   "agency": {
+    "name": "Santa Clara County Social Services Agency",
+    "url": "https://ssa.santaclaracounty.gov/financial-assistance"
+   },
+   "apply": {
+    "url": "https://benefitscal.com/",
+    "site": "BenefitsCal",
+    "phone": "408-758-3800",
+    "notes": "Apply online via BenefitsCal, by phone at 408-758-3800, or at a Santa Clara County Social Services Agency office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-cc-general-assistance",
@@ -1165,7 +1636,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in Contra Costa County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Indigent Contra Costa County adult residents (living in the county at least 15 days) without dependent children who do not qualify for state or federal cash programs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1174,10 +1645,35 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "General Assistance - Contra Costa County EHSD",
+     "url": "https://ehsd.org/aging-and-adult-services/general-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "BenefitsCal",
+     "url": "https://benefitscal.com/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Short-term, employment-focused county cash assistance (up to 3 months in a 12-month period for employable adults).",
+   "agency": {
+    "name": "Contra Costa County Employment & Human Services Department (EHSD)",
+    "url": "https://ehsd.org/aging-and-adult-services/general-assistance/"
+   },
+   "apply": {
+    "url": "https://ehsd.org/aging-and-adult-services/general-assistance/",
+    "site": "Contra Costa County EHSD",
+    "phone": "1-866-663-3225",
+    "notes": "Apply online via BenefitsCal, by phone at 1-866-663-3225, by mail, or at a regional EHSD office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-sf-caap",
@@ -1191,7 +1687,7 @@
    "categories": [
     "cash"
    ],
-   "who": "People with very low incomes in San Francisco County, California who meet the program's rules (often adults without children, or older or disabled people).",
+   "who": "Low-income San Francisco adult residents with no dependent children (including adults unable to work, refugees, and eligible immigrants) meeting income and asset limits.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1200,10 +1696,30 @@
      "status": "partial"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "County Adult Assistance Programs (CAAP) - SFHSA",
+     "url": "https://www.sfhsa.org/services/financial-assistance/county-adult-assistance-programs-caap",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides monthly cash grants, JobsNOW! employment services, shelter/housing help, SSI advocacy, and free monthly Muni passes.",
+   "agency": {
+    "name": "San Francisco Human Services Agency (SFHSA)",
+    "url": "https://www.sfhsa.org/services/financial-assistance/county-adult-assistance-programs-caap"
+   },
+   "apply": {
+    "url": "https://www.sfhsa.org/services/financial-assistance/county-adult-assistance-programs-caap",
+    "site": "San Francisco Human Services Agency",
+    "phone": "1-833-879-1365",
+    "notes": "Apply online via BenefitsCal, by phone at 1-833-879-1365, or in person at the San Francisco Service Center (1460 Mission St).",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-sf-wftc",
@@ -1218,7 +1734,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Working people with low to moderate incomes in San Francisco, California.",
+   "who": "Ended program. Previously offered a local cash match for low-income San Francisco families claiming the Earned Income Tax Credit.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -1229,15 +1745,34 @@
    },
    "sources": [
     {
+     "title": "Working Families Credit (WFC) - SFHSA",
+     "url": "https://www.sfhsa.org/services/financial-assistance/free-tax-help/working-families-credit-wfc",
+     "type": "agency"
+    },
+    {
      "title": "San Francisco Working Families Credits Application, Tax Year 2023",
      "url": "https://www.sf.gov/news--san-francisco-launches-free-tax-preparation-assistance-and-local-tax-credit-program-and",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Ended: SFHSA confirms the local San Francisco Working Families Credit program has ended; residents can still use SFHSA Free Tax Help to claim federal and California state credits.",
+   "status": "ended",
+   "agency": {
+    "name": "San Francisco Human Services Agency (SFHSA)",
+    "url": "https://www.sfhsa.org/services/financial-assistance/free-tax-help/working-families-credit-wfc"
+   },
+   "apply": {
+    "url": "https://www.sfhsa.org/services/financial-assistance/free-tax-help/working-families-credit-wfc",
+    "site": "San Francisco Human Services Agency",
+    "notes": "The San Francisco Working Families Credit program has ended. SFHSA still offers free tax preparation to help residents claim federal EITC, CalEITC, and Child Tax Credits.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ca-eitc",

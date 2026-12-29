@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Ohio's public schools.",
+   "who": "Students in Ohio public and chartered nonpublic schools who qualify for federal reduced-price school meals. Ohio state funding covers the reduced-price copay so eligible students receive breakfast and lunch at no cost.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,30 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Ohio Department of Education and Workforce — Reduced-Price Meal Reimbursements",
+     "url": "https://education.ohio.gov/Media/Ed-Connection/Aug-20-2025/Reduced-price-meal-reimbursements-for-eligible-stu",
+     "type": "agency"
+    },
+    {
+     "title": "Ohio Department of Education and Workforce — National School Lunch Program",
+     "url": "https://education.ohio.gov/Topics/Student-Supports/Food-and-Nutrition/National-School-Lunch-Program",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Ohio reimburses participating schools $0.30 per breakfast and $0.40 per lunch for reduced-price eligible students, eliminating meal copays for families.",
+   "apply": {
+    "url": "https://education.ohio.gov/Topics/Student-Supports/Food-and-Nutrition/National-School-Lunch-Program",
+    "site": "Ohio Department of Education and Workforce",
+    "notes": "Apply for free or reduced-price meals through your child's school district.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "oh-owf",
@@ -214,7 +234,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Ohio. Ohio sets the income limits, amounts and work rules.",
+   "who": "Low-income Ohio families with minor children or pregnant individuals who meet income and resource guidelines and complete a Self-Sufficiency Contract.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -225,15 +245,34 @@
    },
    "sources": [
     {
+     "title": "ODJFS — Ohio Works First (OWF)",
+     "url": "https://jfs.ohio.gov/public-assistance/cash-assistance/cash-programs/ohio-works-first-owf",
+     "type": "agency"
+    },
+    {
+     "title": "Ohio Benefits Portal",
+     "url": "https://benefits.ohio.gov/",
+     "type": "application"
+    },
+    {
      "title": "Ohio TANF State Plan",
      "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/OWF/tanf/2024%20TANF%20State%20Plan%20Combined.pdf#page=4",
      "type": "agency",
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Ohio's TANF cash assistance program, generally limited to 36 months with work and self-sufficiency requirements.",
+   "apply": {
+    "url": "https://benefits.ohio.gov/",
+    "site": "Ohio Benefits",
+    "notes": "Apply online via Ohio Benefits or through your local county Department of Job and Family Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "oh-child-care-subsidies",
@@ -247,7 +286,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Ohio, and families in school or training, with children under 13.",
+   "who": "Low-income Ohio families with children under 13 (or under 18 with special needs) whose parents or caretakers are working, in job training, or attending school.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -257,6 +296,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Ohio Department of Children and Youth — Child Care Assistance",
+     "url": "https://childrenandyouth.ohio.gov/for-families/early-care-and-education/child-care-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "Ohio Benefits Portal",
+     "url": "https://benefits.ohio.gov/",
+     "type": "application"
+    },
     {
      "title": "OAC 5180:6-1-10(D)(1)-(2)",
      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:6-1-10",
@@ -294,9 +343,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Overseen by the Ohio Department of Children and Youth and administered locally by county Job and Family Services offices.",
+   "apply": {
+    "url": "https://benefits.ohio.gov/",
+    "site": "Ohio Benefits",
+    "notes": "Apply online via Ohio Benefits or submit an application to your county Department of Job and Family Services.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "oh-liheap",
@@ -310,7 +368,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Ohio that pay for home energy.",
+   "who": "Income-eligible Ohio households that pay for home heating or cooling bills, including regular seasonal HEAP, PIPP Plus, and Summer/Winter Crisis programs.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -320,6 +378,11 @@
     }
    },
    "sources": [
+    {
+     "title": "ODJFS — Energy & Community Assistance (HEAP)",
+     "url": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
+     "type": "agency"
+    },
     {
      "title": "Ohio Energy Assistance Programs Application, July 2023-May 2024",
      "url": "https://dam.assets.ohio.gov/image/upload/development.ohio.gov/individual/energyassistance/2023-2024-Heap-Application-ES-BW.pdf#page=1",
@@ -357,9 +420,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administration of Ohio's Home Energy Assistance Program (HEAP) is housed under ODJFS Energy & Community Assistance alongside PIPP Plus and seasonal crisis assistance.",
+   "apply": {
+    "url": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
+    "site": "Ohio Energy Assistance Programs",
+    "notes": "Apply online through ODJFS Energy & Community Assistance or with your local community action agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "oh-rss",
@@ -375,7 +447,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Ohio who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Ohio adults (18+) with disabilities who receive SSI, SSDI, or qualifying Social Security benefits, are enrolled in Medicaid, and live in approved Class 2 community residential facilities.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -385,6 +457,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Ohio Department of Behavioral Health — Residential State Supplement",
+     "url": "https://dbh.ohio.gov/community-partners/housing/residential-state-supplement",
+     "type": "agency"
+    },
     {
      "title": "Ohio Administrative Code 5122-36-05(B)",
      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5122-36-05",
@@ -410,9 +487,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Provides monthly cash assistance to help eligible adults pay for approved community residential living arrangements instead of institutional care.",
+   "apply": {
+    "url": "https://dbh.ohio.gov/community-partners/housing/residential-state-supplement",
+    "site": "Ohio Department of Behavioral Health",
+    "notes": "Applications are submitted through the Ohio Department of Behavioral Health in coordination with county JFS offices.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "oh-ui",
@@ -429,7 +515,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Ohio who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Ohio workers who lost their job through no fault of their own and meet base-period wage and work-availability requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -439,6 +525,11 @@
     }
    },
    "sources": [
+    {
+     "title": "ODJFS — Unemployment Services",
+     "url": "https://jfs.ohio.gov/unemployment-services",
+     "type": "agency"
+    },
     {
      "title": "Ohio Revised Code § 4141.30(E)(1)",
      "url": "https://codes.ohio.gov/ohio-revised-code/section-4141.30",
@@ -476,10 +567,20 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Ohio Department of Job and Family Services; claims and weekly certifications are managed through the ODJFS Unemployment Services portal.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://jfs.ohio.gov/unemployment-services",
+    "site": "ODJFS Unemployment Services",
+    "phone": "1-877-644-6562",
+    "notes": "File online using an OHID account or by phone.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "oh-eitc",

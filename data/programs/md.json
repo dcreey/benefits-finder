@@ -193,7 +193,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Maryland's public schools.",
+   "who": "Maryland public school students who qualify for reduced-price school meals (household income between 130% and 185% of the federal poverty guideline).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -201,10 +201,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "MSDE: Free and Reduced-Price School Meals (Maryland Cares for Kids)",
+     "url": "https://msde.maryland.gov/about/news/new-income-guidelines-announced-free-and-reduced-price-school-meals-0",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via MSDE. Under the Maryland Cares for Kids Act, state funding eliminates out-of-pocket reduced-price breakfast and lunch copays.",
+   "agency": {
+    "name": "Maryland State Department of Education (MSDE)",
+    "url": "https://msde.maryland.gov/"
+   },
+   "apply": {
+    "url": "https://msde.maryland.gov/about/news/new-income-guidelines-announced-free-and-reduced-price-school-meals-0",
+    "site": "Maryland State Department of Education",
+    "notes": "Apply for free or reduced-price meals through your local school system; Maryland Cares for Kids funding covers the reduced-price copay so eligible students pay $0.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-tca",
@@ -218,7 +237,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Maryland. Maryland sets the income limits, amounts and work rules.",
+   "who": "Low-income Maryland families with dependent children who meet income, resource, child support, and work-activity requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -227,10 +246,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Maryland DHS: Temporary Cash Assistance (TCA)",
+     "url": "https://dhs.maryland.gov/weathering-tough-times/temporary-cash-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "Maryland Benefits Portal",
+     "url": "https://benefits.maryland.gov/home/",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhs.maryland.gov. TCA is Maryland's TANF cash assistance program.",
+   "agency": {
+    "name": "Maryland Department of Human Services (DHS)",
+    "url": "https://dhs.maryland.gov/"
+   },
+   "apply": {
+    "url": "https://benefits.maryland.gov/home/",
+    "site": "Maryland Benefits Portal",
+    "notes": "Apply online through Maryland Benefits or at a local Department of Social Services (DSS) office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-child-care-subsidies",
@@ -244,7 +287,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Maryland, and families in school or training, with children under 13.",
+   "who": "Income-eligible Maryland families who need help paying for child care while working, attending school, or in approved job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -253,10 +296,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Maryland OneStop: Child Care Scholarship Program",
+     "url": "https://onestop.md.gov/licenses/child-care-scholarship-program-60f045aea92d3402689dc2c8",
+     "type": "application"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on Maryland OneStop (onestop.md.gov). Formerly called Child Care Subsidy; helps eligible working and student families pay for child care.",
+   "agency": {
+    "name": "Maryland State Department of Education — Division of Early Childhood",
+    "url": "https://earlychildhood.marylandpublicschools.org/"
+   },
+   "apply": {
+    "url": "https://onestop.md.gov/licenses/child-care-scholarship-program-60f045aea92d3402689dc2c8",
+    "site": "Maryland OneStop — Child Care Scholarship",
+    "notes": "Apply online through Maryland OneStop / the Child Care Scholarship Family Portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-meap",
@@ -270,7 +332,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Maryland that pay for home energy.",
+   "who": "Income-eligible Maryland homeowners and renters who need help paying home heating bills.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -280,6 +342,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Maryland DHS OHEP: Energy Assistance (MEAP)",
+     "url": "https://dhs.maryland.gov/office-of-home-energy-programs/about-energy-assistance/",
+     "type": "agency"
+    },
+    {
+     "title": "Maryland Benefits Portal",
+     "url": "https://benefits.maryland.gov/home/",
+     "type": "application"
+    },
     {
      "title": "OHEP Operations Manual (May 2025), ineligible household members",
      "url": "https://dhs.maryland.gov/documents/OHEP/OHEP-Operations-Manual.pdf#page=108",
@@ -317,9 +389,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhs.maryland.gov. MEAP is Maryland's LIHEAP heating assistance grant, paid directly to fuel and utility suppliers.",
+   "agency": {
+    "name": "Maryland Department of Human Services — Office of Home Energy Programs (OHEP)",
+    "url": "https://dhs.maryland.gov/"
+   },
+   "apply": {
+    "url": "https://benefits.maryland.gov/home/",
+    "site": "Maryland Benefits Portal",
+    "notes": "Apply online through Maryland Benefits or through your local OHEP office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-paa",
@@ -335,7 +420,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Maryland who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Low-income aged, blind, or disabled Maryland adults who reside in MDH-licensed assisted living facilities, CARE/Project Home homes, or rehabilitative residences.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -345,6 +430,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Maryland DHS: Public Assistance to Adults (PAA)",
+     "url": "https://dhs.maryland.gov/weathering-tough-times/public-assistance-adults/",
+     "type": "agency"
+    },
     {
      "title": "COMAR 07.03.07.04(A)(1) Need Requirements",
      "url": "https://regs.maryland.gov/us/md/exec/comar/07.03.07.04",
@@ -382,9 +472,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on dhs.maryland.gov. State-funded supplement to SSI helping cover care costs and a personal needs allowance in licensed residential settings.",
+   "agency": {
+    "name": "Maryland Department of Human Services (DHS)",
+    "url": "https://dhs.maryland.gov/"
+   },
+   "apply": {
+    "url": "https://benefits.maryland.gov/home/",
+    "site": "Maryland Benefits Portal",
+    "notes": "Apply online through Maryland Benefits or at a local Department of Social Services office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-premium-assistance",
@@ -397,7 +500,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Maryland who buy coverage through the state's Marketplace or meet the program's own rules.",
+   "who": "Income-eligible Maryland residents (including young adults and other qualifying tiers) purchasing health coverage through Maryland Health Connection.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -407,6 +510,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Maryland Health Connection: Maryland Premium Assistance",
+     "url": "https://www.marylandhealthconnection.gov/glossaryslug/maryland-premium-assistance/",
+     "type": "agency"
+    },
     {
      "title": "HGO Combined MHBE and MIA briefing to HGO and Finance (10-16-2025), state subsidy design table",
      "url": "https://mgaleg.maryland.gov/meeting_material/2025/hgo%20-%20134051066649659653%20-%20Combined%20MHBE.MIA%20slides_10.16.2025%20briefing%20to%20HGO&Finance.pdf#page=58",
@@ -438,9 +546,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on marylandhealthconnection.gov. State-based health insurance subsidies lowering monthly premiums for eligible Marylanders.",
+   "agency": {
+    "name": "Maryland Health Benefit Exchange",
+    "url": "https://www.marylandhealthconnection.gov/"
+   },
+   "apply": {
+    "url": "https://www.marylandhealthconnection.gov/",
+    "site": "Maryland Health Connection",
+    "notes": "Apply through Maryland Health Connection; state-funded premium assistance is applied automatically alongside federal tax credits."
+   }
   },
   {
    "id": "md-ui",
@@ -451,13 +568,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Maryland Department of Labor"
+    "name": "Maryland Department of Labor — Division of Unemployment Insurance",
+    "url": "https://labor.maryland.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Maryland who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Maryland workers who lost their job through no fault of their own, meet base-period wage rules, and are able, available, and actively looking for work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -467,6 +585,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Maryland Department of Labor: Division of Unemployment Insurance",
+     "url": "https://labor.maryland.gov/unemployment-insurance/",
+     "type": "agency"
+    },
     {
      "title": "Maryland Labor and Employment Article § 8-804(a)(1)",
      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gle/8-804.pdf#page=1",
@@ -504,10 +627,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on labor.maryland.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://labor.maryland.gov/unemployment-insurance/",
+    "site": "Maryland Division of Unemployment Insurance (BEACON)",
+    "notes": "File initial claims and weekly certifications online through Maryland's BEACON portal linked from this page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-montgomery-county-eitc",
@@ -522,7 +654,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "Working people with low to moderate incomes in Montgomery County, MD, Maryland.",
+   "who": "Montgomery County, Maryland residents who qualify for the refundable Maryland State Earned Income Tax Credit (including eligible ITIN filers).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -532,6 +664,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Montgomery County Operating Budget: Working Families Income Supplement (WFIS)",
+     "url": "https://apps.montgomerycountymd.gov/basisoperating/Common/Program.aspx?ID=99D&PROGID=P99P28",
+     "type": "agency"
+    },
+    {
+     "title": "Comptroller of Maryland: Earned Income Tax Credit (EITC)",
+     "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+     "type": "agency"
+    },
     {
      "title": "2023 Montgomery County Earned Income Credit EIC Refund",
      "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=44684",
@@ -551,9 +693,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on montgomerycountymd.gov and marylandcomptroller.gov. Officially known as the Working Families Income Supplement (WFIS), a local match to the refundable Maryland EITC.",
+   "agency": {
+    "name": "Montgomery County Government / Comptroller of Maryland",
+    "url": "https://www.montgomerycountymd.gov/"
+   },
+   "apply": {
+    "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+    "site": "Comptroller of Maryland — EITC",
+    "phone": "1-800-638-2937",
+    "notes": "No separate county application is needed. File your Maryland state income tax return claiming the state EITC and listing your Montgomery County residency; the county supplement (Working Families Income Supplement) is issued separately.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-ctc",
@@ -737,7 +893,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in Maryland who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "Maryland workers with low to moderate incomes who qualify for the federal EITC (or Maryland's expanded rules for childless workers and ITIN filers) and owe Maryland state income tax.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -747,6 +903,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Comptroller of Maryland: Earned Income Tax Credit (EITC)",
+     "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+     "type": "agency"
+    },
     {
      "title": "MD EITC non-refundable State tax credit",
      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
@@ -784,9 +945,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on marylandcomptroller.gov. Non-refundable component of Maryland's EITC under Md. Code, Tax-Gen. § 10-704.",
+   "agency": {
+    "name": "Comptroller of Maryland",
+    "url": "https://www.marylandcomptroller.gov/"
+   },
+   "apply": {
+    "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+    "site": "Comptroller of Maryland — EITC",
+    "notes": "Claim on your Maryland state income tax return (Form 502). Taxpayers receive the benefit of the non-refundable credit (up to 50% of federal EITC against state tax) or the refundable EITC, whichever is more advantageous.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "md-refundable-eitc",
@@ -801,7 +975,7 @@
     "tax-credit",
     "cash"
    ],
-   "who": "People in Maryland who work and earn low to moderate incomes; usually tied to the federal EITC.",
+   "who": "Maryland workers with low to moderate incomes who qualify for the federal EITC, as well as eligible workers without qualifying children and ITIN filers under Maryland law.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -811,6 +985,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Comptroller of Maryland: Earned Income Tax Credit (EITC)",
+     "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+     "type": "agency"
+    },
     {
      "title": "MD EITC refundable State tax credit",
      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-704&enactments=false",
@@ -848,9 +1027,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on marylandcomptroller.gov. Refundable component of Maryland's EITC under Md. Code, Tax-Gen. § 10-704.",
+   "agency": {
+    "name": "Comptroller of Maryland",
+    "url": "https://www.marylandcomptroller.gov/"
+   },
+   "apply": {
+    "url": "https://www.marylandcomptroller.gov/individuals/eitc.html",
+    "site": "Comptroller of Maryland — EITC",
+    "notes": "File a Maryland state income tax return (Form 502) even if you owe no state tax; the refundable EITC is paid as a tax refund.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ]
 }

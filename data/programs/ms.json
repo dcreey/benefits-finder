@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Mississippi. Mississippi sets the income limits, amounts and work rules.",
+   "who": "Very low-income Mississippi families with dependent children under 18 who meet strict income, resource, child support, and TANF Work Program rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -198,6 +198,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Mississippi Department of Human Services (MDHS)",
+     "url": "https://www.mdhs.ms.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "Mississippi MDHS SNAP & TANF Document Upload",
+     "url": "https://ea-upload.mdhs.ms.gov/",
+     "type": "application"
+    },
     {
      "title": "MDHS TANF Policy Manual, Volume III (July 2019), Chapter 4 - Earned Income Disregards and Chapter 6 - Budgeting Net Monthly Earned Income #page 370,470",
      "url": "https://www.mdhs.ms.gov/wp-content/uploads/2019/07/TANF-Manual-Revised_7.19.pdf#page=370",
@@ -235,9 +245,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on mdhs.ms.gov. Provides temporary monthly cash assistance and work-readiness services.",
+   "agency": {
+    "name": "Mississippi Department of Human Services (MDHS)",
+    "url": "https://www.mdhs.ms.gov/"
+   },
+   "apply": {
+    "url": "https://www.mdhs.ms.gov/",
+    "site": "Mississippi Department of Human Services",
+    "notes": "Apply online via Access MS (linked from mdhs.ms.gov) or at a local county MDHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ms-ccpp",
@@ -251,7 +274,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Mississippi, and families in school or training, with children under 13.",
+   "who": "Low-income Mississippi families (generally at or below 85% of State Median Income) with children age 12 or under whose parents work, attend school, or are in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -261,6 +284,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Mississippi Department of Human Services (MDHS)",
+     "url": "https://www.mdhs.ms.gov/",
+     "type": "agency"
+    },
+    {
+     "title": "Mississippi MDHS Child Care Payment System (CCIS)",
+     "url": "https://www.apps.mdhs.ms.gov/ccis/",
+     "type": "application"
+    },
     {
      "title": "Mississippi CCPP Policy Manual, Definitions (Infant",
      "url": "https://www.mdhs.ms.gov/wp-content/uploads/2026/01/CCPP-Policy-Manual_Final_1142025.pdf#page=13",
@@ -298,9 +331,23 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via MDHS. Funded by federal CCDBG to help working and student families pay for licensed child care with sliding-scale copays.",
+   "agency": {
+    "name": "Mississippi Department of Human Services (MDHS)",
+    "url": "https://www.mdhs.ms.gov/"
+   },
+   "apply": {
+    "url": "https://www.mdhs.ms.gov/",
+    "site": "Mississippi MDHS — Child Care Payment Program",
+    "phone": "1-800-877-7882",
+    "notes": "Apply online through the MDHS Child Care Payment Program portal (apps.mdhs.ms.gov/ccis/) or call 1-800-877-7882.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ms-liheap",
@@ -314,7 +361,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Mississippi that pay for home energy.",
+   "who": "Low-income Mississippi households needing help with home heating or cooling utility bills or energy crisis shut-off prevention.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -324,6 +371,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Mississippi MDHS: Low-Income Home Energy Assistance Program (LIHEAP)",
+     "url": "https://www.mdhs.ms.gov/community/liheap/",
+     "type": "agency"
+    },
+    {
+     "title": "Mississippi MDHS Virtual ROMA Portal",
+     "url": "https://virtualroma.mdhs.ms.gov/",
+     "type": "application"
+    },
     {
      "title": "Mississippi LIHEAP Policy Manual, Rule 6.1 D, Rule 6.11 D(3) and Rule 6.11 J(1), pages 22, 30 and 33",
      "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000693c.pdf#page=22",
@@ -361,9 +418,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on mdhs.ms.gov. Administered by MDHS through local Community Action Agencies across all 82 counties.",
+   "agency": {
+    "name": "Mississippi Department of Human Services (MDHS)",
+    "url": "https://www.mdhs.ms.gov/"
+   },
+   "apply": {
+    "url": "https://virtualroma.mdhs.ms.gov/",
+    "site": "Mississippi MDHS Virtual ROMA (LIHEAP)",
+    "notes": "Pre-apply online through Virtual ROMA / Access MS or contact your county's local Community Action Agency.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ms-wd",
@@ -376,7 +446,7 @@
    "categories": [
     "health"
    ],
-   "who": "People in Mississippi who meet the program's rules.",
+   "who": "Working Mississippi adults with disabilities who meet SSA disability criteria and earn income above standard Medicaid limits (up to 250% FPL under Working Disabled rules).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -386,6 +456,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Mississippi Division of Medicaid: Working Disabled Program (2026)",
+     "url": "https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Working-Disabled%202026.pdf",
+     "type": "agency"
+    },
     {
      "title": "Mississippi Division of Medicaid Administrative Code Part 104, Income",
      "url": "https://www.medicaid.ms.gov/wp-content/uploads/2014/01/Admin-Code-Part-104.pdf#page=23",
@@ -411,9 +486,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on medicaid.ms.gov. Allows working individuals with disabilities to keep Medicaid coverage with higher income and resource limits.",
+   "agency": {
+    "name": "Mississippi Division of Medicaid",
+    "url": "https://medicaid.ms.gov/"
+   },
+   "apply": {
+    "url": "https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Working-Disabled%202026.pdf",
+    "site": "Mississippi Division of Medicaid — Working Disabled",
+    "notes": "Apply through your local Mississippi Division of Medicaid regional office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "ms-ui",
@@ -424,13 +512,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Mississippi Department of Employment Security"
+    "name": "Mississippi Department of Employment Security (MDES)",
+    "url": "https://www.mdes.ms.gov/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Mississippi who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Mississippi workers who lost their job through no fault of their own, meet base-period earnings rules, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -440,6 +529,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Mississippi Department of Employment Security (MDES)",
+     "url": "https://www.mdes.ms.gov/",
+     "type": "agency"
+    },
     {
      "title": "Miss. Code Ann. § 71-5-511(e), Mississippi Employment Security Law (MDES compilation)",
      "url": "https://mdes.ms.gov/media/456617/mdes_lawsandregulation_web_02152024.pdf#page=88",
@@ -477,10 +571,15 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via MDES (mdes.ms.gov).",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.mdes.ms.gov/",
+    "site": "Mississippi Department of Employment Security",
+    "notes": "File initial unemployment claims and weekly certifications online at mdes.ms.gov."
+   }
   }
  ],
  "not_offered": [

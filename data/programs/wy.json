@@ -188,7 +188,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Wyoming. Wyoming sets the income limits, amounts and work rules.",
+   "who": "Low-income Wyoming families with dependent children (POWER Work Program) or caretaker relatives caring for minor children (POWER Caretaker Relative Program) who meet income and participation rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -197,10 +197,25 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Wyoming DFS — Cash Assistance (POWER)",
+     "url": "https://dfs.wyo.gov/assistance-programs/cash-assistance/",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Personal Opportunities With Employment Responsibilities (POWER) is Wyoming's TANF cash assistance program administered by Wyoming DFS.",
+   "apply": {
+    "url": "https://dfs.wyo.gov/assistance-programs/cash-assistance/",
+    "site": "Wyoming Dept. of Family Services",
+    "notes": "Apply through your local Wyoming Department of Family Services (DFS) office or download the POWER application from DFS.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wy-ccap",
@@ -214,7 +229,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Wyoming, and families in school or training, with children under 13.",
+   "who": "Income-eligible Wyoming families with children who need help paying for child care while parents work, attend school, or complete job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -225,10 +240,9 @@
    },
    "sources": [
     {
-     "title": "Wyoming DFS Table I - Child Care Sliding Fee Scale, eff. 04/01/25-03/31/26 (single page)",
+     "title": "Wyoming DFS — Child Care Assistance",
      "url": "https://dfs.wyo.gov/services/family-services/child-care/",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     },
     {
      "title": "Wyo. Admin. Rules, DFS, Child Care - Purchase of Service, Ch. 1 §9(o), eff. 05/07/2025 (PDF p. 25)",
@@ -249,9 +263,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Wyoming's Child Care Purchase of Service subsidy program administered by the Wyoming Department of Family Services.",
+   "apply": {
+    "url": "https://dfs.wyo.gov/services/family-services/child-care/",
+    "site": "Wyoming Dept. of Family Services",
+    "notes": "Apply online via the Wyoming Child Care Exchange (ECARES) linked from DFS or at a local DFS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wy-lieap",
@@ -265,7 +288,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Wyoming that pay for home energy.",
+   "who": "Income-eligible Wyoming households needing help paying winter home heating bills or resolving heating emergencies (furnace repair/replacement or shut-off prevention).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -276,6 +299,11 @@
    },
    "sources": [
     {
+     "title": "Wyoming DFS — Low Income Energy Assistance Program (LIEAP)",
+     "url": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistance-program-lieap/",
+     "type": "agency"
+    },
+    {
      "title": "FY2026 State Plan, section 1.9",
      "url": "https://dfs.wyo.gov/wp-content/uploads/2025/10/FFY2026-LIEAP-State-Model-Plan.pdf#page=6",
      "type": "agency",
@@ -284,12 +312,6 @@
     {
      "title": "FY2026 Benefit Matrix, visible Table 1 on all fuel worksheets",
      "url": "https://liheapch.acf.gov/docs/2026/benefits-matricies/WY_BenefitMatrix_2026.xlsx",
-     "type": "agency",
-     "via": "policyengine"
-    },
-    {
-     "title": "Wyoming DFS, Low Income Energy Assistance Program (LIEAP)",
-     "url": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistance-program-lieap/",
      "type": "agency",
      "via": "policyengine"
     },
@@ -312,9 +334,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Wyoming Department of Family Services.",
+   "apply": {
+    "url": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistance-program-lieap/",
+    "site": "Wyoming DFS (LIEAP)",
+    "notes": "Apply online or by paper application through Wyoming DFS during the seasonal LIEAP window.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wy-ssp",
@@ -330,7 +361,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Wyoming who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Wyoming residents who receive federal Supplemental Security Income (SSI) with no other income and qualify for Wyoming's State Supplemental Payment under W.S. 42-2-103(d).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -341,10 +372,9 @@
    },
    "sources": [
     {
-     "title": "Wyoming Eligibility Online Manual M1804, State Supplemental Payments",
+     "title": "Wyoming Eligibility Online Manual M1804 — State Supplemental Payments",
      "url": "https://ecom.wyo.gov/m1800-other-programs/m1804-state-supplemental-payments",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "agency"
     },
     {
      "title": "W.S. 42-2-103(d)",
@@ -365,9 +395,18 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "State-funded monthly cash supplement for eligible SSI recipients under W.S. 42-2-103(d) and Wyoming Eligibility Online Manual M1804.",
+   "apply": {
+    "url": "https://ecom.wyo.gov/m1800-other-programs/m1804-state-supplemental-payments",
+    "site": "Wyoming Eligibility Online Manual (DFS)",
+    "notes": "Administered by Wyoming DFS for eligible SSI recipients; apply for federal SSI through SSA and contact your local DFS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "wy-ui",
@@ -384,7 +423,7 @@
     "employment",
     "cash"
    ],
-   "who": "Workers in Wyoming who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Wyoming workers who lost their job through no fault of their own and meet Wyoming DWS base-period earnings and HireWYO work-registration rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -394,6 +433,16 @@
     }
    },
    "sources": [
+    {
+     "title": "Wyoming DWS — Unemployment Insurance",
+     "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/",
+     "type": "agency"
+    },
+    {
+     "title": "WYUI Claimant Portal",
+     "url": "https://wyui.wyo.gov/",
+     "type": "application"
+    },
     {
      "title": "W.S. 27-3-306(d)(iii)",
      "url": "https://wyoleg.gov/statutes/compress/title27.pdf#page=40",
@@ -431,10 +480,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Administered by the Wyoming Department of Workforce Services (DWS) via WYUI.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://wyui.wyo.gov/",
+    "site": "WYUI (Wyoming DWS)",
+    "notes": "File initial claims and weekly continued claims online through the WYUI portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   }
  ],
  "not_offered": [

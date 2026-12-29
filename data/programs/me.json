@@ -192,7 +192,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Maine's public schools.",
+   "who": "Maine public school students who qualify for reduced-price meals (and now all public school students under Maine School Meals for All).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -200,10 +200,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "State of Maine: Free School Meals Program",
+     "url": "https://www.maine.gov/governor/mills/news/radio_address/expanding-maines-nation-leading-free-school-meals-program-2026-04-24",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on maine.gov. Reduced-price meal copays are fully eliminated and superseded by Maine School Meals for All, which provides free meals to all public school students.",
+   "agency": {
+    "name": "Maine Department of Education",
+    "url": "https://www.maine.gov/doe/"
+   },
+   "apply": {
+    "url": "https://www.maine.gov/governor/mills/news/radio_address/expanding-maines-nation-leading-free-school-meals-program-2026-04-24",
+    "site": "State of Maine — Free School Meals",
+    "notes": "Covered automatically under Maine's statewide universal free school meals program; students pay $0 for breakfast and lunch.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-maine-school-meals-for-all",
@@ -218,7 +237,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Maine's public schools.",
+   "who": "All students attending Maine public schools, regardless of household income.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -226,10 +245,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "State of Maine: Free School Meals Program",
+     "url": "https://www.maine.gov/governor/mills/news/radio_address/expanding-maines-nation-leading-free-school-meals-program-2026-04-24",
+     "type": "agency"
+    },
+    {
+     "title": "Maine Department of Education: Child Nutrition",
+     "url": "https://www.maine.gov/doe/schools/nutrition",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on maine.gov. Maine provides permanent statewide universal free school breakfast and lunch to all public school students.",
+   "agency": {
+    "name": "Maine Department of Education",
+    "url": "https://www.maine.gov/doe/"
+   },
+   "apply": {
+    "url": "https://www.maine.gov/governor/mills/news/radio_address/expanding-maines-nation-leading-free-school-meals-program-2026-04-24",
+    "site": "State of Maine — Free School Meals",
+    "notes": "No meal application is required to receive free breakfast and lunch at school; families are still encouraged to complete household income forms to help schools receive federal funding.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-tanf",
@@ -243,7 +286,7 @@
    "categories": [
     "cash"
    ],
-   "who": "Families with children and very low incomes in Maine. Maine sets the income limits, amounts and work rules.",
+   "who": "Low-income Maine families with children (and pregnant individuals) who meet income, asset, and ASPIRE work-program requirements.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -253,6 +296,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Maine DHHS: Financial Assistance (TANF)",
+     "url": "https://www.maine.gov/dhhs/programs-services/financial-assistance",
+     "type": "agency"
+    },
     {
      "title": "10-144 C.M.R. Chapter 331, TANF 121A Rule Pages",
      "url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/rule-2024-09/TANF%20121A%20Rule%20Pages%20%28Clean%29.pdf#page=2",
@@ -266,9 +314,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on maine.gov. Provides monthly cash assistance plus job training and education support (including ASPIRE and Parents as Scholars).",
+   "agency": {
+    "name": "Maine Department of Health and Human Services (DHHS)",
+    "url": "https://www.maine.gov/dhhs/"
+   },
+   "apply": {
+    "url": "https://www.maine.gov/dhhs/programs-services/financial-assistance",
+    "site": "Maine DHHS Financial Assistance",
+    "notes": "Apply online through My Maine Connection (linked from DHHS Financial Assistance) or at a local DHHS district office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-ccap",
@@ -282,7 +343,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Working families with low incomes in Maine, and families in school or training, with children under 13.",
+   "who": "Income-eligible Maine families (generally up to 125% of state median income) who need child care while working, attending school, or in job training.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -291,10 +352,29 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Maine DHHS OCFS: Child Care Affordability Program (CCAP)",
+     "url": "https://www.maine.gov/dhhs/ocfs/support-for-families/child-care/paying-for-child-care",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on maine.gov. Helps lower- and middle-income Maine families pay for child care.",
+   "agency": {
+    "name": "Maine Department of Health and Human Services — Office of Child and Family Services",
+    "url": "https://www.maine.gov/dhhs/ocfs"
+   },
+   "apply": {
+    "url": "https://www.maine.gov/dhhs/ocfs/support-for-families/child-care/paying-for-child-care",
+    "site": "Maine DHHS Child Care Affordability Program",
+    "notes": "Apply online through Maine's Child Care Affordability Program portal linked from this page.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-heap",
@@ -308,7 +388,7 @@
    "categories": [
     "energy"
    ],
-   "who": "Households with low incomes in Maine that pay for home energy.",
+   "who": "Income-eligible Maine homeowners and renters needing help paying home heating costs (oil, gas, electricity, propane, wood, etc.).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -318,6 +398,11 @@
     }
    },
    "sources": [
+    {
+     "title": "MaineHousing: Home Energy Assistance Program (HEAP)",
+     "url": "https://www.mainehousing.org/programs-services/energy/energydetails/home-energy-assistance-program",
+     "type": "agency"
+    },
     {
      "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
      "url": "https://acf.gov/sites/default/files/documents/ocs/COMM_LIHEAP_IM2025-02_FPGSte-Table_Att2.pdf#page=1",
@@ -355,9 +440,22 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on mainehousing.org. Administered by MaineHousing in partnership with local Community Action Agencies.",
+   "agency": {
+    "name": "MaineHousing",
+    "url": "https://www.mainehousing.org/"
+   },
+   "apply": {
+    "url": "https://www.mainehousing.org/programs-services/energy/energydetails/home-energy-assistance-program",
+    "site": "MaineHousing — HEAP",
+    "notes": "Apply through your local Community Action Agency (listed on MaineHousing's HEAP page) or online where available.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-ssp",
@@ -373,7 +471,7 @@
     "disability",
     "senior"
    ],
-   "who": "People in Maine who get SSI (65 or older, blind or disabled), and in some cases people with slightly more income.",
+   "who": "Aged, blind, or disabled Maine residents who receive federal SSI or meet Maine's State Supplement income and living-arrangement rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -382,10 +480,34 @@
      "status": "complete"
     }
    },
-   "sources": [],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it."
+   "sources": [
+    {
+     "title": "Maine DHHS: Financial Assistance",
+     "url": "https://www.maine.gov/dhhs/programs-services/financial-assistance",
+     "type": "agency"
+    },
+    {
+     "title": "SSA: State Assistance Programs for SSI Recipients — Maine",
+     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/me.html",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified via Maine DHHS and SSA. Provides a state-funded monthly cash supplement to qualifying SSI recipients.",
+   "agency": {
+    "name": "Maine Department of Health and Human Services (DHHS)",
+    "url": "https://www.maine.gov/dhhs/"
+   },
+   "apply": {
+    "url": "https://www.maine.gov/dhhs/programs-services/financial-assistance",
+    "site": "Maine DHHS Financial Assistance",
+    "notes": "Administered by Maine DHHS Office for Family Independence; apply via My Maine Connection or a local DHHS office.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-ui",
@@ -396,13 +518,14 @@
     "es": "Pagos semanales después de perder el trabajo"
    },
    "agency": {
-    "name": "Maine Department of Labor"
+    "name": "Maine Department of Labor",
+    "url": "https://www.maine.gov/labor/"
    },
    "categories": [
     "employment",
     "cash"
    ],
-   "who": "Workers in Maine who lost their job through no fault of their own and meet the state's earnings rules.",
+   "who": "Maine workers who lost their job through no fault of their own, meet base-period earnings rules, and are able and available to work.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -412,6 +535,11 @@
     }
    },
    "sources": [
+    {
+     "title": "Maine Department of Labor: Unemployment",
+     "url": "https://www.maine.gov/unemployment/",
+     "type": "agency"
+    },
     {
      "title": "26 MRSA §1191(6)",
      "url": "https://www.legislature.maine.gov/statutes/26/title26sec1191.html",
@@ -449,10 +577,19 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "unconfirmed",
-   "notes": "Listed because PolicyEngine models it. Not yet checked on the agency's own page: confirm before relying on it.",
-   "federal_program": "us-unemployment-insurance"
+   "last_checked": "2026-12-29",
+   "confidence": "confirmed",
+   "notes": "Verified on maine.gov.",
+   "federal_program": "us-unemployment-insurance",
+   "apply": {
+    "url": "https://www.maine.gov/unemployment/",
+    "site": "Maine Bureau of Unemployment Compensation",
+    "notes": "File initial claims and weekly certifications online via Maine's unemployment portal.",
+    "check": {
+     "date": "2026-12-29",
+     "result": "ok"
+    }
+   }
   },
   {
    "id": "me-eitc",

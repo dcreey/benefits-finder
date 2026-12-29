@@ -223,3 +223,12 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
   - MA, unless the family pays for child care. Massachusetts then pays the larger of this credit and its dependent care credit, which isn't ported, so the result says to check with the Department of Revenue (not estimated).
 - Not estimated (they're limited by state tax, which isn't ported for these states): GA, ID, NC, UT, AZ's dependent credit and OK. NJ's credit depends on New Jersey taxable income, which needs its rent deduction. DC's child credit is $0 for 2026 in PolicyEngine's parameters. RI has no child credit in 2026.
 - Each of these stays in "Other programs to check" with its official or PolicyEngine-cited link.
+
+## Website-only pivot: state AI prompt + open database (December 2026)
+
+**D36. Remove the iPhone app and browser rules calculator; focus the website on state AI prompts and the open program database.**
+- Maintaining a Swift iOS port and a JavaScript port of PolicyEngine's rules required ongoing re-exports, thousands of golden test households, macOS CI builds, and TestFlight renewals while still covering only a subset of programs and household shapes.
+- The owner refocused Benefits Finder as a **website only**: pick your state (with optional non-personal category and checked-only filters in the URL via `kit/url-state.js`) to copy a complete, structured prompt for your own AI assistant (`kit/ai-copy.js`) containing every active federal, state, and local benefit program we track for that state plus official links, alongside clear details and direct links to browse and download the full open CC BY 4.0 database (`data/programs/`, `/programs/`, `/data/`, `/<state>/`).
+- Removed `App/`, `BenefitsKit/`, XcodeGen/TestFlight tooling, iOS screenshots, Swift/macOS CI jobs, `rules/`, `tools/policyengine-reference/`, and the golden calculator fixtures.
+- Kept `LICENSE` as AGPL-3.0 (existing repository license + PolicyEngine-seeded program metadata and citations in `data/programs/`); program data remains CC BY 4.0.
+

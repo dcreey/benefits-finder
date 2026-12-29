@@ -1,17 +1,7 @@
 # Secrets
 .env
 .env.*
-# Build output
-.build/
-build/
-DerivedData/
-*.xcodeproj/
-xcuserdata/
-.swiftpm/
-# Python dev tool
-.venv/
-__pycache__/
-*.pyc
+# OS
 .DS_Store
 # Website build output
 dist/

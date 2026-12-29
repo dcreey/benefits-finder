@@ -4,10 +4,9 @@ Corrections and new programs are welcome. Open an issue or a pull request at htt
 
 Ground rules:
 
-- **Only made-up households, never real personal data.** That applies to tests, issues and examples.
-- **Official sources only.** A program's facts come from the agency that runs it, the statute or regulation, or the state plan. Don't use news stories, nonprofits' summaries or screeners as sources. They can tell you where to look.
+- **Never include real personal data** in issues, examples, or tests.
+- **Official sources only.** A program's facts come from the agency that runs it, the statute or regulation, or the state plan. Don't use news stories, nonprofits' summaries, or commercial sites as sources (they can tell you where to look, not serve as the cited source).
 - **Never invent.** If you can't confirm something on an official page, leave it out, or mark the record `unconfirmed` and say what's missing in `notes`.
-- **Keep PolicyEngine's credit.** Ported rule files keep their copyright notice and the upstream file names.
 
 ## Adding or fixing a program
 
@@ -21,7 +20,7 @@ Ground rules:
      "categories": ["food"],
      "who": "Who it's for, in plain words.",
      "sources": [{ "title": "Page title", "url": "https://agency.example.gov/program", "type": "agency" }],
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-29",
      "confidence": "confirmed",
      "calculator": { "estimates": false }
    }
@@ -36,6 +35,7 @@ Ground rules:
    - Use `confirmed` only when everything in the record is on the cited official pages. Use `partial` when the program and its official page are confirmed but some details aren't. Use `unconfirmed` when you haven't seen the official page.
 4. Run the checks:
    ```sh
+   npm run check
    node tools/validate-programs.mjs        # schema and cross-file rules
    node tools/check-links.mjs --apply-only # your links answer (some agencies block automated checks: then check by hand)
    npm test && sh build.sh                 # then open dist/programs/<id>/index.html
@@ -54,9 +54,3 @@ Ground rules:
   - a `federal_program` that doesn't exist
   - records marked `confirmed` or `partial` without a source checked by a person
 - Keep `via: "policyengine"` only on sources taken from PolicyEngine's citations that nobody has opened yet. Remove it once someone has checked the page.
-
-## Changing the calculator's rules
-
-- The rules are ports of policyengine-us at a pinned commit, in two places: `BenefitsKit/` (Swift, the iPhone app) and `rules/` (JavaScript, the website).
-- Change a rule only to match PolicyEngine. Add a golden household that shows the change, computed by the pinned PolicyEngine with `tools/policyengine-reference/make_golden.py`.
-- If PolicyEngine itself is wrong, report it upstream at https://github.com/PolicyEngine/policyengine-us.

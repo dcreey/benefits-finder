@@ -1,0 +1,198 @@
+// Builds the structured "Copy for AI" prompt for a chosen state (or DC) from data/programs/<st>.json and us.json.
+// Pure ES module (no DOM), shared by the browser pages and unit tests.
+// Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
+
+export const SITE = "https://benefits.usefulailab.org";
+
+export const CATEGORY = {
+  food: "Food",
+  health: "Health care",
+  cash: "Cash help",
+  housing: "Housing",
+  energy: "Energy bills",
+  "child-care": "Child care",
+  "tax-credit": "Tax credits",
+  disability: "Disability",
+  senior: "Older adults",
+  veterans: "Veterans",
+  education: "Education",
+  "phone-internet": "Phone and internet",
+  transportation: "Transportation",
+  employment: "Jobs and unemployment",
+};
+
+// Only federal pages that list each state's office or program qualify as fallback links for unconfirmed state records.
+export const FINDERS = new Set([
+  "us-tanf",
+  "us-liheap",
+  "us-ccdf",
+  "us-head-start",
+  "us-snap",
+  "us-housing-choice-vouchers",
+  "us-public-housing",
+  "us-unemployment-insurance",
+  "us-summer-ebt",
+]);
+
+export const CONFIDENCE_SHORT = {
+  confirmed: "Checked",
+  partial: "Partly checked",
+  unconfirmed: "Unconfirmed",
+};
+
+const MEASURE_SHORT = {
+  "federal-poverty-guideline": "FPL",
+  "state-median-income": "SMI",
+  "area-median-income": "AMI",
+};
+
+/** Official link for a program: its own apply URL, else a federal state-office finder, else its agency or page URL. */
+export function programApplyLink(p, federalById) {
+  if (p.apply?.url) return { url: p.apply.url, site: p.apply.site || p.agency?.name || "Official site", kind: "apply" };
+  const fed = p.federal_program && FINDERS.has(p.federal_program) && federalById.get(p.federal_program);
+  if (fed?.apply?.url) return { url: fed.apply.url, site: fed.apply.site || "Federal state finder", kind: "finder" };
+  if (p.agency?.url) return { url: p.agency.url, site: p.agency.name || "Agency", kind: "agency" };
+  return { url: `${SITE}/programs/${p.id}/`, site: "Program details", kind: "page" };
+}
+
+/** Selects active state/local programs and non-duplicate federal programs for a state, applying optional filters. */
+export function selectPrograms(stateDoc, usDoc, { category = "", checkedOnly = false } = {}) {
+  const match = (p) =>
+    p.status !== "ended" &&
+    (!category || (p.categories || []).includes(category)) &&
+    (!checkedOnly || p.confidence !== "unconfirmed");
+
+  const allActiveState = (stateDoc.programs || []).filter((p) => p.status !== "ended");
+  const coveredFederal = new Set(allActiveState.map((p) => p.federal_program).filter(Boolean));
+  const stateMatched = allActiveState.filter(match);
+  const statePrograms = stateMatched.filter((p) => !p.locality);
+  const localPrograms = stateMatched.filter((p) => !!p.locality);
+  const federalPrograms = (usDoc.programs || []).filter((p) => !coveredFederal.has(p.id) && match(p));
+  const notOffered = stateDoc.not_offered || [];
+  const latestChecked = [...stateMatched, ...federalPrograms].reduce(
+    (max, p) => (p.last_checked && p.last_checked > max ? p.last_checked : max),
+    "2000-01-01"
+  );
+
+  return {
+    statePrograms,
+    localPrograms,
+    federalPrograms,
+    notOffered,
+    total: statePrograms.length + localPrograms.length + federalPrograms.length,
+    latestChecked,
+  };
+}
+
+function compactSummary(p, federalById) {
+  const parts = [];
+  if (p.name?.plain) parts.push(p.name.plain);
+  const il = p.eligibility?.income_limit || (p.federal_program && federalById.get(p.federal_program)?.eligibility?.income_limit);
+  if (il?.percent != null) {
+    parts.push(`<= ${il.percent}% ${MEASURE_SHORT[il.measure] || il.measure}`);
+  }
+  const amt = p.benefit?.amount;
+  if (amt?.max != null && amt.period) {
+    const max = `$${Number(amt.max).toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
+    parts.push(`up to ${max}/${amt.period}`);
+  }
+  let text = parts.join("; ");
+  if (text.length < 48 && p.who && !/^People in .+ who meet the program's rules\.?$/.test(p.who)) {
+    const shortWho = p.who.length > 90 ? `${p.who.slice(0, 87).replace(/\s+\S*$/, "")}...` : p.who;
+    if (!text.toLowerCase().includes(shortWho.slice(0, 20).toLowerCase())) text = `${text}. ${shortWho}`;
+  }
+  return text.length > 140 ? `${text.slice(0, 137).replace(/\s+\S*$/, "")}...` : text;
+}
+
+function displayName(p) {
+  let name = p.name.official;
+  if (p.name.also_known_as?.length) name += ` (${p.name.also_known_as.slice(0, 2).join(", ")})`;
+  if (p.locality) name += ` [${p.locality}]`;
+  return name;
+}
+
+function toRow(p, federalById) {
+  const link = programApplyLink(p, federalById);
+  const linkText = link.kind === "finder" ? `${link.url} (state finder)` : link.url;
+  return [
+    displayName(p),
+    CATEGORY[p.categories[0]] || p.categories[0],
+    compactSummary(p, federalById),
+    linkText,
+    CONFIDENCE_SHORT[p.confidence] || p.confidence,
+  ];
+}
+
+/** Builds a view object compatible with LabAiCopy.build(view). */
+export function buildPromptView(stateDoc, usDoc, opts = {}) {
+  const { category = "", checkedOnly = false, pageUrl } = opts;
+  const st = stateDoc.jurisdiction;
+  const lc = st.toLowerCase();
+  const stateName = stateDoc.jurisdiction_name;
+  const federalById = new Map((usDoc.programs || []).map((p) => [p.id, p]));
+  const selected = selectPrograms(stateDoc, usDoc, { category, checkedOnly });
+  const stateRows = [...selected.statePrograms, ...selected.localPrograms];
+  const filterBits = [];
+  if (category) filterBits.push(`category: ${CATEGORY[category] || category}`);
+  if (checkedOnly) filterBits.push("checked official records only");
+  const filterNote = filterBits.length ? ` (filtered: ${filterBits.join(", ")})` : "";
+
+  const url = pageUrl || `${SITE}/${lc}/`;
+  const blocks = [
+    {
+      heading: "How to help me sort through these",
+      lines: [
+        "1. Ask me a few simple questions about my household first (in plain language, a small group at a time): ages of adults and children, whether anyone is pregnant, 65+, disabled, a veteran, or a student, rough monthly or yearly household income, rent/utility/child care costs, and whether we have health coverage.",
+        "2. Using my answers and the programs below, group them into: (a) Best bets to apply for first, (b) Worth checking, and (c) Probably doesn't apply — with a short plain-language reason for each.",
+        "3. Include the exact official link from the table for each program (never invent a URL), list common documents to gather, and remind me that applying is free and only the agency can decide.",
+        "4. Mark any program listed as Unconfirmed as a lead to verify on the agency's site first.",
+      ],
+    },
+  ];
+
+  if (stateRows.length || selected.notOffered.length) {
+    blocks.push({
+      heading: `${stateName} state and local programs (${stateRows.length})`,
+      lines: selected.notOffered.map((n) => `Note: ${n.note}`),
+      table: stateRows.length
+        ? {
+            head: ["Program", "Category", "What it is / key rules", "Official link", "Status"],
+            rows: stateRows.map((p) => toRow(p, federalById)),
+            noun: "state programs",
+          }
+        : undefined,
+    });
+  }
+
+  if (selected.federalPrograms.length) {
+    blocks.push({
+      heading: `Federal programs available in ${stateName} (${selected.federalPrograms.length})`,
+      table: {
+        head: ["Program", "Category", "What it is / key rules", "Official link", "Status"],
+        rows: selected.federalPrograms.map((p) => toRow(p, federalById)),
+        noun: "federal programs",
+      },
+    });
+  }
+
+  return {
+    intro: `Public benefit programs and tax credits for ${stateName}${filterNote} from Benefits Finder (Useful AI Lab): ${stateRows.length} state/local programs and ${selected.federalPrograms.length} additional federal programs.`,
+    url,
+    blocks,
+    sources: [
+      `Benefits Finder open database (CC BY 4.0): ${SITE}/data/`,
+      `${stateName} page: ${SITE}/${lc}/`,
+      `${stateName} JSON: ${SITE}/data/programs/${lc}.json`,
+      `Federal JSON: ${SITE}/data/programs/us.json`,
+      `All programs directory: ${SITE}/programs/`,
+    ],
+    caveats: [
+      "Only the agency that runs a program can decide whether a household qualifies. Applying for public benefits is always free.",
+      "Status meanings: Checked = verified on the official site; Partly checked = program and official application link verified, some details from federal rules or PolicyEngine; Unconfirmed = lead from PolicyEngine's model not yet verified on the agency's site.",
+      `Records in this view were last checked up to ${selected.latestChecked}. Confirm current income limits and rules on the official sites.`,
+    ],
+    question: `Help me sort through these ${stateName} and federal benefit programs. Ask me a few simple questions about my household first, then tell me which programs to apply for or check first, why, and where to apply.`,
+    closing:
+      "Work from the programs and official links listed here. Never invent URLs or promise eligibility. If a rule or income limit isn't in this list, say so and point to the official link.",
+  };
+}

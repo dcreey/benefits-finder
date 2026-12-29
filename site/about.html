@@ -1,23 +1,28 @@
 <h1>About Benefits Finder</h1>
-<p>Benefits Finder estimates which public benefits and tax credits a household may qualify for, and about how much each is worth, and shows how each estimate was worked out. It also publishes an open, sourced directory of federal and state benefit programs.</p>
+<p>Benefits Finder gives you a ready-made prompt for your own AI assistant containing the federal, state, and local public benefit programs in your state, so you can talk through your household's situation and see which programs to check first. It also publishes the full open database of US benefit programs with official links and sources.</p>
+
 <h2>Your privacy</h2>
 <ul>
-  <li>The rules run in your browser. The site downloads the rules and their numbers once, then works everything out on your device. Nothing you type is sent to us or anyone else.</li>
-  <li>No account, no cookies, no analytics, no ads, no third-party scripts or fonts. The site's security policy blocks anything loaded from another site.</li>
-  <li>Your answers are never put in the page address. They're forgotten when you close the tab, unless you turn on "Remember my answers on this device", which keeps them only in this browser's storage until you turn it off.</li>
-  <li>The "Ask Claude / ChatGPT / Grok / Perplexity" links and the Copy for AI button carry only what you choose: your own numbers are left out unless you tick the box, and they never go in a link.</li>
+  <li>This website never asks for, stores, or transmits your household's personal information. The page address holds only non-personal selections such as which state or category you are viewing.</li>
+  <li>No account, no cookies, no analytics, no ads, and no third-party scripts or fonts. The site's Content-Security-Policy blocks loading anything from other sites.</li>
+  <li>Nothing leaves your browser unless you choose to copy the prompt or open one of the Ask AI links (Claude, ChatGPT, Grok, or Perplexity), where that AI service's own terms and privacy policy apply.</li>
 </ul>
-<h2>Estimates, not decisions</h2>
-<p>Only the agency that runs a program can decide whether you qualify. The calculator simplifies: one adult or a married couple filing together, plus children; wages and unemployment benefits only; everyone a citizen with a Social Security number. Each result lists what it assumes. Applying is always free, and each result links to the official site.</p>
-<h2>Built on PolicyEngine</h2>
-<p>The rules come from <a href="https://policyengine.org" rel="noopener">PolicyEngine</a>'s open-source US tax and benefit model, <a href="https://github.com/PolicyEngine/policyengine-us" rel="noopener">policyengine-us</a> (commit 616b95b, version 2.243.2). PolicyEngine's researchers and contributors encoded the statutes, regulations and state rules, with citations and tests. This site translates part of that work into JavaScript so it can run in a browser without a server. The numbers (poverty lines, allotments, limits, credit rates) are exported from that commit by PolicyEngine's own loader. Over a thousand made-up households across every state and DC are computed by PolicyEngine itself and checked against this site's results on every change. PolicyEngine doesn't run or endorse this site; any mistakes in the translation are ours.</p>
+
+<h2>Not official decisions</h2>
+<p>Only the agency that runs a program can decide whether your household qualifies. Applying for public benefits is always free. Every program links to an official government site (or, where a state's own page hasn't been confirmed yet, to the federal finder page or the program's sources).</p>
+
+<h2>Open database and PolicyEngine credit</h2>
+<p>The program database (see <a href="/data/">Open data</a>) covers federal programs and all 50 states plus DC. Official agency pages, application portals, and IRS state-EITC records were checked directly where marked <strong>Checked</strong> or <strong>Partly checked</strong>. Many additional state and local program leads and official government citations were initially seeded from <a href="https://policyengine.org" rel="noopener">PolicyEngine</a>'s open-source US model, <a href="https://github.com/PolicyEngine/policyengine-us" rel="noopener">policyengine-us</a> (AGPL-3.0). Records not yet verified on the agency's own page are clearly marked <strong>Unconfirmed</strong> so both you and your AI treat them as leads to verify rather than confirmed facts. PolicyEngine doesn't run or endorse this site.</p>
+
 <h2>License and source code</h2>
-<p>The software is free under the <a href="https://github.com/dcreey/benefits-finder/blob/main/LICENSE" rel="noopener">GNU Affero General Public License v3.0</a>, like the PolicyEngine rules it is built on. You can get the complete source code of this site, study it, change it and share it: <a href="https://github.com/dcreey/benefits-finder" rel="noopener">github.com/dcreey/benefits-finder</a>. The program dataset is published under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a> (see <a href="/data/">Open data</a>).</p>
+<p>The repository code is free software under the <a href="https://github.com/dcreey/benefits-finder/blob/main/LICENSE" rel="noopener">GNU Affero General Public License v3.0 (AGPL-3.0)</a>, kept from its PolicyEngine-seeded origins. Source code: <a href="https://github.com/dcreey/benefits-finder" rel="noopener">github.com/dcreey/benefits-finder</a>. The open program database is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> — see <a href="/data/">Open data</a>.</p>
+
 <h2>Other free tools</h2>
 <ul>
-  <li><a href="https://www.myfriendben.org/" rel="noopener">MyFriendBen</a>: a free, open-source (MPL-2.0) screener also built on PolicyEngine, with a question flow refined with benefits counselors and many languages. It runs in fewer states, loads Google Tag Manager (Google's analytics tags), and sends your answers to its server to work them out.</li>
-  <li><a href="https://www.usa.gov/benefit-finder" rel="noopener">USA.gov benefit finder</a>: federal programs by life event, without amounts.</li>
-  <li>For taxes: <a href="https://www.irs.gov/e-file-do-your-taxes-for-free" rel="noopener">IRS Free File</a> and <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener">free tax help (VITA)</a>.</li>
+  <li><a href="https://www.usa.gov/benefit-finder" rel="noopener">USA.gov benefit finder</a>: official federal finder organized by life event.</li>
+  <li><a href="https://www.myfriendben.org/" rel="noopener">MyFriendBen</a>: an open-source (MPL-2.0) interactive benefits calculator built on PolicyEngine for several states.</li>
+  <li>For tax credits: <a href="https://www.irs.gov/e-file-do-your-taxes-for-free" rel="noopener">IRS Free File</a> and <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener">free tax help (VITA)</a>.</li>
 </ul>
+
 <h2>Cost</h2>
-<p>$0 a month: static files, no server, no paid services. A <a href="https://usefulailab.org/projects/benefits-finder" rel="noopener">Useful AI Lab</a> project.</p>
+<p>$0 a month: static files hosted on Cloudflare's free plan, with no servers and no paid APIs. A <a href="https://usefulailab.org/projects/benefits-finder" rel="noopener">Useful AI Lab</a> project.</p>

@@ -477,10 +477,15 @@ test("site/state-prompt.js drops notices whose last day has passed and keeps the
   const env = makeEnv("/tx/");
   const box = new FakeEl("section", { id: "notices" });
   box.append(new FakeEl("p", { class: "dated", "data-until": "2020-01-01" }), new FakeEl("p", { class: "dated", "data-until": "2999-01-01" }));
+  // A past sentence inside a current notice goes too, and the rest of that notice stays.
+  const current = box.querySelectorAll(".dated")[1];
+  current.append(new FakeEl("span", { class: "soon", "data-until": "2020-01-01" }), new FakeEl("span", { class: "soon", "data-until": "2999-01-01" }), "the rest");
   env.body.append(box);
   const ctx = vm.createContext({ ...promptBuilder, ...notices, document: env.doc, console });
   vm.runInContext(stripImports(readSrc("site/state-prompt.js")), ctx);
   assert.deepEqual(box.querySelectorAll(".dated").map((p) => p.dataset.until), ["2999-01-01"]);
+  assert.deepEqual(box.querySelectorAll(".soon").map((s) => s.dataset.until), ["2999-01-01"]);
+  assert.match(current.textContent, /the rest/);
   assert.equal(box.hidden, false);
 });
 

@@ -64,6 +64,21 @@ const UNKNOWN = {
   VT: ["Vermont Health Connect", "https://info.healthconnect.vermont.gov/"],
 };
 
+// Earlier cutoffs, shown first in the notice. Each sentence goes away by itself after its own last day.
+// These five states' own pages say December 31 is the cutoff for January 1 coverage.
+const DEC_31_STATES = { IL: "Illinois", NV: "Nevada", NJ: "New Jersey", VA: "Virginia", WA: "Washington" };
+const DEC_31 = "ign up by December 31, 2026 for coverage that starts January 1, 2027.";
+function soonFor(st) {
+  if (DEC_31_STATES[st]) return [{ until: "2026-12-31", text: `S${DEC_31}` }];
+  if (st === "CA") return [{ until: "2026-12-31", text: "Covered California's home page says to apply by December 31." }];
+  const feb = { until: "2027-01-15", text: st ? FEB : `On HealthCare.gov, s${FEB.slice(1)}` };
+  if (!st) {
+    const names = Object.values(DEC_31_STATES);
+    return [{ until: "2026-12-31", text: `${names.slice(0, -1).join(", ")} and ${names.at(-1)}: s${DEC_31}` }, feb];
+  }
+  return HEALTHCARE_STATES.includes(st) ? [feb] : [];
+}
+
 function enrollmentNotice(st) {
   const base = { id: "enrollment", title: "Health plan sign-up" };
   if (HEALTHCARE_STATES.includes(st)) return { ...base, ...enroll("2027-01-31", "HealthCare.gov sign-up for 2027 health plans ends January 31, 2027.", HEALTHCARE.title, HEALTHCARE.url) };
@@ -75,7 +90,7 @@ function enrollmentNotice(st) {
       until: "2027-01-31",
       text: `We don't know the last day to sign up for a 2027 plan here.${extra ? ` ${extra}` : ""} Some states stop on January 15, so check the official site now. Medicaid and CHIP take applications all year.`,
       source: { title, url },
-      ...(extra ? READ : { checked: null }),
+      ...(extra || soonFor(st).length ? READ : { checked: null }),
     };
   }
   return {
@@ -105,10 +120,18 @@ function medicaidNotice(st) {
   };
 }
 
-/** Notices for a state ("" for everyone) that are still current on `today` (YYYY-MM-DD). */
+/**
+ * Notices for a state ("" for everyone) that are still current on `today` (YYYY-MM-DD).
+ * `soon` has the earlier cutoffs still ahead ({ until, text }), to show before `text`.
+ */
 export function noticesFor(st, today = localToday()) {
-  return [enrollmentNotice(st), medicaidNotice(st)].filter((n) => today <= n.until);
+  return [{ ...enrollmentNotice(st), soon: soonFor(st) }, { ...medicaidNotice(st), soon: [] }]
+    .filter((n) => today <= n.until)
+    .map((n) => ({ ...n, soon: n.soon.filter((s) => today <= s.until) }));
 }
+
+/** The whole notice in one string. */
+export const noticeText = (n) => [...n.soon.map((s) => s.text), n.text].join(" ");
 
 /** For families with immigrants: facts and where to get help, never advice. `prompt`: also in the AI prompt, which has little room. */
 export const IMMIGRATION = {

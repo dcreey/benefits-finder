@@ -2,7 +2,7 @@
 // Pure ES module (no DOM), shared by the browser pages and unit tests.
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
 
-import { IMMIGRATION, noticeDate, noticesFor } from "./notices.js";
+import { IMMIGRATION, noticeDate, noticeText, noticesFor } from "./notices.js";
 
 export const SITE = "https://benefits.usefulailab.org";
 
@@ -224,7 +224,7 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
   if (notices.length) {
     blocks.push({
       heading: "Dates that matter now",
-      lines: notices.map((n) => `- ${n.title}: ${n.text} (${noticeDate(n)}: ${n.source.url})`),
+      lines: notices.map((n) => `- ${n.title}: ${noticeText(n)} (${noticeDate(n)}: ${n.source.url})`),
     });
   }
 

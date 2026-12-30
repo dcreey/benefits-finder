@@ -3,7 +3,7 @@
 // Never asks for, stores, or sends personal household details.
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
 import { CATEGORY, CONFIDENCE_SHORT, SITE, buildPromptView, entryDate, programApplyLink, selectPrograms } from "/prompt-builder.js";
-import { CHAT_WARNING, noticeDate, noticesFor } from "/notices.js";
+import { CHAT_WARNING, noticeDate, noticeText, noticesFor } from "/notices.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const form = $("#picker");
@@ -118,7 +118,7 @@ function renderNotices(st) {
         "p",
         { class: "dated" },
         el("strong", { text: `${n.title}. ` }),
-        `${n.text} `,
+        `${noticeText(n)} `,
         el("a", { href: n.source.url, rel: "noopener", text: n.source.title }),
         el("span", { class: "date", text: noticeDate(n) })
       )

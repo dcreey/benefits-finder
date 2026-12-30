@@ -144,7 +144,7 @@ function noticesHtml(st) {
   const list = noticesFor(st, today());
   return `<section id="notices" class="panel"${list.length ? "" : " hidden"}>
 <h2>Dates that matter now</h2>
-${list.map((n) => `<p class="dated" data-until="${n.until}"><strong>${esc(n.title)}.</strong> ${esc(n.text)} <a href="${esc(n.source.url)}" rel="noopener">${esc(n.source.title)}</a><span class="date">${esc(noticeDate(n))}</span></p>`).join("\n")}
+${list.map((n) => `<p class="dated" data-until="${n.until}"><strong>${esc(n.title)}.</strong> ${n.soon.map((s) => `<span class="soon" data-until="${s.until}">${esc(s.text)} </span>`).join("")}${esc(n.text)} <a href="${esc(n.source.url)}" rel="noopener">${esc(n.source.title)}</a><span class="date">${esc(noticeDate(n))}</span></p>`).join("\n")}
 </section>`;
 }
 

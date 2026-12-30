@@ -3,10 +3,10 @@
 import { SITE, buildPromptView } from "/prompt-builder.js";
 import { CHAT_WARNING, localToday } from "/notices.js";
 
-// The page was built on some earlier day: drop the notices that are past now.
+// The page was built on some earlier day: drop the notices, and the sentences in them, that are past now.
 const noticeBox = document.getElementById("notices");
 if (noticeBox) {
-  for (const p of [...noticeBox.querySelectorAll(".dated")]) if (p.dataset.until < localToday()) p.remove();
+  for (const p of [...noticeBox.querySelectorAll(".dated"), ...noticeBox.querySelectorAll(".soon")]) if (p.dataset.until < localToday()) p.remove();
   noticeBox.hidden = !noticeBox.querySelector(".dated");
 }
 

@@ -173,6 +173,13 @@ async function render(view) {
         class: "help",
         text: "Copy the prompt or open it in Claude, ChatGPT, Grok, or Perplexity. Your AI will ask a few simple questions about your household and help you sort through which programs to check first.",
       }),
+      el(
+        "p",
+        {},
+        "Rather not use AI? ",
+        el("a", { href: `/${view.state.toLowerCase()}/#sorter`, text: `Answer two questions to sort ${stateName}'s list yourself` }),
+        "."
+      ),
       el("p", { class: "notice", text: CHAT_WARNING }),
       box,
     ];

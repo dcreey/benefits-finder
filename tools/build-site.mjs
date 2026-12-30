@@ -15,6 +15,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { loadAll } from "./validate-programs.mjs";
 import { IMMIGRATION, noticeDate, noticesFor } from "../site/notices.js";
+import { GROUPS, groupsOf } from "../site/sorter.js";
 import { CATEGORY, CONFIDENCE_SHORT, FINDERS, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -109,7 +110,7 @@ function programItem(p, { showJurisdiction = false } = {}) {
       ? `<span class="where">${esc(p.locality)}</span> `
       : "";
   const ended = p.status === "ended" ? ' <span class="badge ended">Ended</span>' : "";
-  return `<li class="program" data-j="${p.jurisdiction}" data-c="${p.categories.join(" ")}" data-s="${esc([p.name.official, p.name.plain, ...(p.name.also_known_as || []), p.name.es || "", p.who].join(" ").toLowerCase())}">
+  return `<li class="program" data-j="${p.jurisdiction}" data-c="${p.categories.join(" ")}" data-g="${groupsOf(p).join(" ")}" data-s="${esc([p.name.official, p.name.plain, ...(p.name.also_known_as || []), p.name.es || "", p.who].join(" ").toLowerCase())}">
 <a href="${programLink(p)}"><strong>${esc(p.name.official)}</strong></a> ${where}${confidenceBadge(p)}${ended}
 <span class="plain">${esc(p.name.plain)}</span></li>`;
 }
@@ -154,6 +155,22 @@ const immigrationHtml = () => `<details class="panel" id="immigration"><summary>
 ${IMMIGRATION.points.map((p) => `<p>${esc(p.text)} ${sourceLink(p.source)}${p.also ? ` · ${sourceLink(p.also)}` : ""}</p>`).join("\n")}
 <p class="date">${esc(noticeDate(IMMIGRATION))}. This is general information, not legal advice.</p>
 </details>`;
+
+const ticks = (name, options) =>
+  Object.entries(options).map(([k, v]) => `<label><input type="checkbox" name="${name}" value="${k}"> ${esc(v)}</label>`).join("\n    ");
+/** Two questions that sort the page's list without AI (site/sorter.js shows the form; without scripts the full list stays). */
+const sorterHtml = (list) => `<form id="sorter" class="panel" autocomplete="off" hidden>
+  <h2>Sort this list without AI</h2>
+  <p class="help">Your answers stay on this page. They aren't saved or sent.</p>
+  <fieldset><legend>Who is in your household? Tick any that fit.</legend>
+    ${ticks("people", GROUPS)}
+  </fieldset>
+  <fieldset><legend>What do you need help with?</legend>
+    ${ticks("help", Object.fromEntries(Object.entries(CATEGORY).filter(([c]) => list.some((p) => p.categories.includes(c)))))}
+  </fieldset>
+  <button type="reset">Clear answers</button>
+</form>
+<div id="sorted" hidden></div>`;
 
 // ---------------------------------------------------------------- pages
 const pages = []; // { url, lastmod, title }
@@ -266,11 +283,14 @@ ${immigrationHtml()}
 <p class="help"><a href="/?state=${st}">Filter this prompt by category</a> · <a href="/programs/?state=${st}">Search ${esc(name)}'s programs</a> · <a href="/data/programs/${lc}.json">${esc(name)} data (JSON)</a> · <a href="/data/">All US benefits database</a></p>
 <p class="notice">Only the agency that runs a program can say whether you qualify. Applying is always free. Programs marked "Unconfirmed" are leads from PolicyEngine's model not yet checked on the agency's own page.</p>
 ${(doc.not_offered || []).map((n) => `<p class="notice">${esc(n.note)} Source: ${n.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>`).join(", ")}.</p>`).join("\n")}
+${sorterHtml([...list, ...federal])}
+<div id="full-list">
 ${groupByCategory(statewide).map(([c, l]) => `<h2>${esc(CATEGORY[c])}</h2>\n<ul class="programs">\n${l.map((p) => programItem(p)).join("\n")}\n</ul>`).join("\n")}
 ${local.length ? `<h2>City and county programs</h2>\n<ul class="programs">\n${local.map((p) => programItem(p)).join("\n")}\n</ul>` : ""}
 <h2>Federal programs</h2>
 <p>Available nationwide; ${esc(name)} administers some of them. <a href="/programs/?state=US">All federal programs</a>.</p>
-<ul class="programs">\n${federal.map((p) => programItem(p)).join("\n")}\n</ul>`;
+<ul class="programs">\n${federal.map((p) => programItem(p)).join("\n")}\n</ul>
+</div>`;
 
   page(
     `/${lc}/`,
@@ -279,7 +299,7 @@ ${local.length ? `<h2>City and county programs</h2>\n<ul class="programs">\n${lo
       url: `/${lc}/`,
       description: `AI prompt and open list of ${list.length} state and local benefit programs plus federal programs in ${name}, with official links.`,
       body,
-      scripts: [{ src: "/vendor/ai-copy.js" }, { src: "/state-prompt.js", module: true }],
+      scripts: [{ src: "/vendor/ai-copy.js" }, { src: "/state-prompt.js", module: true }, { src: "/sorter.js", module: true }],
     }),
     maxDate(list),
     `Benefits in ${name}`

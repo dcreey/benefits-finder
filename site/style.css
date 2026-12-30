@@ -87,6 +87,9 @@ footer.site {
 }
 .date { display: block; color: var(--muted); font-size: 0.9rem; }
 .panel .dated { margin: 0.6rem 0; }
+fieldset { border: 0; margin: 0.75rem 0; padding: 0; }
+fieldset label { display: block; padding: 0.3rem 0; }
+legend { font-weight: 600; padding: 0; }
 .error { color: var(--err); font-weight: 600; min-height: 1.5em; }
 
 button, .button {

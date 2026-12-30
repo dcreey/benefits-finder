@@ -438,6 +438,36 @@ try {
   // FULL END-TO-END WORKFLOWS (nightly & on-demand)
   // =========================================================================
   if (!SMOKE_ONLY) {
+    await workflow("Sort a state page without AI: answers reorder and filter the list, stay out of the address and cookies, and clear", async () => {
+      await withPage("/oh/", async ({ evalJs }) => {
+        const res = await evalJs(`(async () => {
+          const pause = () => new Promise((ok) => setTimeout(ok, 80));
+          await pause();
+          const form = document.querySelector("#sorter");
+          const names = (ul) => [...ul.querySelectorAll("li.program a")].map((a) => a.getAttribute("href"));
+          const shownAtStart = !form.hidden && document.querySelector("#sorted").hidden;
+          form.querySelector("[value=older]").click();
+          form.querySelector("[value=food]").click();
+          const lists = [...document.querySelectorAll("#sorted ul")].map(names);
+          const text = document.querySelector("#sorted").textContent;
+          const fullHidden = document.querySelector("#full-list").hidden;
+          const address = location.href, cookies = document.cookie;
+          form.querySelector("[type=reset]").click();
+          await pause();
+          return { shownAtStart, lists, text, fullHidden, address, cookies, restored: !document.querySelector("#full-list").hidden && document.querySelector("#sorted").hidden };
+        })()`);
+        assert.equal(res.shownAtStart, true);
+        assert.equal(res.fullHidden, true);
+        assert.equal(res.lists[0][0], "/programs/us-csfp/");
+        assert.ok(res.lists[0].includes("/programs/oh-snap/"));
+        assert.ok(res.lists[1].includes("/programs/us-wic/"));
+        assert.match(res.text, /not a decision\. Only the agency can say whether you qualify/);
+        assert.match(res.address, /\/oh\/$/);
+        assert.equal(res.cookies, "");
+        assert.equal(res.restored, true);
+      });
+    });
+
     await workflow(
       "Filter /programs/ directory by state, category, search query, and checked-only; verify reload and back navigation restore exact filter state",
       async () => {

@@ -14,6 +14,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { loadAll } from "./validate-programs.mjs";
+import { noticeDate, noticesFor } from "../site/notices.js";
 import { CATEGORY, CONFIDENCE_SHORT, FINDERS, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -139,6 +140,15 @@ const MEASURE = {
   "area-median-income": "of the area median income",
 };
 
+/** Dated notices. The page's script drops the ones that are past when it is opened. */
+function noticesHtml(st) {
+  const list = noticesFor(st, today());
+  return `<section id="notices" class="panel"${list.length ? "" : " hidden"}>
+<h2>Dates that matter now</h2>
+${list.map((n) => `<p class="dated" data-until="${n.until}"><strong>${esc(n.title)}.</strong> ${esc(n.text)} <a href="${esc(n.source.url)}" rel="noopener">${esc(n.source.title)}</a><span class="date">${esc(noticeDate(n))}</span></p>`).join("\n")}
+</section>`;
+}
+
 // ---------------------------------------------------------------- pages
 const pages = []; // { url, lastmod, title }
 function page(url, html, lastmod, title) {
@@ -150,6 +160,8 @@ function homePage(counts) {
   const body = `<h1>Find public benefits in your state with AI</h1>
 <p class="lead">Pick your state to get a ready-made prompt for your own AI assistant with every federal, state, and local benefit program we track there — plus official application links — so your AI can help you sort through what your household may qualify for.</p>
 <p class="privacy"><strong>Private and free:</strong> this site never asks for or stores your personal information. Nothing is sent anywhere until you paste or open your chosen AI chat. Only the agency that runs a program can decide whether you qualify; applying is always free.</p>
+
+${noticesHtml("")}
 
 <section class="panel" aria-labelledby="picker-heading">
   <h2 id="picker-heading">1. Pick your state</h2>
@@ -238,6 +250,7 @@ function statePage(st) {
   const body = `<p class="crumbs"><a href="/">Benefits Finder</a> › <a href="/programs/?state=${st}">${esc(name)}</a></p>
 <h1>Benefits in ${esc(name)}</h1>
 <p class="lead">${list.length} state and local programs plus ${federal.length} federal programs for people in ${esc(name)}, with official links. Copy the AI prompt below to sort through what your household may qualify for.</p>
+${noticesHtml(st)}
 <div id="state-ai-prompt" data-state="${st}">
   <p><a class="button" href="/?state=${st}">Get AI prompt for ${esc(name)}</a></p>
 </div>

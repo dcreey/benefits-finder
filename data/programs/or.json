@@ -143,7 +143,7 @@
    "jurisdiction": "OR",
    "federal_program": "us-aca-premium-tax-credit",
    "name": {
-    "official": "Health Insurance Marketplace for Oregon (HealthCare.gov)",
+    "official": "Oregon Health Insurance Marketplace (Explore Health)",
     "plain": "Where to buy health insurance and get the premium tax credit",
     "es": "Donde comprar seguro médico con el crédito tributario"
    },
@@ -151,12 +151,12 @@
     "health",
     "tax-credit"
    ],
-   "who": "People in Oregon who buy their own health insurance. Oregon uses HealthCare.gov.",
+   "who": "People in Oregon who buy their own health insurance. Oregon now runs its own Marketplace, called Explore Health, instead of using HealthCare.gov.",
    "apply": {
-    "url": "https://www.healthcare.gov/",
-    "site": "HealthCare.gov",
+    "url": "https://healthcare.oregon.gov/marketplace/Pages/index.aspx",
+    "site": "Oregon Health Insurance Marketplace",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -171,12 +171,12 @@
    },
    "sources": [
     {
-     "title": "HealthCare.gov",
-     "url": "https://www.healthcare.gov/",
-     "type": "application"
+     "title": "Oregon Health Insurance Marketplace: Explore Health",
+     "url": "https://healthcare.oregon.gov/marketplace/Pages/index.aspx",
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed"
   },
   {

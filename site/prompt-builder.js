@@ -2,6 +2,8 @@
 // Pure ES module (no DOM), shared by the browser pages and unit tests.
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
 
+import { noticeDate, noticesFor } from "./notices.js";
+
 export const SITE = "https://benefits.usefulailab.org";
 
 export const CATEGORY = {
@@ -172,7 +174,7 @@ function toRow(p, federalById) {
 
 /** Builds a view object compatible with LabAiCopy.build(view). */
 export function buildPromptView(stateDoc, usDoc, opts = {}) {
-  const { category = "", checkedOnly = false, pageUrl } = opts;
+  const { category = "", checkedOnly = false, pageUrl, today } = opts;
   const st = stateDoc.jurisdiction;
   const lc = st.toLowerCase();
   const stateName = stateDoc.jurisdiction_name;
@@ -194,9 +196,17 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
         "3. Include the exact official link from the table for each program (never invent a URL), list common documents to gather, and remind me that applying is free and only the agency can decide.",
         "4. Mark any program listed as Unconfirmed as a lead to verify on the agency's site first.",
         "5. Never rule me out because of an income limit that isn't listed here, or that you remember from elsewhere. When a program lists no limit or says it varies, keep it as worth checking and point me to its official link.",
+        "6. Don't ask for my name, Social Security number, account numbers or address, and tell me to leave them out if I offer them.",
       ],
     },
   ];
+  const notices = noticesFor(st, today);
+  if (notices.length) {
+    blocks.push({
+      heading: "Dates that matter now",
+      lines: notices.map((n) => `- ${n.title}: ${n.text} (${noticeDate(n)}: ${n.source.url})`),
+    });
+  }
 
   if (stateRows.length || selected.notOffered.length) {
     blocks.push({

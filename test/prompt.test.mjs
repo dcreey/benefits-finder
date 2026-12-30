@@ -10,6 +10,7 @@ const LabAiCopy = globalThis.LabAiCopy;
 const files = loadAll();
 const docs = Object.fromEntries(files.map(({ doc }) => [doc.jurisdiction, doc]));
 const usDoc = docs.US;
+const stateRows = (st) => buildPromptView(docs[st], usDoc).blocks.find((b) => /state and local programs/.test(b.heading)).table.rows;
 const STATES = files.map(({ doc }) => doc.jurisdiction).filter((j) => j !== "US");
 
 test("every state and DC produces a complete, untruncated AI prompt under MAX_TEXT", () => {
@@ -155,7 +156,7 @@ test("selectPrograms separates local programs, deduplicates covered federal prog
   const none = selectPrograms(synthState, synthUs, { category: "veterans" });
   assert.equal(none.total, 0);
   assert.equal(none.latestChecked, "2000-01-01");
-  const emptyView = buildPromptView(synthState, synthUs, { category: "veterans", pageUrl: "https://benefits.usefulailab.org/?state=NY&category=veterans" });
+  const emptyView = buildPromptView(synthState, synthUs, { today: "2030-01-01", category: "veterans", pageUrl: "https://benefits.usefulailab.org/?state=NY&category=veterans" });
   assert.equal(emptyView.url, "https://benefits.usefulailab.org/?state=NY&category=veterans");
   assert.equal(emptyView.blocks.length, 1, "empty state and federal tables should be omitted");
   const emptyText = LabAiCopy.build(emptyView);
@@ -232,7 +233,7 @@ test("every federal program a state record links to has a decision: replaced by 
 
 test("no state record shows a federal income limit as its own", () => {
   for (const st of STATES) {
-    const rows = buildPromptView(docs[st], usDoc).blocks[1].table.rows;
+    const rows = stateRows(st);
     const programs = [...selectPrograms(docs[st], usDoc).statePrograms, ...selectPrograms(docs[st], usDoc).localPrograms];
     assert.equal(rows.length, programs.length);
     programs.forEach((p, i) => {
@@ -245,7 +246,7 @@ test("no state record shows a federal income limit as its own", () => {
   }
   const row = (st, id) => {
     const i = selectPrograms(docs[st], usDoc).statePrograms.findIndex((p) => p.id === id);
-    return buildPromptView(docs[st], usDoc).blocks[1].table.rows[i][2];
+    return stateRows(st)[i][2];
   };
   assert.match(row("CA", "ca-snap"), /income limit varies/i);
   assert.match(row("OH", "oh-liheap"), /<= 175% FPL.*60% of state median income/);

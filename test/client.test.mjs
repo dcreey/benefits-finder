@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 import "../site/vendor/ai-copy.js";
 import "../site/vendor/url-state.js";
 import * as promptBuilder from "../site/prompt-builder.js";
+import * as notices from "../site/notices.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readSrc = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
@@ -307,6 +308,7 @@ function bootHome(initialUrl, fetchImpl) {
 
   const ctx = vm.createContext({
     ...promptBuilder,
+    ...notices,
     document: env.doc,
     location: env.location,
     history: env.history,
@@ -345,6 +347,7 @@ test("site/app.js shows empty prompt by default, generates state prompt on selec
   assert.equal(env.location.search, "?state=TX");
   assert.equal(env.historyCalls.at(-1).kind, "push");
   assert.match(output.textContent, /AI prompt for Texas/);
+  assert.match(output.textContent, /goes to the company that runs it\. Leave out names, Social Security numbers/);
   assert.match(output.textContent, /Texas doesn't have a state earned income tax credit/);
   const pre = output.querySelector("pre");
   assert.ok(pre, "prompt preview <pre> should exist");
@@ -437,8 +440,8 @@ test("site/state-prompt.js mounts Copy for AI box on static state pages and degr
     mount.append(new FakeEl("a", { href: "/?state=TX" }));
     env.body.append(mount);
     const ctx = vm.createContext({
-      SITE: promptBuilder.SITE,
-      buildPromptView: promptBuilder.buildPromptView,
+      ...promptBuilder,
+      ...notices,
       document: env.doc,
       fetch: fetchImpl,
       console: { error() {} },
@@ -457,6 +460,7 @@ test("site/state-prompt.js mounts Copy for AI box on static state pages and degr
     return { ok: true, status: 200, json: async () => map[url] };
   });
   assert.ok(okMount.querySelector(".ai-btn"), "Copy for AI button mounted");
+  assert.match(okMount.textContent, /goes to the company that runs it\. Leave out names, Social Security numbers/);
   assert.equal(okMount.querySelectorAll(".ai-ask").length, 4);
   assert.match(okMount.querySelector("pre").textContent, /Texas SNAP Food Benefits/);
   assert.match(okMount.querySelector("pre").textContent, /WIC/);
@@ -464,6 +468,17 @@ test("site/state-prompt.js mounts Copy for AI box on static state pages and degr
   const errMount = await runStatePrompt(async () => ({ ok: false, status: 503 }));
   assert.equal(errMount.querySelector(".ai-btn"), null);
   assert.ok(errMount.querySelector("a"), "fallback link preserved on fetch failure");
+});
+
+test("site/state-prompt.js drops notices whose last day has passed and keeps the others", async () => {
+  const env = makeEnv("/tx/");
+  const box = new FakeEl("section", { id: "notices" });
+  box.append(new FakeEl("p", { class: "dated", "data-until": "2020-01-01" }), new FakeEl("p", { class: "dated", "data-until": "2999-01-01" }));
+  env.body.append(box);
+  const ctx = vm.createContext({ ...promptBuilder, ...notices, document: env.doc, console });
+  vm.runInContext(stripImports(readSrc("site/state-prompt.js")), ctx);
+  assert.deepEqual(box.querySelectorAll(".dated").map((p) => p.dataset.until), ["2999-01-01"]);
+  assert.equal(box.hidden, false);
 });
 
 // ---------------------------------------------------------------- site/directory.js tests

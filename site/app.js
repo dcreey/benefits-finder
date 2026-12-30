@@ -3,6 +3,7 @@
 // Never asks for, stores, or sends personal household details.
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
 import { CATEGORY, CONFIDENCE_SHORT, SITE, buildPromptView, programApplyLink, selectPrograms } from "/prompt-builder.js";
+import { CHAT_WARNING, noticeDate, noticesFor } from "/notices.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const form = $("#picker");
@@ -103,8 +104,30 @@ function renderProgramPreview(stateDoc, usDoc, selected) {
   );
 }
 
+/** The dated notices for a state ("" for everyone); replaces the ones built into the page, and drops any now past. */
+function renderNotices(st) {
+  const box = $("#notices");
+  if (!box) return;
+  const list = noticesFor(st);
+  box.hidden = !list.length;
+  box.replaceChildren(
+    el("h2", { text: "Dates that matter now" }),
+    ...list.map((n) =>
+      el(
+        "p",
+        { class: "dated" },
+        el("strong", { text: `${n.title}. ` }),
+        `${n.text} `,
+        el("a", { href: n.source.url, rel: "noopener", text: n.source.title }),
+        el("span", { class: "date", text: noticeDate(n) })
+      )
+    )
+  );
+}
+
 async function render(view) {
   const seq = ++requestSeq;
+  renderNotices(view.state);
   if (!view.state) {
     output.replaceChildren(
       el(
@@ -150,6 +173,7 @@ async function render(view) {
         class: "help",
         text: "Copy the prompt or open it in Claude, ChatGPT, Grok, or Perplexity. Your AI will ask a few simple questions about your household and help you sort through which programs to check first.",
       }),
+      el("p", { class: "notice", text: CHAT_WARNING }),
       box,
     ];
     for (const note of selected.notOffered) {

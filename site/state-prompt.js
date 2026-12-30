@@ -1,6 +1,14 @@
 // Mounts the Copy for AI / Ask AI prompt box on static state pages (/<st>/).
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
 import { SITE, buildPromptView } from "/prompt-builder.js";
+import { CHAT_WARNING, localToday } from "/notices.js";
+
+// The page was built on some earlier day: drop the notices that are past now.
+const noticeBox = document.getElementById("notices");
+if (noticeBox) {
+  for (const p of [...noticeBox.querySelectorAll(".dated")]) if (p.dataset.until < localToday()) p.remove();
+  noticeBox.hidden = !noticeBox.querySelector(".dated");
+}
 
 const mount = document.getElementById("state-ai-prompt");
 if (mount && globalThis.LabAiCopy) {
@@ -19,7 +27,10 @@ if (mount && globalThis.LabAiCopy) {
         question: promptView.question,
         get: () => text,
       });
-      mount.replaceChildren(box);
+      const warning = document.createElement("p");
+      warning.className = "notice";
+      warning.textContent = CHAT_WARNING;
+      mount.replaceChildren(warning, box);
     })
     .catch((err) => {
       console.error(err);

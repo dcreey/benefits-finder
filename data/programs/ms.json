@@ -16,6 +16,17 @@
     "food"
    ],
    "who": "People and families in Mississippi with low incomes. Federal rules, with Mississippi's own choices on income limits and deductions.",
+   "eligibility": {
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 130,
+     "basis": "gross",
+     "note": "from the state's $1,729 a month for one person",
+     "source": "https://www.mdhs.ms.gov/help/snap/",
+     "checked": "2026-12-30",
+     "by": "an AI model"
+    }
+   },
    "apply": {
     "url": "https://www.access.ms.gov/",
     "site": "Mississippi Common Web Portal",
@@ -43,11 +54,16 @@
      "title": "SNAP State Directory of Resources",
      "url": "https://www.fna.usda.gov/snap/state-directory",
      "type": "agency"
+    },
+    {
+     "title": "Mississippi: SNAP income limits",
+     "url": "https://www.mdhs.ms.gov/help/snap/",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+   "notes": "The program and the application site are confirmed, and the income limit was read on the state's own page. Other details come from federal rules and PolicyEngine's model of this state's options."
   },
   {
    "id": "ms-medicaid",

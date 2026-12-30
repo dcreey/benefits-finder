@@ -270,3 +270,15 @@ test("prompts and people-facing fields use plain words, not FPL, SMI or AMI", ()
 test("no record mentions the calculator this site no longer has", () => {
   for (const p of files.flatMap(({ doc }) => doc.programs)) assert.doesNotMatch(p.notes || "", /calculator/i, p.id);
 });
+
+test("a state's own SNAP limit shows with the day it was read, on its page and in the prompt; others still say it varies", () => {
+  const rowFor = (st) => stateRows(st).find((r) => /\(SNAP\)/.test(r[0]))[2];
+  assert.match(rowFor("WI"), /income up to 200% of the poverty line \(checked 2026-12-30\)/);
+  assert.match(rowFor("IL"), /income up to 165% of the poverty line \(200% for households with someone 60 or older or disabled; checked 2026-12-30\)/);
+  for (const st of STATES) {
+    const p = docs[st].programs.find((x) => x.id === `${st.toLowerCase()}-snap`);
+    const il = p.eligibility?.income_limit;
+    if (il) assert.ok(il.source && il.checked && il.by, `${p.id}: limit without source and date`);
+    else assert.match(rowFor(st), /income limit varies/, st);
+  }
+});

@@ -16,6 +16,17 @@
     "food"
    ],
    "who": "People and families in Wyoming with low incomes. Federal rules, with Wyoming's own choices on income limits and deductions.",
+   "eligibility": {
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 130,
+     "basis": "gross",
+     "note": "165% for some households with older or disabled members",
+     "source": "https://dfs.wyo.gov/about/policy-manuals/snap-and-power-policy-manual/table-i-snap-income-limits/",
+     "checked": "2026-12-30",
+     "by": "an AI model"
+    }
+   },
    "apply": {
     "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/",
     "site": "Wyoming DFS Food Assistance",
@@ -43,11 +54,16 @@
      "title": "SNAP State Directory of Resources",
      "url": "https://www.fna.usda.gov/snap/state-directory",
      "type": "agency"
+    },
+    {
+     "title": "Wyoming: SNAP income limits",
+     "url": "https://dfs.wyo.gov/about/policy-manuals/snap-and-power-policy-manual/table-i-snap-income-limits/",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+   "notes": "The program and the application site are confirmed, and the income limit was read on the state's own page. Other details come from federal rules and PolicyEngine's model of this state's options."
   },
   {
    "id": "wy-medicaid",

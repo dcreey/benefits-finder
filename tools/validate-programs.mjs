@@ -76,6 +76,9 @@ export function check(files = loadAll()) {
       if (p.calculator?.estimates && !p.calculator.result) errors.push(`${at}: estimates is true but there is no result key`);
       if (p.confidence === "confirmed" && p.apply?.url && p.apply.check?.result !== "ok") errors.push(`${at}: confirmed, but its apply link's last check was ${p.apply.check?.result || "missing"}`);
       if (p.confidence === "confirmed" && (p.sources || []).some((s) => s.via)) errors.push(`${at}: confirmed, but a source marked "via" hasn't been opened by us`);
+      const il = p.eligibility?.income_limit;
+      if (il && [il.source, il.checked, il.by].some(Boolean) && !(il.source && il.checked && il.by)) errors.push(`${at}: an income limit's source, checked and by go together`);
+      if (il?.checked && !p.sources.some((s) => s.url === il.source && !s.via)) errors.push(`${at}: the income limit's page isn't in sources`);
       if (p.confidence !== "unconfirmed" && !(p.sources || []).some((s) => !s.via) && !p.apply?.url) errors.push(`${at}: ${p.confidence} needs a source we checked (one without "via")`);
     }
   }

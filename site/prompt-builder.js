@@ -134,7 +134,8 @@ function compactSummary(p, federalById) {
   // Only the record's own limit. A federal limit on a state's record would be wrong wherever the state sets its own.
   const il = p.eligibility?.income_limit;
   if (il?.percent != null) {
-    const note = il.note ? ` (${il.note.replace(/\.$/, "")})` : "";
+    const bits = [il.note?.replace(/\.$/, ""), il.checked && `checked ${il.checked}`].filter(Boolean);
+    const note = bits.length ? ` (${bits.join("; ")})` : "";
     parts.push(`income up to ${il.percent}% ${MEASURE[il.measure]}${note}`);
   }
   const amt = p.benefit?.amount;

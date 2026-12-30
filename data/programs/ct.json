@@ -16,6 +16,17 @@
     "food"
    ],
    "who": "People and families in Connecticut with low incomes. Federal rules, with Connecticut's own choices on income limits and deductions.",
+   "eligibility": {
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 200,
+     "basis": "gross",
+     "note": "from the state's $2,660 a month for one person",
+     "source": "https://portal.ct.gov/dss/snap/supplemental-nutrition-assistance-program---snap/eligibility",
+     "checked": "2026-12-30",
+     "by": "an AI model"
+    }
+   },
    "apply": {
     "url": "https://www.connect.ct.gov/",
     "site": "ConneCT",
@@ -43,11 +54,16 @@
      "title": "SNAP State Directory of Resources",
      "url": "https://www.fna.usda.gov/snap/state-directory",
      "type": "agency"
+    },
+    {
+     "title": "Connecticut: SNAP income limits",
+     "url": "https://portal.ct.gov/dss/snap/supplemental-nutrition-assistance-program---snap/eligibility",
+     "type": "agency"
     }
    ],
    "last_checked": "2026-12-23",
    "confidence": "partial",
-   "notes": "The program and the application site are confirmed; eligibility details come from federal rules and PolicyEngine's model of this state's options."
+   "notes": "The program and the application site are confirmed, and the income limit was read on the state's own page. Other details come from federal rules and PolicyEngine's model of this state's options."
   },
   {
    "id": "ct-medicaid",

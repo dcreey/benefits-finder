@@ -135,6 +135,7 @@ function amountText(a) {
         : `from ${money(a.min)}`;
   return `${range}${per}${a.as_of ? ` (as of ${a.as_of})` : ""}${a.note ? `. ${a.note}` : ""}`;
 }
+const BASIS = { gross: "income before deductions", net: "income after deductions", magi: "income as counted for taxes", countable: "income the program counts" };
 const PE_IS = "PolicyEngine is a free, open-source computer model of tax and benefit rules. It doesn't run or endorse this site.";
 const PROMPT_IS = "A prompt is a ready-made message you paste into an AI chat.";
 
@@ -343,7 +344,8 @@ function programPage(p) {
     const il = el.income_limit;
     rows.push([
       "Income limit",
-      `${il.percent != null ? `${il.percent}% ${MEASURE[il.measure] || il.measure}` : ""}${il.basis ? ` (${il.basis} income)` : ""}${il.note ? `. ${il.note}` : ""}`,
+      `${il.percent != null ? `${il.percent}% ${MEASURE[il.measure] || il.measure}` : ""}${il.basis ? ` (${BASIS[il.basis]})` : ""}${il.note ? `. ${il.note[0].toUpperCase()}${il.note.slice(1)}` : ""}${il.checked ? `. Checked ${il.checked} by ${il.by}.` : ""}`,
+      il.source,
     ]);
   }
   if (limitVaries(p, fed)) rows.push(["Income limit", "Varies by state, and we don't have this state's limit on record. Check the official site."]);
@@ -377,7 +379,7 @@ ${p.agency ? `<dt>Agency</dt><dd>${p.agency.url ? `<a href="${esc(p.agency.url)}
 <dt>Category</dt><dd>${p.categories.map((c) => `<a href="/programs/?category=${c}">${esc(CATEGORY[c])}</a>`).join(", ")}</dd>
 <dt>Who it's for</dt><dd>${esc(p.who)}</dd>
 ${el.summary ? `<dt>Rules in short</dt><dd>${esc(el.summary)}</dd>` : ""}
-${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("\n")}
+${rows.map(([k, v, url]) => `<dt>${esc(k)}</dt><dd>${esc(v)}${url ? ` <a href="${esc(url)}" rel="noopener">Source</a>` : ""}</dd>`).join("\n")}
 ${p.benefit ? `<dt>Benefit</dt><dd>${esc(p.benefit.summary || "")}${p.benefit.amount ? ` <span class="amount">${esc(amountText(p.benefit.amount))}</span>` : ""}</dd>` : ""}
 ${fed ? `<dt>Federal program</dt><dd><a href="${programLink(fed)}">${esc(fed.name.official)}</a></dd>` : ""}
 </dl>

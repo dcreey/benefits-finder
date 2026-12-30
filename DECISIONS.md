@@ -242,9 +242,27 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 **D38. A state record shows only its own income limit.**
 - The prompt used to fall back to the federal limit, which was wrong in many states (Ohio's heating help is 175% of the poverty line, not 150%). Now it shows the state's limit with its conditions, or says the limit varies.
 - The prompt tells the AI never to rule anyone out on a limit that isn't listed.
-- State SNAP limits aren't filled in: USDA's table refused an automated read on 2026-12-30, so nobody has checked it for this database.
+- State SNAP limits: see D42.
 
 **D39. `confirmed` is enforced by rule.**
 - A confirmed record has no source marked `via` (a document nobody here has opened) and, if it has an apply link, that link's last recorded check was `ok`.
 - Commit fd9052b had marked 372 records confirmed; those that break the rule went back to `partial` on 2026-12-30 by script. Their dates and sources weren't changed.
 - `tools/validate-programs.mjs` and a test enforce it.
+
+**D40. Dated notices live in `site/notices.js` and expire on their own.**
+- Each has a source, the day it was read, who read it, and a last day (`until`). Built pages carry them, and a script drops the ones that are past.
+- Sign-up deadlines differ by state. Where a state's own Marketplace gave no clear date, the page says we don't know.
+- The Medicaid work rules notice stops after June 30, 2027, when Alaska's delay ends. Look again before then.
+
+**D41. Immigration: facts and referral only.**
+- The note says what official pages say and where to get free legal help. It never advises. The prompt tells the AI not to ask for status or give immigration advice, and carries only the two facts that matter most; the rest are on the state page (California's prompt is close to the 20,000-character limit).
+
+**D42. A state's SNAP limit comes only from that state's own page.**
+- `eligibility.income_limit` has `source`, `checked` and `by`. If the page gives only dollars, the note says so and the percent is worked out from the poverty line.
+- 18 states on 2026-12-30. The others say the limit varies. Setting a limit doesn't change a record's confidence.
+
+**D43. Sorting without AI changes the order, never the answer.**
+- `site/sorter.js` asks who is in the household and what help is needed. Programs mainly for other people move to the end under their own heading; nothing says anyone qualifies or doesn't. Answers aren't saved or put in the address.
+
+**D44. Three kinds of date (lab rule 38).**
+- `entryDate()` in `site/prompt-builder.js` makes the one date shown everywhere: "Checked" (confirmed records: facts read that day), "Link checked" (partly checked records: only that the official link opened) or "Not checked yet".

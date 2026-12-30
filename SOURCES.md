@@ -30,8 +30,10 @@ Moved or replaced while seeding (checked 2026-12-23):
 
 **Refused automated reading, 2026-12-30** (not bypassed; check by hand):
 
-- [USDA's SNAP broad-based categorical eligibility table](https://www.fna.usda.gov/snap/broad-based-categorical-eligibility): the states' own SNAP income limits, so state SNAP records say the limit varies.
+- [USDA's SNAP broad-based categorical eligibility table](https://www.fna.usda.gov/snap/broad-based-categorical-eligibility): the states' own SNAP income limits. 18 states' limits were read on their own pages instead (DECISIONS D42).
 - `kancare.ks.gov` and `kdhe.ks.gov`: Kansas Medicaid and CHIP link to HealthCare.gov's state agency page instead.
+- State SNAP pages: AZ, CO, DE, KY, ME, MI, NH, RI, VT. New York's EPIC page (`health.ny.gov`), so EPIC isn't listed. The Texas Comptroller's homestead guide, so that record cites the Tax Code.
+- Marketplaces: DC, MA, MD, VT, so their sign-up deadline shows as unknown.
 
 ## Website
 

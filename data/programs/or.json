@@ -229,7 +229,7 @@
      "measure": "federal-poverty-guideline",
      "percent": 200,
      "basis": "magi",
-     "note": "The calculator uses PolicyEngine's band: 133% to 200% of the poverty line, ages 19 to 64."
+     "note": "PolicyEngine's band: 133% to 200% of the poverty line, ages 19 to 64"
     },
     "age": {
      "min": 19,
@@ -494,9 +494,9 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
-   "notes": "Overseen by Oregon Housing and Community Services (OHCS) and delivered locally by Community Action Agencies.",
+   "notes": "Overseen by Oregon Housing and Community Services (OHCS) and delivered locally by Community Action Agencies. Income limit checked 2026-12-30; the agency's page labels it federal fiscal year 2026.",
    "apply": {
     "url": "https://www.oregon.gov/ohcs/energy-weatherization/pages/utility-bill-payment-assistance.aspx",
     "site": "Oregon Housing and Community Services",
@@ -504,6 +504,13 @@
     "check": {
      "date": "2026-12-29",
      "result": "ok"
+    }
+   },
+   "eligibility": {
+    "income_limit": {
+     "measure": "state-median-income",
+     "percent": 60,
+     "basis": "gross"
     }
    }
   },

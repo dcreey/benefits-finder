@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import "../site/vendor/ai-copy.js";
 import { loadAll } from "../tools/validate-programs.mjs";
-import { buildPromptView, programApplyLink, selectPrograms } from "../site/prompt-builder.js";
+import { CATEGORY, KEEP_FEDERAL, NOT_THE_STATE_VERSION, STATE_RUN_FEDERAL, buildPromptView, programApplyLink, replacedFederalIds, selectPrograms } from "../site/prompt-builder.js";
 
 const LabAiCopy = globalThis.LabAiCopy;
 
@@ -190,4 +190,71 @@ test("buildPromptView formats aliases, locality, income/benefit summaries, and s
   assert.match(text, /<= 200% FPL/);
   assert.match(text, /up to \$1,200\/year/);
   assert.equal(view.mine, undefined, "prompt view never carries personal 'mine' lines");
+});
+
+test("EITC, Child Tax Credit, SSI and school meals are in every state's list and prompt", () => {
+  for (const st of STATES) {
+    const ids = selectPrograms(docs[st], usDoc).federalPrograms.map((p) => p.id);
+    const text = LabAiCopy.build(buildPromptView(docs[st], usDoc));
+    for (const id of ["us-eitc", "us-ctc", "us-ssi", "us-school-meals"]) {
+      assert.ok(ids.includes(id), `${st} is missing ${id}`);
+      const name = usDoc.programs.find((p) => p.id === id).name.official;
+      assert.ok(text.includes(`| ${name}`), `${st} prompt is missing ${name}`);
+    }
+  }
+});
+
+test("a federal program is left out only when the state's own version is in the same list, in every category", () => {
+  for (const st of STATES) {
+    for (const category of ["", ...Object.keys(CATEGORY)]) {
+      const s = selectPrograms(docs[st], usDoc, { category });
+      const shown = new Set(s.federalPrograms.map((p) => p.id));
+      for (const fed of usDoc.programs) {
+        if (fed.status === "ended" || (category && !fed.categories.includes(category)) || shown.has(fed.id)) continue;
+        assert.ok(STATE_RUN_FEDERAL.has(fed.id), `${st} ${category}: ${fed.id} may not be replaced`);
+        const own = s.statePrograms.filter((p) => p.federal_program === fed.id && !NOT_THE_STATE_VERSION.has(p.id));
+        assert.ok(own.length, `${st} ${category}: ${fed.id} is missing and no state version is listed`);
+      }
+    }
+  }
+});
+
+test("every federal program a state record links to has a decision: replaced by the state's version, or kept", () => {
+  const all = STATES.flatMap((st) => docs[st].programs);
+  for (const p of all) {
+    if (!p.federal_program) continue;
+    assert.ok(STATE_RUN_FEDERAL.has(p.federal_program) !== KEEP_FEDERAL.has(p.federal_program), `${p.id}: decide whether a state record replaces ${p.federal_program}`);
+  }
+  for (const id of NOT_THE_STATE_VERSION) assert.ok(all.some((p) => p.id === id), `${id} no longer exists`);
+  assert.ok(!replacedFederalIds(docs.CA).has("us-ccdf"), "CalWORKs child care is only for CalWORKs families");
+  assert.ok(!replacedFederalIds(docs.MI).has("us-liheap"), "Michigan's record is a tax credit, not all of LIHEAP");
+});
+
+test("no state record shows a federal income limit as its own", () => {
+  for (const st of STATES) {
+    const rows = buildPromptView(docs[st], usDoc).blocks[1].table.rows;
+    const programs = [...selectPrograms(docs[st], usDoc).statePrograms, ...selectPrograms(docs[st], usDoc).localPrograms];
+    assert.equal(rows.length, programs.length);
+    programs.forEach((p, i) => {
+      const limit = /<= [\d.]+% (FPL|SMI|AMI)/.exec(rows[i][2]);
+      const own = p.eligibility?.income_limit;
+      if (!own) assert.equal(limit, null, `${p.id} shows ${limit?.[0]}, which isn't in its record`);
+      else assert.ok(rows[i][2].includes(`<= ${own.percent}%`), `${p.id} doesn't show its own limit`);
+      if (own?.note) assert.ok(rows[i][2].includes(own.note.replace(/\.$/, "")), `${p.id} drops its limit's condition`);
+    });
+  }
+  const row = (st, id) => {
+    const i = selectPrograms(docs[st], usDoc).statePrograms.findIndex((p) => p.id === id);
+    return buildPromptView(docs[st], usDoc).blocks[1].table.rows[i][2];
+  };
+  assert.match(row("CA", "ca-snap"), /income limit varies/i);
+  assert.match(row("OH", "oh-liheap"), /<= 175% FPL.*60% of state median income/);
+  assert.match(row("MS", "ms-liheap"), /<= 60% SMI/);
+  assert.match(row("OR", "or-liheap"), /<= 60% SMI/);
+  const pa = "pa-pennsylvania-universal-free-breakfast-and-reduced-price-lunc";
+  assert.doesNotMatch(row("PA", pa), /income limit|%/i, "breakfast is free for every student");
+});
+
+test("the prompt tells the AI not to rule anyone out on a limit that isn't listed", () => {
+  for (const st of STATES) assert.match(LabAiCopy.build(buildPromptView(docs[st], usDoc)), /Never rule me out because of an income limit that isn't listed/);
 });

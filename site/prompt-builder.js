@@ -34,6 +34,34 @@ export const FINDERS = new Set([
   "us-summer-ebt",
 ]);
 
+// Federal programs that people get through their state's own version, so the state's record can stand in for the
+// federal one. Every other federal program stays listed next to any state record that links to it (DECISIONS D37).
+export const STATE_RUN_FEDERAL = new Set([
+  "us-snap",
+  "us-medicaid",
+  "us-chip",
+  "us-tanf",
+  "us-ccdf",
+  "us-liheap",
+  "us-unemployment-insurance",
+]);
+
+// Federal programs that state records link to but never replace: the state's is an add-on or a separate program.
+export const KEEP_FEDERAL = new Set([
+  "us-ssi", // state supplements are paid on top of SSI
+  "us-eitc", // state EITCs are separate credits
+  "us-ctc", // state child credits are separate credits
+  "us-school-meals", // state money widens the federal program
+  "us-head-start", // Washington's ECEAP is a separate preschool program
+  "us-aca-premium-tax-credit", // Marketplace records say where to buy; the credit and its income rule are federal
+]);
+
+// State records linked to a state-run program that are only a part of it, so the federal record stays.
+export const NOT_THE_STATE_VERSION = new Set([
+  "ca-calworks-child-care", // only for current and former CalWORKs families
+  "mi-home-heating-credit", // a tax credit partly paid by LIHEAP
+]);
+
 export const CONFIDENCE_SHORT = {
   confirmed: "Checked",
   partial: "Partly checked",
@@ -55,6 +83,14 @@ export function programApplyLink(p, federalById) {
   return { url: `${SITE}/programs/${p.id}/`, site: "Program details", kind: "page" };
 }
 
+const replacesFederal = (p) =>
+  p.status !== "ended" && !p.locality && STATE_RUN_FEDERAL.has(p.federal_program) && !NOT_THE_STATE_VERSION.has(p.id);
+
+/** Ids of the federal programs whose state-run version is in this state's records. */
+export function replacedFederalIds(stateDoc) {
+  return new Set((stateDoc.programs || []).filter(replacesFederal).map((p) => p.federal_program));
+}
+
 /** Selects active state/local programs and non-duplicate federal programs for a state, applying optional filters. */
 export function selectPrograms(stateDoc, usDoc, { category = "", checkedOnly = false } = {}) {
   const match = (p) =>
@@ -63,7 +99,7 @@ export function selectPrograms(stateDoc, usDoc, { category = "", checkedOnly = f
     (!checkedOnly || p.confidence !== "unconfirmed");
 
   const allActiveState = (stateDoc.programs || []).filter((p) => p.status !== "ended");
-  const coveredFederal = new Set(allActiveState.map((p) => p.federal_program).filter(Boolean));
+  const coveredFederal = replacedFederalIds(stateDoc);
   const stateMatched = allActiveState.filter(match);
   const statePrograms = stateMatched.filter((p) => !p.locality);
   const localPrograms = stateMatched.filter((p) => !!p.locality);
@@ -84,12 +120,19 @@ export function selectPrograms(stateDoc, usDoc, { category = "", checkedOnly = f
   };
 }
 
+/** True when a state's version of a federal program has no limit of its own on record, though the federal one has a limit. */
+export function limitVaries(p, federal) {
+  return !p.eligibility?.income_limit && replacesFederal(p) && !!federal?.eligibility?.income_limit;
+}
+
 function compactSummary(p, federalById) {
   const parts = [];
   if (p.name?.plain) parts.push(p.name.plain);
-  const il = p.eligibility?.income_limit || (p.federal_program && federalById.get(p.federal_program)?.eligibility?.income_limit);
+  // Only the record's own limit. A federal limit on a state's record would be wrong wherever the state sets its own.
+  const il = p.eligibility?.income_limit;
   if (il?.percent != null) {
-    parts.push(`<= ${il.percent}% ${MEASURE_SHORT[il.measure] || il.measure}`);
+    const note = il.note ? ` (${il.note.replace(/\.$/, "")})` : "";
+    parts.push(`<= ${il.percent}% ${MEASURE_SHORT[il.measure] || il.measure}${note}`);
   }
   const amt = p.benefit?.amount;
   if (amt?.max != null && amt.period) {
@@ -97,11 +140,15 @@ function compactSummary(p, federalById) {
     parts.push(`up to ${max}/${amt.period}`);
   }
   let text = parts.join("; ");
-  if (text.length < 48 && p.who && !/^People in .+ who meet the program's rules\.?$/.test(p.who)) {
+  const wantsWho = text.length < 48;
+  if (limitVaries(p, federalById.get(p.federal_program))) {
+    text = `${text}; income limit varies, check the official site`;
+  }
+  if (wantsWho && p.who && !/^People in .+ who meet the program's rules\.?$/.test(p.who)) {
     const shortWho = p.who.length > 90 ? `${p.who.slice(0, 87).replace(/\s+\S*$/, "")}...` : p.who;
     if (!text.toLowerCase().includes(shortWho.slice(0, 20).toLowerCase())) text = `${text}. ${shortWho}`;
   }
-  return text.length > 140 ? `${text.slice(0, 137).replace(/\s+\S*$/, "")}...` : text;
+  return text;
 }
 
 function displayName(p) {
@@ -146,6 +193,7 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
         "2. Using my answers and the programs below, group them into: (a) Best bets to apply for first, (b) Worth checking, and (c) Probably doesn't apply — with a short plain-language reason for each.",
         "3. Include the exact official link from the table for each program (never invent a URL), list common documents to gather, and remind me that applying is free and only the agency can decide.",
         "4. Mark any program listed as Unconfirmed as a lead to verify on the agency's site first.",
+        "5. Never rule me out because of an income limit that isn't listed here, or that you remember from elsewhere. When a program lists no limit or says it varies, keep it as worth checking and point me to its official link.",
       ],
     },
   ];

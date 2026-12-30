@@ -379,6 +379,11 @@
    },
    "sources": [
     {
+     "title": "Office of the Ohio Consumers' Counsel: Home Energy Assistance Program (HEAP) fact sheet, 2026-2027",
+     "url": "https://www.occ.ohio.gov/factsheet/home-energy-assistance-program-heap",
+     "type": "agency"
+    },
+    {
      "title": "ODJFS — Energy & Community Assistance (HEAP)",
      "url": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
      "type": "agency"
@@ -420,9 +425,9 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
-   "notes": "Administration of Ohio's Home Energy Assistance Program (HEAP) is housed under ODJFS Energy & Community Assistance alongside PIPP Plus and seasonal crisis assistance.",
+   "notes": "Administration of Ohio's Home Energy Assistance Program (HEAP) is housed under ODJFS Energy & Community Assistance alongside PIPP Plus and seasonal crisis assistance. Income limit checked 2026-12-30 (2026-2027 program year).",
    "apply": {
     "url": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
     "site": "Ohio Energy Assistance Programs",
@@ -430,6 +435,13 @@
     "check": {
      "date": "2026-12-29",
      "result": "ok"
+    }
+   },
+   "eligibility": {
+    "income_limit": {
+     "measure": "federal-poverty-guideline",
+     "percent": 175,
+     "note": "Up to seven people; 60% of state median income for eight or more"
     }
    }
   },

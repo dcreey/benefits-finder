@@ -71,6 +71,22 @@ test("the home page has the state selector, AI prompt mount, and open database l
   assert.match(home, /src="\/vendor\/url-state\.js"/);
 });
 
+test("every state page lists EITC, Child Tax Credit, SSI and school meals, and counts what it lists", () => {
+  for (const f of fs.readdirSync(path.join(ROOT, "data/programs"))) {
+    const st = f.replace(".json", "");
+    if (st === "us") continue;
+    const h = read(`${st}/index.html`);
+    for (const id of ["us-eitc", "us-ctc", "us-ssi", "us-school-meals"]) assert.ok(h.includes(`href="/programs/${id}/"`), `/${st}/ is missing ${id}`);
+    const [, own, federal] = /(\d+) state and local programs plus (\d+) federal programs/.exec(h);
+    assert.equal((h.match(/<li class="program"/g) || []).length, Number(own) + Number(federal), `/${st}/ counts`);
+  }
+});
+
+test("a state program page never leaves a federal limit to be assumed", () => {
+  assert.match(read("programs/ca-snap/index.html"), /<dt>Income limit<\/dt><dd>Varies by state/);
+  assert.match(read("programs/oh-liheap/index.html"), /<dt>Income limit<\/dt><dd>175% of the federal poverty guideline\. Up to seven people/);
+});
+
 test("the sitemap lists every page once, and llms.txt and robots.txt point to it", () => {
   const urls = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   assert.equal(new Set(urls).size, urls.length);

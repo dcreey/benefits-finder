@@ -229,7 +229,7 @@
      "measure": "federal-poverty-guideline",
      "percent": 200,
      "basis": "magi",
-     "note": "The calculator uses PolicyEngine's band: 133% to 200% of the poverty line, ages 19 to 64."
+     "note": "PolicyEngine's band: 133% to 200% of the poverty line, ages 19 to 64"
     },
     "age": {
      "min": 19,

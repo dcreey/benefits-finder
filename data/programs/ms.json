@@ -394,10 +394,9 @@
      "via": "policyengine"
     },
     {
-     "title": "Mississippi FY2027 LIHEAP State Plan, 2027 LIHEAP Benefit Matrix, Electric column #page 49-52",
-     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2026/10/FY-2027-LIHEAP-State-Plan-Final-Unmarked.pdf#page=49",
-     "type": "state-plan",
-     "via": "policyengine"
+     "title": "Mississippi FY2027 LIHEAP State Plan (income limit: sections 1.8, 2.1, 3.1 and 4.1)",
+     "url": "https://www.mdhs.ms.gov/wp-content/uploads/2026/10/FY-2027-LIHEAP-State-Plan-Final-Unmarked.pdf",
+     "type": "state-plan"
     },
     {
      "title": "LIHEAP IM 2025-02, Attachment 2, poverty guidelines for mandatory use in FY26",
@@ -418,9 +417,9 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
-   "notes": "Verified on mdhs.ms.gov. Administered by MDHS through local Community Action Agencies across all 82 counties.",
+   "notes": "Verified on mdhs.ms.gov. Administered by MDHS through local Community Action Agencies across all 82 counties. Income limit checked 2026-12-30 in the FY 2027 state plan.",
    "agency": {
     "name": "Mississippi Department of Human Services (MDHS)",
     "url": "https://www.mdhs.ms.gov/"
@@ -432,6 +431,13 @@
     "check": {
      "date": "2026-12-29",
      "result": "ok"
+    }
+   },
+   "eligibility": {
+    "income_limit": {
+     "measure": "state-median-income",
+     "percent": 60,
+     "basis": "gross"
     }
    }
   },

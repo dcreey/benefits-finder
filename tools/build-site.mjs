@@ -14,7 +14,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { loadAll } from "./validate-programs.mjs";
-import { CATEGORY, CONFIDENCE_SHORT, FINDERS, SITE } from "../site/prompt-builder.js";
+import { CATEGORY, CONFIDENCE_SHORT, FINDERS, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, "dist"));
@@ -233,7 +233,7 @@ function statePage(st) {
   const list = doc.programs.filter((p) => p.status !== "ended");
   const statewide = list.filter((p) => !isLocal(p));
   const local = list.filter(isLocal);
-  const federal = docs.US.programs.filter((p) => p.status !== "ended" && !list.some((s) => s.federal_program === p.id));
+  const federal = selectPrograms(doc, docs.US).federalPrograms;
 
   const body = `<p class="crumbs"><a href="/">Benefits Finder</a> › <a href="/programs/?state=${st}">${esc(name)}</a></p>
 <h1>Benefits in ${esc(name)}</h1>
@@ -307,6 +307,7 @@ function programPage(p) {
       `${il.percent != null ? `${il.percent}% ${MEASURE[il.measure] || il.measure}` : ""}${il.basis ? ` (${il.basis} income)` : ""}${il.note ? `. ${il.note}` : ""}`,
     ]);
   }
+  if (limitVaries(p, fed)) rows.push(["Income limit", "Varies by state, and we don't have this state's limit on record. Check the official site."]);
   if (el.age) {
     const ageBits = [];
     if (el.age.min != null) ageBits.push(`at least ${el.age.min}`);

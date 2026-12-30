@@ -340,7 +340,7 @@
    ],
    "last_checked": "2026-12-29",
    "confidence": "confirmed",
-   "notes": "Administered by the Washington State Department of Children, Youth, and Families (DCYF); eligible families pay a sliding-scale monthly copayment.",
+   "notes": "Administered by the Washington State Department of Children, Youth, and Families (DCYF); eligible families pay a sliding-scale monthly copayment. Entry income limit checked 2026-12-30.",
    "apply": {
     "url": "https://www.washingtonconnection.org/",
     "site": "Washington Connection",
@@ -348,6 +348,13 @@
     "check": {
      "date": "2026-12-29",
      "result": "ok"
+    }
+   },
+   "eligibility": {
+    "income_limit": {
+     "measure": "state-median-income",
+     "percent": 60,
+     "note": "Must be below this when you apply"
     }
    }
   },

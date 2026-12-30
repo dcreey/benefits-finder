@@ -353,6 +353,9 @@ test("site/app.js shows empty prompt by default, generates state prompt on selec
   assert.ok(pre, "prompt preview <pre> should exist");
   assert.match(pre.textContent, /Texas SNAP Food Benefits/);
   assert.match(pre.textContent, /WIC/);
+  // Every row in the list under the prompt shows its date, including one never checked (lab rule 38).
+  const dates = output.querySelectorAll(".program");
+  assert.deepEqual(dates.map((li) => li.querySelector(".date").textContent), ["Checked 2026-12-10", "Not checked yet", "Checked 2026-12-01"]);
   assert.match(pre.textContent, /https:\/\/childcare\.gov\/ \(state finder\)/);
   assert.equal(output.querySelectorAll(".ai-ask").length, 4);
 

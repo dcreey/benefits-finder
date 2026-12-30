@@ -70,6 +70,16 @@ export const CONFIDENCE_SHORT = {
   unconfirmed: "Unconfirmed",
 };
 
+/**
+ * The one date every list row, prompt and download shows for a program (lab rule 38).
+ * "Checked": its facts were read on the official page. "Link checked": only that the official link opened.
+ */
+export function entryDate(p) {
+  if (p.confidence === "confirmed" && p.last_checked) return `Checked ${p.last_checked}`;
+  if (p.confidence !== "unconfirmed" && p.apply?.check?.result === "ok" && p.apply.check.date) return `Link checked ${p.apply.check.date}`;
+  return "Not checked yet";
+}
+
 /** Income measures in plain words, after "N%". */
 export const MEASURE = {
   "federal-poverty-guideline": "of the poverty line",
@@ -170,7 +180,7 @@ function toRow(p, federalById) {
     CATEGORY[p.categories[0]] || p.categories[0],
     compactSummary(p, federalById),
     linkText,
-    CONFIDENCE_SHORT[p.confidence] || p.confidence,
+    p.confidence === "unconfirmed" ? "Unconfirmed. Not checked yet" : entryDate(p),
   ];
 }
 
@@ -221,7 +231,7 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
   if (stateRows.length || selected.notOffered.length) {
     blocks.push({
       heading: `${stateName} state and local programs (${stateRows.length})`,
-      lines: selected.notOffered.map((n) => `Note: ${n.note}`),
+      lines: selected.notOffered.map((n) => `Note: ${n.note} (${n.last_checked ? `Checked ${n.last_checked}` : "Not checked yet"})`),
       table: stateRows.length
         ? {
             head: ["Program", "Category", "What it is / key rules", "Official link", "Status"],
@@ -256,8 +266,8 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
     ],
     caveats: [
       "Only the agency that runs a program can decide whether a household qualifies. Applying for public benefits is always free.",
-      "Status meanings: Checked = verified on the official site; Partly checked = program and official application link verified, some details from federal rules or PolicyEngine; Unconfirmed = lead from PolicyEngine (a free, open-source computer model of benefit rules) not yet verified on the agency's site.",
-      `Records in this view were last checked up to ${selected.latestChecked}. Confirm current income limits and rules on the official sites.`,
+      "Status meanings: Checked = read on the official site that day; Link checked = the official link opened that day, but some details come from federal rules or PolicyEngine; Not checked yet = nobody has opened the official page or it refuses automated checks; Unconfirmed = lead from PolicyEngine (a free, open-source computer model of benefit rules) not yet verified on the agency's site.",
+      `Each row has its own date. Confirm current income limits and rules on the official sites.`,
     ],
     question: `Help me sort through these ${stateName} and federal benefit programs. Ask me a few simple questions about my household first, then tell me which programs to apply for or check first, why, and where to apply.`,
     closing:

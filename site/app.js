@@ -2,7 +2,7 @@
 // Keeps only non-personal selections (state, category, checked) in the URL via LabUrlState (lab rule 21).
 // Never asks for, stores, or sends personal household details.
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
-import { CATEGORY, CONFIDENCE_SHORT, SITE, buildPromptView, programApplyLink, selectPrograms } from "/prompt-builder.js";
+import { CATEGORY, CONFIDENCE_SHORT, SITE, buildPromptView, entryDate, programApplyLink, selectPrograms } from "/prompt-builder.js";
 import { CHAT_WARNING, noticeDate, noticesFor } from "/notices.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -90,6 +90,7 @@ function renderProgramPreview(stateDoc, usDoc, selected) {
         " ",
         el("span", { class: `badge conf-${p.confidence}`, text: CONFIDENCE_SHORT[p.confidence] || p.confidence }),
         el("span", { class: "plain", text: p.name.plain }),
+        el("span", { class: "date", text: entryDate(p) }),
         link.kind !== "page"
           ? el("span", { class: "meta-link" }, el("a", { href: link.url, rel: "noopener", text: link.kind === "finder" ? `Find state office: ${link.site}` : link.site }))
           : null

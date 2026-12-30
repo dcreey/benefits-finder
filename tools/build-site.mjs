@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 import { loadAll } from "./validate-programs.mjs";
 import { IMMIGRATION, noticeDate, noticesFor } from "../site/notices.js";
 import { GROUPS, groupsOf } from "../site/sorter.js";
-import { CATEGORY, CONFIDENCE_SHORT, FINDERS, MEASURE, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
+import { CATEGORY, CONFIDENCE_SHORT, FINDERS, entryDate, MEASURE, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, "dist"));
@@ -112,7 +112,7 @@ function programItem(p, { showJurisdiction = false } = {}) {
   const ended = p.status === "ended" ? ' <span class="badge ended">Ended</span>' : "";
   return `<li class="program" data-j="${p.jurisdiction}" data-c="${p.categories.join(" ")}" data-g="${groupsOf(p).join(" ")}" data-s="${esc([p.name.official, p.name.plain, ...(p.name.also_known_as || []), p.name.es || "", p.who].join(" ").toLowerCase())}">
 <a href="${programLink(p)}"><strong>${esc(p.name.official)}</strong></a> ${where}${confidenceBadge(p)}${ended}
-<span class="plain">${esc(p.name.plain)}</span></li>`;
+<span class="plain">${esc(p.name.plain)}</span><span class="date">${esc(entryDate(p))}</span></li>`;
 }
 function groupByCategory(list) {
   const groups = new Map(Object.keys(CATEGORY).map((c) => [c, []]));
@@ -280,7 +280,7 @@ ${noticesHtml(st)}
 ${immigrationHtml()}
 <p class="help"><a href="/?state=${st}">Filter this prompt by category</a> · <a href="/programs/?state=${st}">Search ${esc(name)}'s programs</a> · <a href="/data/programs/${lc}.json">${esc(name)} data file (for apps)</a> · <a href="/data/">All US benefits database</a></p>
 <p class="notice">Only the agency that runs a program can say whether you qualify. Applying is always free. Programs marked "Unconfirmed" haven't been checked on the agency's own page yet.</p>
-${(doc.not_offered || []).map((n) => `<p class="notice">${esc(n.note)} Source: ${n.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>`).join(", ")}.</p>`).join("\n")}
+${(doc.not_offered || []).map((n) => `<p class="notice">${esc(n.note)} Source: ${n.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>`).join(", ")}. <span class="date">${n.last_checked ? `Checked ${esc(n.last_checked)}` : "Not checked yet"}</span></p>`).join("\n")}
 ${sorterHtml([...list, ...federal])}
 <div id="full-list">
 ${groupByCategory(statewide).map(([c, l]) => `<h2>${esc(CATEGORY[c])}</h2>\n<ul class="programs">\n${l.map((p) => programItem(p)).join("\n")}\n</ul>`).join("\n")}
@@ -394,7 +394,7 @@ ${verified.length ? `<ul>${verified.map((s) => `<li><a href="${esc(s.url)}" rel=
 ${peSources.length ? `<details><summary>Documents PolicyEngine cites for its model (${peSources.length})</summary><ul>${peSources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul></details>` : ""}
 ${p.notes ? `<p class="help">${esc(p.notes)}</p>` : ""}
 ${/PolicyEngine/.test(JSON.stringify([rows, p])) ? `<p class="help">${PE_IS}</p>` : ""}
-<p class="help">Last checked ${esc(p.last_checked)}. Something wrong or out of date? <a href="${REPO}/issues" rel="noopener">Tell us on GitHub</a> or see <a href="${REPO}/blob/main/CONTRIBUTING.md" rel="noopener">how to fix it</a>. Data: <a href="/data/programs/${p.jurisdiction.toLowerCase()}.json">${esc(p.jurisdiction)} JSON</a>, CC BY 4.0.</p>`;
+<p class="help">${esc(entryDate(p))}.${/^Link/.test(entryDate(p)) ? " That means the official link opened; some details come from federal rules or PolicyEngine." : ""} Something wrong or out of date? <a href="${REPO}/issues" rel="noopener">Tell us on GitHub</a> or see <a href="${REPO}/blob/main/CONTRIBUTING.md" rel="noopener">how to fix it</a>. Data: <a href="/data/programs/${p.jurisdiction.toLowerCase()}.json">${esc(p.jurisdiction)} JSON</a>, CC BY 4.0.</p>`;
 
   page(
     programLink(p),
@@ -427,7 +427,9 @@ const FIELDS = [
   ["apply.url / site / phone / notes", "How to apply, official sites only. apply.check holds the last automated link check (ok, blocked, broken)."],
   ["calculator", "Legacy metadata from the earlier calculator, plus PolicyEngine's program id and variable reference where applicable."],
   ["sources", "Official sources (title, url, type). via: policyengine marks a document PolicyEngine cites, not yet checked by us."],
-  ["last_checked", "When the record was last checked."],
+  ["last_checked", "When we last worked on the record. For confirmed records, the day its facts were read on the official site."],
+  ["apply.check", "When the official link was last opened, and whether it loaded (ok), refused automated checks (blocked) or failed (broken)."],
+  ["date_shown (CSV only)", "The date shown on this site: \"Checked\" (facts read that day), \"Link checked\" (only the link opened) or \"Not checked yet\"."],
   ["confidence", "confirmed: checked on the official site, with every source opened by us; partial: program and official page checked, some details from federal rules or PolicyEngine; unconfirmed: lead from PolicyEngine's model and citations only."],
   ["notes", "Anything else, such as what still needs checking."],
 ];
@@ -497,6 +499,9 @@ function csv(list) {
     "income_limit_measure",
     "income_limit_percent",
     "income_limit_basis",
+    "income_limit_note",
+    "income_limit_source",
+    "income_limit_checked",
     "benefit_summary",
     "benefit_min",
     "benefit_max",
@@ -508,6 +513,7 @@ function csv(list) {
     "sources",
     "last_checked",
     "confidence",
+    "date_shown",
   ];
   const cell = (v) => {
     const s = v == null ? "" : Array.isArray(v) ? v.join("; ") : String(v);
@@ -531,6 +537,9 @@ function csv(list) {
     p.eligibility?.income_limit?.measure,
     p.eligibility?.income_limit?.percent,
     p.eligibility?.income_limit?.basis,
+    p.eligibility?.income_limit?.note,
+    p.eligibility?.income_limit?.source,
+    p.eligibility?.income_limit?.checked,
     p.benefit?.summary,
     p.benefit?.amount?.min,
     p.benefit?.amount?.max,
@@ -542,6 +551,7 @@ function csv(list) {
     p.sources.map((s) => s.url),
     p.last_checked,
     p.confidence,
+    entryDate(p),
   ]);
   return [cols, ...rows].map((r) => r.map(cell).join(",")).join("\r\n") + "\r\n";
 }

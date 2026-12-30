@@ -113,3 +113,50 @@ test("client scripts store no personal data and use no tracking or storage", () 
     assert.doesNotMatch(src, /localStorage|sessionStorage|document\.cookie|navigator\.sendBeacon|XMLHttpRequest/, `${rel}: unexpected storage/tracking`);
   }
 });
+
+test("every entry shows its date", async () => {
+  const { entryDate, buildPromptView } = await import("../site/prompt-builder.js");
+  const { loadAll } = await import("../tools/validate-programs.mjs");
+  await import("../site/vendor/ai-copy.js");
+  const DATE = /^(Checked \d{4}-\d{2}-\d{2}|Link checked \d{4}-\d{2}-\d{2}|Not checked yet)$/;
+  const files = loadAll();
+  const all = files.flatMap(({ doc }) => doc.programs);
+
+  // What each date means, including an entry with no date at all.
+  const ok = { date: "2026-12-24", result: "ok" };
+  assert.equal(entryDate({ confidence: "confirmed", last_checked: "2026-12-29", apply: { check: ok } }), "Checked 2026-12-29");
+  assert.equal(entryDate({ confidence: "partial", last_checked: "2026-12-29", apply: { check: ok } }), "Link checked 2026-12-24");
+  assert.equal(entryDate({ confidence: "partial", last_checked: "2026-12-29", apply: { check: { ...ok, result: "blocked" } } }), "Not checked yet");
+  assert.equal(entryDate({ confidence: "unconfirmed", last_checked: "2026-12-29", apply: { check: ok } }), "Not checked yet");
+  assert.equal(entryDate({ confidence: "confirmed" }), "Not checked yet");
+  assert.equal(entryDate({}), "Not checked yet");
+  const byId = Object.fromEntries(all.map((p) => [p.id, p]));
+
+  // List rows: every state page and the searchable directory.
+  const states = files.map(({ doc }) => doc.jurisdiction).filter((j) => j !== "US");
+  for (const page of ["programs/index.html", ...states.map((s) => `${s.toLowerCase()}/index.html`)]) {
+    const rows = read(page).match(/<li class="program".*?<\/li>/gs);
+    assert.ok(rows.length > 10, page);
+    for (const row of rows) {
+      const id = /href="\/programs\/([^/]+)\//.exec(row)[1];
+      assert.equal(/<span class="date">([^<]*)<\/span>/.exec(row)?.[1], entryDate(byId[id]), `${page}: ${id}`);
+    }
+  }
+  // Program pages, and the notes on what a state doesn't offer.
+  for (const p of all) assert.ok(read(`programs/${p.id}/index.html`).includes(`<p class="help">${entryDate(p)}.`), p.id);
+  for (const { doc } of files) for (const n of doc.not_offered || []) assert.ok(read(`${doc.jurisdiction.toLowerCase()}/index.html`).includes(`Checked ${n.last_checked}`));
+
+  // Copy for AI.
+  const us = files.find(({ doc }) => doc.jurisdiction === "US").doc;
+  for (const { doc } of files.filter(({ doc }) => doc !== us)) {
+    const view = buildPromptView(doc, us);
+    for (const b of view.blocks) for (const r of b.table?.rows || []) assert.match(r[4], DATE, `${doc.jurisdiction}: ${r[0]}`);
+    assert.ok(globalThis.LabAiCopy.build(view).length < 20000);
+  }
+  // Downloads.
+  const csv = read("data/programs.csv").trim().split("\r\n");
+  assert.match(csv[0], /,date_shown$/);
+  assert.equal(csv.length, all.length + 1);
+  for (const line of csv.slice(1)) assert.match(line.slice(line.lastIndexOf(",") + 1), DATE);
+  for (const p of JSON.parse(read("data/programs.json")).flatMap((d) => d.programs)) assert.match(p.last_checked, /^\d{4}-\d{2}-\d{2}$/);
+});

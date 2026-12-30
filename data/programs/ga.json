@@ -559,7 +559,11 @@
     "url": "https://www.ssa.gov/ssi",
     "site": "Social Security Administration (SSI)",
     "phone": "1-800-772-1213",
-    "notes": "For federal SSI benefits, apply with the Social Security Administration at ssa.gov. Most Georgia SSI recipients receive only the federal SSI payment."
+    "notes": "For federal SSI benefits, apply with the Social Security Administration at ssa.gov. Most Georgia SSI recipients receive only the federal SSI payment.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

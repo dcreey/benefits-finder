@@ -390,7 +390,11 @@
     "url": "https://www.csd.ca.gov/energybills",
     "site": "California CSD Energy Bill Assistance",
     "phone": "1-866-675-6623",
-    "notes": "Apply through your local county LIHEAP service provider listed on csd.ca.gov/energybills or call 1-866-675-6623."
+    "notes": "Apply through your local county LIHEAP service provider listed on csd.ca.gov/energybills or call 1-866-675-6623.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -475,7 +479,11 @@
     "url": "https://www.ssa.gov/ssi",
     "site": "Social Security Administration (SSI)",
     "phone": "1-800-772-1213",
-    "notes": "California's State Supplementary Payment (SSP) is combined with federal SSI into a single monthly check administered by the Social Security Administration; no separate state application is needed."
+    "notes": "California's State Supplementary Payment (SSP) is combined with federal SSI into a single monthly check administered by the Social Security Administration; no separate state application is needed.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -1343,7 +1351,11 @@
     "url": "https://capriverside.org/utility-assistance-program",
     "site": "CAP Riverside Utility Assistance",
     "phone": "951-955-4900",
-    "notes": "Apply through CAP Riverside online, by mail, or by appointment (call 951-955-4900)."
+    "notes": "Apply through CAP Riverside online, by mail, or by appointment (call 951-955-4900).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

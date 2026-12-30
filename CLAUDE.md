@@ -7,7 +7,7 @@ A static website that gives you a ready-made prompt for your own AI assistant wi
 - `tools/build-site.mjs` and `build.sh`: generate `dist/` (home AI prompt builder, 51 state pages, searchable `/programs/` directory, 662 program pages, `/data/` downloads, `/about/`, `sitemap.xml`, `llms.txt`).
 - `tools/check-links.mjs`: checks official links in `data/programs/` (run weekly by `.github/workflows/links.yml`).
 - Test and verify with `npm run check && npm test && sh build.sh`.
-- Never ask for, store, or put personal household details in URLs. Only non-personal filter selections (`state`, `category`, `checked`, `q`) belong in query parameters.
+- Never save, send, or put personal household details in URLs. The optional sorting questions stay on the page. Only non-personal filter selections (`state`, `category`, `checked`, `q`) belong in query parameters.
 
 <!-- lab-rules:start -->
 ## Useful AI Lab rules

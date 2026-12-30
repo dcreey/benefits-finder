@@ -467,7 +467,11 @@
    "apply": {
     "url": "https://ocfs.ny.gov/programs/childcare/ccap/",
     "site": "New York OCFS — Child Care Assistance Program",
-    "notes": "Check eligibility and apply online through the NY OCFS Child Care Assistance Portal or through your local social services district (MyCity in NYC)."
+    "notes": "Check eligibility and apply online through the NY OCFS Child Care Assistance Portal or through your local social services district (MyCity in NYC).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -608,7 +612,11 @@
    "apply": {
     "url": "https://otda.ny.gov/programs/ssp/",
     "site": "New York OTDA — State Supplement Program",
-    "notes": "Most SSI recipients are enrolled automatically when approved for federal SSI by SSA; manage your case through OTDA's mySSP portal."
+    "notes": "Most SSI recipients are enrolled automatically when approved for federal SSI by SSA; manage your case through OTDA's mySSP portal.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -655,7 +663,11 @@
    "apply": {
     "url": "https://www.nyserda.ny.gov/All-Programs/Drive-Clean-Rebate-For-Electric-Cars-Program",
     "site": "NYSERDA — Drive Clean Rebate",
-    "notes": "Point-of-sale rebate up to $2,000 applied directly at participating New York dealerships; no separate post-purchase application is required."
+    "notes": "Point-of-sale rebate up to $2,000 applied directly at participating New York dealerships; no separate post-purchase application is required.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

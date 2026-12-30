@@ -215,7 +215,11 @@
    "apply": {
     "url": "https://ride.ri.gov/students-families/education-programs/child-nutrition-programs",
     "site": "RI Department of Education (RIDE)",
-    "notes": "Submit a Meal Benefit Application through your child's school district (students in SNAP or RI Works households are directly certified)."
+    "notes": "Submit a Meal Benefit Application through your child's school district (students in SNAP or RI Works households are directly certified).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -380,7 +384,11 @@
    "apply": {
     "url": "https://dhs.ri.gov/programs-and-services/energy-assistance-programs-heating/low-income-home-energy-assistance-program",
     "site": "RI Department of Human Services",
-    "notes": "Apply online or through your regional Rhode Island Community Action Program (CAP) agency."
+    "notes": "Apply online or through your regional Rhode Island Community Action Program (CAP) agency.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -516,7 +524,11 @@
    "apply": {
     "url": "https://dlt.ri.gov/individuals/unemployment-insurance",
     "site": "RI Department of Labor and Training",
-    "notes": "File initial claims and weekly certifications online through the RI DLT Unemployment Insurance portal."
+    "notes": "File initial claims and weekly certifications online through the RI DLT Unemployment Insurance portal.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -649,7 +661,11 @@
    "apply": {
     "url": "https://tax.ri.gov/",
     "site": "RI Division of Taxation",
-    "notes": "Claimed when filing a Rhode Island personal income tax return (Form RI-1040)."
+    "notes": "Claimed when filing a Rhode Island personal income tax return (Form RI-1040).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -723,7 +739,11 @@
    "apply": {
     "url": "https://tax.ri.gov/",
     "site": "RI Division of Taxation",
-    "notes": "Claimed on Form RI-1040 (Line 14d) using RI Schedule EIC."
+    "notes": "Claimed on Form RI-1040 (Line 14d) using RI Schedule EIC.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

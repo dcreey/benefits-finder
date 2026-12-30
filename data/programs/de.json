@@ -528,7 +528,11 @@
     "url": "https://www.ssa.gov/ssi",
     "site": "Social Security Administration (SSI)",
     "phone": "1-800-772-1213",
-    "notes": "Residential care supplements are combined automatically with federal SSI by the Social Security Administration; state-administered bridge questions go to Delaware DHSS."
+    "notes": "Residential care supplements are combined automatically with federal SSI by the Social Security Administration; state-administered bridge questions go to Delaware DHSS.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

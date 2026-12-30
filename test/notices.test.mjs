@@ -27,7 +27,8 @@ test("a state's deadline matches where its records say people buy insurance", ()
     const usesFederal = docs[st].programs.find((p) => p.id === `${st.toLowerCase()}-marketplace`).apply.url.startsWith("https://www.healthcare.gov");
     const text = noticesFor(st, "2026-12-30")[0].text;
     assert.equal(/^HealthCare\.gov sign-up/.test(text), usesFederal, st);
-    if (/don't know/.test(text)) assert.equal(noticeDate(noticesFor(st, "2026-12-30")[0]), "Not checked yet", st);
+    // New Mexico's page was read, but gives two dates.
+    if (/don't know the last day/.test(text) && st !== "NM") assert.equal(noticeDate(noticesFor(st, "2026-12-30")[0]), "Not checked yet", st);
   }
 });
 
@@ -56,4 +57,12 @@ test("the immigration note is sourced and dated, points to free legal help, and 
   const text = prompt("CA", "2026-12-30");
   assert.match(text, /Don't ask for anyone's immigration status and don't give immigration advice/);
   assert.match(text, /justice\.gov\/eoir\/list-pro-bono-legal-service-providers/);
+});
+
+test("a date for February coverage is never called the last day to sign up", () => {
+  for (const st of ["ME", "MN", "NY", "WA", "NJ"]) {
+    const n = noticesFor(st, "2027-01-20")[0];
+    assert.equal(n.id, "enrollment", st);
+    assert.match(n.text, /for coverage that starts February 1\. We don't know if you can still sign up after that/);
+  }
 });

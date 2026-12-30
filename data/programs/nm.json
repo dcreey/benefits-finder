@@ -543,7 +543,11 @@
     "url": "https://www.ssa.gov/policy/docs/progdesc/ssi_st_asst/2011/nm.html",
     "site": "SSA — New Mexico State Assistance for SSI Recipients",
     "phone": "1-800-283-4465",
-    "notes": "Targeted strictly to eligible SSI recipients in licensed adult residential shelter care homes; contact New Mexico HCA for residential supplement details."
+    "notes": "Targeted strictly to eligible SSI recipients in licensed adult residential shelter care homes; contact New Mexico HCA for residential supplement details.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -682,7 +686,11 @@
    "apply": {
     "url": "https://www.dws.nm.gov/Unemployment",
     "site": "New Mexico Department of Workforce Solutions — Unemployment",
-    "notes": "File initial claims and weekly certifications online through the New Mexico Workforce Connection UI Tax & Claims System."
+    "notes": "File initial claims and weekly certifications online through the New Mexico Workforce Connection UI Tax & Claims System.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "ok"
+    }
    }
   },
   {

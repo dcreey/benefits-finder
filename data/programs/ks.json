@@ -521,7 +521,11 @@
    "apply": {
     "url": "https://www.dol.ks.gov/unemployment",
     "site": "Kansas Department of Labor — Unemployment",
-    "notes": "Start a claim and file weekly certifications through KDOL's unemployment portal linked from this page."
+    "notes": "Start a claim and file weekly certifications through KDOL's unemployment portal linked from this page.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

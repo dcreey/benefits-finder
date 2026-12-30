@@ -598,7 +598,11 @@
    "apply": {
     "url": "https://ui.nv.gov/",
     "site": "Nevada Unemployment Insurance",
-    "notes": "File initial claims and weekly certifications online at ui.nv.gov."
+    "notes": "File initial claims and weekly certifications online at ui.nv.gov.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   }
  ],

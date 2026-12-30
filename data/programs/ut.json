@@ -588,7 +588,11 @@
    "apply": {
     "url": "https://tax.utah.gov/commission/econstats/income/credits-checkoffs/",
     "site": "Utah State Tax Commission",
-    "notes": "Claimed on your Utah individual income tax return (Form TC-40)."
+    "notes": "Claimed on your Utah individual income tax return (Form TC-40).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

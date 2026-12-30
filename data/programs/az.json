@@ -225,7 +225,11 @@
    "apply": {
     "url": "https://www.azed.gov/hns",
     "site": "Arizona Department of Education",
-    "notes": "Families apply for free and reduced-price meals through their child's school district; state funding eliminates the reduced-price copay ($0.30 breakfast, $0.40 lunch)."
+    "notes": "Families apply for free and reduced-price meals through their child's school district; state funding eliminates the reduced-price copay ($0.30 breakfast, $0.40 lunch).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -289,7 +293,11 @@
    "apply": {
     "url": "https://des.az.gov/apply-cash-assistance",
     "site": "Arizona DES Cash Assistance",
-    "notes": "Apply online through the Health-e-Arizona Plus / A-to-Z Arizona portal linked from des.az.gov/apply-cash-assistance or at a local DES office."
+    "notes": "Apply online through the Health-e-Arizona Plus / A-to-Z Arizona portal linked from des.az.gov/apply-cash-assistance or at a local DES office.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -360,7 +368,11 @@
    "apply": {
     "url": "https://des.az.gov/services/child-and-family/child-care/how-apply-for-child-care-assistance",
     "site": "Arizona DES Child Care Assistance",
-    "notes": "Apply online or through a local DES Child Care office. Note: DES maintains a waitlist for general low-income working families when funding is limited (priority groups such as TANF and DCS referrals are exempt)."
+    "notes": "Apply online or through a local DES Child Care office. Note: DES maintains a waitlist for general low-income working families when funding is limited (priority groups such as TANF and DCS referrals are exempt).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -431,7 +443,11 @@
    "apply": {
     "url": "https://des.az.gov/liheap",
     "site": "Arizona DES LIHEAP",
-    "notes": "Apply through the Arizona DES LIHEAP portal or through a participating local Community Action Agency."
+    "notes": "Apply through the Arizona DES LIHEAP portal or through a participating local Community Action Agency.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -509,7 +525,11 @@
    "apply": {
     "url": "https://des.az.gov/services/employment/unemployment-individual",
     "site": "Arizona DES Unemployment Insurance",
-    "notes": "File an initial claim and weekly certifications online through the Arizona DES Unemployment Insurance portal."
+    "notes": "File an initial claim and weekly certifications online through the Arizona DES Unemployment Insurance portal.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   }
  ],

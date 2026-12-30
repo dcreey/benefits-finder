@@ -46,7 +46,7 @@ const STATES = files.map(({ doc }) => doc.jurisdiction).filter((j) => j !== "US"
 const stateNames = Object.fromEntries(STATES.map((s) => [s, docs[s].jurisdiction_name]));
 const CONFIDENCE = {
   confirmed: "Checked on the official site",
-  partial: "Official site checked; some details are ours or from PolicyEngine",
+  partial: "Official link on record; some details come from federal rules or PolicyEngine",
   unconfirmed: "Not yet checked on an official page: listed from PolicyEngine's model and its citations",
 };
 
@@ -180,7 +180,7 @@ function page(url, html, lastmod, title) {
 function homePage(counts) {
   const body = `<h1>Find public benefits in your state with AI</h1>
 <p class="lead">Pick your state to get a ready-made prompt for your own AI assistant with every federal, state, and local benefit program we track there — plus official application links — so your AI can help you sort through what your household may qualify for. ${PROMPT_IS}</p>
-<p class="privacy"><strong>Private and free:</strong> this site never asks for or stores your personal information. Nothing is sent anywhere until you paste or open your chosen AI chat. Only the agency that runs a program can decide whether you qualify; applying is always free.</p>
+<p class="privacy"><strong>Private and free:</strong> this site never saves or sends anything about you. The optional questions on state pages are answered on the page only. Nothing is sent anywhere until you paste or open your chosen AI chat. Only the agency that runs a program can decide whether you qualify; applying is always free.</p>
 
 ${noticesHtml("")}
 
@@ -347,6 +347,7 @@ function programPage(p) {
       `${il.percent != null ? `${il.percent}% ${MEASURE[il.measure] || il.measure}` : ""}${il.basis ? ` (${BASIS[il.basis]})` : ""}${il.note ? `. ${il.note[0].toUpperCase()}${il.note.slice(1)}` : ""}${il.checked ? `. Checked ${il.checked} by ${il.by}.` : ""}`,
       il.source,
     ]);
+    if (p.id.endsWith("-snap") && p.jurisdiction !== "US") rows.push(["60 or older, or disabled?", "A different limit may apply if someone in the household is. Ask the agency before ruling SNAP out."]);
   }
   if (limitVaries(p, fed)) rows.push(["Income limit", "Varies by state, and we don't have this state's limit on record. Check the official site."]);
   if (el.age) {
@@ -570,7 +571,7 @@ function llms(counts) {
 
 > Pick your state to get a ready-made prompt for your own AI assistant with all federal, state, and local public benefit programs we track there, backed by an open CC BY 4.0 database of ${all.length} US benefit programs with official links. A Useful AI Lab project: https://usefulailab.org/projects/benefits-finder
 
-Benefits Finder is a free, static, privacy-first website with no server, no accounts, no cookies, and no tracking. It does not run an AI model itself and never asks for personal household information: you pick a state to copy a structured prompt (or open Claude, ChatGPT, Grok, or Perplexity) containing the state's programs and official links so your own AI can ask plain-language questions and help you sort through what to apply for.
+Benefits Finder is a free, static, privacy-first website with no server, no accounts, no cookies, and no tracking. It does not run an AI model itself and never saves or sends household information (two optional questions on state pages sort the list in the browser): you pick a state to copy a structured prompt (or open Claude, ChatGPT, Grok, or Perplexity) containing the state's programs and official links so your own AI can ask plain-language questions and help you sort through what to apply for.
 
 ## Pages
 

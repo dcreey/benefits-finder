@@ -217,7 +217,11 @@
    "apply": {
     "url": "https://www.michigan.gov/mde/services/food/michigan-school-meals",
     "site": "Michigan Department of Education — Michigan School Meals",
-    "notes": "No meal application is needed for free breakfast and lunch at participating schools; schools may still ask families to complete an Education Benefits Form for district funding."
+    "notes": "No meal application is needed for free breakfast and lunch at participating schools; schools may still ask families to complete an Education Benefits Form for district funding.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -418,7 +422,11 @@
    "apply": {
     "url": "https://www.michigan.gov/taxes/questions/iit/accordion/heating/home-heating-credit-information-1",
     "site": "Michigan Department of Treasury — Home Heating Credit",
-    "notes": "File Form MI-1040CR-7 (Home Heating Credit Claim) by the annual September 30 deadline; you do not have to file a Michigan income tax return to claim it."
+    "notes": "File Form MI-1040CR-7 (Home Heating Credit Claim) by the annual September 30 deadline; you do not have to file a Michigan income tax return to claim it.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -567,7 +575,11 @@
    "apply": {
     "url": "https://www.michigan.gov/leo/bureaus-agencies/uia",
     "site": "Michigan Unemployment Insurance Agency",
-    "notes": "File claims and bi-weekly certifications online through Michigan's UIA portal linked from this page."
+    "notes": "File claims and bi-weekly certifications online through Michigan's UIA portal linked from this page.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

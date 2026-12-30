@@ -273,7 +273,7 @@ test("no record mentions the calculator this site no longer has", () => {
 
 test("a state's own SNAP limit shows with the day it was read, on its page and in the prompt; others still say it varies", () => {
   const rowFor = (st) => stateRows(st).find((r) => /\(SNAP\)/.test(r[0]))[2];
-  assert.match(rowFor("WI"), /income up to 200% of the poverty line \(checked 2026-12-30\)/);
+  assert.match(rowFor("WI"), /income up to 200% of the poverty line \(different for some people who are 60 or older and disabled; checked 2026-12-30\)/);
   assert.match(rowFor("IL"), /income up to 165% of the poverty line \(200% for households with someone 60 or older or disabled; checked 2026-12-30\)/);
   for (const st of STATES) {
     const p = docs[st].programs.find((x) => x.id === `${st.toLowerCase()}-snap`);
@@ -281,4 +281,17 @@ test("a state's own SNAP limit shows with the day it was read, on its page and i
     if (il) assert.ok(il.source && il.checked && il.by, `${p.id}: limit without source and date`);
     else assert.match(rowFor(st), /income limit varies/, st);
   }
+});
+
+test("facts corrected after the audit stay corrected", () => {
+  const p = Object.fromEntries(files.flatMap(({ doc }) => doc.programs).map((x) => [x.id, x]));
+  assert.doesNotMatch(p["ne-aabd"].name.plain, /added to SSI/);
+  assert.match(p["oh-ui"].who, /hours cut/);
+  assert.equal(p["wa-working-families-tax-credit"].federal_program, "us-eitc");
+  assert.match(p["wa-working-families-tax-credit"].who, /25 to 64 or have a qualifying child/);
+  assert.doesNotMatch(p["or-marketplace"].apply.url, /healthcare\.gov/);
+});
+
+test("the prompt says a listed SNAP limit may not apply to older or disabled people", () => {
+  assert.match(globalThis.LabAiCopy.build(buildPromptView(docs.PA, usDoc)), /SNAP limits may not apply if someone is 60 or older or disabled/);
 });

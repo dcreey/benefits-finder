@@ -533,7 +533,11 @@
     "url": "https://www.ssa.gov/ssi",
     "site": "Social Security Administration (SSI)",
     "phone": "1-800-772-1213",
-    "notes": "Federally administered by the Social Security Administration in coordination with Hawaiʻi DHS care-home certification."
+    "notes": "Federally administered by the Social Security Administration in coordination with Hawaiʻi DHS care-home certification.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

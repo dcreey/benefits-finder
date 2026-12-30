@@ -219,7 +219,11 @@
    "apply": {
     "url": "https://www.education.nh.gov/who-we-are/division-of-learner-support/bureau-wellness-and-nutrition/national-school-lunch-program",
     "site": "NH Department of Education — School Nutrition",
-    "notes": "Apply for free or reduced-price meals through your local school district; under RSA 189:11-a VII(b), state reimbursements cover the 30-cent reduced-price breakfast copay so eligible students eat breakfast at no cost."
+    "notes": "Apply for free or reduced-price meals through your local school district; under RSA 189:11-a VII(b), state reimbursements cover the 30-cent reduced-price breakfast copay so eligible students eat breakfast at no cost.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -283,7 +287,11 @@
    "apply": {
     "url": "https://nheasy.nh.gov/",
     "site": "NH EASY Gateway",
-    "notes": "Apply online via NH EASY or at a local DHHS District Office."
+    "notes": "Apply online via NH EASY or at a local DHHS District Office.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -329,7 +337,11 @@
    "apply": {
     "url": "https://nheasy.nh.gov/",
     "site": "NH EASY Gateway",
-    "notes": "Apply online for the NH Child Care Scholarship Program via NH EASY."
+    "notes": "Apply online for the NH Child Care Scholarship Program via NH EASY.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -411,7 +423,11 @@
    "apply": {
     "url": "https://www.energy.nh.gov/fap",
     "site": "NH Department of Energy — Fuel Assistance Program",
-    "notes": "Apply through your local Community Action Agency (listed on energy.nh.gov/fap)."
+    "notes": "Apply through your local Community Action Agency (listed on energy.nh.gov/fap).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -495,7 +511,11 @@
    "apply": {
     "url": "https://nheasy.nh.gov/",
     "site": "NH EASY Gateway",
-    "notes": "Apply online via NH EASY or at a local DHHS District Office."
+    "notes": "Apply online via NH EASY or at a local DHHS District Office.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -573,7 +593,11 @@
    "apply": {
     "url": "https://www.nhes.nh.gov/individuals",
     "site": "NH Employment Security — Individuals",
-    "notes": "File initial claims and weekly certifications online through NHES."
+    "notes": "File initial claims and weekly certifications online through NHES.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   }
  ],

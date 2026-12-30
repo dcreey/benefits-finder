@@ -29,23 +29,30 @@ const enroll = (until, text, title, url) => ({ until, text: `${text} ${LATER}`, 
 // Last day to sign up for a 2027 plan. HEALTHCARE_STATES use HealthCare.gov; the others run their own Marketplace.
 const HEALTHCARE_STATES = "AK AL AR AZ DE FL HI IA IN KS LA MI MO MS MT NC ND NE NH OH OK SC SD TN TX UT WI WV WY".split(" ");
 const FEB = "Sign up by January 15, 2027 for coverage that starts February 1.";
+// The state's page gives a date for February coverage but no last day, so don't call it the last day.
+const startsFeb = (text, title, url) => ({
+  until: "2027-01-31",
+  text: `${text} We don't know if you can still sign up after that, so check the official site. Medicaid and CHIP take applications all year.`,
+  source: { title, url },
+  ...READ,
+});
 const OWN = {
   CO: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Connect for Health Colorado", "https://connectforhealthco.com/"),
   CT: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Access Health CT", "https://www.accesshealthct.com/"),
   GA: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Georgia Access", "https://georgiaaccess.gov/"),
   IL: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Get Covered Illinois", "https://getcovered.illinois.gov/"),
-  ME: enroll("2027-01-15", FEB, "CoverME.gov", "https://www.coverme.gov/"),
-  MN: enroll("2027-01-15", FEB, "MNsure", "https://www.mnsure.org/"),
-  NY: enroll("2027-01-15", FEB, "NY State of Health", "https://nystateofhealth.ny.gov/"),
-  WA: enroll("2027-01-15", FEB, "Washington Healthplanfinder", "https://www.wahealthplanfinder.org/"),
-  NJ: enroll("2027-01-31", "Sign up for a 2027 health plan by January 31, 2027.", "Get Covered New Jersey", "https://nj.gov/getcoverednj/"),
+  ME: startsFeb(FEB, "CoverME.gov", "https://www.coverme.gov/"),
+  MN: startsFeb(FEB, "MNsure", "https://www.mnsure.org/"),
+  NY: startsFeb(FEB, "NY State of Health", "https://nystateofhealth.ny.gov/"),
+  WA: startsFeb(FEB, "Washington Healthplanfinder", "https://www.wahealthplanfinder.org/"),
+  NJ: startsFeb("Sign up by January 31, 2027 for coverage that starts February 1.", "Get Covered New Jersey", "https://nj.gov/getcoverednj/"),
   NV: enroll("2027-01-31", "Sign-up for 2027 health plans was extended to January 31, 2027.", "Nevada Health Link", "https://nevadahealthlink.com/"),
   VA: enroll("2027-01-29", "Sign-up for 2027 health plans ends January 29, 2027.", "Virginia's Insurance Marketplace", "https://www.marketplace.virginia.gov/"),
   ID: enroll("2027-01-31", "Idaho's sign-up for 2027 health plans ended December 18, 2026.", "Your Health Idaho", "https://yourhealthidaho.org/"),
 };
 // States with their own Marketplace whose last day we couldn't confirm: say so, never guess (lab rule 37).
 const UNKNOWN = {
-  CA: ["Covered California", "https://www.coveredca.com/", "Its home page says to apply by December 31."],
+  CA: ["Covered California", "https://www.coveredca.com/"],
   DC: ["DC Health Link", "https://www.dchealthlink.com/"],
   KY: ["kynect", "https://kynect.ky.gov/healthcoverage"],
   MA: ["Massachusetts Health Connector", "https://www.mahealthconnector.org/"],
@@ -68,7 +75,7 @@ function enrollmentNotice(st) {
       until: "2027-01-31",
       text: `We don't know the last day to sign up for a 2027 plan here.${extra ? ` ${extra}` : ""} Some states stop on January 15, so check the official site now. Medicaid and CHIP take applications all year.`,
       source: { title, url },
-      checked: null,
+      ...(extra ? READ : { checked: null }),
     };
   }
   return {
@@ -79,7 +86,7 @@ function enrollmentNotice(st) {
 
 const LAW = { title: "Public Law 119-21, section 71119", url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" };
 const WORK_RULES =
-  "It covers adults 19 to 64 who get Medicaid through their state's expansion or a similar program. They must show 80 hours a month of work, volunteering or a work program, or school at least half-time, or enough income. " +
+  "It covers adults 19 to 64 who get Medicaid through their state's expansion or a similar program. If your state has neither, the rule doesn't apply there. They must show 80 hours a month of work, volunteering or a work program, or school at least half-time, or enough income. " +
   "Main exemptions: people who are pregnant or recently gave birth, on Medicare, caring for a child 13 or younger or a disabled person, disabled or with serious health needs, in drug or alcohol treatment, Native American, or a veteran rated totally disabled, and people already meeting SNAP or TANF work rules. " +
   "You can still apply. Open every letter from your Medicaid office: you get 30 days to answer before coverage stops.";
 function medicaidNotice(st) {

@@ -556,7 +556,11 @@
    "apply": {
     "url": "https://www.marylandhealthconnection.gov/",
     "site": "Maryland Health Connection",
-    "notes": "Apply through Maryland Health Connection; state-funded premium assistance is applied automatically alongside federal tax credits."
+    "notes": "Apply through Maryland Health Connection; state-funded premium assistance is applied automatically alongside federal tax credits.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

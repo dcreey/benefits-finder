@@ -376,7 +376,11 @@
    "apply": {
     "url": "https://www.childcarenj.gov/parents/ccap",
     "site": "ChildCareNJ — Child Care Assistance Program",
-    "notes": "Check eligibility on ChildCareNJ.gov and apply online via MyNJHelps or through your county Child Care Resource and Referral agency."
+    "notes": "Check eligibility on ChildCareNJ.gov and apply online via MyNJHelps or through your county Child Care Resource and Referral agency.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -599,7 +603,11 @@
    "apply": {
     "url": "https://www.ssa.gov/pubs/EN-05-11148.pdf",
     "site": "SSA — Supplemental Security Income in New Jersey",
-    "notes": "No separate state application is needed; SSA automatically adds New Jersey's state supplement to your monthly SSI payment."
+    "notes": "No separate state application is needed; SSA automatically adds New Jersey's state supplement to your monthly SSI payment.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

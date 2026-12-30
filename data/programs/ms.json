@@ -600,7 +600,11 @@
    "apply": {
     "url": "https://www.mdes.ms.gov/",
     "site": "Mississippi Department of Employment Security",
-    "notes": "File initial unemployment claims and weekly certifications online at mdes.ms.gov."
+    "notes": "File initial unemployment claims and weekly certifications online at mdes.ms.gov.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   }
  ],

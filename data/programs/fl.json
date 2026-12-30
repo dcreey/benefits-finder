@@ -405,7 +405,11 @@
    "apply": {
     "url": "https://floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program",
     "site": "FloridaCommerce LIHEAP",
-    "notes": "Apply through the local Community Action Agency or county provider serving your Florida county (directory on FloridaCommerce's LIHEAP page)."
+    "notes": "Apply through the local Community Action Agency or county provider serving your Florida county (directory on FloridaCommerce's LIHEAP page).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -530,7 +534,11 @@
    "apply": {
     "url": "https://floridajobs.org/workforce-resources/reemployment-assistance",
     "site": "FloridaCommerce Reemployment Assistance",
-    "notes": "File initial claims and biweekly certifications online through Florida's Reconnect portal (requires ID.me verification)."
+    "notes": "File initial claims and biweekly certifications online through Florida's Reconnect portal (requires ID.me verification).",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   }
  ],

@@ -26,7 +26,8 @@
      "basis": "gross",
      "source": "https://www.dhs.wisconsin.gov/foodshare/fpl.htm",
      "checked": "2026-12-30",
-     "by": "an AI model"
+     "by": "an AI model",
+     "note": "different for some people who are 60 or older and disabled"
     }
    },
    "apply": {
@@ -675,7 +676,11 @@
    "apply": {
     "url": "https://dwd.wisconsin.gov/uiben/",
     "site": "Wisconsin DWD Unemployment",
-    "notes": "File initial claims and weekly certifications online through the Wisconsin Department of Workforce Development."
+    "notes": "File initial claims and weekly certifications online through the Wisconsin Department of Workforce Development.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

@@ -21,7 +21,7 @@
      "measure": "federal-poverty-guideline",
      "percent": 200,
      "basis": "gross",
-     "note": "from the state's $2,660 a month for one person; lower for some households",
+     "note": "from the state's $2,660 a month for one person; lower for some households; the state's table is labeled October 2025 to September 2026",
      "source": "https://dphhs.mt.gov/hcsd/snap/",
      "checked": "2026-12-30",
      "by": "an AI model"

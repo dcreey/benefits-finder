@@ -207,7 +207,7 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
         "2. Using my answers and the programs below, group them into: (a) Best bets to apply for first, (b) Worth checking, and (c) Probably doesn't apply — with a short plain-language reason for each.",
         "3. Include the exact official link from the table for each program (never invent a URL), list common documents to gather, and remind me that applying is free and only the agency can decide.",
         "4. Mark any program listed as Unconfirmed as a lead to verify on the agency's site first.",
-        "5. Never rule me out because of an income limit that isn't listed here, or that you remember from elsewhere. When a program lists no limit or says it varies, keep it as worth checking and point me to its official link.",
+        "5. Never rule me out because of an income limit that isn't listed here, or that you remember from elsewhere. When a program lists no limit or says it varies, keep it as worth checking and point me to its official link. Listed SNAP limits may not apply if someone is 60 or older or disabled: keep SNAP as worth checking.",
         "6. Don't ask for my name, Social Security number, account numbers or address, and tell me to leave them out if I offer them.",
       ],
     },

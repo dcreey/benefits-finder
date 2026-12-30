@@ -220,7 +220,11 @@
    "apply": {
     "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs",
     "site": "Colorado Department of Education",
-    "notes": "Submit a Free and Reduced-Price Meal application through your child's school district; Colorado's Start Smart and state reduced-price lunch funding eliminate student copays."
+    "notes": "Submit a Free and Reduced-Price Meal application through your child's school district; Colorado's Start Smart and state reduced-price lunch funding eliminate student copays.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {
@@ -266,7 +270,11 @@
    "apply": {
     "url": "https://ed.cde.state.co.us/nutrition/nutrition-programs",
     "site": "Colorado Department of Education",
-    "notes": "No application is needed for free breakfast and lunch at participating public schools; families are still encouraged to submit their district's household income form for school funding and fee waivers."
+    "notes": "No application is needed for free breakfast and lunch at participating public schools; families are still encouraged to submit their district's household income form for school funding and fee waivers.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "blocked"
+    }
    }
   },
   {

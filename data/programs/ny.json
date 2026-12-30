@@ -996,6 +996,58 @@
      "result": "ok"
     }
    }
+  },
+  {
+   "id": "ny-star",
+   "jurisdiction": "NY",
+   "name": {
+    "official": "New York School Tax Relief (STAR)",
+    "plain": "Money back on school property taxes for homeowners",
+    "es": "Devolución de impuestos escolares para dueños de casa",
+    "also_known_as": [
+     "STAR credit",
+     "Enhanced STAR"
+    ]
+   },
+   "agency": {
+    "name": "New York State Department of Taxation and Finance",
+    "url": "https://www.tax.ny.gov/"
+   },
+   "categories": [
+    "tax-credit",
+    "housing"
+   ],
+   "who": "New Yorkers who own their home and live in it as their main home. Basic STAR is for household income of $500,000 or less. Enhanced STAR pays more to people 65 or older with income of $113,550 or less (for 2027 benefits).",
+   "benefit": {
+    "summary": "A check or direct deposit each year toward your school taxes."
+   },
+   "apply": {
+    "url": "https://www.tax.ny.gov/pit/property/star/",
+    "site": "New York Tax Department: STAR",
+    "notes": "Register once with the Tax Department. You don't need to apply again each year.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "New York Tax Department: STAR",
+     "url": "https://www.tax.ny.gov/pit/property/star/",
+     "type": "agency"
+    },
+    {
+     "title": "New York Tax Department: STAR eligibility",
+     "url": "https://www.tax.ny.gov/pit/property/star/eligibility.htm",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-30",
+   "confidence": "confirmed",
+   "notes": "Read on the Tax Department's pages on 2026-12-30. An older version, the STAR exemption, has a $250,000 income limit and is closed to new owners."
   }
  ]
 }

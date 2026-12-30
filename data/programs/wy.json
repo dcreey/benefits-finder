@@ -498,6 +498,50 @@
      "result": "ok"
     }
    }
+  },
+  {
+   "id": "wy-property-tax-refund",
+   "jurisdiction": "WY",
+   "name": {
+    "official": "Wyoming Property Tax Refund Program",
+    "plain": "Money back on property taxes for homeowners with limited income",
+    "es": "Devolución de impuestos a la propiedad para dueños de casa con ingresos limitados"
+   },
+   "agency": {
+    "name": "Wyoming Department of Revenue, Property Tax Division",
+    "url": "https://wyo-prop-div.wyo.gov/"
+   },
+   "categories": [
+    "tax-credit",
+    "housing"
+   ],
+   "who": "Wyoming residents for the past five years who paid their property tax on time, with household income under 145% of the county or state median (whichever is higher) and assets under $156,900 per adult. Your home, one car per adult, IRAs and pensions don't count.",
+   "benefit": {
+    "summary": "A refund of up to 75% of your property tax bill, but no more than half of the median residential property tax."
+   },
+   "apply": {
+    "url": "https://wyo-prop-div.wyo.gov/tax-relief",
+    "site": "Wyoming Property Tax Division: tax relief",
+    "phone": "307-777-7320",
+    "notes": "Apply by the first Monday in June, through your County Treasurer or the Department of Revenue.",
+    "check": {
+     "date": "2026-12-30",
+     "result": "ok"
+    }
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Wyoming Property Tax Division: tax relief",
+     "url": "https://wyo-prop-div.wyo.gov/tax-relief",
+     "type": "agency"
+    }
+   ],
+   "last_checked": "2026-12-30",
+   "confidence": "confirmed",
+   "notes": "Read on the Property Tax Division's page on 2026-12-30."
   }
  ],
  "not_offered": [

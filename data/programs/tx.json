@@ -679,6 +679,39 @@
      "result": "ok"
     }
    }
+  },
+  {
+   "id": "tx-homestead-exemption",
+   "jurisdiction": "TX",
+   "name": {
+    "official": "Texas residence homestead exemption",
+    "plain": "Lower property taxes on the home you own and live in",
+    "es": "Impuestos más bajos sobre la casa donde vive"
+   },
+   "agency": {
+    "name": "Your county's appraisal district"
+   },
+   "categories": [
+    "tax-credit",
+    "housing"
+   ],
+   "who": "Texans who own their home and live in it as their main home. There is no income limit for the school-tax part. People 65 or older or disabled get more.",
+   "benefit": {
+    "summary": "School taxes are charged as if your home were worth $140,000 less, or $200,000 less if you are 65 or older or disabled. Cities and counties can add their own exemptions. File an application with your county's appraisal district; once approved, you usually don't have to apply again."
+   },
+   "calculator": {
+    "estimates": false
+   },
+   "sources": [
+    {
+     "title": "Texas Tax Code chapter 11 (sections 11.13 and 11.43)",
+     "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.11.htm",
+     "type": "statute"
+    }
+   ],
+   "last_checked": "2026-12-30",
+   "confidence": "partial",
+   "notes": "Read in the Texas Tax Code on 2026-12-30. The state's own guide (Texas Comptroller) refuses automated checks, so we don't link to an application page yet."
   }
  ],
  "not_offered": [

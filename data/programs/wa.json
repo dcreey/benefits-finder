@@ -371,7 +371,7 @@
     "child-care",
     "education"
    ],
-   "who": "Washington children ages 3 and 4 from families furthest from opportunity (generally up to 36% of state median income, tribal families up to 100% SMI, children experiencing homelessness, or children qualifying for special education).",
+   "who": "Washington children ages 3 and 4 from families furthest from opportunity (generally up to 36% of state median income, tribal families up to 100% of it, children experiencing homelessness, or children qualifying for special education).",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -728,7 +728,7 @@
    "categories": [
     "health"
    ],
-   "who": "Washington residents with household incomes up to 250% FPL who enroll in a Cascade Care Silver or Gold health plan through Washington Healthplanfinder.",
+   "who": "Washington residents with household incomes up to 250% of the federal poverty line who enroll in a Cascade Care Silver or Gold health plan through Washington Healthplanfinder.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -768,15 +768,15 @@
    "jurisdiction": "WA",
    "name": {
     "official": "Washington Working Families Tax Credit",
-    "plain": "State tax credit for families with children",
-    "es": "Crédito tributario estatal para familias con hijos"
+    "plain": "State tax credit for people who work",
+    "es": "Crédito tributario estatal para personas que trabajan"
    },
-   "federal_program": "us-ctc",
+   "federal_program": "us-eitc",
    "categories": [
     "tax-credit",
     "cash"
    ],
-   "who": "Families in Washington with children who meet the credit's age and income rules.",
+   "who": "People who lived in Washington at least 183 days of the year, filed a federal tax return, and qualify for the federal Earned Income Tax Credit (or would, but file with an ITIN). You must be 25 to 64 or have a qualifying child.",
    "calculator": {
     "estimates": true,
     "policyengine": {
@@ -836,7 +836,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "Who can get it was read on the state's eligibility page on 2026-12-30. The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://workingfamiliescredit.wa.gov/eligibility",
     "site": "Washington State Department of Revenue",

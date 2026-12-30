@@ -452,7 +452,7 @@
    "categories": [
     "health"
    ],
-   "who": "Working Mississippi adults with disabilities who meet SSA disability criteria and earn income above standard Medicaid limits (up to 250% FPL under Working Disabled rules).",
+   "who": "Working Mississippi adults with disabilities who meet SSA disability criteria and earn income above standard Medicaid limits (up to 250% of the federal poverty line under Working Disabled rules).",
    "calculator": {
     "estimates": false,
     "policyengine": {

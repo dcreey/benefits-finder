@@ -546,8 +546,8 @@
    "jurisdiction": "NE",
    "name": {
     "official": "Nebraska Aid to the Aged, Blind, or Disabled",
-    "plain": "Extra monthly payment added to SSI",
-    "es": "Pago mensual adicional al SSI"
+    "plain": "Cash help for people who are older, blind or disabled",
+    "es": "Ayuda en efectivo para personas mayores, ciegas o con discapacidad"
    },
    "federal_program": "us-ssi",
    "categories": [
@@ -555,7 +555,7 @@
     "disability",
     "senior"
    ],
-   "who": "Low-income Nebraska residents who are 65 or older, legally blind, or meet Social Security disability criteria, providing state cash assistance supplementing SSI or on its own.",
+   "who": "Nebraskans with low incomes who are 65 or older, blind, or disabled. It helps them stay in the living arrangement that suits them best, such as their own home, assisted living or a nursing home. People denied SSI because their disability should last less than 12 months may get help from the State Disability Program.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -614,7 +614,7 @@
    ],
    "last_checked": "2026-12-29",
    "confidence": "partial",
-   "notes": "Verified on dhhs.ne.gov. State-administered cash supplement for low-income aged, blind, or disabled Nebraskans.",
+   "notes": "Read on dhhs.ne.gov on 2026-12-30. It can also help pay for guardian fees, home repairs, furniture and appliances.",
    "agency": {
     "name": "Nebraska Department of Health and Human Services (DHHS)",
     "url": "https://dhhs.ne.gov/"
@@ -779,7 +779,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://revenue.nebraska.gov/individuals",
     "site": "Nebraska Department of Revenue",
@@ -861,7 +861,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://revenue.nebraska.gov/about/forms/individual-income-tax-forms",
     "site": "Nebraska Department of Revenue",

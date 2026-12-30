@@ -227,7 +227,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "CMS: New York's BHP was suspended on April 1, 2024 (the Essential Plan ran under a section 1332 waiver, up to 250% of the poverty line) and reinstated on July 1, 2026 for incomes from 133% to 200% of the poverty line (Blueprint revision). The calculator uses the rule now in effect.",
+   "notes": "CMS: New York's BHP was suspended on April 1, 2024 (the Essential Plan ran under a section 1332 waiver, up to 250% of the poverty line) and reinstated on July 1, 2026 for incomes from 133% to 200% of the poverty line (Blueprint revision).",
    "eligibility": {
     "summary": "Adults 19 to 64 with income above the Medicaid limit and up to 200% of the federal poverty line who can't get affordable job-based coverage or Medicare, and lawfully present immigrants below that line who can't get Medicaid.",
     "income_limit": {
@@ -808,7 +808,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.tax.ny.gov/pit/credits/empire_state_child_credit.htm",
     "site": "New York State Department of Taxation and Finance",
@@ -895,7 +895,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.tax.ny.gov/pit/credits/earned_income_credit.htm",
     "site": "New York State Department of Taxation and Finance",

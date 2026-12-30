@@ -1847,7 +1847,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.ftb.ca.gov/file/personal/credits/california-earned-income-tax-credit.html",
     "site": "Franchise Tax Board",
@@ -1929,7 +1929,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page is the Franchise Tax Board's CalEITC page, which covers this credit; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page is the Franchise Tax Board's CalEITC page, which covers this credit; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.ftb.ca.gov/file/personal/credits/california-earned-income-tax-credit.html",
     "site": "Franchise Tax Board",

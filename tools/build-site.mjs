@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 import { loadAll } from "./validate-programs.mjs";
 import { IMMIGRATION, noticeDate, noticesFor } from "../site/notices.js";
 import { GROUPS, groupsOf } from "../site/sorter.js";
-import { CATEGORY, CONFIDENCE_SHORT, FINDERS, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
+import { CATEGORY, CONFIDENCE_SHORT, FINDERS, MEASURE, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, "dist"));
@@ -85,7 +85,7 @@ ${body}
 </main>
 <footer class="site">
   <p>Free software under the GNU AGPL v3.0: <a href="${REPO}" rel="noopener">source code</a> · <a href="${REPO}/blob/main/LICENSE" rel="noopener">AGPL-3.0</a> · <a href="/data/#license">Program data: CC BY 4.0</a></p>
-  <p>Program leads and citations initially seeded from <a href="https://github.com/PolicyEngine/policyengine-us" rel="noopener">PolicyEngine US</a> (AGPL-3.0). A Useful AI Lab project. No ads, no tracking. <a href="https://usefulailab.org/projects/benefits-finder" rel="noopener">usefulailab.org</a></p>
+  <p>Many entries started from <a href="https://github.com/PolicyEngine/policyengine-us" rel="noopener">PolicyEngine US</a> (AGPL-3.0), a free, open-source computer model of tax and benefit rules. A Useful AI Lab project. No ads, no tracking. <a href="https://usefulailab.org/projects/benefits-finder" rel="noopener">usefulailab.org</a></p>
 </footer>
 </body>
 </html>
@@ -135,11 +135,8 @@ function amountText(a) {
         : `from ${money(a.min)}`;
   return `${range}${per}${a.as_of ? ` (as of ${a.as_of})` : ""}${a.note ? `. ${a.note}` : ""}`;
 }
-const MEASURE = {
-  "federal-poverty-guideline": "of the federal poverty guideline",
-  "state-median-income": "of the state median income",
-  "area-median-income": "of the area median income",
-};
+const PE_IS = "PolicyEngine is a free, open-source computer model of tax and benefit rules. It doesn't run or endorse this site.";
+const PROMPT_IS = "A prompt is a ready-made message you paste into an AI chat.";
 
 /** Dated notices. The page's script drops the ones that are past when it is opened. */
 function noticesHtml(st) {
@@ -181,7 +178,7 @@ function page(url, html, lastmod, title) {
 
 function homePage(counts) {
   const body = `<h1>Find public benefits in your state with AI</h1>
-<p class="lead">Pick your state to get a ready-made prompt for your own AI assistant with every federal, state, and local benefit program we track there — plus official application links — so your AI can help you sort through what your household may qualify for.</p>
+<p class="lead">Pick your state to get a ready-made prompt for your own AI assistant with every federal, state, and local benefit program we track there — plus official application links — so your AI can help you sort through what your household may qualify for. ${PROMPT_IS}</p>
 <p class="privacy"><strong>Private and free:</strong> this site never asks for or stores your personal information. Nothing is sent anywhere until you paste or open your chosen AI chat. Only the agency that runs a program can decide whether you qualify; applying is always free.</p>
 
 ${noticesHtml("")}
@@ -229,7 +226,7 @@ ${immigrationHtml()}
 
 <section aria-labelledby="states-heading">
   <h2 id="states-heading">Browse by state</h2>
-  <p class="help">Each state page includes its AI prompt, all state and local programs, federal programs, and a direct link to its JSON file.</p>
+  <p class="help">Each state page includes its AI prompt, all state and local programs, federal programs, and a link to its data file.</p>
   <ul class="state-grid">
     ${STATES.map((s) => `<li><a href="/${s.toLowerCase()}/">${esc(stateNames[s])}</a></li>`).join("\n    ")}
   </ul>
@@ -274,14 +271,14 @@ function statePage(st) {
 
   const body = `<p class="crumbs"><a href="/">Benefits Finder</a> › <a href="/programs/?state=${st}">${esc(name)}</a></p>
 <h1>Benefits in ${esc(name)}</h1>
-<p class="lead">${list.length} state and local programs plus ${federal.length} federal programs for people in ${esc(name)}, with official links. Copy the AI prompt below to sort through what your household may qualify for.</p>
+<p class="lead">${list.length} state and local programs plus ${federal.length} federal programs for people in ${esc(name)}, with official links. Copy the AI prompt below to sort through what your household may qualify for. ${PROMPT_IS}</p>
 ${noticesHtml(st)}
 <div id="state-ai-prompt" data-state="${st}">
   <p><a class="button" href="/?state=${st}">Get AI prompt for ${esc(name)}</a></p>
 </div>
 ${immigrationHtml()}
-<p class="help"><a href="/?state=${st}">Filter this prompt by category</a> · <a href="/programs/?state=${st}">Search ${esc(name)}'s programs</a> · <a href="/data/programs/${lc}.json">${esc(name)} data (JSON)</a> · <a href="/data/">All US benefits database</a></p>
-<p class="notice">Only the agency that runs a program can say whether you qualify. Applying is always free. Programs marked "Unconfirmed" are leads from PolicyEngine's model not yet checked on the agency's own page.</p>
+<p class="help"><a href="/?state=${st}">Filter this prompt by category</a> · <a href="/programs/?state=${st}">Search ${esc(name)}'s programs</a> · <a href="/data/programs/${lc}.json">${esc(name)} data file (for apps)</a> · <a href="/data/">All US benefits database</a></p>
+<p class="notice">Only the agency that runs a program can say whether you qualify. Applying is always free. Programs marked "Unconfirmed" haven't been checked on the agency's own page yet.</p>
 ${(doc.not_offered || []).map((n) => `<p class="notice">${esc(n.note)} Source: ${n.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>`).join(", ")}.</p>`).join("\n")}
 ${sorterHtml([...list, ...federal])}
 <div id="full-list">
@@ -321,7 +318,7 @@ function directoryPage() {
 <ul class="programs" id="list">
 ${ordered.map((p) => programItem(p, { showJurisdiction: true })).join("\n")}
 </ul>
-<p>Download everything: <a href="/data/">JSON and CSV</a> (CC BY 4.0).</p>`;
+<p>Download everything: <a href="/data/">spreadsheet (CSV) and data files for apps (JSON)</a> (CC BY 4.0).</p>`;
 
   page(
     "/programs/",
@@ -394,6 +391,7 @@ ${p.apply ? `<p>${p.apply.url ? `<a class="button" href="${esc(p.apply.url)}" re
 ${verified.length ? `<ul>${verified.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a> <span class="help">(${esc(s.type)})</span></li>`).join("")}</ul>` : "<p>No source checked by us yet.</p>"}
 ${peSources.length ? `<details><summary>Documents PolicyEngine cites for its model (${peSources.length})</summary><ul>${peSources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul></details>` : ""}
 ${p.notes ? `<p class="help">${esc(p.notes)}</p>` : ""}
+${/PolicyEngine/.test(JSON.stringify([rows, p])) ? `<p class="help">${PE_IS}</p>` : ""}
 <p class="help">Last checked ${esc(p.last_checked)}. Something wrong or out of date? <a href="${REPO}/issues" rel="noopener">Tell us on GitHub</a> or see <a href="${REPO}/blob/main/CONTRIBUTING.md" rel="noopener">how to fix it</a>. Data: <a href="/data/programs/${p.jurisdiction.toLowerCase()}.json">${esc(p.jurisdiction)} JSON</a>, CC BY 4.0.</p>`;
 
   page(

@@ -605,7 +605,7 @@
    "benefit": {
     "summary": "20% of your federal Earned Income Tax Credit, up to the Missouri tax you owe (PolicyEngine's parameters for tax year 2026)."
    },
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it."
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites."
   }
  ]
 }

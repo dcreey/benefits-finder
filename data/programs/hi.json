@@ -209,7 +209,7 @@
    ],
    "last_checked": "2026-12-29",
    "confidence": "confirmed",
-   "notes": "Eliminates reduced-price copays so qualifying students receive one free breakfast and one free lunch daily, and expands state-funded free meal eligibility up to 300% FPL under Act 139.",
+   "notes": "Eliminates reduced-price copays so qualifying students receive one free breakfast and one free lunch daily, and expands state-funded free meal eligibility up to 300% of the federal poverty line under Act 139.",
    "agency": {
     "name": "Hawaiʻi State Department of Education",
     "url": "https://hawaiipublicschools.org/school-services/school-food-services/free-and-reduced-priced-meals-program/"
@@ -671,7 +671,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://tax.hawaii.gov/forms/a1_1alphalist/",
     "site": "Hawaii Department of Taxation forms (Form N-356)",

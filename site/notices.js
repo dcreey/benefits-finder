@@ -103,7 +103,7 @@ export function noticesFor(st, today = localToday()) {
   return [enrollmentNotice(st), medicaidNotice(st)].filter((n) => today <= n.until);
 }
 
-/** For families with immigrants: facts and where to get help, never advice. */
+/** For families with immigrants: facts and where to get help, never advice. `prompt`: also in the AI prompt, which has little room. */
 export const IMMIGRATION = {
   title: "If someone in your family isn't a U.S. citizen",
   points: [
@@ -118,11 +118,13 @@ export const IMMIGRATION = {
     {
       text: "The \"public charge\" rule changed on September 18, 2026. It can affect people applying for a green card or to enter the U.S. HealthCare.gov says the government may now count Medicaid, CHIP or Marketplace savings that you or anyone in your household applies for or gets.",
       source: { title: "HealthCare.gov: lawfully present immigrants", url: "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/" },
+      prompt: true,
       also: { title: "the rule in the Federal Register", url: "https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility" },
     },
     {
       text: "How this affects you depends on your case. Before you apply for or stop a benefit because of immigration, ask a qualified immigration lawyer or accredited representative. The Justice Department lists free ones by state.",
       source: { title: "List of free legal service providers", url: "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers" },
+      prompt: true,
       also: { title: "USCIS: how to find legal help", url: "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/legal-services" },
     },
   ],

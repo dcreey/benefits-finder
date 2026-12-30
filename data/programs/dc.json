@@ -225,7 +225,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "CMS lists DC's BHP as starting January 1, 2026; DC calls it the Healthy DC Plan. DC's adult Medicaid limit is above the program's band, so the calculator normally shows Medicaid instead.",
+   "notes": "CMS lists DC's BHP as starting January 1, 2026; DC calls it the Healthy DC Plan. DC's adult Medicaid limit is above the program's band.",
    "eligibility": {
     "summary": "Adults 19 to 64 with income above the Medicaid limit and up to 200% of the federal poverty line who can't get affordable job-based coverage or Medicare, and lawfully present immigrants below that line who can't get Medicaid.",
     "income_limit": {
@@ -862,7 +862,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://eitc.dc.gov/",
     "site": "DC Office of Tax and Revenue",

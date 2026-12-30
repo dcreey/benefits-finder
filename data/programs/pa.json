@@ -290,7 +290,7 @@
    "categories": [
     "child-care"
    ],
-   "who": "Low-income Pennsylvania families (generally at or below 200% FPL at entry) who work or attend approved education or training programs and need help paying for child care.",
+   "who": "Low-income Pennsylvania families (generally at or below 200% of the federal poverty line at entry) who work or attend approved education or training programs and need help paying for child care.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -590,7 +590,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.pa.gov/agencies/revenue",
     "site": "Pennsylvania Department of Revenue",

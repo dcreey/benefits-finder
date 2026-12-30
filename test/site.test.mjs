@@ -84,7 +84,7 @@ test("every state page lists EITC, Child Tax Credit, SSI and school meals, and c
 
 test("a state program page never leaves a federal limit to be assumed", () => {
   assert.match(read("programs/ca-snap/index.html"), /<dt>Income limit<\/dt><dd>Varies by state/);
-  assert.match(read("programs/oh-liheap/index.html"), /<dt>Income limit<\/dt><dd>175% of the federal poverty guideline\. Up to seven people/);
+  assert.match(read("programs/oh-liheap/index.html"), /<dt>Income limit<\/dt><dd>175% of the poverty line\. Up to seven people/);
 });
 
 test("the sitemap lists every page once, and llms.txt and robots.txt point to it", () => {

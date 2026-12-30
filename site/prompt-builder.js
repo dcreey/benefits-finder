@@ -70,10 +70,11 @@ export const CONFIDENCE_SHORT = {
   unconfirmed: "Unconfirmed",
 };
 
-const MEASURE_SHORT = {
-  "federal-poverty-guideline": "FPL",
-  "state-median-income": "SMI",
-  "area-median-income": "AMI",
+/** Income measures in plain words, after "N%". */
+export const MEASURE = {
+  "federal-poverty-guideline": "of the poverty line",
+  "state-median-income": "of state median income",
+  "area-median-income": "of area median income",
 };
 
 /** Official link for a program: its own apply URL, else a federal state-office finder, else its agency or page URL. */
@@ -134,7 +135,7 @@ function compactSummary(p, federalById) {
   const il = p.eligibility?.income_limit;
   if (il?.percent != null) {
     const note = il.note ? ` (${il.note.replace(/\.$/, "")})` : "";
-    parts.push(`<= ${il.percent}% ${MEASURE_SHORT[il.measure] || il.measure}${note}`);
+    parts.push(`income up to ${il.percent}% ${MEASURE[il.measure]}${note}`);
   }
   const amt = p.benefit?.amount;
   if (amt?.max != null && amt.period) {
@@ -204,8 +205,8 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
     heading: "If someone in my family isn't a U.S. citizen",
     lines: [
       "Don't ask for anyone's immigration status and don't give immigration advice. If I bring it up, share only these facts and send me to the free legal help listed.",
-      ...IMMIGRATION.points.map((p) => `- ${p.text} (${p.source.url})`),
-      `(${noticeDate(IMMIGRATION)})`,
+      ...IMMIGRATION.points.filter((p) => p.prompt).map((p) => `- ${p.text} (${p.source.url})`),
+      `(${noticeDate(IMMIGRATION)}. All facts and sources: ${SITE}/${lc}/#immigration)`,
     ],
   });
   const notices = noticesFor(st, today);
@@ -254,7 +255,7 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
     ],
     caveats: [
       "Only the agency that runs a program can decide whether a household qualifies. Applying for public benefits is always free.",
-      "Status meanings: Checked = verified on the official site; Partly checked = program and official application link verified, some details from federal rules or PolicyEngine; Unconfirmed = lead from PolicyEngine's model not yet verified on the agency's site.",
+      "Status meanings: Checked = verified on the official site; Partly checked = program and official application link verified, some details from federal rules or PolicyEngine; Unconfirmed = lead from PolicyEngine (a free, open-source computer model of benefit rules) not yet verified on the agency's site.",
       `Records in this view were last checked up to ${selected.latestChecked}. Confirm current income limits and rules on the official sites.`,
     ],
     question: `Help me sort through these ${stateName} and federal benefit programs. Ask me a few simple questions about my household first, then tell me which programs to apply for or check first, why, and where to apply.`,

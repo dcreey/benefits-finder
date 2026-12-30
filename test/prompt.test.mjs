@@ -188,7 +188,7 @@ test("buildPromptView formats aliases, locality, income/benefit summaries, and s
   const text = LabAiCopy.build(view);
   assert.match(text, /ORCA LIFT \/ Reduced Fare \(LIFT, Metro Discount\) \[King County\]/);
   assert.doesNotMatch(text, /Third Alias/, "aliases are capped to 2");
-  assert.match(text, /<= 200% FPL/);
+  assert.match(text, /income up to 200% of the poverty line/);
   assert.match(text, /up to \$1,200\/year/);
   assert.equal(view.mine, undefined, "prompt view never carries personal 'mine' lines");
 });
@@ -237,10 +237,10 @@ test("no state record shows a federal income limit as its own", () => {
     const programs = [...selectPrograms(docs[st], usDoc).statePrograms, ...selectPrograms(docs[st], usDoc).localPrograms];
     assert.equal(rows.length, programs.length);
     programs.forEach((p, i) => {
-      const limit = /<= [\d.]+% (FPL|SMI|AMI)/.exec(rows[i][2]);
+      const limit = /income up to [\d.]+% of (the poverty line|state median income|area median income)/.exec(rows[i][2]);
       const own = p.eligibility?.income_limit;
       if (!own) assert.equal(limit, null, `${p.id} shows ${limit?.[0]}, which isn't in its record`);
-      else assert.ok(rows[i][2].includes(`<= ${own.percent}%`), `${p.id} doesn't show its own limit`);
+      else assert.ok(rows[i][2].includes(`income up to ${own.percent}%`), `${p.id} doesn't show its own limit`);
       if (own?.note) assert.ok(rows[i][2].includes(own.note.replace(/\.$/, "")), `${p.id} drops its limit's condition`);
     });
   }
@@ -249,13 +249,24 @@ test("no state record shows a federal income limit as its own", () => {
     return stateRows(st)[i][2];
   };
   assert.match(row("CA", "ca-snap"), /income limit varies/i);
-  assert.match(row("OH", "oh-liheap"), /<= 175% FPL.*60% of state median income/);
-  assert.match(row("MS", "ms-liheap"), /<= 60% SMI/);
-  assert.match(row("OR", "or-liheap"), /<= 60% SMI/);
+  assert.match(row("OH", "oh-liheap"), /income up to 175% of the poverty line.*60% of state median income/);
+  assert.match(row("MS", "ms-liheap"), /income up to 60% of state median income/);
+  assert.match(row("OR", "or-liheap"), /income up to 60% of state median income/);
   const pa = "pa-pennsylvania-universal-free-breakfast-and-reduced-price-lunc";
   assert.doesNotMatch(row("PA", pa), /income limit|%/i, "breakfast is free for every student");
 });
 
 test("the prompt tells the AI not to rule anyone out on a limit that isn't listed", () => {
   for (const st of STATES) assert.match(LabAiCopy.build(buildPromptView(docs[st], usDoc)), /Never rule me out because of an income limit that isn't listed/);
+});
+
+test("prompts and people-facing fields use plain words, not FPL, SMI or AMI", () => {
+  const jargon = /\b(FPL|SMI|AMI)\b/;
+  for (const st of STATES) assert.doesNotMatch(globalThis.LabAiCopy.build(buildPromptView(docs[st], usDoc)), jargon, st);
+  for (const p of files.flatMap(({ doc }) => doc.programs))
+    assert.doesNotMatch(JSON.stringify([p.who, p.name, p.notes, p.benefit, p.eligibility, p.apply?.notes]), jargon, p.id);
+});
+
+test("no record mentions the calculator this site no longer has", () => {
+  for (const p of files.flatMap(({ doc }) => doc.programs)) assert.doesNotMatch(p.notes || "", /calculator/i, p.id);
 });

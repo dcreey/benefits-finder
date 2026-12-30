@@ -517,8 +517,8 @@
    "jurisdiction": "OH",
    "name": {
     "official": "Ohio Unemployment Insurance",
-    "plain": "Weekly payments after losing a job",
-    "es": "Pagos semanales después de perder el trabajo"
+    "plain": "Weekly payments after losing a job or having your hours cut",
+    "es": "Pagos semanales si pierde el trabajo o le reducen las horas"
    },
    "agency": {
     "name": "Ohio Department of Job and Family Services"
@@ -527,7 +527,7 @@
     "employment",
     "cash"
    ],
-   "who": "Ohio workers who lost their job through no fault of their own and meet base-period wage and work-availability requirements.",
+   "who": "Ohio workers who lost their job, or had their hours cut, through no fault of their own and meet the state's past-wage and work-search rules.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -543,10 +543,9 @@
      "type": "agency"
     },
     {
-     "title": "Ohio Revised Code § 4141.30(E)(1)",
+     "title": "Ohio Revised Code 4141.30",
      "url": "https://codes.ohio.gov/ohio-revised-code/section-4141.30",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "statute"
     },
     {
      "title": "Ohio Unemployment Program Policy, Dependency Status",
@@ -561,10 +560,9 @@
      "via": "policyengine"
     },
     {
-     "title": "Ohio Revised Code 4141.01(R)(1)",
+     "title": "Ohio Revised Code 4141.01",
      "url": "https://codes.ohio.gov/ohio-revised-code/section-4141.01",
-     "type": "agency",
-     "via": "policyengine"
+     "type": "statute"
     },
     {
      "title": "ODJFS How UI Benefits are Calculated",
@@ -581,7 +579,7 @@
    ],
    "last_checked": "2026-12-29",
    "confidence": "partial",
-   "notes": "Administered by the Ohio Department of Job and Family Services; claims and weekly certifications are managed through the ODJFS Unemployment Services portal.",
+   "notes": "Administered by the Ohio Department of Job and Family Services; claims and weekly certifications are managed through the ODJFS Unemployment Services portal. Hours cut: Ohio law counts you as partly unemployed in a week when, through no choice of your own, your pay is less than your weekly benefit amount. Your payment is that amount minus any pay above 20% of it (Ohio Revised Code 4141.01(N) and 4141.30(C), read 2026-12-30).",
    "federal_program": "us-unemployment-insurance",
    "apply": {
     "url": "https://jfs.ohio.gov/unemployment-services",
@@ -667,7 +665,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://tax.ohio.gov/individual",
     "site": "Ohio Department of Taxation",

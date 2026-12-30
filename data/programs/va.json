@@ -727,7 +727,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The agency page comes from the IRS list of state EITCs; the amounts are PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.tax.virginia.gov/low-income-individuals-credit",
     "site": "Virginia Tax",
@@ -886,7 +886,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.tax.virginia.gov/low-income-individuals-credit",
     "site": "Virginia Tax",

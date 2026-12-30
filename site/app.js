@@ -194,9 +194,9 @@ async function render(view) {
         " · ",
         el("a", { href: `/programs/?state=${view.state}`, text: `Search ${stateName} programs` }),
         " · ",
-        el("a", { href: `/data/programs/${lc}.json`, text: `${stateName} JSON` }),
+        el("a", { href: `/data/programs/${lc}.json`, text: `${stateName} data file (for apps)` }),
         " · ",
-        el("a", { href: "/data/programs/us.json", text: "Federal JSON" })
+        el("a", { href: "/data/programs/us.json", text: "Federal data file" })
       ),
       renderProgramPreview(stateDoc, usDoc, selected)
     );

@@ -653,7 +653,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://www.maine.gov/revenue/taxes/income-estate-tax/individual-income-tax-1040me",
     "site": "Maine Revenue Services",
@@ -715,7 +715,7 @@
    "benefit": {
     "summary": "About $310 for each dependent the federal child credit counts, twice that under age 6, reduced at high incomes; refundable since 2024 (PolicyEngine's parameters for tax year 2026)."
    },
-   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites. The calculator estimates it."
+   "notes": "The agency page was found on the state revenue department's own site; the amounts are PolicyEngine's, from the statute and forms it cites."
   }
  ]
 }

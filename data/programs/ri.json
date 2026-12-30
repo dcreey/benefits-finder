@@ -189,7 +189,7 @@
     "food",
     "education"
    ],
-   "who": "Students in Rhode Island public, charter, and state schools who qualify for federal reduced-price school meals (130% to 185% FPL). State funding covers their meal copays so breakfast and lunch are free.",
+   "who": "Students in Rhode Island public, charter, and state schools who qualify for federal reduced-price school meals (130% to 185% of the federal poverty line). State funding covers their meal copays so breakfast and lunch are free.",
    "calculator": {
     "estimates": false,
     "policyengine": {
@@ -794,7 +794,7 @@
    ],
    "last_checked": "2026-12-24",
    "confidence": "partial",
-   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites. The calculator estimates it.",
+   "notes": "The official page was checked; the rate is PolicyEngine's, from the statute and forms it cites.",
    "apply": {
     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-12/2025%201040R%20Instructions%20122025.pdf",
     "site": "RI Division of Taxation",

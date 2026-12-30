@@ -540,7 +540,7 @@
    "categories": [
     "health"
    ],
-   "who": "Low-income Texas men and women (generally up to 250% FPL) who need free or low-cost family planning, contraception, and preventive reproductive health services.",
+   "who": "Low-income Texas men and women (generally up to 250% of the federal poverty line) who need free or low-cost family planning, contraception, and preventive reproductive health services.",
    "calculator": {
     "estimates": false,
     "policyengine": {

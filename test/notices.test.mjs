@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import "../site/vendor/ai-copy.js";
 import { loadAll } from "../tools/validate-programs.mjs";
 import { buildPromptView } from "../site/prompt-builder.js";
-import { longDate, noticeDate, noticesFor } from "../site/notices.js";
+import { IMMIGRATION, longDate, noticeDate, noticesFor } from "../site/notices.js";
 
 const docs = Object.fromEntries(loadAll().map(({ doc }) => [doc.jurisdiction, doc]));
 const STATES = Object.keys(docs).filter((s) => s !== "US");
@@ -48,4 +48,12 @@ test("dates are written out, and a bad date is never shown as one", () => {
 
 test("the prompt tells the AI not to ask for names or numbers", () => {
   assert.match(prompt("OH", "2026-12-30"), /Don't ask for my name, Social Security number, account numbers or address/);
+});
+
+test("the immigration note is sourced and dated, points to free legal help, and tells the AI not to advise or ask", () => {
+  for (const p of IMMIGRATION.points) assert.match(p.source.url, /^https:\/\/www\.(healthcare|justice)\.gov\//);
+  assert.match(noticeDate(IMMIGRATION), /^Checked December 30, 2026 by an AI model$/);
+  const text = prompt("CA", "2026-12-30");
+  assert.match(text, /Don't ask for anyone's immigration status and don't give immigration advice/);
+  assert.match(text, /justice\.gov\/eoir\/list-pro-bono-legal-service-providers/);
 });

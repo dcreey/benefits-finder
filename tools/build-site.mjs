@@ -14,7 +14,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { loadAll } from "./validate-programs.mjs";
-import { noticeDate, noticesFor } from "../site/notices.js";
+import { IMMIGRATION, noticeDate, noticesFor } from "../site/notices.js";
 import { CATEGORY, CONFIDENCE_SHORT, FINDERS, SITE, limitVaries, selectPrograms } from "../site/prompt-builder.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -149,6 +149,12 @@ ${list.map((n) => `<p class="dated" data-until="${n.until}"><strong>${esc(n.titl
 </section>`;
 }
 
+const sourceLink = (s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a>`;
+const immigrationHtml = () => `<details class="panel" id="immigration"><summary>${esc(IMMIGRATION.title)}</summary>
+${IMMIGRATION.points.map((p) => `<p>${esc(p.text)} ${sourceLink(p.source)}${p.also ? ` · ${sourceLink(p.also)}` : ""}</p>`).join("\n")}
+<p class="date">${esc(noticeDate(IMMIGRATION))}. This is general information, not legal advice.</p>
+</details>`;
+
 // ---------------------------------------------------------------- pages
 const pages = []; // { url, lastmod, title }
 function page(url, html, lastmod, title) {
@@ -191,6 +197,8 @@ ${noticesHtml("")}
     </div>
   </div>
 </section>
+
+${immigrationHtml()}
 
 <section class="panel" aria-labelledby="database-heading">
   <h2 id="database-heading">Open database of all US benefits</h2>
@@ -254,6 +262,7 @@ ${noticesHtml(st)}
 <div id="state-ai-prompt" data-state="${st}">
   <p><a class="button" href="/?state=${st}">Get AI prompt for ${esc(name)}</a></p>
 </div>
+${immigrationHtml()}
 <p class="help"><a href="/?state=${st}">Filter this prompt by category</a> · <a href="/programs/?state=${st}">Search ${esc(name)}'s programs</a> · <a href="/data/programs/${lc}.json">${esc(name)} data (JSON)</a> · <a href="/data/">All US benefits database</a></p>
 <p class="notice">Only the agency that runs a program can say whether you qualify. Applying is always free. Programs marked "Unconfirmed" are leads from PolicyEngine's model not yet checked on the agency's own page.</p>
 ${(doc.not_offered || []).map((n) => `<p class="notice">${esc(n.note)} Source: ${n.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>`).join(", ")}.</p>`).join("\n")}

@@ -2,7 +2,7 @@
 // Pure ES module (no DOM), shared by the browser pages and unit tests.
 // Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
 
-import { noticeDate, noticesFor } from "./notices.js";
+import { IMMIGRATION, noticeDate, noticesFor } from "./notices.js";
 
 export const SITE = "https://benefits.usefulailab.org";
 
@@ -200,6 +200,14 @@ export function buildPromptView(stateDoc, usDoc, opts = {}) {
       ],
     },
   ];
+  blocks.push({
+    heading: "If someone in my family isn't a U.S. citizen",
+    lines: [
+      "Don't ask for anyone's immigration status and don't give immigration advice. If I bring it up, share only these facts and send me to the free legal help listed.",
+      ...IMMIGRATION.points.map((p) => `- ${p.text} (${p.source.url})`),
+      `(${noticeDate(IMMIGRATION)})`,
+    ],
+  });
   const notices = noticesFor(st, today);
   if (notices.length) {
     blocks.push({

@@ -103,6 +103,32 @@ export function noticesFor(st, today = localToday()) {
   return [enrollmentNotice(st), medicaidNotice(st)].filter((n) => today <= n.until);
 }
 
+/** For families with immigrants: facts and where to get help, never advice. */
+export const IMMIGRATION = {
+  title: "If someone in your family isn't a U.S. citizen",
+  points: [
+    {
+      text: "Families with different immigration statuses can apply for just the members who qualify. For Medicaid, CHIP and Marketplace plans, agencies can't require the status of family members who aren't applying.",
+      source: { title: "HealthCare.gov: immigrant families", url: "https://www.healthcare.gov/immigrants/immigrant-families/" },
+    },
+    {
+      text: "From January 1, 2027, only green card holders, Cuban or Haitian entrants, and Compact of Free Association (COFA) migrants can get help paying for a Marketplace plan. People with some other statuses can still buy one.",
+      source: { title: "HealthCare.gov: immigration status", url: "https://www.healthcare.gov/immigrants/immigration-status/" },
+    },
+    {
+      text: "The \"public charge\" rule changed on September 18, 2026. It can affect people applying for a green card or to enter the U.S. HealthCare.gov says the government may now count Medicaid, CHIP or Marketplace savings that you or anyone in your household applies for or gets.",
+      source: { title: "HealthCare.gov: lawfully present immigrants", url: "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/" },
+      also: { title: "the rule in the Federal Register", url: "https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility" },
+    },
+    {
+      text: "How this affects you depends on your case. Before you apply for or stop a benefit because of immigration, ask a qualified immigration lawyer or accredited representative. The Justice Department lists free ones by state.",
+      source: { title: "List of free legal service providers", url: "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers" },
+      also: { title: "USCIS: how to find legal help", url: "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/legal-services" },
+    },
+  ],
+  ...READ,
+};
+
 /** "Checked December 30, 2026 by an AI model", or "Not checked yet". */
 export function noticeDate(n) {
   return n.checked ? `Checked ${longDate(n.checked)} by ${n.by}` : "Not checked yet";

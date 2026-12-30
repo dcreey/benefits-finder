@@ -158,7 +158,7 @@ test("selectPrograms separates local programs, deduplicates covered federal prog
   assert.equal(none.latestChecked, "2000-01-01");
   const emptyView = buildPromptView(synthState, synthUs, { today: "2030-01-01", category: "veterans", pageUrl: "https://benefits.usefulailab.org/?state=NY&category=veterans" });
   assert.equal(emptyView.url, "https://benefits.usefulailab.org/?state=NY&category=veterans");
-  assert.equal(emptyView.blocks.length, 1, "empty state and federal tables should be omitted");
+  assert.equal(emptyView.blocks.length, 2, "empty state and federal tables should be omitted");
   const emptyText = LabAiCopy.build(emptyView);
   assert.match(emptyText, /0 state\/local programs and 0 additional federal programs/);
 });

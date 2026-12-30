@@ -4,7 +4,7 @@ A static website that gives you a ready-made prompt for your own AI assistant wi
 
 - `data/programs/<us|xx>.json`: 52 JSON files (federal, 50 states, DC) validated against `data/schema/programs.schema.json` by `node tools/validate-programs.mjs`.
 - `site/`: static client scripts (`prompt-builder.js`, `app.js`, `state-prompt.js`, `directory.js`), `about.html`, `style.css`, and vendored lab kit scripts in `site/vendor/` (`ai-copy.js`, `url-state.js`). Never edit files in `site/vendor/` by hand — re-vendor with `tools/vendor-kit.mjs`.
-- `tools/build-site.mjs` and `build.sh`: generate `dist/` (home AI prompt builder, 51 state pages, searchable `/programs/` directory, 660 program pages, `/data/` downloads, `/about/`, `sitemap.xml`, `llms.txt`).
+- `tools/build-site.mjs` and `build.sh`: generate `dist/` (home AI prompt builder, 51 state pages, searchable `/programs/` directory, 659 program pages, `/data/` downloads, `/about/`, `sitemap.xml`, `llms.txt`).
 - `tools/check-links.mjs`: checks official links in `data/programs/` (run weekly by `.github/workflows/links.yml`).
 - Test and verify with `npm run check && npm test && sh build.sh`.
 - Never ask for, store, or put personal household details in URLs. Only non-personal filter selections (`state`, `category`, `checked`, `q`) belong in query parameters.

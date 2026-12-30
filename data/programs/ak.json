@@ -63,10 +63,11 @@
    ],
    "who": "People in Alaska with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
    "apply": {
-    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
-    "site": "Alaska Division of Public Assistance",
+    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/apply-for-medicaid/",
+    "site": "Alaska Department of Health: Apply for Medicaid",
+    "phone": "800-478-7778",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -81,9 +82,9 @@
    },
    "sources": [
     {
-     "title": "Alaska Division of Public Assistance",
-     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
-     "type": "application"
+     "title": "Alaska Department of Health: Apply for Medicaid",
+     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/apply-for-medicaid/",
+     "type": "agency"
     },
     {
      "title": "Medicaid & CHIP coverage (HealthCare.gov)",
@@ -91,9 +92,9 @@
      "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "confidence": "partial",
-   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+   "notes": "The state's application page was opened 2026-12-30. Income limits aren't listed here: check the official site."
   },
   {
    "id": "ak-chip",
@@ -102,17 +103,21 @@
    "name": {
     "official": "Children's Health Insurance Program (CHIP) in Alaska",
     "plain": "Low-cost health coverage for children",
-    "es": "Seguro médico de bajo costo para niños (CHIP)"
+    "es": "Seguro médico de bajo costo para niños (CHIP)",
+    "also_known_as": [
+     "Denali KidCare"
+    ]
    },
    "categories": [
     "health"
    ],
    "who": "Children in Alaska in families that earn too much for Medicaid.",
    "apply": {
-    "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
-    "site": "Alaska Division of Public Assistance",
+    "url": "https://health.alaska.gov/en/services/denali-kidcare/",
+    "site": "Alaska Denali KidCare",
+    "phone": "800-478-7778",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -127,12 +132,12 @@
    },
    "sources": [
     {
-     "title": "Alaska Division of Public Assistance",
-     "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
-     "type": "application"
+     "title": "Alaska Department of Health: Denali KidCare",
+     "url": "https://health.alaska.gov/en/services/denali-kidcare/",
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "confidence": "partial"
   },
   {

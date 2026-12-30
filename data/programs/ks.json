@@ -66,10 +66,11 @@
    ],
    "who": "People in Kansas with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
    "apply": {
-    "url": "https://www.dcf.ks.gov/services/ees/Pages/Food/FoodAssistance.aspx",
-    "site": "Kansas DCF Food Assistance",
+    "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+    "site": "HealthCare.gov: Medicaid & CHIP",
+    "notes": "Choose Kansas on this federal page for the state agency's contact details, or apply through HealthCare.gov.",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -84,19 +85,14 @@
    },
    "sources": [
     {
-     "title": "Kansas DCF Food Assistance",
-     "url": "https://www.dcf.ks.gov/services/ees/Pages/Food/FoodAssistance.aspx",
-     "type": "application"
-    },
-    {
      "title": "Medicaid & CHIP coverage (HealthCare.gov)",
      "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
      "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "confidence": "partial",
-   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+   "notes": "Kansas's own KanCare pages refuse automated checks, so this links to the federal page that lists each state's agency. Income limits aren't listed here: check the official site."
   },
   {
    "id": "ks-chip",
@@ -112,10 +108,11 @@
    ],
    "who": "Children in Kansas in families that earn too much for Medicaid.",
    "apply": {
-    "url": "https://www.dcf.ks.gov/services/ees/Pages/Food/FoodAssistance.aspx",
-    "site": "Kansas DCF Food Assistance",
+    "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+    "site": "HealthCare.gov: Medicaid & CHIP",
+    "notes": "Choose Kansas on this federal page for the state agency's contact details, or apply through HealthCare.gov.",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -130,13 +127,14 @@
    },
    "sources": [
     {
-     "title": "Kansas DCF Food Assistance",
-     "url": "https://www.dcf.ks.gov/services/ees/Pages/Food/FoodAssistance.aspx",
-     "type": "application"
+     "title": "Medicaid & CHIP coverage (HealthCare.gov)",
+     "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
-   "confidence": "partial"
+   "last_checked": "2026-12-30",
+   "confidence": "partial",
+   "notes": "Kansas's own KanCare pages refuse automated checks, so this links to the federal page that lists each state's agency. Income limits aren't listed here: check the official site."
   },
   {
    "id": "ks-marketplace",

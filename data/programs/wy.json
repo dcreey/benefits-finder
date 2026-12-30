@@ -63,10 +63,11 @@
    ],
    "who": "People in Wyoming with low incomes: children, pregnant people, parents and, depending on the state, other adults; and older adults and people with disabilities through other routes.",
    "apply": {
-    "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/",
-    "site": "Wyoming DFS Food Assistance",
+    "url": "https://health.wyo.gov/healthcarefin/medicaid/",
+    "site": "Wyoming Medicaid",
+    "phone": "1-855-294-2127",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -81,9 +82,9 @@
    },
    "sources": [
     {
-     "title": "Wyoming DFS Food Assistance",
-     "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/",
-     "type": "application"
+     "title": "Wyoming Department of Health: Wyoming Medicaid",
+     "url": "https://health.wyo.gov/healthcarefin/medicaid/",
+     "type": "agency"
     },
     {
      "title": "Medicaid & CHIP coverage (HealthCare.gov)",
@@ -91,9 +92,9 @@
      "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "confidence": "partial",
-   "notes": "The application site is confirmed; income limits come from PolicyEngine's parameters for this state."
+   "notes": "The state's Medicaid page was opened 2026-12-30. Income limits aren't listed here: check the official site."
   },
   {
    "id": "wy-chip",
@@ -102,17 +103,21 @@
    "name": {
     "official": "Children's Health Insurance Program (CHIP) in Wyoming",
     "plain": "Low-cost health coverage for children",
-    "es": "Seguro médico de bajo costo para niños (CHIP)"
+    "es": "Seguro médico de bajo costo para niños (CHIP)",
+    "also_known_as": [
+     "Kid Care CHIP"
+    ]
    },
    "categories": [
     "health"
    ],
    "who": "Children in Wyoming in families that earn too much for Medicaid.",
    "apply": {
-    "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/",
-    "site": "Wyoming DFS Food Assistance",
+    "url": "https://health.wyo.gov/healthcarefin/chip/",
+    "site": "Wyoming Kid Care CHIP",
+    "phone": "1-855-294-2127",
     "check": {
-     "date": "2026-12-24",
+     "date": "2026-12-30",
      "result": "ok"
     }
    },
@@ -127,12 +132,12 @@
    },
    "sources": [
     {
-     "title": "Wyoming DFS Food Assistance",
-     "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/",
-     "type": "application"
+     "title": "Wyoming Department of Health: Kid Care CHIP",
+     "url": "https://health.wyo.gov/healthcarefin/chip/",
+     "type": "agency"
     }
    ],
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "confidence": "partial"
   },
   {

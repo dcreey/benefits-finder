@@ -801,9 +801,9 @@
      "via": "policyengine"
     }
    ],
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
-   "notes": "Verified on nj.gov/treasury/taxation. Refundable credit up to $1,000 per qualifying child age 5 or under.",
+   "notes": "Amounts checked 2026-12-30 on nj.gov/treasury/taxation.",
    "agency": {
     "name": "New Jersey Division of Taxation",
     "url": "https://www.nj.gov/treasury/taxation/"
@@ -815,6 +815,15 @@
     "check": {
      "date": "2026-12-29",
      "result": "ok"
+    }
+   },
+   "benefit": {
+    "summary": "A refundable credit: you can get it even if you owe no state income tax.",
+    "amount": {
+     "max": 1250,
+     "period": "year",
+     "as_of": "2026-01-01",
+     "note": "Per child, tax year 2026, with taxable income of $30,000 or less; $1,000 for tax years 2023 to 2025."
     }
    }
   },

@@ -2,21 +2,21 @@
 
 Pick your state to get a ready-made prompt for your own AI assistant with every federal, state, and local public benefit program we track there — plus official application links — so your AI can help you sort through what your household may qualify for.
 
-Backed by an open database of 660 US benefit programs across all 50 states and DC (`data/programs/`, CC BY 4.0).
+Backed by an open database of 659 US benefit programs across all 50 states and DC (`data/programs/`, CC BY 4.0).
 
 Project page: https://usefulailab.org/projects/benefits-finder
 
 ## What the website does
 
 - **AI prompt builder (`/` and `/<state>/`)**: pick your state (and optional category or checked-only filter) to copy a structured prompt or open Claude, ChatGPT, Grok, or Perplexity using the Useful AI Lab's vendored kit (`site/vendor/ai-copy.js`). The prompt includes every active state, local, and non-duplicate federal program for that state, key eligibility summaries, official links, confidence labels, and instructions telling the AI to ask a few simple questions about your household before sorting programs by priority.
-- **Open database of all benefits (`/programs/`, `/programs/<id>/`, `/data/`)**: browse and filter all 660 federal, state, and local records, view individual program pages with official apply links and sources, or download/link directly to `/data/programs.json`, `/data/programs.csv`, `/data/programs/<us|xx>.json`, `/data/schema/programs.schema.json`, and `/llms.txt`.
+- **Open database of all benefits (`/programs/`, `/programs/<id>/`, `/data/`)**: browse and filter all 659 federal, state, and local records, view individual program pages with official apply links and sources, or download/link directly to `/data/programs.json`, `/data/programs.csv`, `/data/programs/<us|xx>.json`, `/data/schema/programs.schema.json`, and `/llms.txt`.
 - **Private by design**: static files only — no server, no accounts, no cookies, no analytics, and no third-party scripts. The strict Content-Security-Policy in `_headers` blocks external scripts and assets. The site never asks for or stores personal household information; URLs hold only non-personal selections (`state`, `category`, `checked`, `q`) via `site/vendor/url-state.js`.
 
 Only the agency that runs a program can decide whether a household qualifies. Applying for public benefits is always free.
 
 ## The program database
 
-`data/programs/<us|xx>.json`: one file for federal programs and one for each state and DC (52 files, 660 programs). Each record follows `data/schema/programs.schema.json` and includes official and plain names, agency, categories, who it's for, key eligibility details, how to apply, official sources, `last_checked`, and `confidence`:
+`data/programs/<us|xx>.json`: one file for federal programs and one for each state and DC (52 files, 659 programs). Each record follows `data/schema/programs.schema.json` and includes official and plain names, agency, categories, who it's for, key eligibility details, how to apply, official sources, `last_checked`, and `confidence`:
 
 - **`confirmed`**: checked directly on the official site.
 - **`partial`**: the program and its official application page were checked, with some details from federal rules or PolicyEngine.

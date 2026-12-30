@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Checks every file in data/programs/ against data/schema/programs.schema.json, plus the rules a schema can't say:
 // ids are unique across all files and start with the file's jurisdiction, federal_program names a federal record,
-// a record the calculator estimates names its result, and every link is https.
+// a record the calculator estimates names its result, a confirmed record has only sources we opened and an apply link
+// whose last check was ok, and every link is https.
 // Usage: node tools/validate-programs.mjs   (exit 1 on any error). No dependencies: it implements the part of
 // JSON Schema 2020-12 the schema uses (type, enum, const, required, properties, additionalProperties, items,
 // minItems, uniqueItems, minLength, pattern, minimum, exclusiveMinimum, $ref to #/$defs).
@@ -73,7 +74,8 @@ export function check(files = loadAll()) {
       if (p.id && !p.id.startsWith(`${String(doc.jurisdiction).toLowerCase()}-`)) errors.push(`${at}: id must start with ${String(doc.jurisdiction).toLowerCase()}-`);
       if (p.federal_program && !federal.has(p.federal_program)) errors.push(`${at}: federal_program ${p.federal_program} isn't a federal record`);
       if (p.calculator?.estimates && !p.calculator.result) errors.push(`${at}: estimates is true but there is no result key`);
-      if (p.confidence === "confirmed" && p.apply?.check && p.apply.check.result !== "ok") errors.push(`${at}: confirmed, but its apply link's last check was ${p.apply.check.result}`);
+      if (p.confidence === "confirmed" && p.apply?.url && p.apply.check?.result !== "ok") errors.push(`${at}: confirmed, but its apply link's last check was ${p.apply.check?.result || "missing"}`);
+      if (p.confidence === "confirmed" && (p.sources || []).some((s) => s.via)) errors.push(`${at}: confirmed, but a source marked "via" hasn't been opened by us`);
       if (p.confidence !== "unconfirmed" && !(p.sources || []).some((s) => !s.via) && !p.apply?.url) errors.push(`${at}: ${p.confidence} needs a source we checked (one without "via")`);
     }
   }

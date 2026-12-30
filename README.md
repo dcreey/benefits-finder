@@ -18,7 +18,7 @@ Only the agency that runs a program can decide whether a household qualifies. Ap
 
 `data/programs/<us|xx>.json`: one file for federal programs and one for each state and DC (52 files, 659 programs). Each record follows `data/schema/programs.schema.json` and includes official and plain names, agency, categories, who it's for, key eligibility details, how to apply, official sources, `last_checked`, and `confidence`:
 
-- **`confirmed`**: checked directly on the official site.
+- **`confirmed`**: checked directly on the official site, with every listed source opened by us and a working application link (enforced by the validator).
 - **`partial`**: the program and its official application page were checked, with some details from federal rules or PolicyEngine.
 - **`unconfirmed`**: a lead seeded from [PolicyEngine US](https://github.com/PolicyEngine/policyengine-us) and the official government documents it cites, not yet checked on the agency's own page — clearly labeled so users and AI treat it as a lead to verify.
 

@@ -241,7 +241,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dphhs.mt.gov.",
    "agency": {
     "name": "Montana Department of Public Health and Human Services (DPHHS)",
@@ -323,7 +323,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dphhs.mt.gov.",
    "agency": {
     "name": "Montana Department of Public Health and Human Services (DPHHS)",
@@ -404,7 +404,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dphhs.mt.gov.",
    "agency": {
     "name": "Montana Department of Public Health and Human Services (DPHHS)",
@@ -470,7 +470,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via SSA POMS. Applies only to SSI recipients in specific certified care facilities; no supplement is paid for independent community living.",
    "agency": {
     "name": "Montana DPHHS / Social Security Administration",
@@ -560,7 +560,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on uid.dli.mt.gov and uiclaimant.mt.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

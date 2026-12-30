@@ -267,7 +267,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.ne.gov and iserve.nebraska.gov. Aid to Dependent Children (ADC) is Nebraska's TANF cash assistance program.",
    "agency": {
     "name": "Nebraska Department of Health and Human Services (DHHS)",
@@ -353,7 +353,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.ne.gov.",
    "agency": {
     "name": "Nebraska Department of Health and Human Services (DHHS)",
@@ -439,7 +439,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.ne.gov.",
    "agency": {
     "name": "Nebraska Department of Health and Human Services (DHHS)",
@@ -525,7 +525,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.ne.gov. Cooling assistance component of Nebraska LIHEAP.",
    "agency": {
     "name": "Nebraska Department of Health and Human Services (DHHS)",
@@ -613,7 +613,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.ne.gov. State-administered cash supplement for low-income aged, blind, or disabled Nebraskans.",
    "agency": {
     "name": "Nebraska Department of Health and Human Services (DHHS)",
@@ -698,7 +698,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dol.nebraska.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

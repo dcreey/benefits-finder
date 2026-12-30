@@ -249,7 +249,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Georgia's TANF program providing temporary monthly cash assistance and employment support to eligible families with children.",
    "agency": {
     "name": "Georgia Department of Human Services, Division of Family & Children Services (DFCS)",
@@ -335,7 +335,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Georgia's CCDF-funded child care subsidy program helping eligible families pay for early learning and child care.",
    "agency": {
     "name": "Georgia Department of Early Care and Learning (DECAL)",
@@ -416,7 +416,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides seasonal home heating, cooling, and energy crisis bill assistance through local Community Action Agencies across Georgia.",
    "agency": {
     "name": "Georgia Department of Human Services, Division of Family & Children Services (DFCS)",
@@ -497,7 +497,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Regular summer cooling assistance component of Georgia's LIHEAP program, administered locally by Community Action Agencies.",
    "agency": {
     "name": "Georgia Department of Human Services, Division of Family & Children Services (DFCS)",
@@ -549,7 +549,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Georgia does not offer a general monthly cash supplement for SSI recipients living in the community; SSA lists Georgia's limited state supplementation only for narrow residential/institutional exceptions.",
    "agency": {
     "name": "Social Security Administration & Georgia Department of Human Services",
@@ -602,7 +602,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides a monthly bill discount (such as $33.50/month under Rider Schedule IQD-1) for income-qualified Georgia Power residential electric customers.",
    "agency": {
     "name": "Georgia Power",
@@ -687,7 +687,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary unemployment compensation benefits administered by the Georgia Department of Labor.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

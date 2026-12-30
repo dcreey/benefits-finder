@@ -232,3 +232,19 @@ These are fixed in the parameter bundle's `periods`. They move when the bundle i
 - Removed `App/`, `BenefitsKit/`, XcodeGen/TestFlight tooling, iOS screenshots, Swift/macOS CI jobs, `rules/`, `tools/policyengine-reference/`, and the golden calculator fixtures.
 - Kept `LICENSE` as AGPL-3.0 (existing repository license + PolicyEngine-seeded program metadata and citations in `data/programs/`); program data remains CC BY 4.0.
 
+**D37. A state record replaces a federal program only when it is that program, run by the state.**
+- An audit found that any state record linked to a federal program hid it. SSI was missing in 45 states and DC, EITC in 31, school meals in 31 and the Child Tax Credit in 17, mostly because of small state add-ons.
+- Replaced by the state's record: SNAP, Medicaid, CHIP, TANF, child care assistance (CCDF), LIHEAP and unemployment insurance.
+- Always kept: SSI, EITC, Child Tax Credit, school meals, Head Start and the premium tax credit. Marketplace records say where to buy insurance; the credit and its income rule are federal.
+- Two exceptions: California's CalWORKs child care serves only CalWORKs families, and Michigan's Home Heating Credit is a tax credit, so CCDF and LIHEAP stay listed there.
+- When in doubt, the federal program stays. A test fails if a state record links to a federal program with no decision.
+
+**D38. A state record shows only its own income limit.**
+- The prompt used to fall back to the federal limit, which was wrong in many states (Ohio's heating help is 175% of the poverty line, not 150%). Now it shows the state's limit with its conditions, or says the limit varies.
+- The prompt tells the AI never to rule anyone out on a limit that isn't listed.
+- State SNAP limits aren't filled in: USDA's table refused an automated read on 2026-12-30, so nobody has checked it for this database.
+
+**D39. `confirmed` is enforced by rule.**
+- A confirmed record has no source marked `via` (a document nobody here has opened) and, if it has an apply link, that link's last recorded check was `ok`.
+- Commit fd9052b had marked 372 records confirmed; those that break the rule went back to `partial` on 2026-12-30 by script. Their dates and sources weren't changed.
+- `tools/validate-programs.mjs` and a test enforce it.

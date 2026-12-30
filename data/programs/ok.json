@@ -219,7 +219,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides time-limited monthly cash assistance and employment support services through Oklahoma Human Services (OKDHS).",
    "apply": {
     "url": "https://www.okdhslive.org/",
@@ -301,7 +301,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by Oklahoma Human Services; families may have a sliding-scale monthly copayment based on household size and income.",
    "apply": {
     "url": "https://www.okdhslive.org/",
@@ -383,7 +383,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "OKDHS opens separate annual enrollment windows for Winter Heating, Summer Cooling, and the Energy Crisis Assistance Program (ECAP).",
    "apply": {
     "url": "https://www.okdhslive.org/",
@@ -466,7 +466,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Seasonal summer cooling component of Oklahoma LIHEAP administered by OKDHS.",
    "apply": {
     "url": "https://www.okdhslive.org/",
@@ -533,7 +533,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement administered by Oklahoma Human Services alongside SoonerCare eligibility.",
    "apply": {
     "url": "https://www.okdhslive.org/",
@@ -613,7 +613,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Oklahoma Employment Security Commission (OESC).",
    "federal_program": "us-unemployment-insurance",
    "apply": {

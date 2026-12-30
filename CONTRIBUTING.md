@@ -26,13 +26,14 @@ Ground rules:
    }
    ```
    - `id`: the jurisdiction in lower case, a dash, a short slug. Never change or reuse an id, because pages link to it.
-   - `federal_program`: for a state's version of a federal program (its TANF, its LIHEAP), the federal record's id.
+   - `federal_program`: for a state's version of a federal program (its TANF, its LIHEAP) or a state add-on to one (its EITC), the federal record's id. Only a state's version of a state-run program replaces the federal one in a state's list; the lists are in `site/prompt-builder.js`.
+   - `eligibility.income_limit`: the state's own limit only. Never copy the federal limit; if you can't find the state's, leave it out.
    - `apply`: the official page where people apply, and a phone number if the agency publishes one.
 3. Verify:
    - Open every link yourself.
    - Check each fact you add (income limits, amounts, ages) on the source you cite, and note the date in `last_checked`.
    - For amounts, give `as_of`.
-   - Use `confirmed` only when everything in the record is on the cited official pages. Use `partial` when the program and its official page are confirmed but some details aren't. Use `unconfirmed` when you haven't seen the official page.
+   - Use `confirmed` only when everything in the record is on the cited official pages, no source still has `via`, and the apply link's last check is `ok` (the validator enforces the last two). Use `partial` when the program and its official page are confirmed but some details aren't. Use `unconfirmed` when you haven't seen the official page.
 4. Run the checks:
    ```sh
    npm run check

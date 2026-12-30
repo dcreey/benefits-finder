@@ -377,7 +377,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via NY OTDA and mybenefits.ny.gov. Family Assistance is New York's TANF cash assistance program.",
    "agency": {
     "name": "New York State Office of Temporary and Disability Assistance (OTDA)",
@@ -458,7 +458,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via NY OCFS (ocfs.ny.gov).",
    "agency": {
     "name": "New York State Office of Children and Family Services (OCFS)",
@@ -540,7 +540,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via NY OTDA and mybenefits.ny.gov. New York's LIHEAP program covering Regular, Emergency, Heating Equipment, and Cooling Assistance benefits.",
    "agency": {
     "name": "New York State Office of Temporary and Disability Assistance (OTDA)",
@@ -599,7 +599,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via NY OTDA (otda.ny.gov). State-administered monthly cash supplement paid in addition to federal SSI.",
    "agency": {
     "name": "New York State Office of Temporary and Disability Assistance (OTDA)",
@@ -646,7 +646,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via NYSERDA (nyserda.ny.gov). Point-of-sale electric vehicle rebate of up to $2,000 depending on electric range and MSRP.",
    "agency": {
     "name": "New York State Energy Research and Development Authority (NYSERDA)",
@@ -727,7 +727,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on ny.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -980,7 +980,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on tax.ny.gov. Enacted as a one-time 2022 supplemental payment equal to 25% of 2021 NY EITC (or Noncustodial Parent EIC) for eligible filers; regular NY EITC continues separately.",
    "status": "ended",
    "agency": {

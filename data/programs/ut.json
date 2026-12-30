@@ -311,7 +311,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Utah Department of Workforce Services Office of Child Care.",
    "apply": {
     "url": "https://jobs.utah.gov/",
@@ -388,7 +388,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Utah's LIHEAP home energy assistance program administered by the Utah Department of Workforce Services.",
    "apply": {
     "url": "https://jobs.utah.gov/heat/",
@@ -505,7 +505,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Utah Department of Workforce Services Unemployment Insurance Division.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -583,7 +583,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Nonrefundable Utah state Child Tax Credit enacted under Utah Code § 59-10-1047 and administered by the Utah State Tax Commission.",
    "apply": {
     "url": "https://tax.utah.gov/commission/econstats/income/credits-checkoffs/",

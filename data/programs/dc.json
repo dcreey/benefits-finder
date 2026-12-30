@@ -344,7 +344,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash assistance, employment coaching, and supportive services to eligible DC families with children.",
    "agency": {
     "name": "DC Department of Human Services (DHS)",
@@ -470,7 +470,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides a one-time regular energy benefit (typically $250–$1,800) paid directly to utility vendors plus emergency crisis assistance for disconnection notices.",
    "agency": {
     "name": "DC Department of Energy & Environment (DOEE)",
@@ -701,7 +701,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary unemployment insurance benefits administered by the DC Department of Employment Services.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -773,7 +773,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Statutory refundable credit of up to $420 per child under 6 (up to 3 children, indexed for inflation). Because the FY 2026 budget initially repealed it and temporary legislation (D.C. Law 26-89) amended it, check current OTR filing instructions.",
    "agency": {
     "name": "DC Office of Tax and Revenue (OTR)",

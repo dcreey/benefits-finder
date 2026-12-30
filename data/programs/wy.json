@@ -269,7 +269,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Wyoming's Child Care Purchase of Service subsidy program administered by the Wyoming Department of Family Services.",
    "apply": {
     "url": "https://dfs.wyo.gov/services/family-services/child-care/",
@@ -340,7 +340,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Wyoming Department of Family Services.",
    "apply": {
     "url": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistance-program-lieap/",
@@ -401,7 +401,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement for eligible SSI recipients under W.S. 42-2-103(d) and Wyoming Eligibility Online Manual M1804.",
    "apply": {
     "url": "https://ecom.wyo.gov/m1800-other-programs/m1804-state-supplemental-payments",
@@ -486,7 +486,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Wyoming Department of Workforce Services (DWS) via WYUI.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

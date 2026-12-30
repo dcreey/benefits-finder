@@ -2,6 +2,7 @@
 // tools/validate-programs.mjs, and the validator itself catches the mistakes it's meant to.
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { validate, check, loadAll } from "../tools/validate-programs.mjs";
 
 test("every program file is valid", () => {
@@ -58,4 +59,31 @@ test("every state and DC either has a state EITC program record or a sourced 'no
   }
   assert.equal(withEitc, 33);
   assert.equal(withoutEitc, 18);
+});
+
+test("'confirmed' means every source was opened by us and the apply link's last check was ok", () => {
+  const files = loadAll();
+  for (const p of files.flatMap((f) => f.doc.programs)) {
+    if (p.confidence !== "confirmed") continue;
+    assert.ok(p.sources.length && !p.sources.some((s) => s.via), `${p.id}: confirmed with a source nobody has opened`);
+    if (p.apply?.url) assert.equal(p.apply.check?.result, "ok", `${p.id}: confirmed without a passing apply link check`);
+  }
+
+  // The validator (run in CI) enforces it too.
+  const doc = structuredClone(files.find((f) => f.doc.jurisdiction === "TX").doc);
+  const [a, b] = doc.programs.filter((p) => p.confidence === "confirmed" && p.apply?.check);
+  a.sources.push({ title: "Unopened", url: "https://example.gov/", type: "agency", via: "policyengine" });
+  delete b.apply.check;
+  const us = files.find((f) => f.doc.jurisdiction === "US");
+  const errors = check([us, { file: "tx.json", doc }]).errors;
+  assert.equal(errors.length, 2, errors.join("\n"));
+  assert.match(errors.join("\n"), /hasn't been opened/);
+  assert.match(errors.join("\n"), /last check was missing/);
+});
+
+test("the README's program count matches the database", () => {
+  const n = loadAll().reduce((sum, f) => sum + f.doc.programs.length, 0);
+  const counts = [...fs.readFileSync(new URL("../README.md", import.meta.url), "utf8").matchAll(/(\d{3,}) (?:US benefit |federal, state, and local |)(?:programs|records)/g)].map((m) => Number(m[1]));
+  assert.ok(counts.length >= 3);
+  for (const c of counts) assert.equal(c, n);
 });

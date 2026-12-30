@@ -208,7 +208,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on michigan.gov. Provides free school breakfast and lunch to students at participating public schools statewide.",
    "agency": {
     "name": "Michigan Department of Education (MDE)",
@@ -272,7 +272,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on michigan.gov. FIP is Michigan's TANF temporary cash assistance program.",
    "agency": {
     "name": "Michigan Department of Health and Human Services (MDHHS)",
@@ -358,7 +358,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on michigan.gov. Officially the Child Development and Care (CDC) program.",
    "agency": {
     "name": "Michigan Department of Health and Human Services (MDHHS)",
@@ -409,7 +409,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on michigan.gov. Refundable state heating assistance credit funded in part by LIHEAP and issued via energy draft or direct credit.",
    "agency": {
     "name": "Michigan Department of Treasury",
@@ -476,7 +476,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via Michigan MDHHS Bridges Eligibility Manual (BEM 660). Independent-living SSP is issued quarterly (March, June, September, December).",
    "agency": {
     "name": "Michigan Department of Health and Human Services (MDHHS)",
@@ -561,7 +561,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on michigan.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

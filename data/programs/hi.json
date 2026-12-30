@@ -270,7 +270,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash assistance and First-To-Work employment services for eligible families with children.",
    "agency": {
     "name": "Hawaiʻi Department of Human Services, Benefit, Employment & Support Services Division (BESSD)",
@@ -344,7 +344,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Child Care Connection Hawaiʻi (CCCH) subsidizes monthly child care costs for eligible working and student families.",
    "agency": {
     "name": "Hawaiʻi Department of Human Services, Benefit, Employment & Support Services Division (BESSD)",
@@ -425,7 +425,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Officially called the Hawaiʻi Home Energy Assistance Program (H-HEAP); provides one annual utility bill credit (regular Energy Credit or Energy Crisis Intervention) per household through island Community Action Agencies.",
    "agency": {
     "name": "Hawaiʻi Department of Human Services (DHS)",
@@ -507,7 +507,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Supplements federal SSI specifically for eligible aged, blind, or disabled residents living in licensed Adult Residential Care Homes or similar supervised care settings.",
    "agency": {
     "name": "Hawaiʻi Department of Human Services & Social Security Administration",
@@ -589,7 +589,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary unemployment compensation benefits administered by the Hawaiʻi Department of Labor and Industrial Relations.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

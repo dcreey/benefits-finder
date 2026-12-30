@@ -301,7 +301,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Vermont's TANF cash assistance and family support program administered by DCF Economic Services Division.",
    "apply": {
     "url": "https://dcf.vermont.gov/benefits/reachup",
@@ -419,7 +419,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Vermont's LIHEAP heating program; eligibility can also qualify households for weatherization and higher 3SquaresVT (SNAP) benefits.",
    "apply": {
     "url": "https://dcf.vermont.gov/benefits/fuel",
@@ -503,7 +503,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement added to federal SSI under 33 V.S.A. Chapter 13, with amounts based on living arrangement.",
    "apply": {
     "url": "https://www.ssa.gov/ssi",
@@ -583,7 +583,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Vermont Department of Labor.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -662,7 +662,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded health insurance premium subsidy administered by the Department of Vermont Health Access through Vermont Health Connect.",
    "apply": {
     "url": "https://info.healthconnect.vermont.gov/financial-help",

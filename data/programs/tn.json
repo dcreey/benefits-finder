@@ -295,7 +295,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Tennessee Department of Human Services to help eligible families pay for child care through direct payments to participating providers.",
    "apply": {
     "url": "https://onedhs.tn.gov/",
@@ -348,7 +348,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered statewide by the Tennessee Housing Development Agency (THDA) through local agencies covering all 95 counties.",
    "apply": {
     "url": "https://thda.org/help-for-homeowners/low-income-home-energy-assistance-program-liheap/",
@@ -427,7 +427,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Tennessee Department of Labor and Workforce Development via Jobs4TN.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

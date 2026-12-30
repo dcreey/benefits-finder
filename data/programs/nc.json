@@ -288,7 +288,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on ncdhhs.gov. Work First is North Carolina's TANF program, offering cash assistance, diversion aid, and work support.",
    "agency": {
     "name": "North Carolina Department of Health and Human Services (NCDHHS)",
@@ -420,7 +420,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on ncdhhs.gov. Provides a one-time vendor payment toward winter heating bills.",
    "agency": {
     "name": "North Carolina Department of Health and Human Services (NCDHHS)",
@@ -497,7 +497,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on ncdhhs.gov. State-and-county funded cash supplement for eligible older and disabled adults in adult care homes or Special Assistance In-Home.",
    "agency": {
     "name": "North Carolina Department of Health and Human Services (NCDHHS)",
@@ -582,7 +582,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on des.nc.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -649,7 +649,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on ncdor.gov. North Carolina repealed the Credit for Children and replaced it with an income-tiered Child Deduction.",
    "status": "ended",
    "agency": {

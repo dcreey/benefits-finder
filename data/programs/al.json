@@ -220,7 +220,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Alabama's TANF cash assistance and JOBS employment-preparation program, administered through county DHR offices.",
    "agency": {
     "name": "Alabama Department of Human Resources",
@@ -289,7 +289,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Subsidizes child care costs for eligible working and student families; parents pay a sliding-scale weekly copayment based on income and family size.",
    "agency": {
     "name": "Alabama Department of Human Resources, Child Care Services Division",
@@ -364,7 +364,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides regular winter heating, summer cooling, and crisis utility assistance through local Community Action Agencies across Alabama.",
    "agency": {
     "name": "Alabama Department of Economic and Community Affairs (ADECA)",
@@ -439,7 +439,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "The regular summer cooling component of Alabama's LIHEAP program, helping eligible households pay warm-weather electric bills.",
    "agency": {
     "name": "Alabama Department of Economic and Community Affairs (ADECA)",
@@ -576,7 +576,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Temporary weekly unemployment compensation benefits administered by the Alabama Department of Labor.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

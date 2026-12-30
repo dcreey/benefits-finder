@@ -299,7 +299,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Florida's CCDF-funded child care and early education financial assistance program administered with local Early Learning Coalitions.",
    "agency": {
     "name": "Florida Department of Education, Division of Early Learning",
@@ -380,7 +380,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Helps income-qualified Florida households pay regular electric/heating bills, resolve disconnection crises, and cover weather-related energy emergencies.",
    "agency": {
     "name": "FloridaCommerce (Florida Department of Commerce)",
@@ -508,7 +508,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Florida's Unemployment Insurance program (officially called Reemployment Assistance), providing temporary weekly wage-replacement payments.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

@@ -280,7 +280,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Helps eligible families pay for state-registered child care providers on a sliding-scale copayment basis.",
    "agency": {
     "name": "Idaho Department of Health and Welfare (IDHW)",
@@ -361,7 +361,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides one-time winter heating payments directly to utility/fuel vendors, year-round crisis heating aid, and weatherization referrals through local Community Action Agencies.",
    "agency": {
     "name": "Idaho Department of Health and Welfare (IDHW)",
@@ -493,7 +493,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Temporary weekly unemployment compensation benefits administered by the Idaho Department of Labor.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -572,7 +572,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Ended: Idaho Code § 63-3029L sunsetted on January 1, 2026 and is no longer available for tax year 2026 and later.",
    "status": "ended",
    "agency": {

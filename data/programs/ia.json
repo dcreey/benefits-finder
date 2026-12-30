@@ -211,7 +211,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Iowa's TANF program providing temporary monthly cash assistance (generally up to 60 months lifetime) along with PROMISE JOBS employment services.",
    "agency": {
     "name": "Iowa Department of Health and Human Services (HHS)",
@@ -286,7 +286,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Helps eligible working and student families pay for child care with approved providers; FIP recipients automatically meet financial eligibility.",
    "agency": {
     "name": "Iowa Department of Health and Human Services (HHS)",
@@ -372,7 +372,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides a one-time winter heating bill payment paid directly to the utility or fuel vendor, plus crisis utility help through local Community Action Agencies.",
    "agency": {
     "name": "Iowa Department of Health and Human Services (HHS)",
@@ -455,7 +455,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Iowa's state supplement program supporting eligible aged, blind, or disabled residents with monthly cash payments or care-setting assistance.",
    "agency": {
     "name": "Iowa Department of Health and Human Services (HHS)",
@@ -540,7 +540,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary unemployment compensation benefits administered by Iowa Workforce Development.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

@@ -257,7 +257,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary cash assistance and employment support services through the South Dakota Department of Social Services.",
    "apply": {
     "url": "https://dss.sd.gov/economicassistance/tanf.aspx",
@@ -334,7 +334,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the South Dakota Department of Social Services Division of Child Care Services.",
    "apply": {
     "url": "https://dss.sd.gov/childcare/childcareassistance/",
@@ -416,7 +416,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "South Dakota's Low Income Energy Assistance Program (LIEAP) helps eligible households pay heating fuel and utility costs.",
    "apply": {
     "url": "https://dss.sd.gov/economicassistance/energyassistance/",
@@ -494,7 +494,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Optional state supplement administered by South Dakota DSS for eligible SSI recipients, with higher payment tiers for assisted living and adult foster care.",
    "apply": {
     "url": "https://dss.sd.gov/economicassistance/",
@@ -568,7 +568,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Officially called Reemployment Assistance (formerly Unemployment Insurance) and administered by the South Dakota Department of Labor and Regulation.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

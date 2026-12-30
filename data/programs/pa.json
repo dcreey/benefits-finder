@@ -265,7 +265,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary cash assistance and employment support services through the Pennsylvania Department of Human Services.",
    "apply": {
     "url": "https://www.compass.dhs.pa.gov/",
@@ -388,7 +388,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Offers seasonal Cash Grants and Crisis Grants through PA DHS to help low-income households pay heating bills or resolve heating emergencies.",
    "apply": {
     "url": "https://www.compass.dhs.pa.gov/",
@@ -447,7 +447,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement paid by PA DHS on top of federal SSI, with payment levels varying by living arrangement.",
    "apply": {
     "url": "https://www.ssa.gov/ssi",
@@ -533,7 +533,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Pennsylvania Department of Labor & Industry.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

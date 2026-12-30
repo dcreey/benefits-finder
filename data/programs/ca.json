@@ -380,7 +380,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "California's Home Energy Assistance Program (HEAP) under LIHEAP provides one-time utility bill payments, crisis intervention (ECIP), and weatherization through local service providers.",
    "agency": {
     "name": "California Department of Community Services and Development (CSD)",
@@ -465,7 +465,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "California augments federal SSI with a state-funded SSP payment paid automatically alongside federal SSI by the Social Security Administration.",
    "agency": {
     "name": "California Department of Social Services (CDSS)",
@@ -523,7 +523,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded affordability assistance administered through Covered California to reduce monthly premiums and out-of-pocket costs alongside federal ACA tax credits.",
    "agency": {
     "name": "Covered California",
@@ -579,7 +579,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Ended: CVRP closed to new applications on November 8, 2023 after exhausting program funds.",
    "status": "ended",
    "agency": {
@@ -653,7 +653,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "A 100% state-funded monthly cash assistance program providing SSI/SSP-equivalent support to eligible aged, blind, and disabled immigrants.",
    "agency": {
     "name": "California Department of Social Services (CDSS)",
@@ -726,7 +726,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Statewide monthly supplement (paid to the placement provider, or directly to non-minor dependents in a Supervised Independent Living Placement) to support a foster youth's child.",
    "agency": {
     "name": "California Department of Social Services (CDSS)",
@@ -793,7 +793,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides an amount equal to three months of the Infant Supplement directly to pregnant foster youth to help prepare for their baby's arrival.",
    "agency": {
     "name": "California Department of Social Services (CDSS)",
@@ -861,7 +861,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides a 30%–35% monthly discount on electricity bills and a 20% discount on natural gas bills for income-qualified utility customers.",
    "agency": {
     "name": "California Public Utilities Commission (CPUC)",
@@ -923,7 +923,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides an 18% monthly discount on electricity bills for income-qualified households just above CARE income limits (expanded by SB 1130 beyond 3+ person households).",
    "agency": {
     "name": "California Public Utilities Commission (CPUC)",
@@ -1008,7 +1008,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary wage-replacement benefits administered by the California Employment Development Department.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -1106,7 +1106,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "County-funded monthly cash aid, housing support, and START employment services (9 months per 12-month period for employable adults; unemployable adults are exempt from the time limit).",
    "agency": {
     "name": "Los Angeles County Department of Public Social Services (DPSS)",
@@ -1169,7 +1169,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "County-funded temporary cash assistance (structured as a repayable loan) for eligible indigent Marin County adults.",
    "agency": {
     "name": "Marin County Health and Human Services",
@@ -1333,7 +1333,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Riverside County's local LIHEAP administration providing one-time utility payment assistance, crisis help for shut-off notices, and weatherization.",
    "agency": {
     "name": "Community Action Partnership (CAP) of Riverside County",
@@ -1381,7 +1381,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Sharing Households Assist Riverside's Energy (SHARE) provides monthly electric and water bill credits and deposit/emergency help for income-qualified RPU customers.",
    "agency": {
     "name": "Riverside Public Utilities (RPU)",
@@ -1449,7 +1449,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "County-funded public assistance loan program providing temporary cash aid for basic needs to indigent San Bernardino County adults.",
    "agency": {
     "name": "San Bernardino County Transitional Assistance Department (TAD)",
@@ -1500,7 +1500,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "County-funded repayable cash assistance (up to 3 months in a 12-month period for employable adults; exemptions for disabled adults, seniors 64+, and former foster youth).",
    "agency": {
     "name": "Alameda County Social Services Agency",
@@ -1556,7 +1556,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash aid and employment services (6-month limit within a 12-month period for employable adults; exemptions for unemployable adults).",
    "agency": {
     "name": "San Mateo County Human Services Agency",
@@ -1757,7 +1757,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Ended: SFHSA confirms the local San Francisco Working Families Credit program has ended; residents can still use SFHSA Free Tax Help to claim federal and California state credits.",
    "status": "ended",
    "agency": {

@@ -270,7 +270,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nj.gov. Provides temporary cash assistance, housing and child care support, and employment services.",
    "agency": {
     "name": "New Jersey Department of Human Services (DHS)",
@@ -351,7 +351,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on childcarenj.gov (NJ DHS).",
    "agency": {
     "name": "New Jersey Department of Human Services (DHS)",
@@ -433,7 +433,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nj.gov/dca.",
    "agency": {
     "name": "New Jersey Department of Community Affairs (DCA)",
@@ -520,7 +520,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nj.gov/dca. Provides cooling assistance for eligible LIHEAP households with a verified medical necessity.",
    "agency": {
     "name": "New Jersey Department of Community Affairs (DCA)",
@@ -574,7 +574,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via SSA's official New Jersey SSI publication. Federally administered by SSA alongside federal SSI.",
    "agency": {
     "name": "New Jersey DHS / Social Security Administration",
@@ -642,7 +642,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nj.gov/getcoverednj. State-funded Marketplace premium subsidies.",
    "apply": {
     "url": "https://www.nj.gov/getcoverednj/financialhelp/premiums/",
@@ -723,7 +723,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nj.gov/labor.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -802,7 +802,7 @@
     }
    ],
    "last_checked": "2026-12-30",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Amounts checked 2026-12-30 on nj.gov/treasury/taxation.",
    "agency": {
     "name": "New Jersey Division of Taxation",

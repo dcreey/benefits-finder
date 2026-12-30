@@ -280,7 +280,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the WV DoHS Bureau for Family Assistance through regional Child Care Resource and Referral agencies.",
    "apply": {
     "url": "https://www.wvpath.wv.gov/",
@@ -338,7 +338,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "West Virginia's LIHEAP energy assistance program administered by the WV DoHS Bureau for Family Assistance.",
    "apply": {
     "url": "https://www.wvpath.wv.gov/",
@@ -418,7 +418,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by WorkForce West Virginia.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

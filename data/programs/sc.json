@@ -257,7 +257,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Family Independence (FI) is South Carolina's TANF cash assistance and employment preparation program administered by SC DSS.",
    "apply": {
     "url": "https://benefitsportal.dss.sc.gov/",
@@ -369,7 +369,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the South Carolina Office of Economic Opportunity through local Community Action Agencies across the state.",
    "apply": {
     "url": "https://oeo.sc.gov/managedsites/prd/oeo/liheap.html",
@@ -440,7 +440,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Cooling-season Direct Assistance component of South Carolina's LIHEAP program administered through SC OEO and local Community Action Agencies.",
    "apply": {
     "url": "https://oeo.sc.gov/managedsites/prd/oeo/liheap.html",
@@ -568,7 +568,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the South Carolina Department of Employment and Workforce (SC DEW).",
    "federal_program": "us-unemployment-insurance",
    "apply": {

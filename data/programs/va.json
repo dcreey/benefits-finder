@@ -249,7 +249,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash assistance and employment support (VIEW) through the Virginia Department of Social Services.",
    "apply": {
     "url": "https://commonhelp.virginia.gov/",
@@ -331,7 +331,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Overseen by the Virginia Department of Education and administered locally by Departments of Social Services.",
    "apply": {
     "url": "https://commonhelp.virginia.gov/",
@@ -413,7 +413,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Virginia's LIHEAP program administered by VDSS with separate seasonal windows for Fuel, Crisis, and Cooling Assistance.",
    "apply": {
     "url": "https://commonhelp.virginia.gov/",
@@ -477,7 +477,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Summer Cooling Assistance component of Virginia's Energy Assistance Program (LIHEAP).",
    "apply": {
     "url": "https://commonhelp.virginia.gov/",
@@ -561,7 +561,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Overseen by the Virginia Department for Aging and Rehabilitative Services (DARS) and administered by local Departments of Social Services.",
    "apply": {
     "url": "https://commonhelp.virginia.gov/",
@@ -641,7 +641,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Virginia Employment Commission (VEC).",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -807,7 +807,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Non-refundable Virginia EITC option under Code of Virginia § 58.1-339.8; mutually exclusive with the refundable VA EITC and Credit for Low-Income Individuals.",
    "apply": {
     "url": "https://www.tax.virginia.gov/low-income-individuals-credit",

@@ -373,7 +373,7 @@ const FIELDS = [
   ["jurisdiction", "US for federal programs, or the state's two-letter code (DC included)."],
   ["locality", "City or county, for local programs."],
   ["status", "active (default) or ended."],
-  ["federal_program", "For a state's version of a federal program, the federal record's id."],
+  ["federal_program", "The related federal record's id, for a state's version of a federal program or a state add-on to one."],
   ["name.official / plain / also_known_as / es", "The official name, a plain-language description, other names, and Spanish."],
   ["agency.name / url", "Who runs it."],
   ["categories", Object.keys(CATEGORY).join(", ") + "; the first is the main one."],
@@ -386,7 +386,7 @@ const FIELDS = [
   ["calculator", "Legacy metadata from the earlier calculator, plus PolicyEngine's program id and variable reference where applicable."],
   ["sources", "Official sources (title, url, type). via: policyengine marks a document PolicyEngine cites, not yet checked by us."],
   ["last_checked", "When the record was last checked."],
-  ["confidence", "confirmed: checked on the official site; partial: program and official page checked, some details from federal rules or PolicyEngine; unconfirmed: lead from PolicyEngine's model and citations only."],
+  ["confidence", "confirmed: checked on the official site, with every source opened by us; partial: program and official page checked, some details from federal rules or PolicyEngine; unconfirmed: lead from PolicyEngine's model and citations only."],
   ["notes", "Anything else, such as what still needs checking."],
 ];
 

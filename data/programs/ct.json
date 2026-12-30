@@ -311,7 +311,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Connecticut's TANF cash assistance program providing monthly cash benefits and Jobs First employment services.",
    "agency": {
     "name": "Connecticut Department of Social Services (DSS)",
@@ -393,7 +393,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Connecticut's CCDF child care subsidy program paying a portion of child care costs directly to approved providers while families pay an income-based share.",
    "agency": {
     "name": "Connecticut Office of Early Childhood (OEC)",
@@ -473,7 +473,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Connecticut's federally funded LIHEAP program providing primary heating bill assistance and winter crisis deliveries.",
    "agency": {
     "name": "Connecticut Department of Social Services (DSS)",
@@ -587,7 +587,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides $0 monthly premiums and $0 out-of-pocket cost-sharing (deductibles and copays) plus dental and non-emergency medical transportation benefits.",
    "agency": {
     "name": "Connecticut Department of Social Services & Access Health CT",
@@ -661,7 +661,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded temporary premium relief available to eligible Access Health CT enrollees to reduce monthly health insurance premiums.",
    "agency": {
     "name": "Connecticut Insurance Department & Access Health CT",
@@ -751,7 +751,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary unemployment compensation benefits administered through the ReEmployCT system.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

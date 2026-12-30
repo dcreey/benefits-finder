@@ -293,7 +293,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "WorkFirst is Washington's TANF cash assistance and workforce support program administered by DSHS.",
    "apply": {
     "url": "https://www.washingtonconnection.org/",
@@ -424,7 +424,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Free state-funded comprehensive preschool program for eligible 3- and 4-year-olds administered by Washington DCYF.",
    "apply": {
     "url": "https://dcyf.wa.gov/services/earlylearning-childcare/find-child-care/eceap",
@@ -483,7 +483,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded infant and toddler counterpart to ECEAP (Early ECEAP / Birth-to-Three ECEAP) authorized under RCW 43.216.578 and overseen by DCYF.",
    "apply": {
     "url": "https://dcyf.wa.gov/services/earlylearning-childcare/find-child-care/eceap",
@@ -542,7 +542,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Overseen by the Washington State Department of Commerce and delivered locally by Community Action Agencies and tribal organizations.",
    "apply": {
     "url": "https://www.commerce.wa.gov/community-opportunities/liheap/",
@@ -621,7 +621,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement managed by Washington DSHS for qualifying SSI recipient groups under WAC 388-478-0055.",
    "apply": {
     "url": "https://www.washingtonconnection.org/",
@@ -701,7 +701,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Washington State Employment Security Department (ESD).",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -751,7 +751,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded premium assistance program (RCW 43.71.110) that stacks on top of federal marketplace tax credits for eligible Cascade Care Silver and Gold plan enrollees.",
    "apply": {
     "url": "https://www.wahealthplanfinder.org/us/en/my-account/my-coverage/cascade-care-health-plans.html",

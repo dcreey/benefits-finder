@@ -388,7 +388,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Mass.gov. Commonly called Fuel Assistance or HEAP; helps pay winter heating bills and connects households to heating system repair and weatherization.",
    "agency": {
     "name": "Massachusetts Executive Office of Housing and Livable Communities",
@@ -563,7 +563,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Mass.gov. State-funded cash assistance program run by Massachusetts DTA.",
    "agency": {
     "name": "Massachusetts Department of Transitional Assistance (DTA)",
@@ -648,7 +648,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on mahealthconnector.org. State-and-federally subsidized plans featuring low or $0 monthly premiums, low copays, and no deductibles.",
    "agency": {
     "name": "Massachusetts Health Connector",
@@ -733,7 +733,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Mass.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

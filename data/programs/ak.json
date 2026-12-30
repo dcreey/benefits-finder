@@ -334,7 +334,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Combines federal LIHEAP and the state-funded Alaska Affordable Heating Program (AAHP) to pay a portion of annual home heating costs directly to fuel vendors or utilities.",
    "agency": {
     "name": "Alaska Department of Health, Division of Public Assistance",
@@ -460,7 +460,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly wage-replacement benefits administered by the Alaska Department of Labor and Workforce Development, with optional dependent allowances.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

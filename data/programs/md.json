@@ -390,7 +390,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhs.maryland.gov. MEAP is Maryland's LIHEAP heating assistance grant, paid directly to fuel and utility suppliers.",
    "agency": {
     "name": "Maryland Department of Human Services — Office of Home Energy Programs (OHEP)",
@@ -473,7 +473,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhs.maryland.gov. State-funded supplement to SSI helping cover care costs and a personal needs allowance in licensed residential settings.",
    "agency": {
     "name": "Maryland Department of Human Services (DHS)",
@@ -547,7 +547,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on marylandhealthconnection.gov. State-based health insurance subsidies lowering monthly premiums for eligible Marylanders.",
    "agency": {
     "name": "Maryland Health Benefit Exchange",
@@ -628,7 +628,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on labor.maryland.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -694,7 +694,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on montgomerycountymd.gov and marylandcomptroller.gov. Officially known as the Working Families Income Supplement (WFIS), a local match to the refundable Maryland EITC.",
    "agency": {
     "name": "Montgomery County Government / Comptroller of Maryland",
@@ -946,7 +946,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on marylandcomptroller.gov. Non-refundable component of Maryland's EITC under Md. Code, Tax-Gen. § 10-704.",
    "agency": {
     "name": "Comptroller of Maryland",
@@ -1028,7 +1028,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on marylandcomptroller.gov. Refundable component of Maryland's EITC under Md. Code, Tax-Gen. § 10-704.",
    "agency": {
     "name": "Comptroller of Maryland",

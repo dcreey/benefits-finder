@@ -335,7 +335,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides monthly cash benefits on an EBT card along with JOBS employment and training services through ODHS.",
    "apply": {
     "url": "https://one.oregon.gov/",
@@ -418,7 +418,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Oregon Department of Early Learning and Care (DELC) with intake through ODHS ONE; families pay a sliding-scale monthly copay.",
    "apply": {
     "url": "https://one.oregon.gov/",
@@ -495,7 +495,7 @@
     }
    ],
    "last_checked": "2026-12-30",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Overseen by Oregon Housing and Community Services (OHCS) and delivered locally by Community Action Agencies. Income limit checked 2026-12-30; the agency's page labels it federal fiscal year 2026.",
    "apply": {
     "url": "https://www.oregon.gov/ohcs/energy-weatherization/pages/utility-bill-payment-assistance.aspx",
@@ -586,7 +586,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by ODHS under the Oregon Supplemental Income Program (OSIP) for qualifying aged, blind, or disabled individuals.",
    "apply": {
     "url": "https://one.oregon.gov/",
@@ -672,7 +672,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Oregon Employment Department through the Frances Online claimant portal.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -915,7 +915,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Refundable state tax credit administered by the Oregon Department of Revenue to help offset qualifying child and dependent care expenses.",
    "apply": {
     "url": "https://www.oregon.gov/dor/programs/individuals/pages/working-family-credit.aspx",

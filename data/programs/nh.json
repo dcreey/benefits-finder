@@ -210,7 +210,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified directly in NH RSA 189:11-a VII(b). Provides a 3-cent base reimbursement plus 27-cent reduced-price reimbursement per breakfast so reduced-price eligible students receive breakfast at no cost.",
    "agency": {
     "name": "New Hampshire Department of Education",
@@ -274,7 +274,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.nh.gov. Financial Assistance to Needy Families (FANF) is New Hampshire's TANF cash assistance program.",
    "agency": {
     "name": "New Hampshire Department of Health and Human Services (DHHS)",
@@ -320,7 +320,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dhhs.nh.gov and nheasy.nh.gov.",
    "agency": {
     "name": "New Hampshire Department of Health and Human Services (DHHS)",
@@ -402,7 +402,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on energy.nh.gov. New Hampshire's LIHEAP heating assistance program.",
    "agency": {
     "name": "New Hampshire Department of Energy",
@@ -486,7 +486,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via NH DHHS / NH EASY. State-administered cash supplement programs (OAA, ANB, APTD) paid alongside SSI.",
    "agency": {
     "name": "New Hampshire Department of Health and Human Services (DHHS)",
@@ -567,7 +567,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nhes.nh.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

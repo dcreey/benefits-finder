@@ -336,7 +336,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Arkansas's CCDF-funded child care subsidy program (formerly the Child Care Assistance voucher program), administered by the ADE Office of Early Childhood.",
    "agency": {
     "name": "Arkansas Department of Education, Office of Early Childhood",
@@ -417,7 +417,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides regular seasonal heating and cooling bill assistance plus crisis intervention through local Community Action Agencies across all 75 Arkansas counties.",
    "agency": {
     "name": "Arkansas Department of Energy and Environment, Office of Energy",
@@ -498,7 +498,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Summer cooling benefit component of Arkansas's LIHEAP program, delivered via local Community Action Agencies.",
    "agency": {
     "name": "Arkansas Department of Energy and Environment, Office of Energy",
@@ -588,7 +588,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly unemployment insurance benefits administered by the Arkansas Division of Workforce Services / Division of Reemployment.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

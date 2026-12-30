@@ -212,7 +212,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Kansas DCF's Cash Assistance page. Monthly cash benefits are issued on the Kansas Benefits Card (EBT) to help families with children cover basic needs.",
    "agency": {
     "name": "Kansas Department for Children and Families",
@@ -294,7 +294,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Kansas DCF's Child Care Assistance Program page. Helps pay a portion of regular child care costs and enrollment fees at participating providers.",
    "agency": {
     "name": "Kansas Department for Children and Families",
@@ -376,7 +376,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Kansas DCF's Energy Assistance page. Provides a once-per-year winter payment toward home heating costs.",
    "agency": {
     "name": "Kansas Department for Children and Families",
@@ -515,7 +515,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on the Kansas Department of Labor website. Provides weekly partial wage replacement while searching for new employment.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

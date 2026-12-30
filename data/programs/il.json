@@ -244,7 +244,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash assistance and employment/training support for eligible Illinois families with children.",
    "agency": {
     "name": "Illinois Department of Human Services (IDHS)",
@@ -325,7 +325,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Helps eligible Illinois families pay for child care on a sliding-scale monthly copayment based on household size and income.",
    "agency": {
     "name": "Illinois Department of Human Services (IDHS)",
@@ -406,7 +406,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides direct utility bill payments, disconnection emergency assistance, and monthly utility bill discounts through local Community Action Agencies.",
    "agency": {
     "name": "Illinois Department of Commerce and Economic Opportunity (DCEO)",
@@ -516,7 +516,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Covers contraception, annual reproductive preventive exams, and STI/HIV testing and treatment for eligible residents outside full-benefit Medicaid.",
    "agency": {
     "name": "Illinois Department of Healthcare and Family Services (HFS)",
@@ -571,7 +571,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "IDPH's IBCCP provides free breast and cervical cancer screenings, while HFS's BCC program provides full medical treatment coverage with all income and assets exempt.",
    "agency": {
     "name": "Illinois Department of Public Health (IDPH) & HFS",
@@ -632,7 +632,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Illinois's Medicaid buy-in program allowing working adults with disabilities to keep comprehensive health coverage for a sliding-scale monthly premium.",
    "agency": {
     "name": "Illinois Department of Healthcare and Family Services (HFS)",
@@ -706,7 +706,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides free home weatherization improvements (insulation, air sealing, HVAC/water heater repair or replacement, and health/safety measures) to lower utility bills.",
    "agency": {
     "name": "Illinois Department of Commerce and Economic Opportunity (DCEO)",
@@ -781,7 +781,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Allows qualifying senior homeowners to defer property taxes as a low-interest (3% simple interest) state loan repaid when the home is sold or transferred.",
    "agency": {
     "name": "Illinois Department of Revenue & County Collectors",
@@ -1005,7 +1005,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Temporary weekly unemployment compensation benefits (with optional spouse or child dependent allowances) administered by IDES.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

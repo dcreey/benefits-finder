@@ -279,7 +279,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash assistance (standard 36-month state time limit) and employment support services.",
    "agency": {
     "name": "Delaware Health and Social Services (DHSS), Division of Social Services",
@@ -409,7 +409,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Delaware Energy Assistance Program (DEAP / LIHEAP) provides seasonal heating payments and year-round utility crisis intervention.",
    "agency": {
     "name": "Delaware Health and Social Services (DHSS), Division of State Service Centers",
@@ -466,7 +466,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "One-time seasonal electric bill benefit (and window air conditioners for qualifying households) under Delaware's LIHEAP Summer Cooling program.",
    "agency": {
     "name": "Delaware Health and Social Services (DHSS), Division of State Service Centers",
@@ -518,7 +518,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "No general supplement for SSI recipients living independently; applies specifically to certified adult residential care facilities (via SSA) and a narrow SSDI bridge (via DHSS).",
    "agency": {
     "name": "Delaware Health and Social Services (DHSS) & Social Security Administration",
@@ -600,7 +600,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Temporary weekly unemployment benefits administered by the Delaware Department of Labor.",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -771,7 +771,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Delaware's non-refundable EITC equals 20% of the federal EITC (capped at state tax liability); taxpayers with little or no tax owed can instead elect the 4.5% refundable option.",
    "agency": {
     "name": "Delaware Division of Revenue",
@@ -858,7 +858,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Delaware's refundable EITC option equals 4.5% of the federal EITC, paying out any amount exceeding state tax liability as a refund.",
    "agency": {
     "name": "Delaware Division of Revenue",

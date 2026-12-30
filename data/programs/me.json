@@ -315,7 +315,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on maine.gov. Provides monthly cash assistance plus job training and education support (including ASPIRE and Parents as Scholars).",
    "agency": {
     "name": "Maine Department of Health and Human Services (DHHS)",
@@ -441,7 +441,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on mainehousing.org. Administered by MaineHousing in partnership with local Community Action Agencies.",
    "agency": {
     "name": "MaineHousing",
@@ -578,7 +578,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on maine.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

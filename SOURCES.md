@@ -28,6 +28,11 @@ Moved or replaced while seeding (checked 2026-12-23):
 - Lifeline: `usac.org/lifeline`, because `lifelinesupport.org` timed out.
 - The IRS education credits and premium tax credit pages moved to new addresses.
 
+**Refused automated reading, 2026-12-30** (not bypassed; check by hand):
+
+- [USDA's SNAP broad-based categorical eligibility table](https://www.fna.usda.gov/snap/broad-based-categorical-eligibility): the states' own SNAP income limits, so state SNAP records say the limit varies.
+- `kancare.ks.gov` and `kdhe.ks.gov`: Kansas Medicaid and CHIP link to HealthCare.gov's state agency page instead.
+
 ## Website
 
 | Source | Used for | Terms |

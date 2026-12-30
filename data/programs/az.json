@@ -216,7 +216,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Arizona state funds reimburse participating schools to eliminate copayments for students eligible for reduced-price breakfast and lunch.",
    "agency": {
     "name": "Arizona Department of Education, Health and Nutrition Services",
@@ -280,7 +280,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Arizona's TANF Cash Assistance program provides temporary monthly financial aid and employment services to eligible families with children.",
    "agency": {
     "name": "Arizona Department of Economic Security (DES)",
@@ -351,7 +351,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Helps eligible families pay for child care through DES-contracted providers; check DES for current waitlist status for non-priority working families.",
    "agency": {
     "name": "Arizona Department of Economic Security (DES)",
@@ -422,7 +422,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Helps eligible Arizona households pay heating and cooling utility bills and provides crisis assistance for energy emergencies.",
    "agency": {
     "name": "Arizona Department of Economic Security (DES)",
@@ -503,7 +503,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Temporary weekly wage-replacement benefits administered by the Arizona Department of Economic Security.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

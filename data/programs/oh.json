@@ -262,7 +262,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Ohio's TANF cash assistance program, generally limited to 36 months with work and self-sufficiency requirements.",
    "apply": {
     "url": "https://benefits.ohio.gov/",
@@ -344,7 +344,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Overseen by the Ohio Department of Children and Youth and administered locally by county Job and Family Services offices.",
    "apply": {
     "url": "https://benefits.ohio.gov/",
@@ -426,7 +426,7 @@
     }
    ],
    "last_checked": "2026-12-30",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administration of Ohio's Home Energy Assistance Program (HEAP) is housed under ODJFS Energy & Community Assistance alongside PIPP Plus and seasonal crisis assistance. Income limit checked 2026-12-30 (2026-2027 program year).",
    "apply": {
     "url": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
@@ -500,7 +500,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides monthly cash assistance to help eligible adults pay for approved community residential living arrangements instead of institutional care.",
    "apply": {
     "url": "https://dbh.ohio.gov/community-partners/housing/residential-state-supplement",
@@ -580,7 +580,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Ohio Department of Job and Family Services; claims and weekly certifications are managed through the ODJFS Unemployment Services portal.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

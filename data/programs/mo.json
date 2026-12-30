@@ -289,7 +289,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dese.mo.gov.",
    "agency": {
     "name": "Missouri Department of Elementary and Secondary Education (DESE) — Office of Childhood",
@@ -370,7 +370,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dss.mo.gov. Includes regular winter Energy Assistance (EA) and winter/summer Energy Crisis Intervention Program (ECIP).",
    "agency": {
     "name": "Missouri Department of Social Services (DSS)",
@@ -453,7 +453,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dss.mo.gov. Missouri does not pay a general community SSI supplement to all SSI recipients, but provides state-funded cash grants including Supplemental Aid to the Blind and Supplemental Nursing Care.",
    "agency": {
     "name": "Missouri Department of Social Services (DSS)",
@@ -538,7 +538,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on labor.mo.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

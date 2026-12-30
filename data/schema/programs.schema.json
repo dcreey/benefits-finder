@@ -78,7 +78,7 @@
             "es": { "type": "string", "description": "Plain name in Spanish." }
           }
         },
-        "federal_program": { "type": "string", "pattern": "^us-[a-z0-9-]+$", "description": "For a state's version of a federal program: the federal record's id." },
+        "federal_program": { "type": "string", "pattern": "^us-[a-z0-9-]+$", "description": "The related federal record's id: for a state's version of a federal program, or a state add-on to one. The link alone doesn't replace the federal program." },
         "agency": {
           "type": "object",
           "additionalProperties": false,
@@ -170,7 +170,7 @@
         "confidence": {
           "type": "string",
           "enum": ["confirmed", "partial", "unconfirmed"],
-          "description": "confirmed: every fact here was checked on an official page on last_checked. partial: the program and its official link were checked; some details come from federal rules or PolicyEngine's model and weren't checked on the agency's own page. unconfirmed: listed from a lead (such as PolicyEngine's model) and not checked yet; shown only as unconfirmed."
+          "description": "confirmed: every fact here was checked on an official page on last_checked, every source was opened by us (none has via) and the apply link's last check was ok. partial: the program and its official link were checked; some details come from federal rules or PolicyEngine's model and weren't checked on the agency's own page. unconfirmed: listed from a lead (such as PolicyEngine's model) and not checked yet; shown only as unconfirmed."
         },
         "notes": { "type": "string" }
       }

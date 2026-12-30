@@ -275,7 +275,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by Texas Health and Human Services (HHSC) with Choices employment services through the Texas Workforce Commission.",
    "apply": {
     "url": "https://www.yourtexasbenefits.com/",
@@ -393,7 +393,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Texas's LIHEAP utility assistance program, administered by TDHCA through local community action agencies and service providers.",
    "apply": {
     "url": "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
@@ -516,7 +516,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Texas Workforce Commission (TWC).",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -580,7 +580,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Funded by Texas Health and Human Services Commission (HHSC) through participating clinics across Texas.",
    "apply": {
     "url": "https://www.healthytexaswomen.org/healthcare-programs/family-planning-program",
@@ -668,7 +668,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by Harris County Transit; uses an electronic fare card that covers 60% of eligible trip costs.",
    "apply": {
     "url": "https://rides.harriscountytx.gov/",

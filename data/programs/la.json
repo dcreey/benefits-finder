@@ -261,7 +261,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Louisiana Department of Health (ldh.la.gov). FITAP is Louisiana's TANF cash assistance program; administration moved from DCFS to LDH on October 1, 2025.",
    "agency": {
     "name": "Louisiana Department of Health (LDH)",
@@ -347,7 +347,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Louisiana Department of Education (doe.louisiana.gov).",
    "agency": {
     "name": "Louisiana Department of Education",
@@ -428,7 +428,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Louisiana Housing Corporation (lhc.la.gov). Covers non-crisis utility assistance and emergency energy crisis assistance.",
    "agency": {
     "name": "Louisiana Housing Corporation (LHC)",
@@ -509,7 +509,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Louisiana Housing Corporation (lhc.la.gov). Cooling assistance is delivered as part of Louisiana's LIHEAP energy assistance program.",
    "agency": {
     "name": "Louisiana Housing Corporation (LHC)",
@@ -611,7 +611,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Louisiana Workforce Commission's HiRE portal.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

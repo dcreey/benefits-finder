@@ -292,7 +292,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dss.nv.gov (formerly DWSS).",
    "agency": {
     "name": "Nevada Division of Social Services (DSS)",
@@ -373,7 +373,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dss.nv.gov.",
    "agency": {
     "name": "Nevada Division of Social Services (DSS)",
@@ -454,7 +454,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on dss.nv.gov. Funded through federal LIHEAP and Nevada's Universal Energy Charge (UEC).",
    "agency": {
     "name": "Nevada Division of Social Services (DSS)",
@@ -513,7 +513,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on secure.ssa.gov. Administered by SSA for aged and blind SSI recipients under NRS 422A.070.",
    "agency": {
     "name": "Nevada DSS / Social Security Administration",
@@ -592,7 +592,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on ui.nv.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

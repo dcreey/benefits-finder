@@ -236,7 +236,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Established by Wisconsin Act 142 (effective tax year 2024) under Wis. Stat. § 71.07(11); provides a nonrefundable credit up to $1,500 per qualifying blind worker.",
    "apply": {
     "url": "https://www.revenue.wi.gov/Pages/Individuals/home.aspx",
@@ -302,7 +302,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Refundable income tax credit equal to 100% of property taxes paid on an eligible veteran's or surviving spouse's primary residence under Wis. Stat. § 71.07(6e).",
    "apply": {
     "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-vetprop.aspx",
@@ -354,7 +354,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Wisconsin's TANF cash assistance and work-preparation program administered by the Department of Children and Families (DCF).",
    "apply": {
     "url": "https://access.wi.gov/",
@@ -436,7 +436,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by Wisconsin DCF; subsidies are loaded onto a MyWIChildCare EBT card to pay approved child care providers.",
    "apply": {
     "url": "https://access.wi.gov/",
@@ -506,7 +506,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Wisconsin's LIHEAP program administered by the Wisconsin DOA Division of Energy, Housing and Community Resources (DEHCR).",
    "apply": {
     "url": "https://energybenefit.wi.gov/",
@@ -574,7 +574,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement administered by the Wisconsin Department of Health Services alongside federal SSI.",
    "apply": {
     "url": "https://www.dhs.wisconsin.gov/ssi/index.htm",
@@ -654,7 +654,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Wisconsin Department of Workforce Development (DWD).",
    "federal_program": "us-unemployment-insurance",
    "apply": {

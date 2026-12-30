@@ -222,7 +222,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Provides temporary monthly cash assistance and employment/training services to eligible Indiana families with children.",
    "agency": {
     "name": "Indiana Family and Social Services Administration (FSSA), Division of Family Resources",
@@ -308,7 +308,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Indiana's Child Care and Development Fund (CCDF) voucher program helping income-eligible working and student families pay for approved child care.",
    "agency": {
     "name": "Indiana FSSA, Office of Early Childhood and Out-of-School Learning",
@@ -389,7 +389,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Indiana's federally funded LIHEAP program providing one-time winter energy assistance and utility crisis protection through local service providers.",
    "agency": {
     "name": "Indiana Housing and Community Development Authority (IHCDA)",
@@ -531,7 +531,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Temporary weekly unemployment compensation benefits administered by the Indiana Department of Workforce Development.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

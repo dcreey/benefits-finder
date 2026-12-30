@@ -292,7 +292,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on kynect (CHFS). Helps working and student families pay for child care with participating providers.",
    "agency": {
     "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
@@ -368,7 +368,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Kentucky CHFS. Offers seasonal heating subsidy and crisis energy assistance administered through local Community Action Agencies.",
    "agency": {
     "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
@@ -444,7 +444,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Kentucky CHFS. Part of Kentucky's LIHEAP program providing seasonal summer electric bill relief.",
    "agency": {
     "name": "Kentucky Cabinet for Health and Family Services (CHFS)",
@@ -588,7 +588,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on Kentucky Education and Labor Cabinet and ui.ky.gov.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

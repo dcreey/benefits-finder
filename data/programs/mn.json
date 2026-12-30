@@ -447,7 +447,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via Minnesota DHS/DCYF documentation and mnbenefits.mn.gov.",
    "agency": {
     "name": "Minnesota Department of Children, Youth, and Families (DCYF)",
@@ -528,7 +528,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on mn.gov/commerce. Minnesota's LIHEAP program.",
    "agency": {
     "name": "Minnesota Department of Commerce",
@@ -616,7 +616,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via Minnesota DHS and mnbenefits.mn.gov. Provides a monthly cash supplement to SSI, plus optional special-need allowances such as housing assistance or special diets.",
    "agency": {
     "name": "Minnesota Department of Human Services (DHS)",
@@ -701,7 +701,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on uimn.org.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

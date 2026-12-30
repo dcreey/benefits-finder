@@ -312,7 +312,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on hca.nm.gov. New Mexico Works is New Mexico's TANF cash assistance program, administered by the Health Care Authority (formerly HSD).",
    "agency": {
     "name": "New Mexico Health Care Authority (HCA)",
@@ -394,7 +394,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on nmececd.org.",
    "agency": {
     "name": "New Mexico Early Childhood Education and Care Department (ECECD)",
@@ -480,7 +480,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on hca.nm.gov.",
    "agency": {
     "name": "New Mexico Health Care Authority (HCA)",
@@ -533,7 +533,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via SSA and New Mexico HCA. Limited to eligible SSI recipients living in licensed adult residential shelter care homes; no general community SSI supplement.",
    "agency": {
     "name": "New Mexico Health Care Authority (HCA)",
@@ -609,7 +609,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified on hca.nm.gov and bewellnm.com. Includes New Mexico Premium Assistance (NMPA) and State Out-of-Pocket Assistance (Turquoise Plans).",
    "agency": {
     "name": "New Mexico Health Care Authority (HCA) / beWellnm",
@@ -676,7 +676,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Verified via New Mexico Department of Workforce Solutions (dws.nm.gov).",
    "federal_program": "us-unemployment-insurance",
    "apply": {

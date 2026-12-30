@@ -210,7 +210,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Rhode Island's enacted FY 2025 budget allocated state funds to eliminate reduced-price breakfast and lunch copays for eligible students across public, charter, and state schools.",
    "apply": {
     "url": "https://ride.ri.gov/students-families/education-programs/child-nutrition-programs",
@@ -375,7 +375,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by RI DHS and processed locally through regional Community Action Program (CAP) agencies.",
    "apply": {
     "url": "https://dhs.ri.gov/programs-and-services/energy-assistance-programs-heating/low-income-home-energy-assistance-program",
@@ -431,7 +431,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded monthly cash supplement added to federal SSI payments under R.I. Gen. Laws § 40-6-27, with payment levels depending on living arrangement.",
    "apply": {
     "url": "https://www.ssa.gov/ssi",
@@ -510,7 +510,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Administered by the Rhode Island Department of Labor and Training (DLT).",
    "federal_program": "us-unemployment-insurance",
    "apply": {
@@ -573,7 +573,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded marketplace premium assistance program administered through HealthSource RI under R.I. Gen. Laws Chapter 42-157.2.",
    "apply": {
     "url": "https://healthsourceri.com/",
@@ -644,7 +644,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Rhode Island state Child Tax Credit enacted in 2026 (R.I. Gen. Laws § 44-30-104) and administered by the RI Division of Taxation.",
    "apply": {
     "url": "https://tax.ri.gov/",
@@ -718,7 +718,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Calculated as a state-set percentage of the federal Earned Income Tax Credit on Form RI-1040 (RI Schedule EIC).",
    "apply": {
     "url": "https://tax.ri.gov/",

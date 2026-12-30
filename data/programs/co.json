@@ -211,7 +211,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Colorado state funding (including Start Smart for breakfast) covers reduced-price meal copayments so qualifying students eat at no charge.",
    "agency": {
     "name": "Colorado Department of Education, School Nutrition",
@@ -257,7 +257,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Voter-approved statewide program reimbursing participating public school food authorities to offer free breakfast and lunch to all students.",
    "agency": {
     "name": "Colorado Department of Education, School Nutrition",
@@ -394,7 +394,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Colorado's federally funded LIHEAP program paying a portion of winter home heating bills directly to utility companies or fuel vendors.",
    "agency": {
     "name": "Colorado Department of Human Services (CDHS)",
@@ -521,7 +521,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded program established by the Colorado Constitution providing monthly cash grants up to the OAP income standard and limited health coverage for eligible adults 60+.",
    "agency": {
     "name": "Colorado Department of Human Services (CDHS)",
@@ -601,7 +601,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Colorado's low-cost public health and dental insurance program (CHIP) for eligible children and pregnant individuals.",
    "agency": {
     "name": "Colorado Department of Health Care Policy and Financing (HCPF)",
@@ -726,7 +726,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "State-funded premium assistance authorized through Colorado's Health Insurance Affordability Enterprise to lower monthly marketplace health insurance bills.",
    "agency": {
     "name": "Connect for Health Colorado",
@@ -811,7 +811,7 @@
     }
    ],
    "last_checked": "2026-12-29",
-   "confidence": "confirmed",
+   "confidence": "partial",
    "notes": "Weekly temporary wage-replacement benefits administered by the Colorado Department of Labor and Employment.",
    "federal_program": "us-unemployment-insurance",
    "apply": {

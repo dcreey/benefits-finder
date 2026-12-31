@@ -295,3 +295,24 @@ test("facts corrected after the audit stay corrected", () => {
 test("the prompt says a listed SNAP limit may not apply to older or disabled people", () => {
   assert.match(globalThis.LabAiCopy.build(buildPromptView(docs.PA, usDoc)), /SNAP limits may not apply if someone is 60 or older or disabled/);
 });
+
+test("buildPromptView avoids undefined measures and leading separators on sparse records", () => {
+  const synthUs = {
+    jurisdiction: "US",
+    programs: [
+      { id: "us-snap", categories: ["food"], eligibility: { income_limit: { measure: "federal-poverty-guideline", percent: 130 } }, name: { official: "SNAP", plain: "Food" }, last_checked: "2026-12-01", confidence: "confirmed" },
+    ],
+  };
+  const synthState = {
+    jurisdiction: "XX",
+    jurisdiction_name: "Example",
+    programs: [
+      { id: "xx-snap", federal_program: "us-snap", categories: ["food"], name: { official: "XX SNAP", plain: "" }, who: "People in Example who meet the program's rules.", last_checked: "2026-12-01", confidence: "partial" },
+      { id: "xx-custom", categories: ["cash"], name: { official: "XX Cash", plain: "Cash help" }, eligibility: { income_limit: { measure: "custom-measure", percent: 150 } }, who: "Residents", last_checked: "2026-12-01", confidence: "confirmed" },
+    ],
+  };
+  const rows = buildPromptView(synthState, synthUs, { today: "2030-01-01" }).blocks.find((b) => /state and local programs/.test(b.heading)).table.rows;
+  assert.equal(rows[0][2], "income limit varies, check the official site");
+  assert.doesNotMatch(rows[1][2], /undefined/);
+  assert.match(rows[1][2], /income up to 150% custom-measure/);
+});

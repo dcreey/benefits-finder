@@ -1,90 +1,36 @@
-/* Benefits Finder. Copyright (C) 2026 Useful AI Lab contributors. AGPL-3.0. No outside fonts or images. */
+/* Benefits Finder. AGPL-3.0. No outside fonts or images. */
 :root {
-  --ink: #1b1f24;
-  --muted: #57606a;
-  --line: #d0d7de;
-  --bg: #fff;
-  --soft: #f6f8fa;
-  --accent: #0b5cad;
-  --accent-ink: #fff;
-  --good: #116329;
-  --good-bg: #dafbe1;
-  --warn: #7d4e00;
-  --warn-bg: #fff8c5;
-  --bad: #57606a;
-  --bad-bg: #eaeef2;
-  --err: #a40e26;
+  --ink: #1b1f24; --muted: #57606a; --line: #d0d7de; --bg: #fff; --soft: #f6f8fa;
+  --accent: #0b5cad; --accent-ink: #fff; --good: #116329; --good-bg: #dafbe1;
+  --warn: #7d4e00; --warn-bg: #fff8c5; --bad: #57606a; --bad-bg: #eaeef2; --err: #a40e26;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink: #e6edf3;
-    --muted: #9da7b1;
-    --line: #3d444d;
-    --bg: #0d1117;
-    --soft: #161b22;
-    --accent: #58a6ff;
-    --accent-ink: #0d1117;
-    --good: #7ee787;
-    --good-bg: #12261e;
-    --warn: #e3b341;
-    --warn-bg: #2b2111;
-    --bad: #9da7b1;
-    --bad-bg: #21262d;
-    --err: #ff7b72;
+    --ink: #e6edf3; --muted: #9da7b1; --line: #3d444d; --bg: #0d1117; --soft: #161b22;
+    --accent: #58a6ff; --accent-ink: #0d1117; --good: #7ee787; --good-bg: #12261e;
+    --warn: #e3b341; --warn-bg: #2b2111; --bad: #9da7b1; --bad-bg: #21262d; --err: #ff7b72;
   }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color: var(--ink);
-  background: var(--bg);
-  overflow-wrap: anywhere;
-}
+body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); overflow-wrap: anywhere; }
 a { color: var(--accent); }
 main { max-width: 48rem; margin: 0 auto; padding: 1rem; }
 h1 { font-size: 1.7rem; line-height: 1.2; margin: 0.5rem 0 0.75rem; }
 h2 { font-size: 1.3rem; margin: 1.75rem 0 0.5rem; }
-h3 { font-size: 1.1rem; margin: 0; }
 code { font-size: 0.9em; overflow-wrap: anywhere; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 0.5rem; top: 0.5rem; background: var(--bg); padding: 0.5rem; z-index: 2; }
 
-header.site {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid var(--line);
-}
+header.site { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; padding: 0.75rem 1rem; border-bottom: 1px solid var(--line); }
 header.site .brand { font-weight: 700; text-decoration: none; color: var(--ink); margin-right: auto; }
 header.site nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.95rem; }
-footer.site {
-  max-width: 48rem;
-  margin: 2rem auto 0;
-  padding: 1rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 0.9rem;
-}
+footer.site { max-width: 48rem; margin: 2rem auto 0; padding: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 
 .lead { font-size: 1.1rem; }
 .help { color: var(--muted); font-size: 0.92rem; margin: 0.25rem 0; }
-.notice {
-  background: var(--warn-bg);
-  color: var(--ink);
-  border-left: 4px solid var(--warn);
-  padding: 0.6rem 0.8rem;
-  border-radius: 4px;
-}
-.privacy {
-  background: var(--good-bg);
-  border-radius: 6px;
-  padding: 0.6rem 0.9rem;
-  margin: 1rem 0;
-}
+.notice { background: var(--warn-bg); color: var(--ink); border-left: 4px solid var(--warn); padding: 0.6rem 0.8rem; border-radius: 4px; }
+.privacy { background: var(--good-bg); border-radius: 6px; padding: 0.6rem 0.9rem; margin: 1rem 0; }
 .date { display: block; color: var(--muted); font-size: 0.9rem; }
 .panel .dated { margin: 0.6rem 0; }
 fieldset { border: 0; margin: 0.75rem 0; padding: 0; }
@@ -93,71 +39,31 @@ legend { font-weight: 600; padding: 0; }
 .error { color: var(--err); font-weight: 600; min-height: 1.5em; }
 
 button, .button {
-  font: inherit;
-  font-weight: 600;
-  background: var(--accent);
-  color: var(--accent-ink);
-  border: 2px solid var(--accent);
-  border-radius: 6px;
-  padding: 0.55rem 1.1rem;
-  cursor: pointer;
-  text-decoration: none;
-  display: inline-block;
-  min-height: 44px;
-  max-width: 100%;
+  font: inherit; font-weight: 600; background: var(--accent); color: var(--accent-ink);
+  border: 2px solid var(--accent); border-radius: 6px; padding: 0.55rem 1.1rem;
+  cursor: pointer; text-decoration: none; display: inline-block; min-height: 44px; max-width: 100%;
 }
 button.secondary, .button.secondary { background: transparent; color: var(--accent); }
 
-.panel {
-  background: var(--soft);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 1rem;
-  margin: 1.25rem 0;
-}
+.panel, .ai-copy { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin: 1.25rem 0; }
 .panel h2 { margin-top: 0; }
 
 .field { margin: 0.75rem 0; }
 .field label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
 .field.check label { font-weight: 400; display: flex; gap: 0.5rem; align-items: flex-start; }
 .field.check input { width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; flex: none; }
-input[type=text], input[type=search], select {
-  font: inherit;
-  width: 100%;
-  max-width: 100%;
-  padding: 0.5rem;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--bg);
-  color: var(--ink);
-  min-height: 44px;
-}
+input[type=search], select { font: inherit; width: 100%; max-width: 100%; padding: 0.5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); min-height: 44px; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: flex-end; }
 .filters .field { flex: 1 1 13rem; margin: 0.5rem 0; min-width: 0; }
 .filters .field.check { flex-basis: 100%; }
 
-.empty-prompt {
-  border: 1px dashed var(--line);
-  border-radius: 8px;
-  padding: 0.85rem 1rem;
-  color: var(--muted);
-  margin: 1rem 0;
-}
+.empty-prompt { border: 1px dashed var(--line); border-radius: 8px; padding: 0.85rem 1rem; color: var(--muted); margin: 1rem 0; }
 .summary-line { font-weight: 600; margin: 0.25rem 0; }
 .state-links { font-size: 0.95rem; margin: 0.75rem 0; }
 .included-list { margin-top: 0.75rem; }
 
-.badge {
-  display: inline-block;
-  font-size: 0.8rem;
-  font-weight: 600;
-  padding: 0.1rem 0.5rem;
-  border-radius: 999px;
-  background: var(--bad-bg);
-  color: var(--bad);
-  white-space: nowrap;
-}
+.badge { display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--bad-bg); color: var(--bad); white-space: nowrap; }
 .badge.conf-confirmed { background: var(--good-bg); color: var(--good); }
 .badge.conf-partial { background: var(--warn-bg); color: var(--warn); }
 .badge.ended { background: var(--bad-bg); color: var(--err); }
@@ -170,15 +76,7 @@ li.program .plain { display: block; color: var(--muted); font-size: 0.95rem; }
 li.program .where { color: var(--muted); font-size: 0.9rem; }
 li.program .meta-link { display: block; font-size: 0.9rem; margin-top: 0.15rem; }
 
-.state-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
-  gap: 0.35rem 0.75rem;
-  list-style: none;
-  padding: 0;
-  margin: 0.75rem 0;
-  font-size: 0.95rem;
-}
+.state-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.35rem 0.75rem; list-style: none; padding: 0; margin: 0.75rem 0; font-size: 0.95rem; }
 .db-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.9rem 0; }
 
 dl.facts { display: grid; grid-template-columns: minmax(7rem, max-content) 1fr; gap: 0.4rem 1rem; }
@@ -195,7 +93,7 @@ dl.facts dd { margin: 0; }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.4rem 0.5rem 0.4rem 0; }
 
-.ai-copy { margin: 1rem 0; padding: 0.85rem 1rem; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; }
+.ai-copy { margin: 1rem 0; padding: 0.85rem 1rem; }
 .ai-copy .ai-btn { min-height: 44px; }
 .ai-copy .ai-ask { display: inline-block; padding: 0.35rem 0.25rem; font-weight: 600; }
 .ai-copy .ai-note { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0.25rem; }

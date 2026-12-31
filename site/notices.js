@@ -1,35 +1,30 @@
-// Dated notices (deadlines and rule changes) and the immigration note, shown on the home and state pages and in the
-// AI prompt. Pure ES module (no DOM), shared by the browser pages, the build and the tests.
-// Every notice names its source, the day it was read and what read it (lab rules 37 and 38), and stops showing after
-// `until`. To add one: open the official page, and write only what it says.
-// Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
+// Dated notices and immigration note (shared by browser pages, build, and tests). AGPL-3.0.
 
-/** Shown next to the Copy and Ask AI buttons. */
 export const CHAT_WARNING =
   "What you type into an AI chat goes to the company that runs it. Leave out names, Social Security numbers, account numbers and your address. Your state, ages and rough income are enough.";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-/** "2026-12-30" -> "December 30, 2026"; anything else -> "". */
+
 export function longDate(iso) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
-  return m && MONTHS[m[2] - 1] ? `${MONTHS[m[2] - 1]} ${Number(m[3])}, ${m[1]}` : "";
+  if (!m) return "";
+  const [y, mo, d] = m.slice(1).map(Number);
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d ? `${MONTHS[mo - 1]} ${d}, ${y}` : "";
 }
 
-/** Today as YYYY-MM-DD in the visitor's own time zone. */
-export function localToday(now = new Date()) {
-  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
-}
+export const localToday = (now = new Date()) =>
+  `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 
 const READ = { checked: "2026-12-30", by: "an AI model" };
 const HEALTHCARE = { title: "HealthCare.gov", url: "https://www.healthcare.gov/quick-guide/dates-and-deadlines/" };
 const LATER =
   "After the last day you can sign up only after certain life changes, such as losing other coverage. Medicaid and CHIP take applications all year.";
 const enroll = (until, text, title, url) => ({ until, text: `${text} ${LATER}`, source: { title, url }, ...READ });
-
-// Last day to sign up for a 2027 plan. HEALTHCARE_STATES use HealthCare.gov; the others run their own Marketplace.
-const HEALTHCARE_STATES = "AK AL AR AZ DE FL HI IA IN KS LA MI MO MS MT NC ND NE NH OH OK SC SD TN TX UT WI WV WY".split(" ");
+const jan15 = (title, url) => enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", title, url);
+const HEALTHCARE_STATES = new Set("AK AL AR AZ DE FL HI IA IN KS LA MI MO MS MT NC ND NE NH OH OK SC SD TN TX UT WI WV WY".split(" "));
 const FEB = "Sign up by January 15, 2027 for coverage that starts February 1.";
-// The state's page gives a date for February coverage but no last day, so don't call it the last day.
+// State pages give a date for February coverage without confirming a final cutoff, so don't call it the last day.
 const startsFeb = (text, title, url) => ({
   until: "2027-01-31",
   text: `${text} We don't know if you can still sign up after that, so check the official site. Medicaid and CHIP take applications all year.`,
@@ -37,10 +32,10 @@ const startsFeb = (text, title, url) => ({
   ...READ,
 });
 const OWN = {
-  CO: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Connect for Health Colorado", "https://connectforhealthco.com/"),
-  CT: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Access Health CT", "https://www.accesshealthct.com/"),
-  GA: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Georgia Access", "https://georgiaaccess.gov/"),
-  IL: enroll("2027-01-15", "Sign-up for 2027 health plans ends January 15, 2027.", "Get Covered Illinois", "https://getcovered.illinois.gov/"),
+  CO: jan15("Connect for Health Colorado", "https://connectforhealthco.com/"),
+  CT: jan15("Access Health CT", "https://www.accesshealthct.com/"),
+  GA: jan15("Georgia Access", "https://georgiaaccess.gov/"),
+  IL: jan15("Get Covered Illinois", "https://getcovered.illinois.gov/"),
   ME: startsFeb(FEB, "CoverME.gov", "https://www.coverme.gov/"),
   MN: startsFeb(FEB, "MNsure", "https://www.mnsure.org/"),
   NY: startsFeb(FEB, "NY State of Health", "https://nystateofhealth.ny.gov/"),
@@ -50,7 +45,7 @@ const OWN = {
   VA: enroll("2027-01-29", "Sign-up for 2027 health plans ends January 29, 2027.", "Virginia's Insurance Marketplace", "https://www.marketplace.virginia.gov/"),
   ID: enroll("2027-01-31", "Idaho's sign-up for 2027 health plans ended December 18, 2026.", "Your Health Idaho", "https://yourhealthidaho.org/"),
 };
-// States with their own Marketplace whose last day we couldn't confirm: say so, never guess (lab rule 37).
+// Own-Marketplace states whose final cutoff isn't confirmed: say unknown, never guess (rule 37).
 const UNKNOWN = {
   CA: ["Covered California", "https://www.coveredca.com/"],
   DC: ["DC Health Link", "https://www.dchealthlink.com/"],
@@ -64,39 +59,33 @@ const UNKNOWN = {
   VT: ["Vermont Health Connect", "https://info.healthconnect.vermont.gov/"],
 };
 
-// Earlier cutoffs, shown first in the notice. Each sentence goes away by itself after its own last day.
-// These five states' own pages say December 31 is the cutoff for January 1 coverage.
 const DEC_31_STATES = { IL: "Illinois", NV: "Nevada", NJ: "New Jersey", VA: "Virginia", WA: "Washington" };
-const DEC_31 = "ign up by December 31, 2026 for coverage that starts January 1, 2027.";
+const DEC_31 = "Sign up by December 31, 2026 for coverage that starts January 1, 2027.";
+const lowerFirst = (s) => s[0].toLowerCase() + s.slice(1);
 function soonFor(st) {
-  if (DEC_31_STATES[st]) return [{ until: "2026-12-31", text: `S${DEC_31}` }];
+  if (DEC_31_STATES[st]) return [{ until: "2026-12-31", text: DEC_31 }];
   if (st === "CA") return [{ until: "2026-12-31", text: "Covered California's home page says to apply by December 31." }];
-  const feb = { until: "2027-01-15", text: st ? FEB : `On HealthCare.gov, s${FEB.slice(1)}` };
+  const feb = { until: "2027-01-15", text: st ? FEB : `On HealthCare.gov, ${lowerFirst(FEB)}` };
   if (!st) {
     const names = Object.values(DEC_31_STATES);
-    return [{ until: "2026-12-31", text: `${names.slice(0, -1).join(", ")} and ${names.at(-1)}: s${DEC_31}` }, feb];
+    return [{ until: "2026-12-31", text: `${names.slice(0, -1).join(", ")} and ${names.at(-1)}: ${lowerFirst(DEC_31)}` }, feb];
   }
-  return HEALTHCARE_STATES.includes(st) ? [feb] : [];
+  return HEALTHCARE_STATES.has(st) ? [feb] : [];
 }
 
 function enrollmentNotice(st) {
   const base = { id: "enrollment", title: "Health plan sign-up" };
-  if (HEALTHCARE_STATES.includes(st)) return { ...base, ...enroll("2027-01-31", "HealthCare.gov sign-up for 2027 health plans ends January 31, 2027.", HEALTHCARE.title, HEALTHCARE.url) };
+  if (HEALTHCARE_STATES.has(st)) return { ...base, ...enroll("2027-01-31", "HealthCare.gov sign-up for 2027 health plans ends January 31, 2027.", HEALTHCARE.title, HEALTHCARE.url) };
   if (OWN[st]) return { ...base, ...OWN[st] };
   if (UNKNOWN[st]) {
     const [title, url, extra] = UNKNOWN[st];
     return {
-      ...base,
-      until: "2027-01-31",
+      ...base, until: "2027-01-31",
       text: `We don't know the last day to sign up for a 2027 plan here.${extra ? ` ${extra}` : ""} Some states stop on January 15, so check the official site now. Medicaid and CHIP take applications all year.`,
-      source: { title, url },
-      ...(extra || soonFor(st).length ? READ : { checked: null }),
+      source: { title, url }, ...(extra || soonFor(st).length ? READ : { checked: null }),
     };
   }
-  return {
-    ...base,
-    ...enroll("2027-01-31", "HealthCare.gov sign-up for 2027 health plans ends January 31, 2027. States with their own Marketplace can stop earlier, several on January 15: pick your state to see.", HEALTHCARE.title, HEALTHCARE.url),
-  };
+  return { ...base, ...enroll("2027-01-31", "HealthCare.gov sign-up for 2027 health plans ends January 31, 2027. States with their own Marketplace can stop earlier, several on January 15: pick your state to see.", HEALTHCARE.title, HEALTHCARE.url) };
 }
 
 const LAW = { title: "Public Law 119-21, section 71119", url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" };
@@ -106,34 +95,19 @@ const WORK_RULES =
   "You can still apply. Open every letter from your Medicaid office: you get 30 days to answer before coverage stops.";
 function medicaidNotice(st) {
   const base = { id: "medicaid-work", title: "New Medicaid work rules", until: "2027-06-30", ...READ };
-  if (st === "AK") {
-    return {
-      ...base,
-      text: "Alaska has federal approval to delay the new Medicaid work rules through June 30, 2027. Some adults will still have to renew every six months, starting January 1, 2027. You can still apply.",
-      source: { title: "Alaska Department of Health", url: "https://health.alaska.gov/en/education/stay-covered-by-medicaid/" },
-    };
-  }
-  return {
-    ...base,
-    text: `A new work rule for some adults on Medicaid starts by January 1, 2027. States can start earlier, or get federal approval to start later, so ask your state's Medicaid office. ${WORK_RULES}`,
-    source: LAW,
-  };
+  if (st === "AK") return { ...base, text: "Alaska has federal approval to delay the new Medicaid work rules through June 30, 2027. Some adults will still have to renew every six months, starting January 1, 2027. You can still apply.", source: { title: "Alaska Department of Health", url: "https://health.alaska.gov/en/education/stay-covered-by-medicaid/" } };
+  return { ...base, text: `A new work rule for some adults on Medicaid starts by January 1, 2027. States can start earlier, or get federal approval to start later, so ask your state's Medicaid office. ${WORK_RULES}`, source: LAW };
 }
 
-/**
- * Notices for a state ("" for everyone) that are still current on `today` (YYYY-MM-DD).
- * `soon` has the earlier cutoffs still ahead ({ until, text }), to show before `text`.
- */
 export function noticesFor(st, today = localToday()) {
-  return [{ ...enrollmentNotice(st), soon: soonFor(st) }, { ...medicaidNotice(st), soon: [] }]
+  const code = (st || "").toUpperCase();
+  return [{ ...enrollmentNotice(code), soon: soonFor(code) }, { ...medicaidNotice(code), soon: [] }]
     .filter((n) => today <= n.until)
     .map((n) => ({ ...n, soon: n.soon.filter((s) => today <= s.until) }));
 }
 
-/** The whole notice in one string. */
 export const noticeText = (n) => [...n.soon.map((s) => s.text), n.text].join(" ");
 
-/** For families with immigrants: facts and where to get help, never advice. `prompt`: also in the AI prompt, which has little room. */
 export const IMMIGRATION = {
   title: "If someone in your family isn't a U.S. citizen",
   points: [
@@ -161,7 +135,7 @@ export const IMMIGRATION = {
   ...READ,
 };
 
-/** "Checked December 30, 2026 by an AI model", or "Not checked yet". */
 export function noticeDate(n) {
-  return n.checked ? `Checked ${longDate(n.checked)} by ${n.by}` : "Not checked yet";
+  const date = longDate(n?.checked);
+  return date ? `Checked ${date}${n.by ? ` by ${n.by}` : ""}` : "Not checked yet";
 }

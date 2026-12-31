@@ -1,19 +1,19 @@
-// Mounts the Copy for AI / Ask AI prompt box on static state pages (/<st>/).
-// Copyright (C) 2026 Useful AI Lab contributors. Licensed under the GNU AGPL v3.0 (see LICENSE).
+// Mounts Copy for AI box on static state pages and prunes expired built-in notices. AGPL-3.0.
 import { SITE, buildPromptView } from "/prompt-builder.js";
 import { CHAT_WARNING, localToday } from "/notices.js";
 
-// The page was built on some earlier day: drop the notices, and the sentences in them, that are past now.
 const noticeBox = document.getElementById("notices");
 if (noticeBox) {
-  for (const p of [...noticeBox.querySelectorAll(".dated"), ...noticeBox.querySelectorAll(".soon")]) if (p.dataset.until < localToday()) p.remove();
+  const today = localToday();
+  for (const p of [...noticeBox.querySelectorAll(".dated"), ...noticeBox.querySelectorAll(".soon")]) {
+    if (p.dataset.until && p.dataset.until < today) p.remove();
+  }
   noticeBox.hidden = !noticeBox.querySelector(".dated");
 }
 
 const mount = document.getElementById("state-ai-prompt");
-if (mount && globalThis.LabAiCopy) {
-  const st = (mount.dataset.state || "").toUpperCase();
-  const lc = st.toLowerCase();
+const lc = (mount?.dataset.state || "").toLowerCase();
+if (mount && globalThis.LabAiCopy && lc) {
   Promise.all([fetch("/data/programs/us.json"), fetch(`/data/programs/${lc}.json`)])
     .then(async ([usRes, stRes]) => {
       if (!usRes.ok || !stRes.ok) throw new Error("Failed to load program data");
@@ -21,18 +21,8 @@ if (mount && globalThis.LabAiCopy) {
       const pageUrl = `${SITE}/${lc}/`;
       const promptView = buildPromptView(stateDoc, usDoc, { pageUrl });
       const text = globalThis.LabAiCopy.build(promptView);
-      const box = globalThis.LabAiCopy.box({
-        site: "Benefits Finder",
-        url: pageUrl,
-        question: promptView.question,
-        get: () => text,
-      });
-      const warning = document.createElement("p");
-      warning.className = "notice";
-      warning.textContent = CHAT_WARNING;
-      mount.replaceChildren(warning, box);
+      const box = globalThis.LabAiCopy.box({ site: "Benefits Finder", url: pageUrl, question: promptView.question, get: () => text });
+      mount.replaceChildren(Object.assign(document.createElement("p"), { className: "notice", textContent: CHAT_WARNING }), box);
     })
-    .catch((err) => {
-      console.error(err);
-    });
+    .catch((err) => console.error(err));
 }

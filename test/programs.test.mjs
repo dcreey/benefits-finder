@@ -87,3 +87,15 @@ test("the README's program count matches the database", () => {
   assert.ok(counts.length >= 3);
   for (const c of counts) assert.equal(c, n);
 });
+
+test("the validator handles a checked income limit when sources is missing without throwing", () => {
+  const files = loadAll();
+  const us = files.find((f) => f.doc.jurisdiction === "US");
+  const doc = structuredClone(files.find((f) => f.doc.jurisdiction === "TX").doc);
+  const snap = doc.programs.find((p) => p.id === "tx-snap");
+  delete snap.sources;
+  snap.eligibility = { income_limit: { measure: "federal-poverty-guideline", percent: 165, source: "https://example.gov/", checked: "2026-12-30", by: "an AI model" } };
+  const { errors } = check([us, { file: "tx.json", doc }]);
+  assert.match(errors.join("\n"), /missing sources/);
+  assert.match(errors.join("\n"), /income limit's page isn't in sources/);
+});

@@ -94,3 +94,13 @@ test("earlier cutoffs come first and go away by themselves on January 1 and Janu
   // By February 1 only the Medicaid notice is left.
   for (const st of ["", ...STATES]) assert.deepEqual(noticesFor(st, "2027-02-01").map((n) => n.id), ["medicaid-work"], st);
 });
+
+test("impossible calendar dates and bad checked dates are rejected, and lowercase state codes match", () => {
+  assert.equal(longDate("2026-02-31"), "");
+  assert.equal(longDate("2026-12-00"), "");
+  assert.equal(longDate("2026-13-01"), "");
+  assert.equal(noticeDate({ checked: "2026-02-31", by: "an AI model" }), "Not checked yet");
+  assert.equal(noticeDate({ checked: "bad", by: "an AI model" }), "Not checked yet");
+  assert.deepEqual(noticesFor("tx", "2026-12-30"), noticesFor("TX", "2026-12-30"));
+  assert.deepEqual(noticesFor("co", "2026-12-30"), noticesFor("CO", "2026-12-30"));
+});

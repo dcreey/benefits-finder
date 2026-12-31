@@ -586,3 +586,20 @@ test("site/directory.js normalizes lowercase ?state=tx and strips personal param
   assert.equal(count.textContent, "3 programs");
   assert.equal(items.filter((li) => !li.hidden).length, 3);
 });
+
+test("site/app.js normalizes lowercase ?state=tx and shows dates on not_offered notices", async () => {
+  const txWithDate = structuredClone(TX_FIXTURE);
+  txWithDate.not_offered[0].last_checked = "2026-12-20";
+  const fetchMock = async (url) => {
+    const map = { "/data/programs/us.json": US_FIXTURE, "/data/programs/tx.json": txWithDate };
+    return { ok: true, status: 200, json: async () => map[url] };
+  };
+
+  const { env, stateSelect, output } = bootHome("/?state=tx&income=50000", fetchMock);
+  await flush();
+
+  assert.equal(stateSelect.value, "TX");
+  assert.equal(env.location.search, "?state=TX");
+  assert.match(output.textContent, /AI prompt for Texas/);
+  assert.match(output.textContent, /Checked 2026-12-20/);
+});

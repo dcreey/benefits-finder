@@ -1,11 +1,5 @@
 #!/usr/bin/env node
-// Checks every file in data/programs/ against data/schema/programs.schema.json, plus the rules a schema can't say:
-// ids are unique across all files and start with the file's jurisdiction, federal_program names a federal record,
-// a record the calculator estimates names its result, a confirmed record has only sources we opened and an apply link
-// whose last check was ok, and every link is https.
-// Usage: node tools/validate-programs.mjs   (exit 1 on any error). No dependencies: it implements the part of
-// JSON Schema 2020-12 the schema uses (type, enum, const, required, properties, additionalProperties, items,
-// minItems, uniqueItems, minLength, pattern, minimum, exclusiveMinimum, $ref to #/$defs).
+// Validates data/programs/*.json against data/schema/programs.schema.json and cross-file rules.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,22 +7,14 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const SCHEMA = JSON.parse(fs.readFileSync(path.join(ROOT, "data/schema/programs.schema.json"), "utf8"));
 
-function typeOf(v) {
-  if (Array.isArray(v)) return "array";
-  if (v === null) return "null";
-  if (typeof v === "number") return Number.isInteger(v) ? "integer" : "number";
-  return typeof v;
-}
+const typeOf = (v) => (Array.isArray(v) ? "array" : v === null ? "null" : typeof v === "number" && Number.isInteger(v) ? "integer" : typeof v);
 
 export function validate(value, schema = SCHEMA, where = "$", errors = []) {
-  if (schema.$ref) {
-    const name = schema.$ref.replace("#/$defs/", "");
-    return validate(value, SCHEMA.$defs[name], where, errors);
-  }
+  if (schema.$ref) return validate(value, SCHEMA.$defs[schema.$ref.replace("#/$defs/", "")], where, errors);
   const t = typeOf(value);
-  if (schema.type) {
-    const ok = schema.type === t || (schema.type === "number" && t === "integer");
-    if (!ok) { errors.push(`${where}: expected ${schema.type}, got ${t}`); return errors; }
+  if (schema.type && schema.type !== t && !(schema.type === "number" && t === "integer")) {
+    errors.push(`${where}: expected ${schema.type}, got ${t}`);
+    return errors;
   }
   if ("const" in schema && value !== schema.const) errors.push(`${where}: must be ${JSON.stringify(schema.const)}`);
   if (schema.enum && !schema.enum.includes(value)) errors.push(`${where}: ${JSON.stringify(value)} is not one of ${schema.enum.join(", ")}`);
@@ -65,27 +51,29 @@ export function check(files = loadAll()) {
   const federal = new Set((files.find((f) => f.doc.jurisdiction === "US")?.doc.programs || []).map((p) => p.id));
   for (const { file, doc } of files) {
     for (const e of validate(doc)) errors.push(`${file} ${e}`);
-    if (`${doc.jurisdiction}`.toLowerCase() + ".json" !== file) errors.push(`${file}: jurisdiction ${doc.jurisdiction} doesn't match the file name`);
+    const jLower = String(doc.jurisdiction).toLowerCase();
+    if (`${jLower}.json` !== file) errors.push(`${file}: jurisdiction ${doc.jurisdiction} doesn't match the file name`);
     for (const [i, p] of (doc.programs || []).entries()) {
       const at = `${file} programs[${i}] (${p.id})`;
+      const sources = p.sources || [];
       if (ids.has(p.id)) errors.push(`${at}: id also used in ${ids.get(p.id)}`);
       ids.set(p.id, file);
       if (p.jurisdiction !== doc.jurisdiction) errors.push(`${at}: jurisdiction ${p.jurisdiction} in the ${doc.jurisdiction} file`);
-      if (p.id && !p.id.startsWith(`${String(doc.jurisdiction).toLowerCase()}-`)) errors.push(`${at}: id must start with ${String(doc.jurisdiction).toLowerCase()}-`);
+      if (p.id && !p.id.startsWith(`${jLower}-`)) errors.push(`${at}: id must start with ${jLower}-`);
       if (p.federal_program && !federal.has(p.federal_program)) errors.push(`${at}: federal_program ${p.federal_program} isn't a federal record`);
       if (p.calculator?.estimates && !p.calculator.result) errors.push(`${at}: estimates is true but there is no result key`);
       if (p.confidence === "confirmed" && p.apply?.url && p.apply.check?.result !== "ok") errors.push(`${at}: confirmed, but its apply link's last check was ${p.apply.check?.result || "missing"}`);
-      if (p.confidence === "confirmed" && (p.sources || []).some((s) => s.via)) errors.push(`${at}: confirmed, but a source marked "via" hasn't been opened by us`);
+      if (p.confidence === "confirmed" && sources.some((s) => s.via)) errors.push(`${at}: confirmed, but a source marked "via" hasn't been opened by us`);
       const il = p.eligibility?.income_limit;
       if (il && [il.source, il.checked, il.by].some(Boolean) && !(il.source && il.checked && il.by)) errors.push(`${at}: an income limit's source, checked and by go together`);
-      if (il?.checked && !p.sources.some((s) => s.url === il.source && !s.via)) errors.push(`${at}: the income limit's page isn't in sources`);
-      if (p.confidence !== "unconfirmed" && !(p.sources || []).some((s) => !s.via) && !p.apply?.url) errors.push(`${at}: ${p.confidence} needs a source we checked (one without "via")`);
+      if (il?.checked && !sources.some((s) => s.url === il.source && !s.via)) errors.push(`${at}: the income limit's page isn't in sources`);
+      if (p.confidence !== "unconfirmed" && !sources.some((s) => !s.via) && !p.apply?.url) errors.push(`${at}: ${p.confidence} needs a source we checked (one without "via")`);
     }
   }
   return { errors, count: ids.size };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { errors, count } = check();
   for (const e of errors) console.error(e);
   console.log(`${count} programs, ${errors.length} errors`);
